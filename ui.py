@@ -68,11 +68,13 @@ _JS_TABELAS = r"""
     tb.dataset.ok = "1";
     [...tb.tBodies[0].rows].forEach((r, k) => r.dataset.i = k);
     const titulos = [...tb.tHead.rows[0].cells];
-    const fr = tb.tHead.insertRow();
-    fr.className = "filtros";
+    const comFiltro = tb.tBodies[0].rows.length >= 8;          // tabela pequena não precisa de filtro
+    const fr = comFiltro ? tb.tHead.insertRow() : null;
+    if (fr) fr.className = "filtros";
     titulos.forEach((th, i) => {
-      th.title = "Clique para ordenar (de novo inverte; a 3ª volta à ordem original)";
+      th.title = "Ordenar";
       th.addEventListener("click", () => ordenar(tb, i, th));
+      if (!fr) return;
       const c = document.createElement("th");
       const inp = document.createElement("input");
       inp.placeholder = "filtrar";
@@ -121,25 +123,28 @@ def aplicar():
     header[data-testid="stHeader"] {{ background: transparent; height: 2rem; pointer-events: none; }}
     header[data-testid="stHeader"] [data-testid="stToolbar"] button,
     header[data-testid="stHeader"] [data-testid="stToolbar"] a {{ pointer-events: auto; }}
-    .hd-title {{ color:{NAVY}; font-weight:800; font-size:25px; line-height:1.1; }}
+    .hd-title {{ color:{NAVY}; font-weight:800; font-size:24px; line-height:1.1; letter-spacing:-.2px; }}
     .hd-sub   {{ color:{CYAN}; font-weight:700; font-size:14.5px; margin-top:2px; }}
-    .hd-stamp {{ color:{INK}; font-size:13.5px; margin:18px 0 4px 0; text-align:right; }}
+    .hd-stamp {{ color:{MUTED}; font-size:12.5px; margin:0; text-align:right; line-height:1.45; }}
+    .tw {{ margin-top:10px; }}
+    .hd-stamp b {{ color:{INK}; font-weight:600; }}
     [data-testid="stPopoverBody"] {{ min-width: min(760px, 94vw); }}
-    .panel-title {{ color:{NAVY}; font-weight:800; font-size:13.5px; letter-spacing:.8px; text-transform:uppercase;
-                   border-bottom:1px solid {LINE}; padding-bottom:4px; margin:14px 0 6px 0; }}
-    .panel-title::before {{ content:""; display:inline-block; width:3px; height:10px; background:{CYAN};
-                           margin-right:7px; vertical-align:-1px; border-radius:1px; }}
+    .panel-title {{ color:{NAVY}; font-weight:700; font-size:12.5px; letter-spacing:.9px; text-transform:uppercase;
+                   padding-bottom:2px; margin:18px 0 6px 0; }}
+    .panel-title span {{ color:{MUTED}; font-weight:600; letter-spacing:.3px; text-transform:none; margin-left:6px; }}
     .muted {{ color:{MUTED}; font-size:12.5px; line-height:1.5; }}
     .resumo {{ background:{SURFACE}; border-left:4px solid {CYAN}; border-radius:6px; padding:9px 14px;
                font-size:15px; line-height:1.6; color:{INK}; margin:6px 0 4px 0; }}
     .resumo ul {{ margin:0; padding-left:2px; list-style:none; }}
     .resumo li {{ margin:2px 0; }}
     .resumo .m {{ display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:7px; }}
-    .alerta {{ background:{SURFACE}; border-left:4px solid {WARN}; border-radius:6px; padding:7px 12px; font-size:14px;
-               color:{INK}; margin:4px 0; }}
+    .alerta {{ background:{CARD}; border:1px solid {LINE}; border-left:3px solid {WARN}; border-radius:6px;
+               padding:8px 12px; font-size:13.5px; color:{INK}; margin:0 0 6px 0; line-height:1.45; }}
+    .alerta a {{ color:{CYAN}; font-weight:600; text-decoration:none; margin-left:4px; }}
+    .vazio {{ color:{MUTED}; font-size:13px; padding:10px 2px; }}
     [data-testid="stTabs"] [role="tablist"] {{ gap:2px 14px; border-bottom:1px solid {LINE}; flex-wrap:wrap; }}
-    [data-testid="stTabs"] [role="tab"], [data-testid="stTabs"] [role="tab"] p {{ font-weight:700; font-size:13px;
-        letter-spacing:0.7px; text-transform:uppercase; color:{MUTED}; }}
+    [data-testid="stTabs"] [role="tab"], [data-testid="stTabs"] [role="tab"] p {{ font-weight:600; font-size:13.5px;
+        letter-spacing:0; text-transform:none; color:{MUTED}; }}
     [data-testid="stTabs"] [role="tab"][aria-selected="true"], [data-testid="stTabs"] [role="tab"][aria-selected="true"] p
         {{ color:{NAVY} !important; }}
     .tw {{ container-type:inline-size; width:100%; }}
@@ -149,35 +154,40 @@ def aplicar():
     .tiles.n6 {{ grid-template-columns:repeat(6, minmax(0, 1fr)); }}
     .tiles.n5 {{ grid-template-columns:repeat(5, minmax(0, 1fr)); }}
     @container (max-width: 760px) {{ .tiles.n6, .tiles.n5, .tiles.n4 {{ grid-template-columns:repeat(2, minmax(0, 1fr)); }} }}
-    .tile {{ background:{CARD}; border:1px solid {LINE}; border-left:3px solid {NAVY}; border-radius:5px;
-             padding:5px 9px 6px 9px; min-width:0; }}
-    .tile .l {{ color:{MUTED}; font-size:12px; letter-spacing:.4px; text-transform:uppercase; line-height:1.25; }}
-    .tile .v {{ color:{NAVY}; font-size:19px; font-weight:700; line-height:1.25; white-space:nowrap;
-               font-variant-numeric:tabular-nums; }}
-    .tile .d {{ font-size:12.5px; font-weight:700; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }}
-    div.tb-wrap {{ width:100%; overflow-x:auto; border:1px solid {LINE}; border-radius:6px; margin:2px 0 6px 0; }}
-    div.tb-wrap table.tb {{ width:100%; border-collapse:separate; border-spacing:0; margin:0; font-size:14px;
+    .tile {{ background:{CARD}; border:1px solid {LINE}; border-radius:8px; padding:10px 14px 11px 14px; min-width:0; }}
+    .tile .l {{ color:{MUTED}; font-size:11.5px; font-weight:600; letter-spacing:.6px; text-transform:uppercase;
+               line-height:1.25; }}
+    .tile .v {{ color:{NAVY}; font-size:23px; font-weight:700; line-height:1.3; white-space:nowrap;
+               font-variant-numeric:tabular-nums; margin-top:2px; }}
+    .tile .d {{ font-size:12px; font-weight:500; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }}
+    div.tb-wrap {{ width:100%; overflow-x:auto; border:1px solid {LINE}; border-radius:8px; margin:2px 0 6px 0; }}
+    div.tb-wrap table.tb {{ width:100%; border-collapse:separate; border-spacing:0; margin:0; font-size:13.5px;
                             font-variant-numeric:tabular-nums; color:{INK}; background:{CARD}; border:none; }}
-    div.tb-wrap table.tb th {{ background:{BRAND}; color:#FFFFFF; font-weight:600; text-align:left; padding:0 9px;
-                               height:35px; white-space:nowrap; border:none; border-left:1px solid rgba(255,255,255,.14); }}
+    div.tb-wrap table.tb th {{ background:{SURFACE}; color:{NAVY}; font-weight:700; font-size:12px; text-align:left;
+                               padding:0 12px; height:34px; white-space:nowrap; border:none;
+                               border-bottom:1px solid {LINE}; letter-spacing:.2px; }}
     div.tb-wrap table.tb th:first-child, div.tb-wrap table.tb td:first-child {{ border-left:none; }}
-    div.tb-wrap table.tb td {{ padding:0 10px; height:33px; white-space:nowrap; border:none; border-top:1px solid {LINE};
-                               border-left:1px solid {LINE}; max-width:380px; overflow:hidden; text-overflow:ellipsis; }}
+    div.tb-wrap table.tb td {{ padding:0 12px; height:34px; white-space:nowrap; border:none; border-top:1px solid {LINE};
+                               max-width:360px; overflow:hidden; text-overflow:ellipsis; }}
     div.tb-wrap table.tb tbody tr:first-child td {{ border-top:none; }}
     div.tb-wrap table.tb .r {{ text-align:right; }}
-    div.tb-wrap table.tb.quebra td {{ white-space:normal; max-width:none; line-height:1.35; padding:5px 9px; height:auto; }}
+    div.tb-wrap table.tb.quebra td {{ white-space:normal; max-width:520px; line-height:1.4; padding:7px 12px; height:auto; }}
     div.tb-wrap table.tb tbody tr:hover td {{ background:{SURFACE}; }}
     div.tb-wrap table.tb tr.grupo td {{ background:{SURFACE}; color:{NAVY}; font-weight:800; font-size:12.5px;
                                         letter-spacing:.8px; text-transform:uppercase; height:28px; }}
-    div.tb-wrap table.tb a {{ color:{CYAN}; text-decoration:none; font-weight:700; }}
+    div.tb-wrap table.tb a {{ color:{CYAN}; text-decoration:none; font-weight:600; }}
     div.tb-wrap table.tb tr.dest td {{ font-weight:700; }}
     div.tb-wrap table.tb.ord thead tr:first-child th {{ cursor:pointer; user-select:none; }}
     div.tb-wrap table.tb.ord thead tr:first-child th:hover {{ text-decoration:underline; }}
     div.tb-wrap table.tb th.asc::after {{ content:" ▲"; font-size:10px; }}
     div.tb-wrap table.tb th.desc::after {{ content:" ▼"; font-size:10px; }}
-    div.tb-wrap table.tb tr.filtros th {{ background:{SURFACE}; padding:3px 4px; height:auto; border-left:none; }}
-    div.tb-wrap table.tb tr.filtros input {{ width:100%; min-width:46px; box-sizing:border-box; border:1px solid {LINE};
-        border-radius:4px; padding:2px 6px; font-size:12.5px; font-weight:400; background:{CARD}; color:{INK}; }}
+    div.tb-wrap table.tb tr.filtros th {{ background:{CARD}; padding:0 8px 2px 8px; height:auto; }}
+    div.tb-wrap table.tb tr.filtros input {{ width:100%; min-width:40px; box-sizing:border-box; border:none;
+        border-bottom:1px solid transparent; border-radius:0; padding:3px 4px; font-size:12px; font-weight:400;
+        background:transparent; color:{INK}; outline:none; }}
+    div.tb-wrap table.tb tr.filtros input::placeholder {{ color:{MUTED}; opacity:.45; }}
+    div.tb-wrap table.tb tr.filtros input:focus {{ border-bottom-color:{CYAN}; }}
+    div.tb-wrap table.tb tr.filtros input:not(:placeholder-shown) {{ border-bottom-color:{CYAN}; font-weight:600; }}
     .tb-cont {{ font-size:12px; color:{MUTED}; margin:-3px 0 6px 2px; min-height:2px; }}
     .nt {{ border-bottom:1px solid {LINE}; padding:7px 2px; font-size:14.5px; line-height:1.4; }}
     .nt a {{ color:{INK}; text-decoration:none; font-weight:600; }}
@@ -240,7 +250,15 @@ def reais(v, casas=2) -> str:
 
 
 def mi(v) -> str:
-    return "—" if vazio(v) else "R$ " + num(v / 1e6, 1) + " mi"
+    """Dinheiro compacto: R$ 12,3 mi · R$ 850 mil · R$ 4.200 · zero vira —."""
+    if vazio(v) or v == 0:
+        return "—"
+    a = abs(v)
+    if a >= 1e6:
+        return "R$ " + num(v / 1e6, 1) + " mi"
+    if a >= 1e3:
+        return "R$ " + num(v / 1e3, 0) + " mil"
+    return "R$ " + num(v, 0)
 
 
 def fdata(v, hora=False) -> str:
@@ -262,8 +280,9 @@ def esc(t) -> str:
     return _html.escape(str(t), quote=True).replace("$", "&#36;")
 
 
-def panel_title(t):
-    st.markdown(f'<div class="panel-title">{esc(t)}</div>', unsafe_allow_html=True)
+def panel_title(t, extra: str = ""):
+    x = f"<span>{esc(extra)}</span>" if extra else ""
+    st.markdown(f'<div class="panel-title">{esc(t)}{x}</div>', unsafe_allow_html=True)
 
 
 def muted(t):

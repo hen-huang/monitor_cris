@@ -196,39 +196,38 @@ def pagamentos(inf: pd.DataFrame, cr: pd.DataFrame) -> pd.DataFrame:
 
 
 def alertas(pn: pd.DataFrame, avs: pd.DataFrame, ass: pd.DataFrame, ref: date | None = None) -> list[tuple]:
-    """(nível, texto, link) para a aba Hoje."""
+    """(nível, texto, link) da aba Hoje: só risco de crédito, avisos relevantes dos últimos 30 dias e divergência
+    na conferência ISIN × CETIP. Assembleias e cadastro têm lugar próprio no painel."""
     ref = ref or hoje()
     out = []
-    sem = pn[pn["id_fnet"].fillna("") == ""] if "id_fnet" in pn else pn.iloc[0:0]
-    com = pn[(pn["sinal"] != "") & ~pn.index.isin(sem.index)]
+    com = pn[(pn["sinal"] != "") & (pn["id_fnet"].fillna("") != "")] if "id_fnet" in pn else pn.iloc[0:0]
     for _, r in com.iterrows():
         nivel = "neg" if any(k in r["sinal"] for k in ("inadimplente", "em atraso", "vencidos")) else "warn"
-        out.append((nivel, f"<b>{r['rotulo']}</b>: {r['sinal']}", r.get("inf_link", "") or r.get("link_clube", "")))
-    if not sem.empty:     # um aviso só para os códigos que o fluxo não conseguiu seguir
-        motivos = sem.groupby(sem["situacao"].replace("", "ainda não procurado"))["rotulo"].apply(list)
-        partes = [f"{m} ({len(c)}): {', '.join(c[:12])}{'…' if len(c) > 12 else ''}" for m, c in motivos.items()]
-        out.insert(0, ("warn", f"<b>{len(sem)} código(s) sem certificado no Fundos.NET</b> — " + " · ".join(partes)
-                       , ""))
-    if "conferencia_status" in pn:   # consulta dobrada: ISIN (planilha × Clube FII) × CETIP × informe mensal
-        div = pn[pn["conferencia_status"] == "atenção"]
-        if not div.empty:
-            out.insert(0, ("warn", f"<b>{len(div)} CRI(s) com divergência entre ISIN e CETIP</b> — " + " · ".join(
-                f"{r['rotulo']}: {r['conferencia']}" for _, r in div.head(8).iterrows())
-, ""))
+        out.append((nivel, f"<b>{r['rotulo']}</b> · {r['sinal']}", r.get("inf_link", "") or r.get("link_clube", "")))
+    if "conferencia_status" in pn:
+        for _, r in pn[pn["conferencia_status"] == "atenção"].iterrows():
+            out.append(("warn", f"<b>{r['rotulo']}</b> · divergência ISIN × CETIP: {r['conferencia']}", ""))
     if not avs.empty:
         rec = avs[avs["alerta"] & (avs["entrega"] >= pd.Timestamp(ref) - pd.Timedelta(days=30))]
         for _, a in rec.iterrows():
             out.append(("neg" if a["assunto"] in ("vencimento antecipado", "inadimplência") else "warn",
-                        f"<b>{a['cris']}</b>: {a['categoria']} de {a['entrega']:%d/%m}"
+                        f"<b>{a['cris']}</b> · {a['categoria']} de {a['entrega']:%d/%m}"
                         + ("" if a["assunto"] in ("outros", "PDF sem texto") else f" sobre <b>{a['assunto']}</b>"),
                         a["link"]))
-    if not ass.empty:
-        prox = ass[(ass["situacao"] == "a realizar")]
-        for _, a in prox.iterrows():
-            out.append(("info", f"<b>{a['cris']}</b>: assembleia em {a['data']:%d/%m/%Y %H:%M}"
-                        + (f" · {a['ordem_do_dia'][:140]}…" if a["ordem_do_dia"] else ""),
-                        a["link_edital"] or a["link"]))
-    return out
+    ordem = {"neg": 0, "warn": 1}
+    return sorted(out, key=lambda a: ordem.get(a[0], 2))
+
+
+_RX_SEC = __import__("re").compile(
+    r"\b(COMPANHIA|CIA\.?)\s+(BRASILEIRA\s+)?DE\s+SECURITIZA\S*|\bSECUR\S*|\bS\.?\s?/?A\.?$|\bSEC\b|\bS\.A\.",
+    __import__("re").I)
+
+
+def curto(nome: str) -> str:
+    """Nome curto da securitizadora: "HABITASEC SECURITIZADORA S.A." -> "Habitasec"."""
+    n = _RX_SEC.sub(" ", str(nome or "")).strip(" .-,")
+    n = __import__("re").split(r"\s+(?:DE|DO|DA|DOS|DAS)\s+", " ".join(n.split()), flags=__import__("re").I)[0]
+    return n.title() if n else ""
 
 
 # ------------------------------------------------------------------ ao vivo e consulta avulsa
