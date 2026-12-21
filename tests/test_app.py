@@ -47,9 +47,8 @@ def test_painel_com_dados(tmp_path):
     preparar(tmp_path)
     at = rodar_app()
     assert not at.exception, at.exception
-    assert [t.label for t in at.tabs] == ["Hoje", "Carteira", "Pagamentos", "Crédito e subordinação", "Documentos",
-                                          "Assembleias", "Avisos e fatos", "Consultar um CRI", "Carteira e fontes",
-                                          "Baixar dados"]
+    assert [t.label for t in at.tabs] == ["Hoje", "Carteira", "Pagamentos", "Crédito", "Documentos", "Assembleias",
+                                          "Consultar", "Fontes e dados"]
     tx = textos(at)
     assert "série inadimplente" in tx and "inadimplência" in tx                     # alertas do CRI da OPEA
     assert "abaixo do mínimo" not in tx
