@@ -124,7 +124,8 @@ def documentos(base: coleta.Base, cr: pd.DataFrame) -> pd.DataFrame:
     if d.empty:
         return d.assign(entrega=pd.Series(dtype="datetime64[ns]"), cris="", link="")
     d["entrega"] = pd.to_datetime(d["data_entrega"], errors="coerce")
-    por_id = cr[cr["id_fnet"] != ""].groupby("id_fnet")["rotulo"].agg(lambda s: ", ".join(sorted(s)))
+    pares = coleta.certificados(cr).merge(cr[["codigo_if", "rotulo"]], on="codigo_if")
+    por_id = pares.groupby("id")["rotulo"].agg(lambda s: ", ".join(sorted(set(s))))
     d["cris"] = d["id_fnet"].map(por_id).fillna("")
     d = d[d["cris"] != ""]
     d["link"] = d["id"].map(fnet.link)

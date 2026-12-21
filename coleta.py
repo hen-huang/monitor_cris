@@ -307,6 +307,19 @@ def _recente(quando: str, horas: float) -> bool:
         return False
 
 
+def certificados(cris: pd.DataFrame) -> pd.DataFrame:
+    """Pares (CRI, certificado) acompanhados: o certificado usado e, se o CETIP levar a outro cadastro do mesmo
+    CRI no Fundos.NET, esse também (há CRIs cadastrados duas vezes, com os documentos divididos)."""
+    if cris.empty:
+        return pd.DataFrame(columns=["codigo_if", "isin", "id"])
+    a = cris[["codigo_if", "isin", "id_fnet"]].rename(columns={"id_fnet": "id"})
+    b = cris[["codigo_if", "isin", "id_por_if"]].rename(columns={"id_por_if": "id"}) if "id_por_if" in cris \
+        else a.iloc[0:0]
+    t = pd.concat([a, b], ignore_index=True)
+    t["id"] = t["id"].fillna("").astype(str)
+    return t[~t["id"].isin(["", "-"])].drop_duplicates(["codigo_if", "id"]).reset_index(drop=True)
+
+
 def _vazio(v) -> str:
     return "" if v is None or (isinstance(v, float) and pd.isna(v)) else str(v)
 
@@ -460,7 +473,7 @@ def conferir(base: Base) -> int:
     n_alerta = 0
     for i, r in cr.iterrows():
         r = {k: _vazio(v) for k, v in r.items()}
-        cod, partes, alerta = r["codigo_if"], [], False
+        cod, partes, alerta, dois = r["codigo_if"], [], False, False
         p = r["isin_planilha"] if C.isin_valido(r["isin_planilha"]) else ""
         c = r["isin_clube"]
         if p and c:
@@ -481,8 +494,9 @@ def conferir(base: Base) -> int:
             if a == b:
                 partes.append("ISIN e CETIP levam ao mesmo certificado")
             else:
-                partes.append(f"ISIN leva ao certificado {a} e CETIP ao {b}")
-                alerta = True
+                partes.append(f"CRI cadastrado em 2 certificados no Fundos.NET ({a} pelo ISIN, {b} pelo CETIP): "
+                              "documentos dos dois acompanhados")
+                dois = True
         elif a:
             partes.append(f"certificado {r['via_isin'] or 'pelo ISIN'}")
         elif b:
@@ -509,6 +523,8 @@ def conferir(base: Base) -> int:
                 alerta = True
             else:
                 partes.append("série ainda sem informe mensal lido")
+        if dois and not (isin_inf and (not cand or isin_inf in cand)):
+            alerta = True                                    # dois cadastros sem o informe confirmar o par
         status = "atenção" if alerta else ("ok" if isin_inf and (not cand or isin_inf in cand) else "incompleta")
         n_alerta += alerta
         cr.at[i, "isin_informe"] = isin_inf
@@ -565,7 +581,7 @@ def atualizar_informes(base: Base, cliente: fnet.Cliente, cart_cris: pd.DataFram
         return 0
     inf = d[d["tipo"].str.contains("Informe Mensal", na=False)].sort_values("data_entrega", ascending=False)
     inf = inf.groupby("id_fnet").head(INFORMES_POR_CRI)
-    meus = cart_cris[cart_cris["id_fnet"] != ""]
+    meus = certificados(cart_cris).rename(columns={"id": "id_fnet"})
     por_id = meus.groupby("id_fnet").apply(lambda g: (set(g["isin"]), set(g["codigo_if"])), include_groups=False) \
         if not meus.empty else pd.Series(dtype=object)
     lidos = 0
@@ -647,7 +663,7 @@ def podar(base: Base, dias: int = JANELA, cart: pd.DataFrame | None = None) -> i
     corte = (agora() - timedelta(days=dias)).strftime("%Y-%m-%d")
     velhos = d["data_entrega"] < corte
     if cart is not None:
-        usados = set(base.cris.loc[base.cris["id_fnet"].astype(str) != "", "id_fnet"].astype(str))
+        usados = set(certificados(base.cris)["id"])
         velhos = velhos | ~d["id_fnet"].astype(str).isin(usados)
     if not velhos.any():
         return 0
@@ -672,7 +688,7 @@ def rodar(base: Base, cliente: fnet.Cliente, cart: pd.DataFrame, clube: C.Clube 
     for nome, f in etapas:
         resumo[nome] = f()
     meus = base.cris[base.cris["codigo_if"].isin(cart["codigo_if"])]
-    ids = sorted(set(meus.loc[meus["id_fnet"] != "", "id_fnet"]))
+    ids = sorted(set(certificados(meus)["id"]))
     etapas = [("documentos_novos", lambda: atualizar_documentos(base, cliente, ids, falhas, completo)),
               ("informes_lidos", lambda: atualizar_informes(base, cliente, meus, falhas, 30 if leve else 400))]
     if pdfs:
