@@ -276,3 +276,34 @@ def test_cri_que_sai_da_carteira_sai_da_base(tmp_path):
     coleta.rodar(b, fnet.Cliente(sessao=s, espera=0), dois.iloc[:1], C.Clube(sessao=s, espera=0))
     assert not (b.documentos["id_fnet"] == "30001").any() and list(b.cris["codigo_if"]) == ["26G3806750"]
     assert not (b.informes["codigo_if"] == "24C1976344").any()
+
+
+def test_achado_pelo_codigo_if_e_cra(tmp_path):
+    """Certificado cujo nome termina no código IF (sem ISIN no Clube FII) e um CRA por emissão e série."""
+    import falso
+    falso.EMISSOES.append({"id": 1502, "sec": "RBCAPITALRES", "emissao": "4", "lastro": "Recebíveis",
+                           "texto": "RBCAPITALRES CRI Emissão:4 Série:55 GOIABEIRAS EMPRESA D 01/2013 13A0016692",
+                           "series": [("13A0016692", "BRRBRACRI0Z5", "Única", "55")]})
+    falso.EMISSOES.append({"id": 17396, "sec": "ECO SEC AGRO", "emissao": "378", "lastro": "CPR",
+                           "texto": "ECO SEC AGRO CRA Emissão:378 Série(s):1 (+1) COOP. INTEGRADA 01/2025 BRECOACRAI66",
+                           "series": [("CRA025000MH", "BRECOACRAI66", "Sênior", "1"),
+                                      ("CRA025000MJ", "BRECOACRAI74", "Sênior", "2")]})
+    try:
+        s = SessaoFalsa(Universo())
+        cli = fnet.Cliente(sessao=s, espera=0)
+        a = coleta.achar_no_fundosnet(cli, "", "13A0016692")
+        assert a["id_fnet"] == "1502" and a["situacao"] == "achado pelo código IF"
+        a = coleta.achar_no_fundosnet(cli, "BRECOACRAI74", "CRA025000MJ", "378", "2")
+        assert a["id_fnet"] == "17396" and "confirmado no informe" in a["situacao"]
+        b = coleta.Base.carregar(tmp_path / "data")
+        cart = pd.DataFrame({"codigo_if": ["13A0016692"], "isin": [""], "apelido": [""], "observacao": [""]})
+        clube = C.Clube(sessao=s, espera=0)          # 13A0016692 não existe no Clube FII simulado (404)
+        coleta.rodar(b, cli, cart, clube)
+        r = b.cris.set_index("codigo_if").loc["13A0016692"]
+        assert r["id_fnet"] == "1502" and "sem ISIN no Clube FII" in r["situacao"]
+        assert (b.informes["codigo_if"] == "13A0016692").any()      # o ISIN vem do informe
+        antes = len(s.chamadas)
+        coleta.rodar(b, cli, cart, clube)
+        assert "clube" not in s.chamadas[antes:]                    # já resolvido: não procura de novo
+    finally:
+        del falso.EMISSOES[-2:]
