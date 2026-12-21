@@ -193,3 +193,14 @@ def test_cri_novo_numa_carteira_com_historico(tmp_path):
     coleta.rodar(b, fnet.Cliente(sessao=s, espera=0), dois, C.Clube(sessao=s, espera=0))
     assert not [f for f in b.status["falhas"] if f["etapa"].startswith("documentos")], b.status["falhas"]
     assert (b.documentos["id_fnet"].astype(str) == "30001").any()
+
+
+def test_xml_com_bom():
+    """Informe mensal servido com BOM (marca invisível no começo do arquivo) também é lido."""
+    from falso import Resposta
+
+    class S(SessaoFalsa):
+        def get(self, url, params=None, timeout=None, **kw):
+            return Resposta(200, b"\xef\xbb\xbf" + informe_xml(EMISSOES[0], mes_atras(1), 1).encode())
+    x = fnet.Cliente(sessao=S(Universo()), espera=0).xml(123)
+    assert x.startswith("<") and len(R.informe_cri_xml(x, "123", "1")) == 2
