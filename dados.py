@@ -204,8 +204,9 @@ def alertas(pn: pd.DataFrame, avs: pd.DataFrame, ass: pd.DataFrame, ref: date | 
         rec = avs[avs["alerta"] & (avs["entrega"] >= pd.Timestamp(ref) - pd.Timedelta(days=30))]
         for _, a in rec.iterrows():
             out.append(("neg" if a["assunto"] in ("vencimento antecipado", "inadimplência") else "warn",
-                        f"<b>{a['cris']}</b>: {a['categoria']} de {a['entrega']:%d/%m} sobre "
-                        f"<b>{a['assunto']}</b>", a["link"]))
+                        f"<b>{a['cris']}</b>: {a['categoria']} de {a['entrega']:%d/%m}"
+                        + ("" if a["assunto"] in ("outros", "PDF sem texto") else f" sobre <b>{a['assunto']}</b>"),
+                        a["link"]))
     if not ass.empty:
         prox = ass[(ass["situacao"] == "a realizar")]
         for _, a in prox.iterrows():

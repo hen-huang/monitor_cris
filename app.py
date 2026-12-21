@@ -161,7 +161,7 @@ pg_mes = pag[pag["mes"] == ult_mes] if ult_mes is not None else pag
 n_alerta = sum(1 for a in ALERTAS if a[0] == "neg")
 tiles([
     ("CRIs na carteira", str(len(cr)), f"{int((cr['id_fnet'] != '').sum())} achados no Fundos.NET", None),
-    ("Alertas", str(n_alerta), "inadimplência, subordinação, vencimento antecipado", ui.NEG if n_alerta else None),
+    ("Alertas", str(n_alerta), "atraso, créditos vencidos, vencimento antecipado", ui.NEG if n_alerta else None),
     ("Documentos (72 h)", str(len(novos72)), "", None),
     ("Assembleias a realizar", str(int((ass["situacao"] == "a realizar").sum())) if not ass.empty else "0", "", None),
     ("Pagamentos " + (fmes(ult_mes) if ult_mes is not None else ""), mi(pg_mes["total"].sum()) if len(pg_mes) else "—",
