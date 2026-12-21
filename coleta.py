@@ -340,6 +340,8 @@ def atualizar_documentos(base: Base, cliente: fnet.Cliente, ids: list[str], falh
 
 
 # ------------------------------------------------------------------ passo 4: informe mensal
+ETAPA_INF = f"informe_v{R.INFORME_VERSAO}"
+
 def atualizar_informes(base: Base, cliente: fnet.Cliente, cart_cris: pd.DataFrame, falhas: list,
                        limite: int = 400) -> int:
     d = base.documentos
@@ -352,23 +354,21 @@ def atualizar_informes(base: Base, cliente: fnet.Cliente, cart_cris: pd.DataFram
         if not meus.empty else pd.Series(dtype=object)
     lidos = 0
     for _, doc in inf.iterrows():
-        if lidos >= limite or not base.pendente(doc["id"], "informe"):
+        if lidos >= limite or not base.pendente(doc["id"], ETAPA_INF):
             continue
         try:
             linhas = R.informe_cri_xml(cliente.xml(doc["id"]), doc["id"], doc["versao"])
         except Exception as e:  # noqa: BLE001
-            base.marcar(doc["id"], "informe", False, str(e))
+            base.marcar(doc["id"], ETAPA_INF, False, str(e))
             falhas.append({"etapa": "informes", "alvo": doc["id"], "erro": str(e)[:200]})
             continue
         isins, ifs = por_id.get(doc["id_fnet"], (set(), set()))
         linhas = [x for x in linhas if x["isin"] in isins or x["codigo_if"] in ifs]
-        if linhas:
-            novo = pd.DataFrame(linhas, columns=R.COLS_INFORME)
-            antigo = base.informes
-            chave = set(zip(novo["doc_id"], novo["isin"]))
-            antigo = antigo[[(a, b) not in chave for a, b in zip(antigo["doc_id"], antigo["isin"])]]
-            base.informes = pd.concat([antigo, novo], ignore_index=True)
-        base.marcar(doc["id"], "informe", True)
+        antigo = base.informes
+        antigo = antigo[antigo["doc_id"].astype(str) != str(doc["id"])]      # leitura anterior do mesmo informe sai
+        base.informes = pd.concat([antigo, pd.DataFrame(linhas, columns=R.COLS_INFORME)], ignore_index=True) \
+            if linhas else antigo
+        base.marcar(doc["id"], ETAPA_INF, True)
         lidos += 1
     return lidos
 

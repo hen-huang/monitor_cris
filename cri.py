@@ -16,6 +16,7 @@ COLS_INFORME = [
     "emissao_saldo", "emissao_rendimentos", "emissao_amortizacoes", "cred_vencer_em_dia", "cred_vencer_com_atraso",
     "cred_vencidos", "pdd", "caixa", "parcelas_em_atraso", "venc_1_30", "venc_31_60", "venc_61_90", "venc_91_180",
     "venc_181_360", "venc_360_mais", "inadimplencia", "inadimplencia_90", "cobertura",
+    "vlr_informado", "base_valor", "subordinacao", "consistencia",
 ]
 
 
@@ -79,7 +80,8 @@ def informe_cri_xml(xml: str, doc_id, versao=1) -> list[dict]:
     v = {k: _num(_txt(venc, k)) or 0.0 for k in ("Entre1e30Dias", "Entre31e60Dias", "Entre61e90Dias",
                                                      "Entre91e120Dias", "Entre121e150Dias", "Entre151e180Dias",
                                                      "Entre181e360Dias", "Acima361Dias")} if venc is not None else {}
-    venc_total = sum(v.values()) if v else vencidos
+    venc_total = max(sum(v.values()) if v else 0.0, vencidos)
+    total_cred = a_vencer_dia + a_vencer_atr + venc_total        # a vencer + vencidos (as faixas são os vencidos)
     venc_90 = sum(v.get(k, 0.0) for k in ("Entre91e120Dias", "Entre121e150Dias", "Entre151e180Dias",
                                            "Entre181e360Dias", "Acima361Dias"))
     caixa = _soma(_filho(ativo, "CaixaEquivalentes"), ("TitulosPublicosFederais", "CotasFILiquidezDiaria",
@@ -109,8 +111,6 @@ def informe_cri_xml(xml: str, doc_id, versao=1) -> list[dict]:
         # % da carteira de créditos vencida e não paga (e só a parte vencida há mais de 90 dias)
         "inadimplencia": (venc_total / total_cred) if total_cred else None,
         "inadimplencia_90": (venc_90 / total_cred) if total_cred else None,
-        # créditos + caixa sobre o saldo dos certificados (acima de 1 = lastro cobre a dívida)
-        "cobertura": ((total_cred + caixa) / saldo_emissao) if saldo_emissao else None,
     }
     detalhes = {}
     for s in _lista(_filho(ds, "Series")):
@@ -122,7 +122,7 @@ def informe_cri_xml(xml: str, doc_id, versao=1) -> list[dict]:
         if d is None:   # alguns informes numeram diferente: tenta só pelo número
             d = next((x for (c, n), x in detalhes.items() if n == chave[1]), None)
         qtd = _num(_txt(d, "QtdCertificadosPorClasse")) if d is not None else None
-        saldo = _num(_txt(d, "VlrCertificadosPorClasse")) if d is not None else None
+        vlr = _num(_txt(d, "VlrCertificadosPorClasse")) if d is not None else None
         linhas.append({**comum,
                        "codigo_if": _txt(s, "CodigoNegociacaoMercadoSec").upper(),
                        "isin": _txt(s, "CodigoISIN").upper(),
@@ -130,14 +130,70 @@ def informe_cri_xml(xml: str, doc_id, versao=1) -> list[dict]:
                        "vencimento": _txt(s, "DataVencimento")[:10], "situacao": _txt(s, "Situacao"),
                        "valor_integralizado": _num(_txt(s, "VlrTotalIntegralizado")),
                        "taxa": _txt(s, "TaxaJuros"), "periodicidade": _txt(s, "PeriodicidadePagtoRemunAmort"),
-                       "qtd_certificados": qtd, "saldo": saldo, "pu": (saldo / qtd) if saldo and qtd else None,
+                       "qtd_certificados": qtd, "vlr_informado": vlr,
                        "rendimentos": _num(_txt(d, "RendimentosDistribuidosPeriodo")) if d is not None else None,
                        "amortizacoes": _num(_txt(d, "AmortizacoesRealizadasPeriodo")) if d is not None else None,
                        "rentabilidade": _num(_txt(d, "RentabilidadePeriodo")) if d is not None else None,
                        "rating": _txt(d, "ClassificacaoRiscoAtual") if d is not None else "",
                        "subord_minima": _num(_txt(d, "IndiceSubordinacaoMinimo")) if d is not None else None,
                        "subord_atual": _num(_txt(d, "IndiceSubordinacaoDataBase")) if d is not None else None})
+    _saldos(linhas, _num(_txt(_filho(raiz, "Passivo"), "VlrAtualizadoEmissao")), total_cred + caixa)
     return linhas
+
+
+ORDEM_CLASSE = {"sênior": 0, "senior": 0, "mezanino": 1, "subordinada": 2, "júnior": 2, "junior": 2}
+
+
+def _perto(a, b, fator=2.0) -> bool:
+    return bool(a) and bool(b) and 1 / fator <= a / b <= fator
+
+
+def _saldos(linhas: list[dict], vlr_emissao: float | None, ativos: float):
+    """Saldo e PU de cada série, subordinação calculada e cobertura.
+
+    O campo VlrCertificadosPorClasse não é preenchido do mesmo jeito por todas as securitizadoras: umas põem o
+    valor TOTAL da série (VERT, Forte), outras o valor UNITÁRIO (OPEA, RB). Decide pela emissão: o que somado bate
+    com o valor atualizado da emissão (passivo). Sem essa referência, compara com o valor integralizado da série.
+
+    Subordinação calculada = saldo das classes abaixo da série ÷ saldo de todas as séries (o campo "índice de
+    subordinação" do informe também varia: há quem informe a participação da série no total)."""
+    soma_total = sum(l["vlr_informado"] or 0 for l in linhas)
+    soma_pu = sum((l["vlr_informado"] or 0) * (l["qtd_certificados"] or 0) for l in linhas)
+    modo = "total" if _perto(soma_total, vlr_emissao) else ("PU" if _perto(soma_pu, vlr_emissao) else "")
+    for l in linhas:
+        v, q = l["vlr_informado"], l["qtd_certificados"]
+        m = modo
+        if not m and v:
+            ref = l["valor_integralizado"]
+            if ref and q:
+                import math
+                m = "PU" if abs(math.log((v * q) / ref)) < abs(math.log(v / ref)) else "total"
+            else:
+                m = "PU" if q and v < 50_000 else "total"
+        if not v or not q:
+            saldo, pu = (0.0 if (v == 0 or q == 0) else None), None
+        elif m == "PU":
+            saldo, pu = v * q, v
+        else:
+            saldo, pu = v, v / q
+        l.update(saldo=saldo, pu=pu, base_valor=m)
+    total = sum(l["saldo"] or 0 for l in linhas)
+    conhecidos = all(l["saldo"] is not None for l in linhas)
+    consist = ""
+    if total and ativos and not (0.1 <= ativos / total <= 10):
+        consist = (f"valores do informe não fecham: certificados {total:,.0f} × créditos e caixa {ativos:,.0f}"
+                   .replace(",", "."))
+    for l in linhas:
+        r = ORDEM_CLASSE.get((l["classe"] or "").strip().lower(), 0)
+        abaixo = sum(x["saldo"] or 0 for x in linhas if ORDEM_CLASSE.get((x["classe"] or "").strip().lower(), 0) > r)
+        l["subordinacao"] = (abaixo / total) if (total and conhecidos and not consist) else None
+        l["cobertura"] = (ativos / total) if (total and not consist) else None
+        l["consistencia"] = consist
+        l["emissao_saldo"] = total or l.get("emissao_saldo")
+
+
+# versão da leitura do informe: mudou a regra de saldo/PU/subordinação -> relê os informes já guardados
+INFORME_VERSAO = "2"
 
 
 # ------------------------------------------------------------------ avisos, fatos e comunicados (PDF)

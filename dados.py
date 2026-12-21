@@ -16,7 +16,7 @@ NUM_INF = ["valor_integralizado", "qtd_certificados", "saldo", "pu", "rendimento
            "subord_minima", "subord_atual", "sobrecolateral", "emissao_saldo", "emissao_rendimentos",
            "emissao_amortizacoes", "cred_vencer_em_dia", "cred_vencer_com_atraso", "cred_vencidos", "pdd", "caixa",
            "parcelas_em_atraso", "venc_1_30", "venc_31_60", "venc_61_90", "venc_91_180", "venc_181_360",
-           "venc_360_mais", "inadimplencia", "inadimplencia_90", "cobertura"]
+           "venc_360_mais", "inadimplencia", "inadimplencia_90", "cobertura", "vlr_informado", "subordinacao"]
 LIMITE_INAD = 0.05            # inadimplência (vencidos/créditos) que acende o alerta
 CLUBE = "https://www.clubefii.com.br/cri/"
 
@@ -37,7 +37,14 @@ def cris(base: coleta.Base, cart: pd.DataFrame) -> pd.DataFrame:
                          if not base.cris.empty else "")
     for col in ("id_fnet", "nome_fnet", "situacao", "emissao", "serie_clube"):
         c[col] = c[col].fillna("") if col in c.columns else ""
-    c["securitizadora"] = c["nome_fnet"].str.extract(r"^(\S+)")[0].fillna("")
+    # o ISIN oficial é o do informe mensal da série (o do Clube FII pode estar desatualizado)
+    c["isin_clube"] = c["isin"]
+    inf = base.informes
+    if not inf.empty and "codigo_if" in inf.columns:
+        ult = inf.sort_values("competencia").drop_duplicates("codigo_if", keep="last").set_index("codigo_if")["isin"]
+        oficial = c["codigo_if"].map(ult).fillna("")
+        c["isin"] = np.where(oficial != "", oficial, c["isin"])
+    c["securitizadora"] = c["nome_fnet"].str.extract(r"^(.+?) CR[IA] ")[0].fillna("")
     c["rotulo"] = np.where(c["apelido"] != "", c["codigo_if"] + " · " + c["apelido"], c["codigo_if"])
     c["link_clube"] = c["codigo_if"].map(link_clube)
     return c
@@ -70,35 +77,42 @@ def painel(cr: pd.DataFrame, inf: pd.DataFrame) -> pd.DataFrame:
     cols = ["competencia", "emissora", "classe", "serie", "lastro", "taxa", "vencimento", "situacao", "saldo", "pu",
             "rendimentos", "amortizacoes", "rentabilidade", "subord_minima", "subord_atual", "folga_subord",
             "inadimplencia", "inadimplencia_90", "cobertura", "rating", "concentracao", "agente_fiduciario",
-            "valor_integralizado", "link", "codigo_if"]
+            "valor_integralizado", "link", "codigo_if", "subordinacao", "consistencia", "base_valor", "qtd_certificados"]
     for c in cols:
         out["inf_" + c if c in ("situacao", "codigo_if", "link") else c] = out["isin"].map(ult[c]) if c in ult else np.nan
     if not ant.empty:
         out["inad_ant"] = out["isin"].map(ant["inadimplencia"])
-        out["subord_ant"] = out["isin"].map(ant["subord_atual"])
+        out["subord_ant"] = out["isin"].map(ant["subordinacao"])
         out["pu_ant"] = out["isin"].map(ant["pu"])
     else:
         out["inad_ant"] = out["subord_ant"] = out["pu_ant"] = np.nan
     out["var_inad"] = out["inadimplencia"] - out["inad_ant"]
-    out["var_subord"] = out["subord_atual"] - out["subord_ant"]
+    out["var_subord"] = out["subordinacao"] - out["subord_ant"]
     out["prazo_anos"] = (pd.to_datetime(out["vencimento"]) - pd.Timestamp(hoje())).dt.days / 365.25
     out["sinal"] = out.apply(sinal, axis=1)
     return out
 
 
 def sinal(r) -> str:
-    """Resumo do que pede atenção num CRI (para a carteira e a aba Hoje)."""
+    """Resumo do que pede atenção num CRI (para a carteira e a aba Hoje).
+    Só o que o informe diz de forma comparável entre securitizadoras: situação da série e créditos vencidos.
+    Subordinação mínima e cobertura não acendem alerta (cada securitizadora preenche de um jeito)."""
     s = []
-    if str(r.get("inf_situacao", "")).lower().startswith("inadimpl"):
-        s.append("situação: inadimplente")
-    if pd.notna(r.get("folga_subord")) and r.get("folga_subord") < 0:
-        s.append("subordinação abaixo do mínimo")
+    sit = str(r.get("inf_situacao", "") or "").lower()
+    if "inadimpl" in sit:
+        s.append("série inadimplente")
+    elif "atraso" in sit:
+        s.append("série em atraso")
     if pd.notna(r.get("inadimplencia")) and r.get("inadimplencia") >= LIMITE_INAD:
-        s.append(f"créditos vencidos {r['inadimplencia'] * 100:.1f}%".replace(".", ","))
+        s.append(f"créditos vencidos {r['inadimplencia'] * 100:.1f}% do lastro".replace(".", ","))
     if pd.notna(r.get("var_inad")) and r.get("var_inad") > 0.01:
         s.append("vencidos subindo")
-    if pd.notna(r.get("cobertura")) and r.get("cobertura") < 1:
-        s.append("cobertura < 1")
+    if pd.notna(r.get("var_subord")) and r.get("var_subord") < -0.02:
+        s.append("subordinação caindo")
+    if r.get("qtd_certificados") == 0:
+        s.append("série sem certificados em circulação")
+    if str(r.get("consistencia", "") or "") not in ("", "nan"):
+        s.append("valores do informe não fecham (confira o PDF)")
     if not r.get("id_fnet"):
         s.append("não encontrado no Fundos.NET")
     return "; ".join(s)
@@ -184,7 +198,7 @@ def alertas(pn: pd.DataFrame, avs: pd.DataFrame, ass: pd.DataFrame, ref: date | 
     ref = ref or hoje()
     out = []
     for _, r in pn[pn["sinal"] != ""].iterrows():
-        nivel = "neg" if any(k in r["sinal"] for k in ("inadimplente", "abaixo do mínimo", "cobertura")) else "warn"
+        nivel = "neg" if any(k in r["sinal"] for k in ("inadimplente", "em atraso", "vencidos")) else "warn"
         out.append((nivel, f"<b>{r['rotulo']}</b>: {r['sinal']}", r.get("inf_link", "") or r.get("link_clube", "")))
     if not avs.empty:
         rec = avs[avs["alerta"] & (avs["entrega"] >= pd.Timestamp(ref) - pd.Timedelta(days=30))]

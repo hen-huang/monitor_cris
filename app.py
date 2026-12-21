@@ -13,6 +13,7 @@ import threading
 import time
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
@@ -135,7 +136,7 @@ with c2:
                 "também logo depois de uma mudança na carteira.\n"
                 f"- **Com o painel aberto**, busca no Fundos.NET a cada {VIVO_MIN} minutos (e no botão).\n"
                 "- Histórico: **6 meses**.\n"
-                "- Números do crédito (vencidos, subordinação, cobertura) são da emissão inteira, como a "
+                "- Subordinação é calculada pelos saldos das séries; vencidos e cobertura são da emissão inteira, como a "
                 "securitizadora informa no informe mensal.")
 
 
@@ -206,18 +207,17 @@ T_CART = pd.DataFrame({
     "Emissão/Série": pn["emissao"].astype(str).str.cat(pn["serie"].fillna(pn["serie_clube"]).astype(str), sep=" / "),
     "Classe": pn["classe"], "Lastro": pn["lastro"], "Taxa": pn["taxa"], "Vencimento": pn["vencimento"],
     "Situação": pn["inf_situacao"], "Saldo da série": pn["saldo"], "PU": pn["pu"], "Juros no mês": pn["rendimentos"],
-    "Amort. no mês": pn["amortizacoes"], "Subord. atual": pn["subord_atual"], "Subord. mínima": pn["subord_minima"],
-    "Folga subord.": pn["folga_subord"], "Vencidos": pn["inadimplencia"], "Vencidos >90d": pn["inadimplencia_90"],
+    "Amort. no mês": pn["amortizacoes"], "Subordinação": pn["subordinacao"], "Δ subord.": pn["var_subord"],
+    "Vencidos": pn["inadimplencia"], "Vencidos >90d": pn["inadimplencia_90"],
     "Δ vencidos": pn["var_inad"], "Cobertura": pn["cobertura"], "Rating": pn["rating"], "Competência": pn["competencia"],
     "Atenção": pn["sinal"], "Informe": pn["inf_link"], "Clube FII": pn["link_clube"]}) if not pn.empty else pd.DataFrame()
 FMT_CART = {"Vencimento": fdata, "Saldo da série": mi, "PU": lambda v: num(v, 2), "Juros no mês": mi, "Amort. no mês": mi,
-            "Subord. atual": lambda v: pct(v, 1), "Subord. mínima": lambda v: pct(v, 1),
-            "Folga subord.": lambda v: pct(v, 1, True), "Vencidos": lambda v: pct(v, 2),
+            "Subordinação": lambda v: pct(v, 1), "Δ subord.": lambda v: pct(v, 1, True), "Vencidos": lambda v: pct(v, 2),
             "Vencidos >90d": lambda v: pct(v, 2), "Δ vencidos": lambda v: pct(v, 2, True),
             "Cobertura": lambda v: num(v, 2) + "x" if not ui.vazio(v) else "—", "Competência": fmes}
-COR_CART = {"Folga subord.": lambda v: ui.cor_sinal(v), "Δ vencidos": lambda v: ui.cor_sinal(v, inverter=True),
+COR_CART = {"Δ subord.": lambda v: ui.cor_sinal(v), "Δ vencidos": lambda v: ui.cor_sinal(v, inverter=True),
             "Atenção": lambda v: ui.NEG if v else ui.MUTED,
-            "Situação": lambda v: ui.NEG if str(v).lower().startswith("inadimpl") else ui.INK}
+            "Situação": lambda v: ui.NEG if any(k in str(v).lower() for k in ("inadimpl", "atraso")) else ui.INK}
 
 # ───────────────────────────── Hoje ─────────────────────────────
 with A_HOJE:
@@ -228,7 +228,7 @@ with A_HOJE:
                             + (f' · <a href="{esc(l)}" target="_blank">abrir</a>' if l else "") + "</div>"
                             for n, t, l in ALERTAS[:40]), unsafe_allow_html=True)
     else:
-        muted("Nada pedindo atenção: nenhum CRI com subordinação abaixo do mínimo, vencidos acima de "
+        muted("Nada pedindo atenção: nenhuma série em atraso ou inadimplente, créditos vencidos abaixo de "
               f"{D.LIMITE_INAD:.0%}, situação inadimplente ou aviso de vencimento antecipado/inadimplência.")
     panel_title("Entregues nas últimas 72 horas")
     if novos72.empty:
@@ -245,11 +245,13 @@ with A_CART:
         muted("Sem dados ainda.")
     else:
         tabela(T_CART, fmts=FMT_CART, cores=COR_CART, links={"Informe": "abrir", "Clube FII": "abrir"},
-               direita=["Saldo da série", "PU", "Juros no mês", "Amort. no mês", "Subord. atual", "Subord. mínima",
-                        "Folga subord.", "Vencidos", "Vencidos >90d", "Δ vencidos", "Cobertura"])
-        muted("Saldo, PU, juros e amortização: da série. Subordinação: atual × mínima exigida no termo. Vencidos: "
-              "créditos vencidos e não pagos ÷ créditos totais do lastro (emissão inteira); >90d só os vencidos há "
-              "mais de 90 dias. Cobertura: (créditos + caixa) ÷ saldo de todas as séries. Δ: contra o mês anterior.")
+               direita=["Saldo da série", "PU", "Juros no mês", "Amort. no mês", "Subordinação", "Δ subord.",
+                        "Vencidos", "Vencidos >90d", "Δ vencidos", "Cobertura"])
+        muted("Saldo, PU, juros e amortização: da série, como no informe mensal. Subordinação: saldo das classes "
+              "abaixo da série ÷ saldo de todas as séries (calculada; o índice que cada securitizadora informa não "
+              "segue um padrão, e está no Baixar dados). Vencidos: créditos vencidos e não pagos ÷ (a vencer + "
+              "vencidos), da emissão inteira; >90d só os vencidos há mais de 90 dias. Cobertura (indicativa): "
+              "(créditos + caixa) ÷ saldo de todas as séries. Δ: contra o mês anterior.")
         baixar([("Carteira de CRIs", T_CART, "Último informe mensal de cada CRI")], "carteira_cris", "cart")
 
 # ───────────────────────────── Pagamentos ─────────────────────────────
@@ -287,10 +289,9 @@ with A_CRED:
         u = h.iloc[-1]
         tiles([("Vencidos", pct(u["inadimplencia"], 2), f">90 dias: {pct(u['inadimplencia_90'], 2)}",
                 ui.NEG if (u["inadimplencia"] or 0) >= D.LIMITE_INAD else None),
-               ("Subordinação", pct(u["subord_atual"], 1), f"mínima {pct(u['subord_minima'], 1)}",
-                ui.NEG if (u["folga_subord"] or 0) < 0 else None),
+               ("Subordinação", pct(u["subordinacao"], 1), "classes abaixo ÷ total (calculada)", None),
                ("Cobertura", (num(u["cobertura"], 2) + "x") if pd.notna(u["cobertura"]) else "—",
-                "(créditos + caixa) ÷ saldo", None),
+                "(créditos + caixa) ÷ saldo, indicativa", None),
                ("Saldo da série", mi(u["saldo"]), f"PU {num(u['pu'], 2)}", None),
                ("Situação", u["situacao"] or "—", f"informe de {fmes(u['mes'])}", None)])
         k1, k2 = st.columns(2)
@@ -303,27 +304,33 @@ with A_CRED:
             grafico(fig, "Créditos vencidos ÷ créditos totais", 290, y_fmt=".1%")
         with k2:
             fig = go.Figure()
-            fig.add_scatter(x=h["mes"], y=h["subord_atual"], name="Atual", mode="lines+markers",
+            fig.add_scatter(x=h["mes"], y=h["subordinacao"], name="Calculada", mode="lines+markers",
                             line=dict(color=ui.NAVY))
-            fig.add_scatter(x=h["mes"], y=h["subord_minima"], name="Mínima", mode="lines",
-                            line=dict(color=ui.NEG, dash="dash"))
-            grafico(fig, "Subordinação", 290, y_fmt=".0%")
+            fig.add_scatter(x=h["mes"], y=h["subord_atual"], name="Informada", mode="lines",
+                            line=dict(color=ui.MUTED, dash="dot"))
+            grafico(fig, "Subordinação: calculada × informada pela securitizadora", 290, y_fmt=".0%")
         panel_title("Créditos vencidos e não pagos por prazo (último informe)")
         faixas = [("1 a 30 dias", "venc_1_30"), ("31 a 60", "venc_31_60"), ("61 a 90", "venc_61_90"),
                   ("91 a 180", "venc_91_180"), ("181 a 360", "venc_181_360"), ("mais de 360", "venc_360_mais")]
         tabela(pd.DataFrame([{"Faixa": f, "Valor": u[c]} for f, c in faixas]), fmts={"Valor": reais}, direita=["Valor"])
         t = h[["mes", "saldo", "pu", "rendimentos", "amortizacoes", "inadimplencia", "inadimplencia_90",
-               "subord_atual", "subord_minima", "cobertura", "pdd", "caixa", "situacao", "link"]].copy()
+               "subordinacao", "subord_atual", "subord_minima", "cobertura", "pdd", "caixa", "situacao", "link"]].copy()
         t.columns = ["Competência", "Saldo da série", "PU", "Juros no mês", "Amort. no mês", "Vencidos", "Vencidos >90d",
-                     "Subord. atual", "Subord. mínima", "Cobertura", "Provisão (PDD)", "Caixa", "Situação", "Informe"]
+                     "Subordinação", "Subord. informada", "Mínima informada", "Cobertura", "Provisão (PDD)", "Caixa",
+                     "Situação", "Informe"]
         panel_title("Histórico do CRI (6 meses)")
         tabela(t, fmts={"Competência": fmes, "Saldo da série": mi, "PU": lambda v: num(v, 2), "Juros no mês": mi,
                         "Amort. no mês": mi, "Vencidos": lambda v: pct(v, 2), "Vencidos >90d": lambda v: pct(v, 2),
-                        "Subord. atual": lambda v: pct(v, 1), "Subord. mínima": lambda v: pct(v, 1),
+                        "Subordinação": lambda v: pct(v, 1), "Subord. informada": lambda v: pct(v, 1),
+                        "Mínima informada": lambda v: pct(v, 1),
                         "Cobertura": lambda v: (num(v, 2) + "x") if not ui.vazio(v) else "—",
                         "Provisão (PDD)": mi, "Caixa": mi}, links={"Informe": "abrir"})
+        if str(u.get("consistencia") or "") not in ("", "nan"):
+            st.warning(f"Os valores deste informe não fecham entre si ({esc(u['consistencia'])}). Saldo e PU estão como "
+                       "a securitizadora informou; subordinação e cobertura não foram calculadas. Confira no informe.")
         muted(f"Lastro: {esc(u['lastro'] or '—')} · Concentração: {esc(u['concentracao'] or '—')} · Agente "
-              f"fiduciário: {esc(u['agente_fiduciario'] or '—')}. Os números de crédito são da emissão inteira.")
+              f"fiduciário: {esc(u['agente_fiduciario'] or '—')}. Os números de crédito são da emissão inteira. "
+              f"Valor da série informado como {'valor unitário (PU)' if u.get('base_valor') == 'PU' else 'total da série'}.")
 
 # ───────────────────────────── Documentos ─────────────────────────────
 with A_DOCS:
@@ -424,7 +431,7 @@ with A_CONS:
                 tiles([("Situação", i["situacao"] or "—", f"informe de {i['competencia'][:7]}", None),
                        ("Saldo da série", mi(i["saldo"]), f"PU {num(i['pu'], 2)}", None),
                        ("Juros + amort. no mês", mi((i["rendimentos"] or 0) + (i["amortizacoes"] or 0)), "", None),
-                       ("Subordinação", pct(i["subord_atual"], 1), f"mínima {pct(i['subord_minima'], 1)}", None),
+                       ("Subordinação", pct(i["subordinacao"], 1), "calculada", None),
                        ("Vencidos", pct(i["inadimplencia"], 2), f">90 dias {pct(i['inadimplencia_90'], 2)}", None)])
                 st.markdown(f"Taxa **{esc(i['taxa'])}** · vencimento **{esc(i['vencimento'])}** · lastro "
                             f"**{esc(i['lastro'])}** · [informe mensal]({res['informe_link']})")
@@ -438,9 +445,11 @@ with A_CONS:
 # ───────────────────────────── Carteira e fontes ─────────────────────────────
 with A_FONTES:
     panel_title("Carteira e caminho de cada CRI")
-    t = cr[["codigo_if", "apelido", "isin", "emissao", "id_fnet", "nome_fnet", "situacao", "link_clube"]].copy()
-    t.columns = ["Código IF", "Apelido", "ISIN (Clube FII)", "Emissão", "Id no Fundos.NET", "Certificado no Fundos.NET",
-                 "Como foi achado", "Clube FII"]
+    t = cr[["codigo_if", "apelido", "isin_clube", "isin", "emissao", "id_fnet", "nome_fnet", "situacao",
+            "link_clube"]].copy()
+    t["isin"] = np.where(t["isin"] == t["isin_clube"], "igual", t["isin"])
+    t.columns = ["Código IF", "Apelido", "ISIN (Clube FII)", "ISIN no informe mensal", "Emissão", "Id no Fundos.NET",
+                 "Certificado no Fundos.NET", "Como foi achado", "Clube FII"]
     tabela(t, links={"Clube FII": "abrir"}, quebra=True,
            cores={"Como foi achado": lambda v: ui.NEG if str(v).startswith(("não", "ISIN não")) else ui.INK})
     panel_title("Incluir ou tirar CRIs")
