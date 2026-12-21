@@ -333,3 +333,26 @@ def test_achado_pelo_codigo_if_e_cra(tmp_path):
         assert "clube" not in s.chamadas[antes:]                    # já resolvido: não procura de novo
     finally:
         del falso.EMISSOES[-2:]
+
+
+def test_cri_com_dois_cadastros_no_fundosnet(tmp_path):
+    """O ISIN leva a um certificado e o CETIP a outro cadastro do mesmo CRI: os dois são acompanhados."""
+    import falso
+    import dados as D
+    falso.EMISSOES.append({"id": 9284, "sec": "VERTCIASEC", "emissao": "177", "lastro": "CCB",
+                           "texto": "VERTCIASEC CRI Emissão:177 Série:1 Lotes 12/2022 26G3806750",
+                           "series": [("26G3806750", "BRVERTCRIEC4", "Sênior", "1")]})
+    try:
+        s = SessaoFalsa(Universo())
+        cli, clube = clientes(s)
+        b = coleta.Base.carregar(tmp_path)
+        cart = carteira(["26G3806750"])
+        coleta.rodar(b, cli, cart, clube)
+        r = b.cris.set_index("codigo_if").loc["26G3806750"]
+        assert r["id_por_isin"] == "27375" and r["id_por_if"] == "9284" and r["id_fnet"] == "27375"
+        assert r["conferencia_status"] == "ok" and "2 certificados" in r["conferencia"]
+        assert {"27375", "9284"} <= set(b.documentos["id_fnet"])                # documentos dos dois cadastros
+        docs = D.documentos(b, D.cris(b, cart.assign(apelido="Solfácil")))
+        assert set(docs.loc[docs["id_fnet"] == "9284", "cris"]) == {"Solfácil · 26G3806750"}
+    finally:
+        del falso.EMISSOES[-1]
