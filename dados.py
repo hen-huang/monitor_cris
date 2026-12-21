@@ -182,7 +182,7 @@ def pagamentos(inf: pd.DataFrame, cr: pd.DataFrame) -> pd.DataFrame:
     if inf.empty:
         return pd.DataFrame(columns=["mes", "rotulo", "isin", "rendimentos", "amortizacoes", "total", "pu", "saldo",
                                      "qtd_certificados", "juros_por_cert", "amort_por_cert"])
-    rot = cr.set_index("isin")["rotulo"]
+    rot = cr[cr["isin"] != ""].drop_duplicates("isin").set_index("isin")["rotulo"]
     p = inf[inf["isin"].isin(rot.index)].copy()
     p["rotulo"] = p["isin"].map(rot)
     p["total"] = p["rendimentos"].fillna(0) + p["amortizacoes"].fillna(0)

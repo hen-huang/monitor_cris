@@ -211,31 +211,46 @@ def _achado(r: dict, situacao: str) -> dict:
             "situacao": situacao}
 
 
+_RX_CR = re.compile(r" CR[IA] ")          # CRI e CRA (o fluxo vale para os dois)
+
+
 def achar_no_fundosnet(cliente: fnet.Cliente, isin: str, codigo_if: str, emissao: str = "", serie: str = "") -> dict | None:
-    """Certificado do Fundos.NET de um CRI.
+    """Certificado do Fundos.NET de um CRI (ou CRA).
     1. Pelo ISIN (o nome do certificado traz o ISIN da 1ª série).
-    2. Para as outras séries: securitizadora (nome usado no Fundos.NET para o mesmo prefixo de ISIN) + emissão,
+    2. Pelo próprio código IF: alguns certificados trazem o código IF no fim do nome, no lugar do ISIN.
+    3. Para as outras séries: securitizadora (nomes usados no Fundos.NET para o mesmo prefixo de ISIN) + emissão,
        e a série dentro da faixa do certificado ("Série(s):503 (+3)" = 503 a 506); confirmado no informe mensal."""
-    for r in cliente.buscar_certificado(isin):
-        if isin in (r.get("text") or ""):
-            return _achado(r, "achado pelo ISIN")
-    if not emissao:
+    if isin:
+        for r in cliente.buscar_certificado(isin):
+            if isin in (r.get("text") or ""):
+                return _achado(r, "achado pelo ISIN")
+    if codigo_if:
+        for r in cliente.buscar_certificado(codigo_if):
+            if (r.get("text") or "").rstrip().endswith(codigo_if):
+                return _achado(r, "achado pelo código IF")
+    if not emissao or not isin:
         return None
     prefixo = isin[:6]
     nomes: list[str] = []
-    for r in cliente.buscar_certificado(prefixo, max_paginas=2):
+    for r in cliente.buscar_certificado(prefixo, max_paginas=10):
         t = r.get("text") or ""
-        if " CRI " in t and _isin_do_texto(t)[:6] == prefixo:
-            nome = t.split(" CRI ")[0].strip()
-            if nome and nome not in nomes:
+        m = _RX_CR.search(t)
+        if m and _isin_do_texto(t)[:6] == prefixo:
+            nome = t[:m.end()].strip()                       # ex.: "OPEA CRI", "ECO SEC AGRO CRA"
+            if nome not in nomes:
                 nomes.append(nome)
-    termos = [f"{n} CRI Emissão:{emissao} " for n in nomes[:3]] or [f"CRI Emissão:{emissao} "]
+    termos = [f"{n} Emissão:{emissao} " for n in nomes[:5]] + [f"Emissão:{emissao} "]
     vistos, candidatos = set(), []
-    for termo in termos:
-        for r in cliente.buscar_certificado(termo, max_paginas=15):
+    for k, termo in enumerate(termos):
+        generico = k == len(termos) - 1
+        if generico and candidatos:
+            break                                            # a busca genérica é só a reserva
+        for r in cliente.buscar_certificado(termo, max_paginas=8 if generico else 15):
             t = r.get("text") or ""
             m = _RX_EMISSAO.search(t)
-            if r["id"] in vistos or " CRI " not in t or not m or m.group(1) != str(emissao):
+            if r["id"] in vistos or not _RX_CR.search(t) or not m or m.group(1) != str(emissao):
+                continue
+            if generico and _isin_do_texto(t)[:6] != prefixo:
                 continue
             vistos.add(r["id"])
             cobre = _cobre_serie(t, serie)
@@ -285,7 +300,7 @@ def resolver(cart: pd.DataFrame, base: Base, cliente: fnet.Cliente | None, clube
         isin_plan = r.get("isin") or ""
         if isin_plan and atual.get("isin") and isin_plan != atual.get("isin"):
             atual = {}                                       # ISIN mudou na planilha: refaz o caminho
-        if atual.get("isin") and atual.get("id_fnet"):
+        if atual.get("id_fnet"):                             # já tem certificado (achado pelo ISIN ou pelo código)
             continue
         isin_novo = bool(isin_plan) and isin_plan != atual.get("isin") and \
             not (atual.get("situacao") or "").startswith("ISIN da planilha")
@@ -307,7 +322,8 @@ def resolver(cart: pd.DataFrame, base: Base, cliente: fnet.Cliente | None, clube
                 except C.ClubeErro as e:
                     falhas.append({"etapa": "clube_fii", "alvo": cod, "erro": str(e)})
                     reg["situacao"] = "Clube FII: " + str(e).split(": ", 1)[-1]
-        if reg["isin"] and not reg["id_fnet"] and cliente is not None:
+        if not reg["id_fnet"] and cliente is not None and (reg["isin"] or not isin_plan):
+            sem_isin = not reg["isin"]
             try:
                 achado = achar_no_fundosnet(cliente, reg["isin"], cod, reg.get("emissao", ""), reg.get("serie_clube", ""))
             except fnet.FnetErro as e:
@@ -315,8 +331,10 @@ def resolver(cart: pd.DataFrame, base: Base, cliente: fnet.Cliente | None, clube
                 falhas.append({"etapa": "fundosnet_busca", "alvo": cod, "erro": str(e)})
             if achado:
                 reg.update(achado)
+                if sem_isin:                                 # achado pelo código: o ISIN vem do informe mensal
+                    reg["situacao"] = achado["situacao"] + " (sem ISIN no Clube FII)"
                 novos += 1
-            else:
+            elif not sem_isin:
                 reg["situacao"] = "não encontrado no Fundos.NET"
                 falhas.append({"etapa": "fundosnet_busca", "alvo": cod,
                                "erro": f"ISIN {reg['isin']} não encontrado entre os certificados do Fundos.NET"})
