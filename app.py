@@ -127,15 +127,10 @@ with c2:
             st.rerun()
     with b2:
         with st.popover("Fonte e atualização", width="stretch"):
-            st.markdown(
-                "- **Fluxo de cada CRI**: código IF (CETIP) → página do CRI no **Clube FII** (dá o ISIN) → "
-                "**Fundos.NET**, modo certificados (documentos e informe mensal estruturado).\n"
-                "- **Coleta programada no GitHub** nos dias úteis às 6h e de 2 em 2 horas das 16h30 às 0h30; "
-                "também logo depois de uma mudança na carteira.\n"
-                f"- **Com o painel aberto**, busca no Fundos.NET a cada {VIVO_MIN} minutos (e no botão).\n"
-                "- Histórico: **6 meses**.\n"
-                "- Subordinação é calculada pelos saldos das séries; vencidos e cobertura são da emissão inteira, como a "
-                "securitizadora informa no informe mensal.")
+            st.markdown("- Fontes: Clube FII e Fundos.NET\n"
+                        "- Coleta: dias úteis às 6h e das 16h30 às 0h30, a cada 2 h\n"
+                        f"- Painel aberto: a cada {VIVO_MIN} min\n"
+                        "- Histórico: 6 meses")
 
 
 @st.fragment(run_every=20)
@@ -227,8 +222,7 @@ with A_HOJE:
                             + (f' · <a href="{esc(l)}" target="_blank">abrir</a>' if l else "") + "</div>"
                             for n, t, l in ALERTAS[:40]), unsafe_allow_html=True)
     else:
-        muted("Nada pedindo atenção: nenhuma série em atraso ou inadimplente, créditos vencidos abaixo de "
-              f"{D.LIMITE_INAD:.0%}, situação inadimplente ou aviso de vencimento antecipado/inadimplência.")
+        muted("Nada pedindo atenção.")
     panel_title("Entregues nas últimas 72 horas")
     if novos72.empty:
         muted("Nenhum documento novo dos CRIs da carteira nas últimas 72 horas.")
@@ -246,11 +240,6 @@ with A_CART:
         tabela(T_CART, fmts=FMT_CART, cores=COR_CART, links={"Informe": "abrir", "Clube FII": "abrir"},
                direita=["Saldo da série", "PU", "Juros no mês", "Amort. no mês", "Subordinação", "Δ subord.",
                         "Vencidos", "Vencidos >90d", "Δ vencidos", "Cobertura"])
-        muted("Saldo, PU, juros e amortização: da série, como no informe mensal. Subordinação: saldo das classes "
-              "abaixo da série ÷ saldo de todas as séries (calculada; o índice que cada securitizadora informa não "
-              "segue um padrão, e está no Baixar dados). Vencidos: créditos vencidos e não pagos ÷ (a vencer + "
-              "vencidos), da emissão inteira; >90d só os vencidos há mais de 90 dias. Cobertura (indicativa): "
-              "(créditos + caixa) ÷ saldo de todas as séries. Δ: contra o mês anterior.")
         baixar([("Carteira de CRIs", T_CART, "Último informe mensal de cada CRI")], "carteira_cris", "cart")
 
 # ───────────────────────────── Pagamentos ─────────────────────────────
@@ -263,7 +252,6 @@ with A_PAG:
         g.columns = [fmes(c) for c in g.columns]
         t = g.reset_index().rename(columns={"rotulo": "CRI"})
         tabela(t, fmts={c: mi for c in t.columns if c != "CRI"}, direita=[c for c in t.columns if c != "CRI"])
-        muted("Juros + amortização da série no mês, em R$ milhões. Abaixo, o detalhe com o valor por certificado.")
         d = pag.copy()
         t2 = d[["mes", "rotulo", "rendimentos", "amortizacoes", "juros_por_cert", "amort_por_cert", "pu", "saldo",
                 "link"]].copy()
@@ -325,11 +313,9 @@ with A_CRED:
                         "Cobertura": lambda v: (num(v, 2) + "x") if not ui.vazio(v) else "—",
                         "Provisão (PDD)": mi, "Caixa": mi}, links={"Informe": "abrir"})
         if str(u.get("consistencia") or "") not in ("", "nan"):
-            st.warning(f"Os valores deste informe não fecham entre si ({esc(u['consistencia'])}). Saldo e PU estão como "
-                       "a securitizadora informou; subordinação e cobertura não foram calculadas. Confira no informe.")
+            st.warning(f"Valores do informe inconsistentes ({esc(u['consistencia'])}).")
         muted(f"Lastro: {esc(u['lastro'] or '—')} · Concentração: {esc(u['concentracao'] or '—')} · Agente "
-              f"fiduciário: {esc(u['agente_fiduciario'] or '—')}. Os números de crédito são da emissão inteira. "
-              f"Valor da série informado como {'valor unitário (PU)' if u.get('base_valor') == 'PU' else 'total da série'}.")
+              f"fiduciário: {esc(u['agente_fiduciario'] or '—')}")
 
 # ───────────────────────────── Documentos ─────────────────────────────
 with A_DOCS:
@@ -390,16 +376,12 @@ with A_AVS:
         tabela(t, fmts={"Entregue em": lambda v: fdata(v, hora=True)}, links={"Documento": "abrir"},
                cores={"Assunto": lambda v: ui.NEG if v in ("vencimento antecipado", "inadimplência") else
                       (ui.WARN if v in ("waiver / anuência", "assembleia") else ui.INK)}, quebra=True)
-        muted("Assunto identificado no texto do PDF (vencimento antecipado, inadimplência, assembleia, pagamento "
-              "extraordinário, waiver, rating, substituição de prestador, pagamento, aditamento). Confira no PDF.")
         baixar([("Avisos e fatos", t, "Avisos aos investidores, fatos relevantes e comunicados")], "avisos_cris",
                "avs")
 
 # ───────────────────────────── Consultar um CRI ─────────────────────────────
 with A_CONS:
-    panel_title("Consultar qualquer CRI pelo código IF (CETIP)")
-    muted("Faz o fluxo inteiro na hora: página do CRI no Clube FII (ISIN) → Fundos.NET (certificado, documentos "
-          "e último informe mensal). Não muda a carteira.")
+    panel_title("Consultar CRI pelo código CETIP")
     q1, q2 = st.columns([2, 1])
     with q1:
         cod = st.text_input("Código IF", key="cons_if", placeholder="ex.: 26G3806750")
@@ -443,10 +425,7 @@ with A_CONS:
 
 # ───────────────────────────── Carteira e fontes ─────────────────────────────
 with A_FONTES:
-    panel_title("Consulta dobrada: ISIN e CETIP")
-    muted("Cada CRI é conferido por dois caminhos. ISIN: o da planilha e o que o Clube FII devolve. Fundos.NET: o "
-          "certificado achado pelo ISIN (ou pela emissão e série) e o achado pelo código CETIP. No fim, o informe "
-          "mensal da série, que traz o CETIP e o ISIN juntos, confirma o par. Conferência ok = o informe confirma.")
+    panel_title("Conferência ISIN × CETIP")
     sem_hifen = lambda v: "" if v == "-" else v
     t = pd.DataFrame({
         "CRI": cr["rotulo"], "ISIN planilha": cr["isin_planilha"], "ISIN Clube FII": cr["isin_clube"].where(
@@ -457,9 +436,7 @@ with A_FONTES:
     tabela(t, links={"Clube FII": "abrir"}, quebra=True,
            cores={"Conferência": lambda v: ui.NEG if v == "atenção" else (ui.POS if v == "ok" else ui.WARN)})
     n = cr["conferencia_status"].value_counts()
-    muted(f"Conferência: {n.get('ok', 0)} ok · {n.get('incompleta', 0)} incompleta(s) (sem informe ou sem "
-          f"certificado) · {n.get('atenção', 0)} com divergência. A busca pelo CETIP só acha certificados que "
-          "trazem o código no nome; nos outros, quem confirma o CETIP é o informe mensal.")
+    muted(f"{n.get('ok', 0)} ok · {n.get('incompleta', 0)} incompleta(s) · {n.get('atenção', 0)} com divergência")
     panel_title("Incluir ou tirar CRIs")
     st.markdown(f"1. Baixe a planilha da carteira abaixo.\n2. Na aba **CRIs**, uma linha por CRI: só o **código IF** "
                 f"é obrigatório.\n3. Salve como **cris.xlsx** e envie para a pasta "
@@ -483,8 +460,6 @@ with A_FONTES:
 # ───────────────────────────── Baixar dados ─────────────────────────────
 with A_BAIXAR:
     panel_title("Baixar os dados")
-    muted("Tudo o que o painel mostra. Excel: uma aba por tabela e uma aba Leia-me. CSV: separador ';' e vírgula "
-          "decimal. Fontes: Clube FII (ISIN) e Fundos.NET (documentos e informe mensal).")
     itens = [("Carteira de CRIs", T_CART, "Último informe de cada CRI"),
              ("Informes mensais", inf.drop(columns=["versao_n"], errors="ignore"), "Informe mensal por série e mês"),
              ("Pagamentos", pag, "Juros e amortização por mês"),

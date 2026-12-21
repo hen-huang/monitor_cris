@@ -207,13 +207,13 @@ def alertas(pn: pd.DataFrame, avs: pd.DataFrame, ass: pd.DataFrame, ref: date | 
         motivos = sem.groupby(sem["situacao"].replace("", "ainda não procurado"))["rotulo"].apply(list)
         partes = [f"{m} ({len(c)}): {', '.join(c[:12])}{'…' if len(c) > 12 else ''}" for m, c in motivos.items()]
         out.insert(0, ("warn", f"<b>{len(sem)} código(s) sem certificado no Fundos.NET</b> — " + " · ".join(partes)
-                       + ". Se souber o ISIN, preencha a coluna ISIN da planilha (aba Carteira e fontes).", ""))
+                       , ""))
     if "conferencia_status" in pn:   # consulta dobrada: ISIN (planilha × Clube FII) × CETIP × informe mensal
         div = pn[pn["conferencia_status"] == "atenção"]
         if not div.empty:
             out.insert(0, ("warn", f"<b>{len(div)} CRI(s) com divergência entre ISIN e CETIP</b> — " + " · ".join(
                 f"{r['rotulo']}: {r['conferencia']}" for _, r in div.head(8).iterrows())
-                + ". Detalhes na aba Carteira e fontes.", ""))
+, ""))
     if not avs.empty:
         rec = avs[avs["alerta"] & (avs["entrega"] >= pd.Timestamp(ref) - pd.Timedelta(days=30))]
         for _, a in rec.iterrows():
