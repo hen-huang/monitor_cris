@@ -141,12 +141,38 @@ def test_falhas_viram_status(tmp_path):
     assert r2["falhas"][0]["etapa"] == "clube_fii" and r2["cris_encontrados"] == 0
 
 
-def test_isin_da_planilha_dispensa_o_clube(tmp_path):
+def test_consulta_dobrada_isin_e_cetip(tmp_path):
+    """ISIN da planilha e do Clube FII conferidos entre si; certificado pelo ISIN e pelo CETIP; informe confirma."""
     s = SessaoFalsa(Universo())
-    cart = carteira(["24C1976344"]).assign(isin="BRRBRACRIN72")
+    cart = carteira(["24C1976344", "26G3806752"]).assign(isin=["BRRBRACRIN72", ""])
     cli, clube = clientes(s)
-    coleta.rodar(coleta.Base.carregar(tmp_path), cli, cart, clube)
-    assert s.chamadas.count("clube") == 0
+    b = coleta.Base.carregar(tmp_path)
+    coleta.rodar(b, cli, cart, clube)
+    assert s.chamadas.count("clube") == 2                     # o Clube FII é consultado mesmo com ISIN na planilha
+    r = b.cris.set_index("codigo_if")
+    a = r.loc["24C1976344"]
+    assert a["isin_planilha"] == a["isin_clube"] == a["isin_informe"] == "BRRBRACRIN72"
+    assert a["conferencia_status"] == "ok" and "planilha = Clube FII" in a["conferencia"]
+    assert "confirma CETIP + ISIN" in a["conferencia"] and a["id_por_isin"] == "30001" and a["id_por_if"] == "-"
+    v = r.loc["26G3806752"]                                   # 2ª série: certificado pela emissão, confirmado no informe
+    assert v["id_fnet"] == "27375" and v["conferencia_status"] == "ok" and "ISIN só do Clube FII" in v["conferencia"]
+    # rodada seguinte: nada a consultar de novo
+    antes = len(s.chamadas)
+    coleta.rodar(b, cli, cart, clube)
+    assert "clube" not in s.chamadas[antes:] and s.chamadas[antes:].count("listarFundos") == 0
+
+
+def test_conferencia_aponta_divergencias(tmp_path):
+    """Planilha com o ISIN de outra série: o painel mostra a divergência e o informe diz qual é o certo."""
+    s = SessaoFalsa(Universo())
+    cart = carteira(["26G3806752"]).assign(isin="BRVERTCRIEC4")          # ISIN da série 1 na linha da série 2
+    cli, clube = clientes(s)
+    b = coleta.Base.carregar(tmp_path)
+    coleta.rodar(b, cli, cart, clube)
+    r = b.cris.set_index("codigo_if").loc["26G3806752"]
+    assert r["conferencia_status"] == "atenção"
+    assert "ISIN da planilha BRVERTCRIEC4 ≠ Clube FII BRVERTCRIED2" in r["conferencia"]
+    assert r["isin_informe"] == "BRVERTCRIED2" and "confirma o ISIN do Clube FII (BRVERTCRIED2)" in r["conferencia"]
 
 
 def test_planilha_da_carteira(tmp_path):
