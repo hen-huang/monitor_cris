@@ -256,9 +256,21 @@ def achar_no_fundosnet(cliente: fnet.Cliente, isin: str, codigo_if: str, emissao
     return None
 
 
+REPETIR_FALHA_H = 20      # código que não foi achado só é procurado de novo depois disso (ou com --completo)
+
+
+def _recente(quando: str, horas: float) -> bool:
+    try:
+        return agora() - datetime.strptime(quando, "%Y-%m-%d %H:%M") < timedelta(hours=horas)
+    except (TypeError, ValueError):
+        return False
+
+
 def resolver(cart: pd.DataFrame, base: Base, cliente: fnet.Cliente | None, clube: C.Clube | None,
-             falhas: list) -> int:
-    """Preenche data/cris.csv: IF -> ISIN (Clube FII, ou o ISIN da planilha) -> id no Fundos.NET."""
+             falhas: list, completo: bool = False) -> int:
+    """Preenche data/cris.csv: IF -> ISIN (Clube FII, ou o ISIN da planilha) -> id no Fundos.NET.
+    Um código que não foi achado não é procurado de novo por REPETIR_FALHA_H horas (a não ser que o ISIN da
+    planilha mude ou a rodada seja completa): com dezenas de CRIs, não fica batendo nos sites à toa."""
     novos = 0
     cris = base.cris.set_index("codigo_if") if not base.cris.empty else pd.DataFrame(columns=COLS_CRIS[1:])
     linhas = {k: dict(v) for k, v in cris.to_dict("index").items()}
@@ -270,19 +282,31 @@ def resolver(cart: pd.DataFrame, base: Base, cliente: fnet.Cliente | None, clube
             if d["emissao"]:
                 atual.update(titulo_clube=d["titulo"], emissao=d["emissao"], serie_clube=d["serie"])
                 linhas[cod] = atual
+        isin_plan = r.get("isin") or ""
+        if isin_plan and atual.get("isin") and isin_plan != atual.get("isin"):
+            atual = {}                                       # ISIN mudou na planilha: refaz o caminho
         if atual.get("isin") and atual.get("id_fnet"):
+            continue
+        isin_novo = bool(isin_plan) and isin_plan != atual.get("isin") and \
+            not (atual.get("situacao") or "").startswith("ISIN da planilha")
+        if (atual.get("situacao") or "").startswith(("Clube FII:", "não encontrado", "ISIN da planilha")) \
+                and not completo and not isin_novo and _recente(atual.get("resolvido_em"), REPETIR_FALHA_H):
             continue
         reg = {c: atual.get(c, "") for c in COLS_CRIS[1:]}
         if not reg["isin"]:
-            if r.get("isin"):
-                reg.update(isin=r["isin"], titulo_clube="ISIN informado na planilha")
+            if isin_plan:
+                if C.isin_valido(isin_plan):
+                    reg.update(isin=isin_plan, titulo_clube="ISIN informado na planilha")
+                else:
+                    reg["situacao"] = "ISIN da planilha inválido (dígito verificador)"
+                    falhas.append({"etapa": "planilha", "alvo": cod, "erro": f"ISIN {isin_plan} inválido"})
             elif clube is not None:
                 try:
                     d = clube.isin(cod)
                     reg.update(isin=d["isin"], emissao=d["emissao"], serie_clube=d["serie"], titulo_clube=d["titulo"])
                 except C.ClubeErro as e:
                     falhas.append({"etapa": "clube_fii", "alvo": cod, "erro": str(e)})
-                    reg["situacao"] = "ISIN não encontrado no Clube FII"
+                    reg["situacao"] = "Clube FII: " + str(e).split(": ", 1)[-1]
         if reg["isin"] and not reg["id_fnet"] and cliente is not None:
             try:
                 achado = achar_no_fundosnet(cliente, reg["isin"], cod, reg.get("emissao", ""), reg.get("serie_clube", ""))
@@ -420,13 +444,19 @@ def atualizar_editais(base: Base, cliente: fnet.Cliente, falhas: list, limite: i
     return lidos
 
 
-def podar(base: Base, dias: int = JANELA) -> int:
-    """Guarda só os últimos `dias`: documentos mais velhos saem com o que foi lido deles."""
+def podar(base: Base, dias: int = JANELA, cart: pd.DataFrame | None = None) -> int:
+    """Guarda só os últimos `dias`: documentos mais velhos saem com o que foi lido deles.
+    Com a carteira: CRIs que saíram dela saem também (e os documentos de certificados que nenhum CRI usa)."""
+    if cart is not None and not base.cris.empty:
+        base.cris = base.cris[base.cris["codigo_if"].isin(cart["codigo_if"])].reset_index(drop=True)
     d = base.documentos
     if d.empty:
         return 0
     corte = (agora() - timedelta(days=dias)).strftime("%Y-%m-%d")
     velhos = d["data_entrega"] < corte
+    if cart is not None:
+        usados = set(base.cris.loc[base.cris["id_fnet"].astype(str) != "", "id_fnet"].astype(str))
+        velhos = velhos | ~d["id_fnet"].astype(str).isin(usados)
     if not velhos.any():
         return 0
     base.documentos = d[~velhos].reset_index(drop=True)
@@ -446,7 +476,7 @@ def rodar(base: Base, cliente: fnet.Cliente, cart: pd.DataFrame, clube: C.Clube 
     falhas: list = []
     resumo: dict = {"inicio": inicio.strftime("%Y-%m-%d %H:%M"), "modo": "leve" if leve else
                     ("completo" if completo else "incremental")}
-    etapas = [("cris_resolvidos", lambda: resolver(cart, base, cliente, None if leve else clube, falhas))]
+    etapas = [("cris_resolvidos", lambda: resolver(cart, base, cliente, None if leve else clube, falhas, completo))]
     for nome, f in etapas:
         resumo[nome] = f()
     meus = base.cris[base.cris["codigo_if"].isin(cart["codigo_if"])]
@@ -457,7 +487,7 @@ def rodar(base: Base, cliente: fnet.Cliente, cart: pd.DataFrame, clube: C.Clube 
         etapas += [("avisos_lidos", lambda: atualizar_avisos(base, cliente, falhas, 8 if leve else MAX_AVISOS)),
                    ("editais_lidos", lambda: atualizar_editais(base, cliente, falhas, 4 if leve else MAX_EDITAIS))]
     if not leve:
-        etapas.append(("historico_podado", lambda: podar(base)))
+        etapas.append(("historico_podado", lambda: podar(base, cart=cart)))
     for nome, f in etapas:
         log.info("etapa %s…", nome)
         try:

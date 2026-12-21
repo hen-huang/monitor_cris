@@ -18,6 +18,15 @@ O Fundos.NET mostra no nome do certificado só o ISIN da primeira série. As out
 
 Se a coluna ISIN da planilha estiver preenchida, o passo do Clube FII é pulado.
 
+Regras do passo do Clube FII (as mesmas do script de coleta de ISIN):
+- os códigos são limpos (espaços, minúsculas) e os repetidos saem;
+- há uma pausa de 1,5 s entre páginas, para não sobrecarregar o site;
+- o ISIN só vale se o dígito verificador conferir (ISO 6166);
+- página que não existe (HTTP 404) ou sem ISIN vira aviso no painel.
+
+Um código que não foi achado só é procurado de novo depois de 20 horas (ou na revisão completa de segunda), a não
+ser que você preencha o ISIN dele na planilha: aí o caminho é refeito na rodada seguinte.
+
 ## Atualização
 
 - A **coleta automática** roda pelo GitHub Actions (`.github/workflows/coleta.yml`) e guarda tudo em `data/`:

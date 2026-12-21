@@ -409,7 +409,7 @@ with A_CONS:
         ir = st.button("Consultar", key="cons_ir", type="primary", width="stretch")
     if ir and cod:
         if not C.if_valido(cod):
-            st.warning("Código IF inválido. O formato é 2 dígitos, 1 letra e 7 dígitos, ex.: 26G3806750.")
+            st.warning("Código inválido: use só letras e números, ex.: 26G3806750.")
         else:
             with st.spinner("Clube FII → Fundos.NET…"):
                 try:

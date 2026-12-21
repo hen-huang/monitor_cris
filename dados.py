@@ -197,9 +197,16 @@ def alertas(pn: pd.DataFrame, avs: pd.DataFrame, ass: pd.DataFrame, ref: date | 
     """(nível, texto, link) para a aba Hoje."""
     ref = ref or hoje()
     out = []
-    for _, r in pn[pn["sinal"] != ""].iterrows():
+    sem = pn[pn["id_fnet"].fillna("") == ""] if "id_fnet" in pn else pn.iloc[0:0]
+    com = pn[(pn["sinal"] != "") & ~pn.index.isin(sem.index)]
+    for _, r in com.iterrows():
         nivel = "neg" if any(k in r["sinal"] for k in ("inadimplente", "em atraso", "vencidos")) else "warn"
         out.append((nivel, f"<b>{r['rotulo']}</b>: {r['sinal']}", r.get("inf_link", "") or r.get("link_clube", "")))
+    if not sem.empty:     # um aviso só para os códigos que o fluxo não conseguiu seguir
+        motivos = sem.groupby(sem["situacao"].replace("", "ainda não procurado"))["codigo_if"].apply(list)
+        partes = [f"{m} ({len(c)}): {', '.join(c[:12])}{'…' if len(c) > 12 else ''}" for m, c in motivos.items()]
+        out.insert(0, ("warn", f"<b>{len(sem)} código(s) sem certificado no Fundos.NET</b> — " + " · ".join(partes)
+                       + ". Se souber o ISIN, preencha a coluna ISIN da planilha (aba Carteira e fontes).", ""))
     if not avs.empty:
         rec = avs[avs["alerta"] & (avs["entrega"] >= pd.Timestamp(ref) - pd.Timedelta(days=30))]
         for _, a in rec.iterrows():
