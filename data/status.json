@@ -1,44 +1,28 @@
 {
- "inicio": "2026-12-21 15:37",
+ "inicio": "2026-12-21 15:42",
  "modo": "incremental",
  "cris_resolvidos": 0,
- "documentos_novos": 59,
- "informes_lidos": 27,
- "avisos_lidos": 1,
- "editais_lidos": 6,
+ "documentos_novos": 0,
+ "informes_lidos": 3,
+ "avisos_lidos": 0,
+ "editais_lidos": 0,
  "historico_podado": 0,
- "fim": "2026-12-21 15:38",
- "segundos": 27,
+ "fim": "2026-12-21 15:42",
+ "segundos": 12,
  "cris": 7,
  "cris_encontrados": 7,
  "cris_sem_fundosnet": [],
- "chamadas_fundosnet": 44,
+ "chamadas_fundosnet": 10,
  "chamadas_clube": 0,
- "falhas": [
-  {
-   "etapa": "informes",
-   "alvo": "1410992",
-   "erro": "documento 1410992: o download não é XML"
-  },
-  {
-   "etapa": "informes",
-   "alvo": "1393231",
-   "erro": "documento 1393231: o download não é XML"
-  },
-  {
-   "etapa": "informes",
-   "alvo": "1363637",
-   "erro": "documento 1363637: o download não é XML"
-  }
- ],
- "n_falhas": 3,
+ "falhas": [],
+ "n_falhas": 0,
  "totais": {
   "cris": 7,
   "documentos": 81,
-  "informes": 34,
+  "informes": 37,
   "avisos": 3,
   "editais": 8,
   "processados": 51
  },
- "ultima_coleta_ok": "2026-12-21 15:38"
+ "ultima_coleta_ok": "2026-12-21 15:42"
 }
