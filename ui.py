@@ -23,7 +23,13 @@ _JS_TABELAS = r"""
     if (m) return { op: m[1], v: parseFloat(m[2].replace(/\./g, "").replace(",", ".")) };
     return { txt: norm(txt) };
   }
+  const partes = s => (s || "").split(/,\s+(?=[^,]*·)|\s*;\s*/).map(x => x.trim()).filter(x => x && x !== "—");
   function passa(td, f) {
+    if (f.opt !== undefined) {                                  // opção escolhida na lista da coluna
+      if (!f.opt) return true;
+      const v = td.textContent.trim();
+      return v === f.opt || partes(v).includes(f.opt);
+    }
     if (f.txt !== undefined) return !f.txt || norm(td.textContent).includes(f.txt);
     let x = numero(td.dataset.v);
     if (isNaN(x)) return false;
@@ -31,7 +37,12 @@ _JS_TABELAS = r"""
     return f.op === ">" ? x > f.v : f.op === "<" ? x < f.v : f.op === ">=" ? x >= f.v : f.op === "<=" ? x <= f.v : x === f.v;
   }
   function aplicar(tb) {
-    const fs = [...tb.tHead.rows[1].cells].map(c => filtro(c.querySelector("input").value));
+    const fs = [...tb.tHead.rows[1].cells].map(c => {
+      const sel = c.querySelector("select");
+      if (sel) { sel.classList.toggle("ativo", !!sel.value); return { opt: sel.value }; }
+      const inp = c.querySelector("input");
+      return inp ? filtro(inp.value) : { txt: "" };
+    });
     let n = 0, t = 0;
     for (const tr of tb.tBodies[0].rows) {
       t++;
@@ -68,7 +79,8 @@ _JS_TABELAS = r"""
     tb.dataset.ok = "1";
     [...tb.tBodies[0].rows].forEach((r, k) => r.dataset.i = k);
     const titulos = [...tb.tHead.rows[0].cells];
-    const comFiltro = tb.tBodies[0].rows.length >= 8;          // tabela pequena não precisa de filtro
+    const linhas = [...tb.tBodies[0].rows];
+    const comFiltro = linhas.length >= 6;                       // tabela pequena não precisa de filtro
     const fr = comFiltro ? tb.tHead.insertRow() : null;
     if (fr) fr.className = "filtros";
     titulos.forEach((th, i) => {
@@ -76,11 +88,37 @@ _JS_TABELAS = r"""
       th.addEventListener("click", () => ordenar(tb, i, th));
       if (!fr) return;
       const c = document.createElement("th");
-      const inp = document.createElement("input");
-      inp.placeholder = "filtrar";
-      inp.title = "Texto (ex.: hedge) ou número (ex.: >0,5  \u003c10%  =0)";
-      inp.addEventListener("input", () => aplicar(tb));
-      c.appendChild(inp);
+      // valores da coluna: lista de opções quando são poucos e curtos; senão caixa de texto com sugestões
+      const cel = linhas.map(r => r.cells[i]).filter(Boolean);
+      const numerica = cel.filter(td => td.dataset.v !== undefined && td.dataset.v !== "" &&
+                                         !isNaN(Number(td.dataset.v))).length > cel.length / 2;
+      const chave = {};                                          // ordem das opções: pelo valor bruto (datas certas)
+      cel.forEach(td => { const ps = partes(td.textContent.trim());
+                          ps.forEach(v => { if (!(v in chave)) chave[v] = ps.length === 1 && td.dataset.v ? td.dataset.v : v; }); });
+      const vals = Object.keys(chave);
+      const curtos = vals.length && vals.every(v => v.length <= 70);
+      if (vals.length <= 1 && !numerica) { fr.appendChild(c); return; }   // coluna só de links: sem filtro
+      if (!numerica && curtos && vals.length >= 2 && vals.length <= 60) {
+        const sel = document.createElement("select");
+        sel.appendChild(new Option("todos", ""));
+        vals.sort((a, b) => String(chave[a]).localeCompare(String(chave[b]), "pt-BR", { numeric: true }))
+            .forEach(v => sel.appendChild(new Option(v, v)));
+        sel.addEventListener("change", () => aplicar(tb));
+        c.appendChild(sel);
+      } else {
+        const inp = document.createElement("input");
+        inp.placeholder = numerica ? "ex.: >5" : "filtrar";
+        inp.title = numerica ? "Número: >0,5  \u003c10%  =0" : "Texto";
+        if (!numerica && curtos && vals.length) {
+          const dl = document.createElement("datalist");
+          dl.id = "dl" + Math.random().toString(36).slice(2);
+          vals.slice(0, 400).forEach(v => { const o = document.createElement("option"); o.value = v; dl.appendChild(o); });
+          c.appendChild(dl);
+          inp.setAttribute("list", dl.id);
+        }
+        inp.addEventListener("input", () => aplicar(tb));
+        c.appendChild(inp);
+      }
       fr.appendChild(c);
     });
   }
@@ -142,6 +180,10 @@ def aplicar():
                padding:8px 12px; font-size:13.5px; color:{INK}; margin:0 0 6px 0; line-height:1.45; }}
     .alerta a {{ color:{CYAN}; font-weight:600; text-decoration:none; margin-left:4px; }}
     .vazio {{ color:{MUTED}; font-size:13px; padding:10px 2px; }}
+    .fc-nome {{ color:{NAVY}; font-size:22px; font-weight:800; line-height:1.2; margin:8px 0 2px 0; }}
+    .fc-meta {{ color:{MUTED}; font-size:13px; line-height:1.5; margin:2px 0 8px 0; }}
+    .fc-meta a {{ color:{CYAN}; text-decoration:none; font-weight:600; }}
+    [data-testid="stSegmentedControl"] button p {{ font-weight:600; }}
     [data-testid="stTabs"] [role="tablist"] {{ gap:2px 14px; border-bottom:1px solid {LINE}; flex-wrap:wrap; }}
     [data-testid="stTabs"] [role="tab"], [data-testid="stTabs"] [role="tab"] p {{ font-weight:600; font-size:13.5px;
         letter-spacing:0; text-transform:none; color:{MUTED}; }}
@@ -176,6 +218,8 @@ def aplicar():
     div.tb-wrap table.tb tr.grupo td {{ background:{SURFACE}; color:{NAVY}; font-weight:800; font-size:12.5px;
                                         letter-spacing:.8px; text-transform:uppercase; height:28px; }}
     div.tb-wrap table.tb a {{ color:{CYAN}; text-decoration:none; font-weight:600; }}
+    div.tb-wrap table.tb a[target="_self"] {{ color:{NAVY}; }}
+    div.tb-wrap table.tb a[target="_self"]:hover {{ color:{CYAN}; text-decoration:underline; }}
     div.tb-wrap table.tb tr.dest td {{ font-weight:700; }}
     div.tb-wrap table.tb.ord thead tr:first-child th {{ cursor:pointer; user-select:none; }}
     div.tb-wrap table.tb.ord thead tr:first-child th:hover {{ text-decoration:underline; }}
@@ -186,6 +230,10 @@ def aplicar():
         border-bottom:1px solid transparent; border-radius:0; padding:3px 4px; font-size:12px; font-weight:400;
         background:transparent; color:{INK}; outline:none; }}
     div.tb-wrap table.tb tr.filtros input::placeholder {{ color:{MUTED}; opacity:.45; }}
+    div.tb-wrap table.tb tr.filtros select {{ width:100%; min-width:60px; border:none; border-bottom:1px solid transparent;
+        background:transparent; color:{MUTED}; font-size:12px; padding:3px 2px; outline:none; cursor:pointer; }}
+    div.tb-wrap table.tb tr.filtros select.ativo {{ color:{INK}; font-weight:600; border-bottom-color:{CYAN}; }}
+    div.tb-wrap table.tb tr.filtros select option {{ color:{INK}; font-weight:400; }}
     div.tb-wrap table.tb tr.filtros input:focus {{ border-bottom-color:{CYAN}; }}
     div.tb-wrap table.tb tr.filtros input:not(:placeholder-shown) {{ border-bottom-color:{CYAN}; font-weight:600; }}
     .tb-cont {{ font-size:12px; color:{MUTED}; margin:-3px 0 6px 2px; min-height:2px; }}
@@ -352,8 +400,9 @@ def tabela(df: pd.DataFrame, fmts=None, cores=None, links=None, quebra=False, de
             v = row[c]
             if c in links:
                 url = row[links[c]]
-                txt = (f'<a href="{esc(url)}" target="_blank" rel="noopener">{esc(v if not vazio(v) and v != "" else "abrir")}</a>'
-                       if isinstance(url, str) and url else "—")
+                txt = (f'<a href="{esc(url)}" target="{"_self" if str(url).startswith("?") else "_blank"}" rel="noopener">{esc(v if not vazio(v) and v != "" else "abrir")}</a>'
+                       if isinstance(url, str) and url else
+                       (esc(v) if not vazio(v) and v not in ("", "abrir", "ver") else "—"))
                 tds.append(f'<td data-v="{esc(_bruto(v))}">{txt}</td>')
                 continue
             if c in fmts:

@@ -138,36 +138,33 @@ def _vigia():
 _vigia()
 
 if cart.empty:
-    st.info("Carteira vazia: inclua códigos CETIP na planilha config/cris.xlsx.")
+    st.info("Nenhum CRI cadastrado: inclua códigos CETIP na planilha config/cris.xlsx.")
 
-# ───────────────────────────── cartões ─────────────────────────────
-novos72 = docs[docs["entrega"] >= pd.Timestamp(AGORA) - pd.Timedelta(hours=72)] if not docs.empty else docs
-ult_mes = pag["mes"].max() if not pag.empty else None
-pg_mes = pag[pag["mes"] == ult_mes] if ult_mes is not None else pag
-n_alerta = sum(1 for a in ALERTAS if a[0] == "neg")
-prox_ass = ass[ass["situacao"] == "a realizar"].sort_values("data") if not ass.empty else ass
-tiles([
-    ("CRIs", str(len(cr)), f"{n_fnet} no Fundos.NET", None),
-    ("Alertas", str(n_alerta), "risco de crédito" if n_alerta else "nenhum", ui.NEG if n_alerta else None),
-    ("Assembleias", str(len(prox_ass)),
-     f"próxima em {prox_ass['data'].iloc[0]:%d/%m}" if len(prox_ass) else "nenhuma marcada", None),
-    ("Pago em " + (fmes(ult_mes) if ult_mes is not None else "—"), mi(pg_mes["total"].sum()) if len(pg_mes) else "—",
-     "juros + amortização", None),
-])
-
-abas = st.tabs(["Hoje", "Carteira", "Pagamentos", "Crédito", "Documentos", "Assembleias", "Consultar",
-                "Fontes e dados"])
-A_HOJE, A_CART, A_PAG, A_CRED, A_DOCS, A_ASS, A_CONS, A_FONTES = abas
+# ───────────────────────────── navegação ─────────────────────────────
+PAGINAS = ["Hoje", "CRIs", "Ficha do CRI", "Consultar", "Fontes e dados"]
+COD_OK = set(cr["codigo_if"])
+qp_cri = st.query_params.get("cri", "")
+if "pag" not in st.session_state:
+    st.session_state["pag"] = "Ficha do CRI" if qp_cri in COD_OK else "Hoje"
+if qp_cri in COD_OK and "ficha_cri" not in st.session_state:
+    st.session_state["ficha_cri"] = qp_cri
+if st.session_state.get("pag") is None:
+    st.session_state["pag"] = st.session_state.get("pag_ant", "Hoje")
+PAG = st.segmented_control("Seção", PAGINAS, key="pag", label_visibility="collapsed") or "Hoje"
+st.session_state["pag_ant"] = PAG
 INFO_DL = {"Dados de": fdata(quando, hora=True) if quando else "—", "Gerado em": AGORA.strftime("%d/%m/%Y %H:%M"),
            "Fontes": "Clube FII e Fundos.NET"}
 
 
-def tabela(df, links=None, **kw):
-    """links: {coluna com o endereço: texto do link}."""
+def tabela(df, links=None, vinc=None, **kw):
+    """links: {coluna com o endereço: texto do link}. vinc: {coluna: endereços} (o texto da coluna vira o link)."""
     df, mapa = df.copy(), {}
     for col, rot in (links or {}).items():
         df["_u_" + col] = df[col]
         df[col] = rot
+        mapa[col] = "_u_" + col
+    for col, urls in (vinc or {}).items():
+        df["_u_" + col] = list(urls)
         mapa[col] = "_u_" + col
     ui.tabela(df, links=mapa, **kw)
 
@@ -197,13 +194,28 @@ def baixar(itens, arquivo: str, key: str):
                            on_click="ignore", icon=":material/download:", type="tertiary")
 
 
+def ficha_link(cods) -> str:
+    """Link para a ficha (o primeiro CRI de uma lista "a, b")."""
+    c = str(cods or "").split(",")[0].strip()
+    return f"?cri={c}" if c in COD_OK else ""
+
+
+def cods_de(rotulos: str) -> str:
+    """Códigos CETIP a partir do texto "Nome · COD, Nome · COD"."""
+    return ", ".join(x.rsplit(" · ", 1)[-1].strip() for x in str(rotulos or "").split(", ") if x.strip())
+
+
 SIT_COR = lambda v: ui.NEG if any(k in str(v).lower() for k in ("inadimpl", "atraso")) else ui.INK
+ASS_COR = lambda v: ui.NEG if v in ("vencimento antecipado", "inadimplência") else (
+    ui.WARN if v in ("waiver / anuência", "assembleia") else ui.INK)
 SEC = (pn["emissora"].fillna("").where(pn["emissora"].fillna("") != "", pn["securitizadora"]).map(D.curto)
        if not pn.empty else pd.Series(dtype=str))
+ROT = dict(zip(cr["codigo_if"], cr["rotulo"]))
+prox_ass = ass[ass["situacao"] == "a realizar"].sort_values("data") if not ass.empty else ass
 
-# tabela completa da carteira (vai para o download)
-T_CART = pd.DataFrame({
-    "CRI": pn["rotulo"], "ISIN": pn["isin"], "Securitizadora": SEC,
+# dados completos de cada CRI (vão para o download)
+T_CRIS = pd.DataFrame({
+    "CRI": pn["rotulo"], "Código CETIP": pn["codigo_if"], "ISIN": pn["isin"], "Securitizadora": SEC,
     "Emissão/Série": pn["emissao"].fillna("").astype(str).str.cat(
         pn["serie"].fillna(pn["serie_clube"]).fillna("").astype(str), sep=" / ").replace(" / ", ""),
     "Classe": pn["classe"], "Lastro": pn["lastro"], "Taxa": pn["taxa"], "Vencimento": pn["vencimento"],
@@ -214,7 +226,7 @@ T_CART = pd.DataFrame({
     "Atenção": pn["sinal"], "Informe": pn["inf_link"]}) if not pn.empty else pd.DataFrame()
 
 # ───────────────────────────── Hoje ─────────────────────────────
-with A_HOJE:
+if PAG == "Hoje":
     panel_title("Alertas", f"{len(ALERTAS)}" if ALERTAS else "")
     if ALERTAS:
         cores = {"neg": ui.NEG, "warn": ui.WARN}
@@ -231,8 +243,10 @@ with A_HOJE:
         else:
             t = prox_ass[["data", "cris", "tipo", "link_edital"]].copy()
             t.columns = ["Data", "CRI", "Tipo", "Edital"]
-            tabela(t, fmts={"Data": lambda v: fdata(v, hora=True)}, links={"Edital": "abrir"}, quebra=True)
+            tabela(t, fmts={"Data": lambda v: fdata(v, hora=True)}, links={"Edital": "abrir"},
+                   vinc={"CRI": t["CRI"].map(lambda v: ficha_link(cods_de(v)))}, quebra=True)
     with h2:
+        novos72 = docs[docs["entrega"] >= pd.Timestamp(AGORA) - pd.Timedelta(hours=72)] if not docs.empty else docs
         panel_title("Documentos das últimas 72 horas", f"{len(novos72)}" if len(novos72) else "")
         if novos72.empty:
             vazio("Nenhum documento novo.")
@@ -241,184 +255,176 @@ with A_HOJE:
             t["tipo"] = pd.Series(np.where(novos72["tipo"].fillna("") != "", novos72["tipo"], novos72["categoria"]),
                                   index=t.index).str.replace(r"^Informe Mensal de CR[IA]$", "Informe mensal", regex=True)
             t.columns = ["Entregue", "CRI", "Documento", "Link"]
-            tabela(t.head(15), fmts={"Entregue": lambda v: fdata(v, hora=True)}, links={"Link": "abrir"}, quebra=True)
+            t = t.head(20)
+            tabela(t, fmts={"Entregue": lambda v: fdata(v, hora=True)}, links={"Link": "abrir"},
+                   vinc={"CRI": t["CRI"].map(lambda v: ficha_link(cods_de(v)))}, quebra=True)
 
-# ───────────────────────────── Carteira ─────────────────────────────
-with A_CART:
-    if T_CART.empty:
+# ───────────────────────────── CRIs ─────────────────────────────
+elif PAG == "CRIs":
+    if T_CRIS.empty:
         vazio("Sem dados ainda.")
     else:
-        panel_title("Último informe mensal", fmes(pn["competencia"].max()) if pn["competencia"].notna().any() else "")
-        t = pd.DataFrame({"CRI": T_CART["CRI"], "Securitizadora": T_CART["Securitizadora"], "Classe": T_CART["Classe"],
-                          "Taxa": T_CART["Taxa"], "Vencimento": T_CART["Vencimento"], "Situação": T_CART["Situação"],
-                          "Saldo": T_CART["Saldo da série"], "PU": T_CART["PU"],
-                          "Pago no mês": T_CART["Juros no mês"].fillna(0) + T_CART["Amort. no mês"].fillna(0),
-                          "Subordinação": T_CART["Subordinação"], "Vencidos": T_CART["Vencidos"],
-                          "Δ vencidos": T_CART["Δ vencidos"], "Informe": T_CART["Informe"]})
+        prox = {}
+        for _, a in prox_ass.iterrows():
+            for c in cods_de(a["cris"]).split(", "):
+                prox.setdefault(c, a["data"])
+        t = pd.DataFrame({"CRI": T_CRIS["CRI"], "Securitizadora": T_CRIS["Securitizadora"],
+                          "Classe": T_CRIS["Classe"], "Situação": T_CRIS["Situação"],
+                          "Saldo": T_CRIS["Saldo da série"], "PU": T_CRIS["PU"],
+                          "Pago no mês": T_CRIS["Juros no mês"].fillna(0) + T_CRIS["Amort. no mês"].fillna(0),
+                          "Informe": T_CRIS["Competência"], "Vencidos": T_CRIS["Vencidos"],
+                          "Δ vencidos": T_CRIS["Δ vencidos"], "Subordinação": T_CRIS["Subordinação"],
+                          "Próx. assembleia": T_CRIS["Código CETIP"].map(prox), "Atenção": T_CRIS["Atenção"],
+                          "_cod": T_CRIS["Código CETIP"]})
         t = pd.concat([t[t["Saldo"].notna()], t[t["Saldo"].isna()]])
-        tabela(t, fmts={"Vencimento": fdata, "Saldo": mi, "PU": lambda v: num(v, 2), "Pago no mês": mi,
-                        "Subordinação": lambda v: pct(v, 1), "Vencidos": lambda v: pct(v, 1),
-                        "Δ vencidos": lambda v: pct(v, 1, True)},
+        urls = t.pop("_cod").map(ficha_link)
+        tabela(t, fmts={"Saldo": mi, "PU": lambda v: num(v, 2), "Pago no mês": mi, "Informe": fmes,
+                        "Vencidos": lambda v: pct(v, 1), "Δ vencidos": lambda v: pct(v, 1, True),
+                        "Subordinação": lambda v: pct(v, 1), "Próx. assembleia": fdata},
                cores={"Situação": SIT_COR, "Δ vencidos": lambda v: ui.cor_sinal(v, inverter=True),
-                      "Vencidos": lambda v: ui.NEG if not ui.vazio(v) and v >= D.LIMITE_INAD else ui.INK},
-               links={"Informe": "abrir"},
-               direita=["Saldo", "PU", "Pago no mês", "Subordinação", "Vencidos", "Δ vencidos"])
-        baixar([("Carteira de CRIs", T_CART, "Último informe mensal de cada CRI")], "carteira_cris", "cart")
+                      "Vencidos": lambda v: ui.NEG if not ui.vazio(v) and v >= D.LIMITE_INAD else ui.INK,
+                      "Atenção": lambda v: ui.NEG if v else ui.MUTED},
+               vinc={"CRI": urls},
+               direita=["Saldo", "PU", "Pago no mês", "Vencidos", "Δ vencidos", "Subordinação"])
+        baixar([("CRIs", T_CRIS, "Último informe mensal de cada CRI")], "cris", "cris")
 
-# ───────────────────────────── Pagamentos ─────────────────────────────
-with A_PAG:
-    if pag.empty:
-        vazio("Sem informes mensais ainda.")
+# ───────────────────────────── Ficha do CRI ─────────────────────────────
+elif PAG == "Ficha do CRI":
+    opcoes = list(cr["codigo_if"])
+    if not opcoes:
+        vazio("Nenhum CRI cadastrado.")
     else:
-        por_mes = pag.groupby("mes")["total"].sum().sort_index()
-        fig = go.Figure(go.Bar(x=[fmes(m) for m in por_mes.index], y=por_mes.values, marker_color=ui.NAVY,
-                               text=[mi(v) for v in por_mes.values], textposition="outside", cliponaxis=False,
-                               hovertemplate="%{x}: %{text}<extra></extra>"))
-        fig.update_yaxes(showticklabels=False, showgrid=False)
-        fig.update_xaxes(type="category")
-        grafico(fig, "Juros + amortização da carteira por mês", 230)
-        panel_title("Por CRI")
-        g = pag.pivot_table(index="rotulo", columns="mes", values="total", aggfunc="sum").sort_index(axis=1)
-        g.columns = [fmes(c) for c in g.columns]
-        t = g.reset_index().rename(columns={"rotulo": "CRI"})
-        tabela(t, fmts={c: mi for c in t.columns if c != "CRI"}, direita=[c for c in t.columns if c != "CRI"])
-        t2 = pag[["mes", "rotulo", "rendimentos", "amortizacoes", "juros_por_cert", "amort_por_cert", "pu", "saldo",
-                  "link"]].copy()
-        t2.columns = ["Mês", "CRI", "Juros (R$)", "Amortização (R$)", "Juros por cert. (R$)", "Amort. por cert. (R$)",
-                      "PU no fim do mês", "Saldo da série", "Informe"]
-        with st.expander("Detalhe por série e mês"):
-            tabela(t2, fmts={"Mês": fmes, "Juros (R$)": lambda v: num(v, 0), "Amortização (R$)": lambda v: num(v, 0),
-                             "Juros por cert. (R$)": lambda v: num(v, 2), "Amort. por cert. (R$)": lambda v: num(v, 2),
-                             "PU no fim do mês": lambda v: num(v, 2), "Saldo da série": mi}, links={"Informe": "abrir"},
-                   direita=["Juros (R$)", "Amortização (R$)", "Juros por cert. (R$)", "Amort. por cert. (R$)",
-                            "PU no fim do mês", "Saldo da série"])
-        baixar([("Pagamentos", t2, "Juros e amortização por mês e CRI")], "pagamentos_cris", "pag")
+        if st.session_state.get("ficha_cri") not in opcoes:
+            st.session_state["ficha_cri"] = opcoes[0]
+        cod = st.selectbox("CRI", opcoes, format_func=lambda c: ROT.get(c, c), key="ficha_cri",
+                           label_visibility="collapsed", placeholder="Escolha o CRI")
+        st.query_params["cri"] = cod
+        c = cr[cr["codigo_if"] == cod].iloc[0]
+        p_ = pn[pn["codigo_if"] == cod].iloc[0] if (pn["codigo_if"] == cod).any() else None
+        isin = c["isin"]
+        h = inf[inf["isin"] == isin].sort_values("mes") if not inf.empty else inf
+        u = h.iloc[-1] if len(h) else None
+        rot = c["rotulo"]
+        doc_c = docs[docs["cris"].fillna("").map(lambda v: rot in v.split(", "))] if not docs.empty else docs
+        avs_c = avs[avs["cris"].fillna("").map(lambda v: rot in v.split(", "))] if not avs.empty else avs
+        ass_c = ass[ass["cris"].fillna("").map(lambda v: rot in v.split(", "))] if not ass.empty else ass
 
-# ───────────────────────────── Crédito ─────────────────────────────
-with A_CRED:
-    if inf.empty or pn.empty:
-        vazio("Sem informes mensais ainda.")
-    else:
-        opcoes = pn.loc[pn["isin"].isin(inf["isin"]), ["isin", "rotulo"]]
-        sel = st.selectbox("CRI", list(opcoes["isin"]), format_func=dict(zip(opcoes["isin"], opcoes["rotulo"])).get,
-                           key="cred_cri", label_visibility="collapsed")
-        h = inf[inf["isin"] == sel].sort_values("mes")
-        u = h.iloc[-1]
-        tiles([("Vencidos", pct(u["inadimplencia"], 1), f"há mais de 90 dias: {pct(u['inadimplencia_90'], 1)}",
-                ui.NEG if (u["inadimplencia"] or 0) >= D.LIMITE_INAD else None),
-               ("Subordinação", pct(u["subordinacao"], 1), "", None),
-               ("Cobertura", (num(u["cobertura"], 2) + "x") if pd.notna(u["cobertura"]) else "—", "", None),
-               ("Saldo da série", mi(u["saldo"]), f"PU {num(u['pu'], 2)}", None),
-               ("Situação", u["situacao"] or "—", f"informe de {fmes(u['mes'])}", SIT_COR(u["situacao"]))])
-        k1, k2 = st.columns(2, gap="large")
-        with k1:
-            fig = go.Figure()
-            fig.add_scatter(x=h["mes"], y=h["inadimplencia"], name="Vencidos", mode="lines+markers",
-                            line=dict(color=ui.NEG, width=2.5))
-            fig.add_scatter(x=h["mes"], y=h["inadimplencia_90"], name="Mais de 90 dias", mode="lines+markers",
-                            line=dict(color=ui.WARN, width=2, dash="dot"))
-            topo = max(0.02, float(np.nanmax(h[["inadimplencia", "inadimplencia_90"]].to_numpy(dtype=float),
-                                             initial=0)) * 1.25)
-            fig.update_yaxes(range=[0, topo])
-            grafico(fig, "Créditos vencidos", 280, y_fmt=".1%")
-        with k2:
-            fig = go.Figure()
-            fig.add_scatter(x=h["mes"], y=h["subordinacao"], name="Subordinação", mode="lines+markers",
-                            line=dict(color=ui.NAVY, width=2.5), showlegend=False)
-            topo = max(0.05, float(np.nanmax(h["subordinacao"].to_numpy(dtype=float), initial=0)) * 1.25)
-            fig.update_yaxes(range=[0, topo])
-            grafico(fig, "Subordinação", 280, y_fmt=".0%")
-        panel_title("Vencidos por prazo", f"informe de {fmes(u['mes'])}")
-        faixas = [("1 a 30 dias", "venc_1_30"), ("31 a 60", "venc_31_60"), ("61 a 90", "venc_61_90"),
-                  ("91 a 180", "venc_91_180"), ("181 a 360", "venc_181_360"), ("Mais de 360", "venc_360_mais")]
-        fx = pd.DataFrame([{f: u[c] for f, c in faixas}])
-        tabela(fx, fmts={f: mi for f, _ in faixas}, direita=[f for f, _ in faixas])
-        panel_title("Histórico")
-        t = h[["mes", "saldo", "pu", "rendimentos", "amortizacoes", "inadimplencia", "inadimplencia_90",
-               "subordinacao", "situacao", "link"]].copy().sort_values("mes", ascending=False)
-        t.columns = ["Mês", "Saldo", "PU", "Juros", "Amortização", "Vencidos", "Mais de 90 dias", "Subordinação",
-                     "Situação", "Informe"]
-        tabela(t, fmts={"Mês": fmes, "Saldo": mi, "PU": lambda v: num(v, 2), "Juros": mi, "Amortização": mi,
-                        "Vencidos": lambda v: pct(v, 1), "Mais de 90 dias": lambda v: pct(v, 1),
-                        "Subordinação": lambda v: pct(v, 1)}, cores={"Situação": SIT_COR}, links={"Informe": "abrir"},
-               direita=["Saldo", "PU", "Juros", "Amortização", "Vencidos", "Mais de 90 dias", "Subordinação"])
-        if str(u.get("consistencia") or "") not in ("", "nan"):
-            st.warning("Os valores deste informe não fecham entre si; confira no documento.")
-        muted(f"Lastro: {esc(u['lastro'] or '—')} · Agente fiduciário: {esc(u['agente_fiduciario'] or '—')}")
-
-# ───────────────────────────── Documentos ─────────────────────────────
-with A_DOCS:
-    if not avs.empty:
-        panel_title("Avisos e fatos relevantes")
-        t = avs[["entrega", "cris", "categoria", "assunto", "trecho", "link"]].copy()
-        t["trecho"] = t["trecho"].map(lambda v: corta(v, 200))
-        t.columns = ["Entregue", "CRI", "Tipo", "Assunto", "Trecho", "Link"]
-        tabela(t, fmts={"Entregue": fdata}, links={"Link": "abrir"},
-               cores={"Assunto": lambda v: ui.NEG if v in ("vencimento antecipado", "inadimplência") else
-                      (ui.WARN if v in ("waiver / anuência", "assembleia") else ui.INK)}, quebra=True)
-        baixar([("Avisos e fatos", avs, "Avisos aos investidores, fatos relevantes e comunicados")], "avisos_cris",
-               "avs")
-    panel_title("Todos os documentos")
-    if docs.empty:
-        vazio("Sem documentos ainda.")
-    else:
-        f1, f2, f3, f4 = st.columns([3, 3, 2, 3])
-        with f1:
-            s_cri = st.multiselect("CRI", sorted(set(", ".join(docs["cris"]).split(", "))), key="doc_cri",
-                                   placeholder="Todos os CRIs", label_visibility="collapsed")
-        with f2:
-            s_cat = st.multiselect("Categoria", sorted(docs["categoria"].unique()), key="doc_cat",
-                                   placeholder="Todas as categorias", label_visibility="collapsed")
-        with f3:
-            per = st.selectbox("Período", ["6 meses", "90 dias", "30 dias", "7 dias"], key="doc_per",
-                               label_visibility="collapsed")
-        with f4:
-            busca = st.text_input("Buscar", key="doc_busca", placeholder="Buscar", label_visibility="collapsed")
-        d = docs.copy()
-        if s_cri:
-            d = d[d["cris"].apply(lambda s: any(c in s.split(", ") for c in s_cri))]
-        if s_cat:
-            d = d[d["categoria"].isin(s_cat)]
-        dias = {"90 dias": 90, "30 dias": 30, "7 dias": 7}.get(per)
-        if dias:
-            d = d[d["entrega"] >= pd.Timestamp(AGORA) - pd.Timedelta(days=dias)]
-        if busca:
-            alvo = (d["categoria"] + " " + d["tipo"] + " " + d["especie"] + " " + d["cris"]).str.lower()
-            d = d[alvo.str.contains(busca.lower(), regex=False)]
-        t = d[["entrega", "cris", "categoria", "tipo", "especie", "ref", "link"]].copy()
-        t.columns = ["Entregue", "CRI", "Categoria", "Tipo", "Espécie", "Referência", "Documento"]
-        st.dataframe(t, hide_index=True, width="stretch", height=min(600, 38 + 35 * max(len(t), 1)),
-                     column_config={"Entregue": st.column_config.DatetimeColumn(format="DD/MM/YYYY HH:mm"),
-                                    "Documento": st.column_config.LinkColumn(display_text="abrir")})
-        muted(f"{len(t)} documento(s)")
-        baixar([("Documentos", t, "Documentos dos CRIs no Fundos.NET")], "documentos_cris", "doc")
-
-# ───────────────────────────── Assembleias ─────────────────────────────
-with A_ASS:
-    if ass.empty:
-        vazio("Nenhuma assembleia nos últimos 6 meses.")
-    else:
-        t = ass[["data", "cris", "tipo", "situacao", "ordem_do_dia", "link_edital", "link_ata"]].copy()
-        t["ordem_do_dia"] = t["ordem_do_dia"].map(lambda v: corta(v, 220))
-        t.columns = ["Data", "CRI", "Tipo", "Situação", "Ordem do dia", "Edital", "Ata"]
-        tabela(t, fmts={"Data": lambda v: fdata(v, hora=True)}, links={"Edital": "abrir", "Ata": "abrir"},
-               cores={"Situação": lambda v: ui.WARN if v == "a realizar" else ui.MUTED}, quebra=True)
-        baixar([("Assembleias", ass, "Assembleias especiais de investidores")], "assembleias_cris", "ass")
+        # cabeçalho da ficha
+        nome = c["apelido"] or cod
+        sec = D.curto(u["emissora"]) if u is not None and u["emissora"] else c.get("securitizadora", "")
+        emis = (f"Emissão {u['emissao']} · Série {u['serie']}" if u is not None and u["emissao"] else
+                (f"Emissão {c['emissao']} · Série {c['serie_clube']}" if c["emissao"] else ""))
+        meta = " · ".join(x for x in [cod, f"ISIN {isin}" if isin else "", sec, emis,
+                                      (u["classe"] if u is not None else "")] if x)
+        st.markdown(f'<div class="fc-nome">{esc(nome)}</div><div class="fc-meta">{esc(meta)}</div>',
+                    unsafe_allow_html=True)
+        if u is None:
+            vazio(f"Sem informe mensal no Fundos.NET ({c['situacao'] or 'não encontrado'}).")
+        else:
+            pago = (u["rendimentos"] or 0) + (u["amortizacoes"] or 0)
+            tiles([("Situação", u["situacao"] or "—", f"informe de {fmes(u['mes'])}", SIT_COR(u["situacao"])),
+                   ("Saldo da série", mi(u["saldo"]), f"PU {num(u['pu'], 2)}", None),
+                   ("Pago no mês", mi(pago), f"juros {mi(u['rendimentos'])} · amort. {mi(u['amortizacoes'])}", None),
+                   ("Vencidos", pct(u["inadimplencia"], 1), f"há mais de 90 dias: {pct(u['inadimplencia_90'], 1)}",
+                    ui.NEG if (u["inadimplencia"] or 0) >= D.LIMITE_INAD else None),
+                   ("Subordinação", pct(u["subordinacao"], 1),
+                    f"cobertura {num(u['cobertura'], 2)}x" if pd.notna(u["cobertura"]) else "", None)])
+            st.markdown(f'<div class="fc-meta">Taxa {esc(u["taxa"] or "—")} · vencimento {esc(fdata(u["vencimento"]))}'
+                        f' · lastro {esc(u["lastro"] or "—")} · agente fiduciário {esc(u["agente_fiduciario"] or "—")}'
+                        f' · <a href="{u["link"]}" target="_blank">último informe ↗</a></div>', unsafe_allow_html=True)
+            if p_ is not None and p_["sinal"]:
+                st.markdown(f'<div class="alerta" style="border-left-color:{ui.NEG}">{esc(p_["sinal"])}</div>',
+                            unsafe_allow_html=True)
+            if str(u.get("consistencia") or "") not in ("", "nan"):
+                st.warning("Os valores deste informe não fecham entre si; confira no documento.")
+            k1, k2 = st.columns(2, gap="large")
+            with k1:
+                fig = go.Figure()
+                fig.add_bar(x=[fmes(m) for m in h["mes"]], y=h["rendimentos"], name="Juros", marker_color=ui.NAVY)
+                fig.add_bar(x=[fmes(m) for m in h["mes"]], y=h["amortizacoes"], name="Amortização",
+                            marker_color=ui.CYAN)
+                fig.update_layout(barmode="stack")
+                fig.update_xaxes(type="category")
+                grafico(fig, "Pagamentos por mês", 270)
+            with k2:
+                fig = go.Figure()
+                fig.add_scatter(x=h["mes"], y=h["inadimplencia"], name="Vencidos", mode="lines+markers",
+                                line=dict(color=ui.NEG, width=2.5))
+                fig.add_scatter(x=h["mes"], y=h["inadimplencia_90"], name="Mais de 90 dias", mode="lines+markers",
+                                line=dict(color=ui.WARN, width=2, dash="dot"))
+                topo = max(0.02, float(np.nanmax(h[["inadimplencia", "inadimplencia_90"]].to_numpy(dtype=float),
+                                                 initial=0)) * 1.25)
+                fig.update_yaxes(range=[0, topo])
+                grafico(fig, "Créditos vencidos (emissão)", 270, y_fmt=".1%")
+            panel_title("Histórico mensal")
+            t = h[["mes", "saldo", "pu", "rendimentos", "amortizacoes", "inadimplencia", "inadimplencia_90",
+                   "subordinacao", "situacao", "link"]].copy().sort_values("mes", ascending=False)
+            t.columns = ["Mês", "Saldo", "PU", "Juros", "Amortização", "Vencidos", "Mais de 90 dias", "Subordinação",
+                         "Situação", "Informe"]
+            tabela(t, fmts={"Mês": fmes, "Saldo": mi, "PU": lambda v: num(v, 2), "Juros": mi, "Amortização": mi,
+                            "Vencidos": lambda v: pct(v, 1), "Mais de 90 dias": lambda v: pct(v, 1),
+                            "Subordinação": lambda v: pct(v, 1)}, cores={"Situação": SIT_COR},
+                   links={"Informe": "abrir"},
+                   direita=["Saldo", "PU", "Juros", "Amortização", "Vencidos", "Mais de 90 dias", "Subordinação"])
+            faixas = [("1 a 30 dias", "venc_1_30"), ("31 a 60", "venc_31_60"), ("61 a 90", "venc_61_90"),
+                      ("91 a 180", "venc_91_180"), ("181 a 360", "venc_181_360"), ("Mais de 360", "venc_360_mais")]
+            if any((u[cc] or 0) > 0 for _, cc in faixas):
+                panel_title("Vencidos por prazo", f"informe de {fmes(u['mes'])}")
+                tabela(pd.DataFrame([{f: u[cc] for f, cc in faixas}]), fmts={f: mi for f, _ in faixas},
+                       direita=[f for f, _ in faixas])
+        if not avs_c.empty:
+            panel_title("Avisos e fatos relevantes", str(len(avs_c)))
+            t = avs_c[["entrega", "categoria", "assunto", "trecho", "link"]].copy()
+            t["trecho"] = t["trecho"].map(lambda v: corta(v, 260))
+            t.columns = ["Entregue", "Tipo", "Assunto", "Trecho", "Link"]
+            tabela(t, fmts={"Entregue": fdata}, links={"Link": "abrir"}, cores={"Assunto": ASS_COR}, quebra=True)
+        if not ass_c.empty:
+            panel_title("Assembleias", str(len(ass_c)))
+            t = ass_c[["data", "tipo", "situacao", "ordem_do_dia", "link_edital", "link_ata"]].copy()
+            t["ordem_do_dia"] = t["ordem_do_dia"].map(lambda v: corta(v, 260))
+            t.columns = ["Data", "Tipo", "Situação", "Ordem do dia", "Edital", "Ata"]
+            tabela(t, fmts={"Data": lambda v: fdata(v, hora=True)}, links={"Edital": "abrir", "Ata": "abrir"},
+                   cores={"Situação": lambda v: ui.WARN if v == "a realizar" else ui.MUTED}, quebra=True)
+        panel_title("Documentos", f"{len(doc_c)} nos últimos 6 meses" if len(doc_c) else "")
+        if doc_c.empty:
+            vazio("Nenhum documento nos últimos 6 meses.")
+        else:
+            t = doc_c[["entrega", "categoria", "tipo", "especie", "ref", "link"]].copy()
+            t["tipo"] = t["tipo"].str.replace(r"^Informe Mensal de CR[IA]$", "Informe mensal", regex=True)
+            t.columns = ["Entregue", "Categoria", "Tipo", "Espécie", "Referência", "Documento"]
+            tabela(t, fmts={"Entregue": lambda v: fdata(v, hora=True)}, links={"Documento": "abrir"})
+        panel_title("Cadastro")
+        sem_h = lambda v: "—" if v in ("", "-") else v
+        cad = pd.DataFrame([{"ISIN planilha": c["isin_planilha"] or "—",
+                             "ISIN Clube FII": c["isin_clube"] or ("— " + c["status_clube"] if c["status_clube"]
+                                                                   not in ("", "ok") else "—"),
+                             "ISIN no informe": c["isin_informe"] or "—", "Certificado pelo ISIN": sem_h(c["id_por_isin"]),
+                             "Certificado pelo CETIP": sem_h(c["id_por_if"]), "Conferência": c["conferencia_status"] or "—",
+                             "Clube FII": c["link_clube"]}])
+        tabela(cad, links={"Clube FII": "abrir"},
+               cores={"Conferência": lambda v: ui.NEG if v == "atenção" else (ui.POS if v == "ok" else ui.WARN)})
+        if c["conferencia"]:
+            muted(esc(c["conferencia"]))
+        if u is not None:
+            baixar([("Ficha", T_CRIS[T_CRIS["Código CETIP"] == cod], "Último informe"),
+                    ("Histórico", h.drop(columns=["versao_n"], errors="ignore"), "Informe mensal por mês"),
+                    ("Documentos", doc_c, "Documentos no Fundos.NET"), ("Avisos", avs_c, "Avisos lidos"),
+                    ("Assembleias", ass_c, "Assembleias")], f"cri_{cod}", "ficha")
 
 # ───────────────────────────── Consultar ─────────────────────────────
-with A_CONS:
+elif PAG == "Consultar":
     q1, q2, _ = st.columns([3, 1, 4], vertical_alignment="bottom")
     with q1:
-        cod = st.text_input("Código CETIP", key="cons_if", placeholder="ex.: 26G3806750")
+        codq = st.text_input("Código CETIP de um CRI fora da lista", key="cons_if", placeholder="ex.: 26G3806750")
     with q2:
         ir = st.button("Consultar", key="cons_ir", type="primary", width="stretch")
-    if ir and cod:
-        if not C.if_valido(cod):
+    if ir and codq:
+        if not C.if_valido(codq):
             st.warning("Código inválido.")
         else:
             with st.spinner("Consultando…"):
                 try:
-                    st.session_state["cons_res"] = D.consultar(cod)
+                    st.session_state["cons_res"] = D.consultar(codq)
                 except Exception as e:  # noqa: BLE001
                     st.session_state["cons_res"] = {"erro": str(e)}
     res = st.session_state.get("cons_res")
@@ -427,28 +433,30 @@ with A_CONS:
             st.error(res["erro"])
         else:
             a = res.get("achado")
-            st.markdown(f"**{esc(res['if'])}** · ISIN {esc(res['isin'])} · [{esc(res['titulo'])}]({res['url']})  \n"
-                        + (f"{esc(a['nome_fnet'])}" if a else "Sem certificado no Fundos.NET."))
+            st.markdown(f'<div class="fc-nome">{esc(res["if"])}</div><div class="fc-meta">ISIN {esc(res["isin"])} · '
+                        f'<a href="{res["url"]}" target="_blank">{esc(res["titulo"])}</a>'
+                        + (f" · {esc(a['nome_fnet'])}" if a else " · sem certificado no Fundos.NET") + "</div>",
+                        unsafe_allow_html=True)
             i = res.get("informe")
             if i:
                 tiles([("Situação", i["situacao"] or "—", f"informe de {i['competencia'][:7]}", SIT_COR(i["situacao"])),
                        ("Saldo da série", mi(i["saldo"]), f"PU {num(i['pu'], 2)}", None),
                        ("Pago no mês", mi((i["rendimentos"] or 0) + (i["amortizacoes"] or 0)), "", None),
-                       ("Subordinação", pct(i["subordinacao"], 1), "", None),
                        ("Vencidos", pct(i["inadimplencia"], 1), f"há mais de 90 dias: {pct(i['inadimplencia_90'], 1)}",
-                        None)])
+                        None),
+                       ("Subordinação", pct(i["subordinacao"], 1), "", None)])
                 muted(f"Taxa {esc(i['taxa'])} · vencimento {esc(fdata(i['vencimento']))} · lastro {esc(i['lastro'])} · "
-                      f"<a href='{res['informe_link']}' target='_blank'>informe mensal</a>")
+                      f"<a href='{res['informe_link']}' target='_blank'>informe mensal ↗</a>")
             dd = res.get("documentos")
             if dd is not None and not dd.empty:
+                panel_title("Documentos", str(len(dd)))
                 t = dd[["data_entrega", "categoria", "tipo", "especie", "data_referencia", "link"]].copy()
                 t.columns = ["Entregue", "Categoria", "Tipo", "Espécie", "Referência", "Documento"]
-                st.dataframe(t, hide_index=True, width="stretch", height=min(500, 38 + 35 * len(t)),
-                             column_config={"Documento": st.column_config.LinkColumn(display_text="abrir")})
+                tabela(t, links={"Documento": "abrir"})
 
 # ───────────────────────────── Fontes e dados ─────────────────────────────
-with A_FONTES:
-    itens = [("Carteira de CRIs", T_CART, "Último informe de cada CRI"),
+else:
+    itens = [("CRIs", T_CRIS, "Último informe de cada CRI"),
              ("Informes mensais", inf.drop(columns=["versao_n"], errors="ignore"), "Informe mensal por série e mês"),
              ("Pagamentos", pag, "Juros e amortização por mês"),
              ("Documentos", docs.drop(columns=["destaque"], errors="ignore"), "Documentos no Fundos.NET"),
@@ -466,7 +474,7 @@ with A_FONTES:
                            file_name=f"monitor_cris_{carimbo}_csv.zip", mime="application/zip", key="bx_tudo_c",
                            on_click="ignore", icon=":material/folder_zip:", width="stretch")
     with d3:
-        st.download_button("Planilha da carteira", data=lambda: E.modelo_carteira(cart), file_name="cris.xlsx",
+        st.download_button("Planilha de CRIs", data=lambda: E.modelo_carteira(cart), file_name="cris.xlsx",
                            mime=E.XLSX, key="bx_modelo", on_click="ignore", icon=":material/edit_note:",
                            width="stretch")
     n = cr["conferencia_status"].value_counts()
@@ -480,14 +488,14 @@ with A_FONTES:
         "ISIN informe": cr["isin_informe"], "Pelo ISIN": cr["id_por_isin"].map(sem_hifen),
         "Pelo CETIP": cr["id_por_if"].map(sem_hifen), "Conferência": cr["conferencia_status"],
         "Observação": np.where(cr["conferencia_status"] == "ok", "", cr["conferencia"])})
-    tabela(t, quebra=True, cores={"Conferência": lambda v: ui.NEG if v == "atenção" else
-                                  (ui.POS if v == "ok" else ui.WARN)})
+    tabela(t, quebra=True, vinc={"CRI": cr["codigo_if"].map(ficha_link)},
+           cores={"Conferência": lambda v: ui.NEG if v == "atenção" else (ui.POS if v == "ok" else ui.WARN)})
     sem = cr[cr["id_fnet"] == ""]
     if not sem.empty:
         panel_title("Sem certificado no Fundos.NET", str(len(sem)))
         tabela(pd.DataFrame({"CRI": sem["rotulo"], "Motivo": sem["situacao"]}), quebra=True)
     with st.expander("Incluir ou tirar CRIs"):
-        st.markdown(f"1. Baixe a **planilha da carteira** acima.\n2. Na aba **CRIs**, uma linha por CRI: código CETIP "
+        st.markdown(f"1. Baixe a **planilha de CRIs** acima.\n2. Na aba **CRIs**, uma linha por CRI: código CETIP "
                     f"obrigatório; ISIN e apelido opcionais.\n3. Salve como **cris.xlsx** e envie para a pasta "
                     f"[config](https://github.com/{REPO}/upload/main/config) do repositório.\n"
                     f"4. A coleta roda sozinha em seguida.")

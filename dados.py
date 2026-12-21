@@ -219,7 +219,7 @@ def alertas(pn: pd.DataFrame, avs: pd.DataFrame, ass: pd.DataFrame, ref: date | 
 
 
 _RX_SEC = __import__("re").compile(
-    r"\b(COMPANHIA|CIA\.?)\s+(BRASILEIRA\s+)?DE\s+SECURITIZA\S*|\bSECUR\S*|\bS\.?\s?/?A\.?$|\bSEC\b|\bS\.A\.",
+    r"\b(COMPANHIA|CIA\.?)\s+(BRASILEIRA\s+)?DE\s+SECURITIZA\S*|\bSECUR\S*|\bS\.?\s?/?A\.?$|(?<![.\w])SEC\b|\bS\.A\.",
     __import__("re").I)
 
 
