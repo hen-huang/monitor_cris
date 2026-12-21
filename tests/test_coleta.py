@@ -178,3 +178,18 @@ def test_emissao_refeita_do_titulo_guardado(tmp_path):
     coleta.resolver(cart, b, fnet.Cliente(sessao=s, espera=0), C.Clube(sessao=s, espera=0), [])
     r = b.cris.set_index("codigo_if").loc["26G3806752"]
     assert r["emissao"] == "177" and r["id_fnet"] == "27375"
+
+
+def test_cri_novo_numa_carteira_com_historico(tmp_path):
+    """CRI incluído depois: ainda não tem documentos guardados (a data da última entrega vinha NaN)."""
+    s = SessaoFalsa(Universo())
+    b = coleta.Base.carregar(tmp_path / "data")
+    um = pd.DataFrame({"codigo_if": ["26G3806750"], "isin": [""], "apelido": [""], "observacao": [""]})
+    coleta.rodar(b, fnet.Cliente(sessao=s, espera=0), um, C.Clube(sessao=s, espera=0))
+    b.salvar()
+    b = coleta.Base.carregar(tmp_path / "data")
+    dois = pd.DataFrame({"codigo_if": ["26G3806750", "24C1976344"], "isin": ["", ""], "apelido": ["", ""],
+                         "observacao": ["", ""]})
+    coleta.rodar(b, fnet.Cliente(sessao=s, espera=0), dois, C.Clube(sessao=s, espera=0))
+    assert not [f for f in b.status["falhas"] if f["etapa"].startswith("documentos")], b.status["falhas"]
+    assert (b.documentos["id_fnet"].astype(str) == "30001").any()
