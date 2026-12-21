@@ -1,36 +1,31 @@
 {
- "inicio": "2026-12-21 16:16",
- "modo": "incremental",
- "cris_resolvidos": 70,
- "documentos_novos": 638,
- "informes_lidos": 300,
- "avisos_lidos": 17,
+ "inicio": "2026-12-21 16:36",
+ "modo": "completo",
+ "cris_resolvidos": 5,
+ "documentos_novos": 46,
+ "informes_lidos": 20,
+ "avisos_lidos": 0,
  "editais_lidos": 20,
- "historico_podado": 81,
- "fim": "2026-12-21 16:29",
- "segundos": 745,
+ "historico_podado": 0,
+ "fim": "2026-12-21 16:40",
+ "segundos": 265,
  "cris": 86,
- "cris_encontrados": 56,
+ "cris_encontrados": 61,
  "cris_sem_fundosnet": [
   "20J0947707",
   "20J0947706",
   "20J0947705",
   "20I0941573",
-  "20G0683236",
   "25J05591264",
   "26C04343114",
   "26D05394636",
   "26J03778690",
   "26J05138856",
   "26K05961653",
-  "13A0016692",
-  "22F1357736",
-  "22E1321749",
-  "CRA025000MJ",
   "24I01465147"
  ],
- "chamadas_fundosnet": 685,
- "chamadas_clube": 86,
+ "chamadas_fundosnet": 272,
+ "chamadas_clube": 9,
  "falhas": [
   {
    "etapa": "fundosnet_busca",
@@ -51,11 +46,6 @@
    "etapa": "clube_fii",
    "alvo": "20I0941573",
    "erro": "20I0941573: ISIN não informado"
-  },
-  {
-   "etapa": "fundosnet_busca",
-   "alvo": "20G0683236",
-   "erro": "ISIN BRAPCSCRI7X0 não encontrado entre os certificados do Fundos.NET"
   },
   {
    "etapa": "clube_fii",
@@ -93,34 +83,19 @@
    "erro": "13A0016692: ISIN não informado"
   },
   {
-   "etapa": "fundosnet_busca",
-   "alvo": "22F1357736",
-   "erro": "ISIN BRRBRACRIEH7 não encontrado entre os certificados do Fundos.NET"
-  },
-  {
-   "etapa": "fundosnet_busca",
-   "alvo": "22E1321749",
-   "erro": "ISIN BRAPCSCRIDZ1 não encontrado entre os certificados do Fundos.NET"
-  },
-  {
-   "etapa": "fundosnet_busca",
-   "alvo": "CRA025000MJ",
-   "erro": "ISIN BRECOACRAI74 não encontrado entre os certificados do Fundos.NET"
-  },
-  {
    "etapa": "clube_fii",
    "alvo": "24I01465147",
    "erro": "24I01465147: página não encontrada (HTTP 404) · código fora do formato usual de 10 caracteres"
   }
  ],
- "n_falhas": 16,
+ "n_falhas": 12,
  "totais": {
   "cris": 86,
-  "documentos": 638,
-  "informes": 362,
+  "documentos": 684,
+  "informes": 381,
   "avisos": 17,
-  "editais": 20,
-  "processados": 337
+  "editais": 40,
+  "processados": 377
  },
- "ultima_coleta_ok": "2026-12-21 16:29"
+ "ultima_coleta_ok": "2026-12-21 16:40"
 }
