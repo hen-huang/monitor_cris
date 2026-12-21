@@ -19,6 +19,13 @@ EMISSOES = [
     {"id": 12585, "sec": "ISEC", "emissao": "177", "lastro": "Contrato de locação",   # mesma emissão, outra sec.
      "texto": "ISEC CRI Emissão:177 Série(s):1 (+1) ESTR Torre Corp 06/2024 BRIMWLCRIK05",
      "series": [("24F0000001", "BRIMWLCRIK05", "Única", "1"), ("24F0000002", "BRIMWLCRIK13", "Única", "2")]},
+    # emissão 1 com centenas de séries: a 505 está no certificado "Série(s):503 (+3)", que traz o ISIN da 503
+    {"id": 5811, "sec": "FORTE CAP", "emissao": "1", "lastro": "Loteamento",
+     "texto": "FORTE CAP CRI Emissão:1 Série(s):503 (+3) Búzios Beach 02/2021 BRFSECCRIDM2",
+     "series": [("21B0656300", "BRFSECCRIDM2", "Sênior", "503"), ("21B0656307", "BRFSECCRIDO8", "Sênior", "505")]},
+    {"id": 5836, "sec": "FORTE CAP", "emissao": "1", "lastro": "Loteamento",     # vizinho: não pode ser escolhido
+     "texto": "FORTE CAP CRI Emissão:1 Série(s):507 (+7) Quatto Atlantis 02/2021 BRFSECCRIDQ3",
+     "series": [("21B0700001", "BRFSECCRIDQ3", "Sênior", "507")]},
 ]
 SEM_FUNDOSNET = ("25A0000009", "BRXXXXCRI009")      # está no Clube FII mas não no Fundos.NET
 
@@ -142,8 +149,14 @@ class Resposta:
         return json.loads(self.text)
 
 
+def _ent(t: str) -> str:
+    """Como o Clube FII serve o título: acentos como entidades (Emiss&#xE3;o)."""
+    return "".join(c if ord(c) < 128 else f"&#x{ord(c):X};" for c in t)
+
+
 def pagina_clube(cod: str, isin: str, emissao: str, serie: str) -> str:
-    return (f"<html><head><title>{cod} - Informações do CRI - Emissão {emissao}, Série {serie} | Clube FII</title>"
+    return (f"<html><head><title>{_ent(f'{cod} - Informações do CRI - Emissão {emissao}, Série {serie} | Clube FII')}"
+            f"</title>"
             f'<meta name="description" content="CRI {cod}, emissão {emissao}, série {serie}, ISIN: {isin} - '
             f'Informações do Certificado de Recebíveis"></head><body><li>ISIN</li><li>{isin}</li></body></html>')
 
@@ -180,8 +193,9 @@ class SessaoFalsa:
         if caminho == "listarFundos":
             termo = params.get("term", "")
             res = [{"id": e["id"], "text": e["texto"], "disabled": False} for e in EMISSOES
-                   if params.get("paraCerts") == "true" and termo and termo in e["texto"]]
-            return Resposta(200, json.dumps({"results": res, "more": False}))
+                   if params.get("paraCerts") == "true" and termo and termo in e["texto"] + " "]
+            pag, por = int(params.get("page", 1)), 2          # páginas pequenas para exercitar a paginação
+            return Resposta(200, json.dumps({"results": res[(pag - 1) * por:pag * por], "more": len(res) > pag * por}))
         if caminho == "pesquisarGerenciadorDocumentosDados":
             docs = self.u.docs if params.get("paginaCertificados") == "true" else []
             if params.get("idFundo"):

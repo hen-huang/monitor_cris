@@ -152,3 +152,29 @@ def test_linha_de_comando(tmp_path, monkeypatch):
     assert coleta.main(["--dados", str(tmp_path / "data"), "--carteira", str(tmp_path / "cris.csv")]) == 0
     b = coleta.Base.carregar(tmp_path / "data")
     assert b.status["cris_encontrados"] == 1 and len(b.informes) == 6
+
+
+def test_serie_dentro_da_faixa_do_certificado():
+    """Série 505 da emissão 1: o Fundos.NET só mostra o certificado "Série(s):503 (+3)" com o ISIN da 503.
+    O título do Clube FII vem com entidades HTML (Emiss&#xE3;o), como no site."""
+    s = SessaoFalsa(Universo())
+    d = C.Clube(sessao=s, espera=0).isin("21B0656307")
+    assert d["isin"] == "BRFSECCRIDO8" and d["emissao"] == "1" and d["serie"] == "505"
+    assert "Emissão" in d["titulo"]
+    a = coleta.achar_no_fundosnet(fnet.Cliente(sessao=s, espera=0), d["isin"], "21B0656307", "1", "505")
+    assert a["id_fnet"] == "5811" and "confirmado no informe" in a["situacao"]
+    assert coleta._cobre_serie("X Série(s):503 (+3) Y", "506") and not coleta._cobre_serie("Série(s):503 (+3)", "507")
+    assert coleta._cobre_serie("Série:2 Y", "2") and coleta._cobre_serie("Série(s):1 (+1)", "Única") is None
+
+
+def test_emissao_refeita_do_titulo_guardado(tmp_path):
+    """Rodada anterior guardou o título com entidades e sem emissão: a próxima rodada completa e acha a série."""
+    s = SessaoFalsa(Universo())
+    b = coleta.Base.carregar(tmp_path / "data")
+    b.cris = pd.DataFrame([{c: "" for c in coleta.COLS_CRIS} | {
+        "codigo_if": "26G3806752", "isin": "BRVERTCRIED2", "situacao": "não encontrado no Fundos.NET",
+        "titulo_clube": "26G3806752 - Informa&#xE7;&#xF5;es do CRI - Emiss&#xE3;o 177, S&#xE9;rie 2 | Clube FII"}])
+    cart = pd.DataFrame({"codigo_if": ["26G3806752"], "isin": [""], "apelido": [""], "observacao": [""]})
+    coleta.resolver(cart, b, fnet.Cliente(sessao=s, espera=0), C.Clube(sessao=s, espera=0), [])
+    r = b.cris.set_index("codigo_if").loc["26G3806752"]
+    assert r["emissao"] == "177" and r["id_fnet"] == "27375"
