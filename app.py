@@ -443,14 +443,23 @@ with A_CONS:
 
 # ───────────────────────────── Carteira e fontes ─────────────────────────────
 with A_FONTES:
-    panel_title("Carteira e caminho de cada CRI")
-    t = cr[["codigo_if", "apelido", "isin_clube", "isin", "emissao", "id_fnet", "nome_fnet", "situacao",
-            "link_clube"]].copy()
-    t["isin"] = np.where(t["isin"] == t["isin_clube"], "igual", t["isin"])
-    t.columns = ["Código IF", "Apelido", "ISIN (Clube FII)", "ISIN no informe mensal", "Emissão", "Id no Fundos.NET",
-                 "Certificado no Fundos.NET", "Como foi achado", "Clube FII"]
+    panel_title("Consulta dobrada: ISIN e CETIP")
+    muted("Cada CRI é conferido por dois caminhos. ISIN: o da planilha e o que o Clube FII devolve. Fundos.NET: o "
+          "certificado achado pelo ISIN (ou pela emissão e série) e o achado pelo código CETIP. No fim, o informe "
+          "mensal da série, que traz o CETIP e o ISIN juntos, confirma o par. Conferência ok = o informe confirma.")
+    sem_hifen = lambda v: "" if v == "-" else v
+    t = pd.DataFrame({
+        "CRI": cr["rotulo"], "ISIN planilha": cr["isin_planilha"], "ISIN Clube FII": cr["isin_clube"].where(
+            cr["isin_clube"] != "", cr["status_clube"].where(cr["status_clube"].isin(["", "ok"]), "— " + cr["status_clube"])),
+        "ISIN no informe": cr["isin_informe"], "Certificado pelo ISIN": cr["id_por_isin"].map(sem_hifen),
+        "Certificado pelo CETIP": cr["id_por_if"].map(sem_hifen), "Certificado usado": cr["nome_fnet"],
+        "Conferência": cr["conferencia_status"], "Detalhe": cr["conferencia"], "Clube FII": cr["link_clube"]})
     tabela(t, links={"Clube FII": "abrir"}, quebra=True,
-           cores={"Como foi achado": lambda v: ui.NEG if str(v).startswith(("não", "ISIN não")) else ui.INK})
+           cores={"Conferência": lambda v: ui.NEG if v == "atenção" else (ui.POS if v == "ok" else ui.WARN)})
+    n = cr["conferencia_status"].value_counts()
+    muted(f"Conferência: {n.get('ok', 0)} ok · {n.get('incompleta', 0)} incompleta(s) (sem informe ou sem "
+          f"certificado) · {n.get('atenção', 0)} com divergência. A busca pelo CETIP só acha certificados que "
+          "trazem o código no nome; nos outros, quem confirma o CETIP é o informe mensal.")
     panel_title("Incluir ou tirar CRIs")
     st.markdown(f"1. Baixe a planilha da carteira abaixo.\n2. Na aba **CRIs**, uma linha por CRI: só o **código IF** "
                 f"é obrigatório.\n3. Salve como **cris.xlsx** e envie para a pasta "

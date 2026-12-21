@@ -35,10 +35,11 @@ def cris(base: coleta.Base, cart: pd.DataFrame) -> pd.DataFrame:
     c["isin"] = np.where(cart["isin"].values != "", cart["isin"].values,
                          cart["codigo_if"].map(base.cris.set_index("codigo_if")["isin"]).fillna("").values
                          if not base.cris.empty else "")
-    for col in ("id_fnet", "nome_fnet", "situacao", "emissao", "serie_clube"):
+    for col in ("id_fnet", "nome_fnet", "situacao", "emissao", "serie_clube", "isin_planilha", "isin_clube",
+                "status_clube", "id_por_isin", "via_isin", "id_por_if", "isin_informe", "conferencia",
+                "conferencia_status"):
         c[col] = c[col].fillna("") if col in c.columns else ""
-    # o ISIN oficial é o do informe mensal da série (o do Clube FII pode estar desatualizado)
-    c["isin_clube"] = c["isin"]
+    # o ISIN oficial é o do informe mensal da série (planilha e Clube FII podem estar desatualizados)
     inf = base.informes
     if not inf.empty and "codigo_if" in inf.columns:
         ult = inf.sort_values("competencia").drop_duplicates("codigo_if", keep="last").set_index("codigo_if")["isin"]
@@ -207,6 +208,12 @@ def alertas(pn: pd.DataFrame, avs: pd.DataFrame, ass: pd.DataFrame, ref: date | 
         partes = [f"{m} ({len(c)}): {', '.join(c[:12])}{'…' if len(c) > 12 else ''}" for m, c in motivos.items()]
         out.insert(0, ("warn", f"<b>{len(sem)} código(s) sem certificado no Fundos.NET</b> — " + " · ".join(partes)
                        + ". Se souber o ISIN, preencha a coluna ISIN da planilha (aba Carteira e fontes).", ""))
+    if "conferencia_status" in pn:   # consulta dobrada: ISIN (planilha × Clube FII) × CETIP × informe mensal
+        div = pn[pn["conferencia_status"] == "atenção"]
+        if not div.empty:
+            out.insert(0, ("warn", f"<b>{len(div)} CRI(s) com divergência entre ISIN e CETIP</b> — " + " · ".join(
+                f"{r['rotulo']}: {r['conferencia']}" for _, r in div.head(8).iterrows())
+                + ". Detalhes na aba Carteira e fontes.", ""))
     if not avs.empty:
         rec = avs[avs["alerta"] & (avs["entrega"] >= pd.Timestamp(ref) - pd.Timedelta(days=30))]
         for _, a in rec.iterrows():

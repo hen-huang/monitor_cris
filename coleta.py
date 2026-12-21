@@ -46,7 +46,10 @@ CAT_AVISOS = ("Aviso aos Investidores", "Fato Relevante", "Comunicado ao Mercado
 log = logging.getLogger("coleta_cri")
 
 COLS_CRIS = ["codigo_if", "isin", "emissao", "serie_clube", "titulo_clube", "id_fnet", "nome_fnet", "isin_fnet",
-             "situacao", "resolvido_em"]
+             "situacao", "resolvido_em",
+             # consulta dobrada: ISIN da planilha e do Clube FII; certificado pelo ISIN e pelo CETIP; informe mensal
+             "isin_planilha", "isin_clube", "status_clube", "id_por_isin", "via_isin", "id_por_if", "isin_informe",
+             "conferencia", "conferencia_status"]
 COLS_DOCS = ["id", "id_fnet", "nome_fnet", "categoria", "tipo", "especie", "data_referencia", "data_entrega",
              "status", "versao", "alta_prioridade"]
 COLS_AVISOS = ["doc_id", "id_fnet", "data_entrega", "categoria", "assunto", "trecho", "versao_leitura"]
@@ -214,20 +217,26 @@ def _achado(r: dict, situacao: str) -> dict:
 _RX_CR = re.compile(r" CR[IA] ")          # CRI e CRA (o fluxo vale para os dois)
 
 
-def achar_no_fundosnet(cliente: fnet.Cliente, isin: str, codigo_if: str, emissao: str = "", serie: str = "") -> dict | None:
-    """Certificado do Fundos.NET de um CRI (ou CRA).
-    1. Pelo ISIN (o nome do certificado traz o ISIN da 1ª série).
-    2. Pelo próprio código IF: alguns certificados trazem o código IF no fim do nome, no lugar do ISIN.
-    3. Para as outras séries: securitizadora (nomes usados no Fundos.NET para o mesmo prefixo de ISIN) + emissão,
-       e a série dentro da faixa do certificado ("Série(s):503 (+3)" = 503 a 506); confirmado no informe mensal."""
-    if isin:
-        for r in cliente.buscar_certificado(isin):
-            if isin in (r.get("text") or ""):
-                return _achado(r, "achado pelo ISIN")
-    if codigo_if:
-        for r in cliente.buscar_certificado(codigo_if):
-            if (r.get("text") or "").rstrip().endswith(codigo_if):
-                return _achado(r, "achado pelo código IF")
+def _por_isin(cliente: fnet.Cliente, isin: str) -> dict | None:
+    """Certificado cujo nome termina no ISIN (o Fundos.NET mostra o ISIN da 1ª série)."""
+    for r in cliente.buscar_certificado(isin):
+        if isin in (r.get("text") or ""):
+            return r
+    return None
+
+
+def _por_if(cliente: fnet.Cliente, codigo_if: str) -> dict | None:
+    """Certificado pelo código CETIP: alguns trazem o código IF no fim do nome, no lugar do ISIN."""
+    for r in cliente.buscar_certificado(codigo_if):
+        if (r.get("text") or "").rstrip().endswith(codigo_if):
+            return r
+    return None
+
+
+def _por_emissao(cliente: fnet.Cliente, isin: str, codigo_if: str, emissao: str, serie: str = ""):
+    """Séries que não são a 1ª: securitizadora (nomes usados no Fundos.NET para o mesmo prefixo de ISIN) +
+    emissão, e a série dentro da faixa do certificado ("Série(s):503 (+3)" = 503 a 506).
+    Devolve (certificado, confirmado_no_informe) ou None."""
     if not emissao or not isin:
         return None
     prefixo = isin[:6]
@@ -263,11 +272,28 @@ def achar_no_fundosnet(cliente: fnet.Cliente, isin: str, codigo_if: str, emissao
             series = _series_do_informe(cliente, int(r["id"]))
         except Exception:  # noqa: BLE001
             series = []
-        if any(s["isin"] == isin or s["codigo_if"] == codigo_if for s in series):
-            return _achado(r, "achado pela emissão e série (confirmado no informe)")
+        if any(x["isin"] == isin or x["codigo_if"] == codigo_if for x in series):
+            return r, True
     cobrem = [r for c, p_, r in candidatos if c == 0 and p_ == 0]
     if len(cobrem) == 1:
-        return _achado(cobrem[0], "achado pela emissão e série (sem informe para confirmar)")
+        return cobrem[0], False
+    return None
+
+
+def achar_no_fundosnet(cliente: fnet.Cliente, isin: str, codigo_if: str, emissao: str = "", serie: str = "") -> dict | None:
+    """Certificado do Fundos.NET de um CRI (ou CRA): pelo ISIN, pelo código CETIP ou pela emissão e série."""
+    if isin:
+        r = _por_isin(cliente, isin)
+        if r:
+            return _achado(r, "achado pelo ISIN")
+    if codigo_if:
+        r = _por_if(cliente, codigo_if)
+        if r:
+            return _achado(r, "achado pelo código IF")
+    x = _por_emissao(cliente, isin, codigo_if, emissao, serie)
+    if x:
+        return _achado(x[0], "achado pela emissão e série (" + ("confirmado no informe)" if x[1]
+                                                                else "sem informe para confirmar)"))
     return None
 
 
@@ -281,67 +307,215 @@ def _recente(quando: str, horas: float) -> bool:
         return False
 
 
+def _vazio(v) -> str:
+    return "" if v is None or (isinstance(v, float) and pd.isna(v)) else str(v)
+
+
 def resolver(cart: pd.DataFrame, base: Base, cliente: fnet.Cliente | None, clube: C.Clube | None,
              falhas: list, completo: bool = False) -> int:
-    """Preenche data/cris.csv: IF -> ISIN (Clube FII, ou o ISIN da planilha) -> id no Fundos.NET.
-    Um código que não foi achado não é procurado de novo por REPETIR_FALHA_H horas (a não ser que o ISIN da
-    planilha mude ou a rodada seja completa): com dezenas de CRIs, não fica batendo nos sites à toa."""
+    """Preenche data/cris.csv com a consulta dobrada de cada CRI:
+    - ISIN de duas fontes: a planilha e o Clube FII (as duas são consultadas; o ISIN da planilha tem prioridade);
+    - certificado no Fundos.NET pelos dois caminhos: pelo ISIN (ou emissão e série) e pelo código CETIP.
+    A confirmação final (CETIP + ISIN no informe mensal da série) é feita em conferir(), depois dos informes.
+    O que não foi achado só é procurado de novo depois de REPETIR_FALHA_H horas (ou numa rodada completa)."""
     novos = 0
     cris = base.cris.set_index("codigo_if") if not base.cris.empty else pd.DataFrame(columns=COLS_CRIS[1:])
-    linhas = {k: dict(v) for k, v in cris.to_dict("index").items()}
+    linhas = {k: {c: _vazio(v) for c, v in d.items()} for k, d in cris.to_dict("index").items()}
+    hora = agora().strftime("%Y-%m-%d %H:%M")
     for _, r in cart.iterrows():
         cod = r["codigo_if"]
-        atual = linhas.get(cod, {})
-        if atual.get("isin") and not atual.get("emissao") and atual.get("titulo_clube"):
-            d = C.ler_pagina(f"<title>{atual['titulo_clube']}</title>")       # título guardado com entidades HTML
+        reg = {c: "" for c in COLS_CRIS[1:]}
+        reg.update(linhas.get(cod, {}))
+        tentou = False
+        # --- dados de rodadas antigas (antes da consulta dobrada)
+        if reg["titulo_clube"] and not reg["emissao"]:
+            d = C.ler_pagina(f"<title>{reg['titulo_clube']}</title>")      # título guardado com entidades HTML
             if d["emissao"]:
-                atual.update(titulo_clube=d["titulo"], emissao=d["emissao"], serie_clube=d["serie"])
-                linhas[cod] = atual
-        isin_plan = r.get("isin") or ""
-        if isin_plan and atual.get("isin") and isin_plan != atual.get("isin"):
-            atual = {}                                       # ISIN mudou na planilha: refaz o caminho
-        if atual.get("id_fnet"):                             # já tem certificado (achado pelo ISIN ou pelo código)
-            continue
-        isin_novo = bool(isin_plan) and isin_plan != atual.get("isin") and \
-            not (atual.get("situacao") or "").startswith("ISIN da planilha")
-        if (atual.get("situacao") or "").startswith(("Clube FII:", "não encontrado", "ISIN da planilha")) \
-                and not completo and not isin_novo and _recente(atual.get("resolvido_em"), REPETIR_FALHA_H):
-            continue
-        reg = {c: atual.get(c, "") for c in COLS_CRIS[1:]}
-        if not reg["isin"]:
-            if isin_plan:
-                if C.isin_valido(isin_plan):
-                    reg.update(isin=isin_plan, titulo_clube="ISIN informado na planilha")
-                else:
-                    reg["situacao"] = "ISIN da planilha inválido (dígito verificador)"
-                    falhas.append({"etapa": "planilha", "alvo": cod, "erro": f"ISIN {isin_plan} inválido"})
-            elif clube is not None:
-                try:
-                    d = clube.isin(cod)
-                    reg.update(isin=d["isin"], emissao=d["emissao"], serie_clube=d["serie"], titulo_clube=d["titulo"])
-                except C.ClubeErro as e:
-                    falhas.append({"etapa": "clube_fii", "alvo": cod, "erro": str(e)})
-                    reg["situacao"] = "Clube FII: " + str(e).split(": ", 1)[-1]
-        if not reg["id_fnet"] and cliente is not None and (reg["isin"] or not isin_plan):
-            sem_isin = not reg["isin"]
+                reg.update(titulo_clube=d["titulo"], emissao=d["emissao"], serie_clube=d["serie"])
+        if reg["isin"] and not reg["isin_clube"] and not reg["status_clube"] and reg["titulo_clube"] \
+                and reg["titulo_clube"] != "ISIN informado na planilha":
+            reg.update(isin_clube=reg["isin"], status_clube="ok")
+        if not reg["status_clube"] and reg["situacao"].startswith("Clube FII: "):
+            reg["status_clube"] = reg["situacao"][len("Clube FII: "):]
+        if reg["id_fnet"] and not reg["id_por_isin"] and reg["situacao"].startswith("achado pel") \
+                and "código IF" not in reg["situacao"]:
+            reg.update(id_por_isin=reg["id_fnet"], via_isin=reg["situacao"].replace("achado ", ""))
+        if reg["id_fnet"] and not reg["id_por_if"] and "código IF" in reg["situacao"]:
+            reg["id_por_if"] = reg["id_fnet"]
+        recente = not completo and _recente(reg["resolvido_em"], REPETIR_FALHA_H)
+
+        # --- 1. ISIN da planilha
+        isin_plan = (r.get("isin") or "").strip().upper()
+        plan_ok = C.isin_valido(isin_plan)
+        if isin_plan != reg["isin_planilha"]:
+            reg["isin_planilha"] = isin_plan
+            if plan_ok and isin_plan not in (reg["isin"], reg["isin_clube"]):
+                reg.update(id_por_isin="", via_isin="")              # ISIN novo: refaz a busca pelo ISIN
+        if isin_plan and not plan_ok:
+            falhas.append({"etapa": "planilha", "alvo": cod, "erro": f"ISIN {isin_plan} inválido (dígito verificador)"})
+
+        # --- 2. ISIN do Clube FII (consultado mesmo com ISIN na planilha, para conferir)
+        falhou_antes = reg["status_clube"] not in ("", "ok")
+        if clube is not None and not reg["isin_clube"] and not (falhou_antes and recente):
+            tentou = True
             try:
-                achado = achar_no_fundosnet(cliente, reg["isin"], cod, reg.get("emissao", ""), reg.get("serie_clube", ""))
-            except fnet.FnetErro as e:
-                achado = None
-                falhas.append({"etapa": "fundosnet_busca", "alvo": cod, "erro": str(e)})
-            if achado:
-                reg.update(achado)
-                if sem_isin:                                 # achado pelo código: o ISIN vem do informe mensal
-                    reg["situacao"] = achado["situacao"] + " (sem ISIN no Clube FII)"
-                novos += 1
-            elif not sem_isin:
+                d = clube.isin(cod)
+                reg.update(isin_clube=d["isin"], emissao=d["emissao"], serie_clube=d["serie"], titulo_clube=d["titulo"],
+                           status_clube="ok")
+                if d["isin"] != reg["isin"] and reg["id_por_isin"] == "-":
+                    reg.update(id_por_isin="", via_isin="")           # ISIN novo: a busca que falhou é refeita
+            except C.ClubeErro as e:
+                reg["status_clube"] = str(e).split(": ", 1)[-1]
+                falhas.append({"etapa": "clube_fii", "alvo": cod, "erro": str(e)})
+
+        candidatos = list(dict.fromkeys(x for x in (isin_plan if plan_ok else "", reg["isin_clube"]) if x))
+        if candidatos and reg["isin"] not in candidatos:
+            reg["isin"] = candidatos[0]
+        nomes: dict[str, str] = {}
+
+        # --- 3. Fundos.NET pelos dois caminhos
+        if cliente is not None:
+            if candidatos and (not reg["id_por_isin"] or (reg["id_por_isin"] == "-" and not recente)):
+                tentou = True
+                try:
+                    achado = None
+                    for isin in candidatos:
+                        x = _por_isin(cliente, isin)
+                        if x:
+                            achado, reg["isin"], reg["via_isin"] = x, isin, "pelo ISIN"
+                            break
+                    if not achado and reg["emissao"]:
+                        for isin in candidatos:
+                            x = _por_emissao(cliente, isin, cod, reg["emissao"], reg["serie_clube"])
+                            if x:
+                                achado, reg["isin"] = x[0], isin
+                                reg["via_isin"] = "pela emissão e série" + (" (confirmado no informe)" if x[1]
+                                                                            else " (sem informe para confirmar)")
+                                break
+                    reg["id_por_isin"] = str(achado["id"]) if achado else "-"
+                    if achado:
+                        nomes[str(achado["id"])] = achado["text"]
+                    else:
+                        reg["via_isin"] = ""
+                except fnet.FnetErro as e:
+                    falhas.append({"etapa": "fundosnet_busca", "alvo": cod, "erro": str(e)})
+            if not reg["id_por_if"] or (reg["id_por_if"] == "-" and not recente):
+                tentou = True
+                try:
+                    x = _por_if(cliente, cod)
+                    reg["id_por_if"] = str(x["id"]) if x else "-"
+                    if x:
+                        nomes[str(x["id"])] = x["text"]
+                except fnet.FnetErro as e:
+                    falhas.append({"etapa": "fundosnet_busca", "alvo": cod, "erro": str(e)})
+
+        # --- 4. certificado escolhido (o do ISIN; senão o do CETIP)
+        a = reg["id_por_isin"] if reg["id_por_isin"] not in ("", "-") else ""
+        b = reg["id_por_if"] if reg["id_por_if"] not in ("", "-") else ""
+        escolhido = a or b
+        if escolhido and escolhido != reg["id_fnet"]:
+            novos += 1
+        if escolhido:
+            if escolhido in nomes:
+                reg["nome_fnet"] = nomes[escolhido]
+                reg["isin_fnet"] = _isin_do_texto(nomes[escolhido])
+            reg["id_fnet"] = escolhido
+            if a and b:
+                reg["situacao"] = (f"achado {reg['via_isin']} e pelo CETIP" if a == b else
+                                   f"ISIN e CETIP levam a certificados diferentes ({a} × {b})")
+            elif a:
+                reg["situacao"] = f"achado {reg['via_isin']}"
+            else:
+                reg["situacao"] = "achado pelo CETIP" + ("" if candidatos else " (sem ISIN no Clube FII)")
+        else:
+            reg.update(id_fnet="", nome_fnet="", isin_fnet="")
+            if not candidatos:
+                reg["situacao"] = ("ISIN da planilha inválido (dígito verificador)" if isin_plan and not plan_ok
+                                   else "Clube FII: " + (reg["status_clube"] or "não consultado"))
+            else:
                 reg["situacao"] = "não encontrado no Fundos.NET"
-                falhas.append({"etapa": "fundosnet_busca", "alvo": cod,
-                               "erro": f"ISIN {reg['isin']} não encontrado entre os certificados do Fundos.NET"})
-        reg["resolvido_em"] = agora().strftime("%Y-%m-%d %H:%M")
+                if tentou:
+                    falhas.append({"etapa": "fundosnet_busca", "alvo": cod,
+                                   "erro": f"ISIN {', '.join(candidatos)} e CETIP {cod} não encontrados no Fundos.NET"})
+        if tentou or not reg["resolvido_em"]:
+            reg["resolvido_em"] = hora
         linhas[cod] = reg
     base.cris = pd.DataFrame([{"codigo_if": k, **v} for k, v in linhas.items()], columns=COLS_CRIS)
     return novos
+
+
+def conferir(base: Base) -> int:
+    """Conferência final de cada CRI: ISIN da planilha × Clube FII, certificado pelo ISIN × pelo CETIP, e o informe
+    mensal da série (que traz o código CETIP e o ISIN juntos). Devolve quantos pedem atenção."""
+    if base.cris.empty:
+        return 0
+    inf = base.informes
+    if not inf.empty:
+        ult = inf.sort_values("competencia")
+        por_if = dict(zip(ult["codigo_if"], ult["isin"]))           # o último informe vence
+        por_isin = dict(zip(ult["isin"], ult["codigo_if"]))
+    else:
+        por_if, por_isin = {}, {}
+    cr = base.cris.copy()
+    n_alerta = 0
+    for i, r in cr.iterrows():
+        r = {k: _vazio(v) for k, v in r.items()}
+        cod, partes, alerta = r["codigo_if"], [], False
+        p = r["isin_planilha"] if C.isin_valido(r["isin_planilha"]) else ""
+        c = r["isin_clube"]
+        if p and c:
+            if p == c:
+                partes.append("ISIN da planilha = Clube FII")
+            else:
+                partes.append(f"ISIN da planilha {p} ≠ Clube FII {c}")
+                alerta = True
+        elif p:
+            partes.append("ISIN só da planilha" + (f" (Clube FII: {r['status_clube']})" if r["status_clube"] not in ("", "ok") else ""))
+        elif c:
+            partes.append("ISIN só do Clube FII")
+        else:
+            partes.append("sem ISIN" + (f" (Clube FII: {r['status_clube']})" if r["status_clube"] not in ("", "ok") else ""))
+        a = r["id_por_isin"] if r["id_por_isin"] not in ("", "-") else ""
+        b = r["id_por_if"] if r["id_por_if"] not in ("", "-") else ""
+        if a and b:
+            if a == b:
+                partes.append("ISIN e CETIP levam ao mesmo certificado")
+            else:
+                partes.append(f"ISIN leva ao certificado {a} e CETIP ao {b}")
+                alerta = True
+        elif a:
+            partes.append(f"certificado {r['via_isin'] or 'pelo ISIN'}")
+        elif b:
+            partes.append("certificado pelo CETIP")
+        else:
+            partes.append("sem certificado no Fundos.NET")
+        isin_inf = por_if.get(cod, "")
+        cand = [x for x in (p, c) if x]
+        if isin_inf:
+            if not cand:
+                partes.append(f"informe mensal dá o ISIN {isin_inf}")
+            elif isin_inf in cand and p and c and p != c:
+                partes.append(f"informe mensal confirma o ISIN {'da planilha' if isin_inf == p else 'do Clube FII'} "
+                              f"({isin_inf})")
+            elif isin_inf in cand:
+                partes.append("informe mensal confirma CETIP + ISIN")
+            else:
+                partes.append(f"informe mensal: o CETIP {cod} é do ISIN {isin_inf}")
+                alerta = True
+        elif r["id_fnet"]:
+            dono = next((por_isin[x] for x in cand if x in por_isin), "")
+            if dono and dono != cod:
+                partes.append(f"informe mensal: o ISIN é do CETIP {dono}")
+                alerta = True
+            else:
+                partes.append("série ainda sem informe mensal lido")
+        status = "atenção" if alerta else ("ok" if isin_inf and (not cand or isin_inf in cand) else "incompleta")
+        n_alerta += alerta
+        cr.at[i, "isin_informe"] = isin_inf
+        cr.at[i, "conferencia"] = " · ".join(partes)
+        cr.at[i, "conferencia_status"] = status
+    base.cris = cr
+    return n_alerta
 
 
 # ------------------------------------------------------------------ passo 3: documentos
@@ -506,6 +680,7 @@ def rodar(base: Base, cliente: fnet.Cliente, cart: pd.DataFrame, clube: C.Clube 
                    ("editais_lidos", lambda: atualizar_editais(base, cliente, falhas, 4 if leve else MAX_EDITAIS))]
     if not leve:
         etapas.append(("historico_podado", lambda: podar(base, cart=cart)))
+    etapas.append(("conferencias_com_atencao", lambda: conferir(base)))
     for nome, f in etapas:
         log.info("etapa %s…", nome)
         try:
