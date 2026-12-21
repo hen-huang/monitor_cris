@@ -94,7 +94,27 @@ def test_parser_com_xml_real():
     assert [x["codigo_if"] for x in linhas] == ["26G3806750", "26G3806752"]
     x = linhas[0]
     assert x["taxa"] == "CDI + 1,50%" and x["vencimento"] == "2031-05-20" and x["lastro"] == "CCB"
-    assert abs(x["cobertura"] - (145_015_000 + 12_000_000) / 150_000_000) < 1e-9
+    # VERT: o valor informado é o total da série
+    assert x["base_valor"] == "total" and x["saldo"] == 99_000_000 and abs(x["pu"] - 990) < 1e-9
+    total = 99_000_000 + 49_500_000
+    assert abs(x["subordinacao"] - 49_500_000 / total) < 1e-9 and linhas[1]["subordinacao"] == 0
+    assert abs(x["cobertura"] - (145_015_000 + 12_000_000) / total) < 1e-9
+    assert abs(x["inadimplencia"] - 15_000 / 145_015_000) < 1e-12
+    assert x["subord_atual"] == 0.18 and x["consistencia"] == ""          # o índice informado fica guardado
+
+
+def test_parser_valor_unitario_e_inconsistente():
+    """OPEA/RB informam o PU no campo do valor da série; há informes cujos números não fecham (BSEC)."""
+    opea = dict(EMISSOES[0], sec="OPEA")
+    x = R.informe_cri_xml(informe_xml(opea, mes_atras(1), 1), 1)[0]
+    assert x["base_valor"] == "PU" and abs(x["saldo"] - 99_000_000) < 1 and abs(x["pu"] - 990) < 1e-6
+    ruim = R.informe_cri_xml(informe_xml(EMISSOES[0], mes_atras(1), 1, passivo=2e11), 1)
+    r = ruim[0]
+    assert r["saldo"] and r["subordinacao"] is not None                      # sem referência: decide pela série
+    xml = informe_xml(EMISSOES[0], mes_atras(1), 1).replace("140000000.00</CreditosAVencerSem", "1000000.00</CreditosAVencerSem") \
+        .replace("5000000.00</CreditosAVencerCom", "0</CreditosAVencerCom").replace("<Outros>12000000.00", "<Outros>0")
+    r = R.informe_cri_xml(xml, 1)[0]
+    assert "não fecham" in r["consistencia"] and r["subordinacao"] is None and r["cobertura"] is None
 
 
 def test_segunda_rodada_nao_repete(cheia, tmp_path):

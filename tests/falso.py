@@ -50,11 +50,20 @@ def pdf(linhas: list[str]) -> bytes:
     return buf.getvalue()
 
 
-def informe_xml(e: dict, comp: datetime, k: int, inadimplente: bool = False) -> str:
+# Como cada securitizadora preenche VlrCertificadosPorClasse (visto nos informes reais):
+#   VERT e Forte: valor TOTAL da série; OPEA e RB: valor UNITÁRIO (PU).
+POR_PU = {"OPEA", "RBCAPITALRES"}
+
+
+def informe_xml(e: dict, comp: datetime, k: int, inadimplente: bool = False, passivo: float | None = None) -> str:
     venc = 2_500_000.0 if inadimplente else 15_000.0
     series_dg, series_ds = "", ""
+    soma = 0.0
     for n, (cod, isin, classe, num) in enumerate(e["series"]):
         saldo = 100_000_000.0 * (1 - 0.01 * k) / (n + 1)
+        qtd = 100000 // (n + 1)
+        soma += saldo
+        vlr = saldo / qtd if e["sec"] in POR_PU else saldo
         series_dg += (f"<Serie><Classe>{classe}</Classe><NumeroSerie>{num}</NumeroSerie><TipoOferta>Profissionais"
                       f"</TipoOferta><CodigoNegociacaoMercadoSec>{cod}</CodigoNegociacaoMercadoSec><CodigoISIN>{isin}"
                       f"</CodigoISIN><DataVencimento>2031-05-20</DataVencimento><Situacao>"
@@ -62,7 +71,7 @@ def informe_xml(e: dict, comp: datetime, k: int, inadimplente: bool = False) -> 
                       f"{100_000_000.0 / (n + 1):.2f}</VlrTotalIntegralizado><TaxaJuros>CDI + 1,50%</TaxaJuros>"
                       "<PeriodicidadePagtoRemunAmort>Mensal</PeriodicidadePagtoRemunAmort></Serie>")
         series_ds += (f"<Serie><Classe>{classe}</Classe><NumeroSerie>{num}</NumeroSerie><QtdCertificadosPorClasse>"
-                      f"{100000 // (n + 1)}</QtdCertificadosPorClasse><VlrCertificadosPorClasse>{saldo:.2f}"
+                      f"{qtd}</QtdCertificadosPorClasse><VlrCertificadosPorClasse>{vlr:.2f}"
                       f"</VlrCertificadosPorClasse><RendimentosDistribuidosPeriodo>{saldo * 0.011:.2f}"
                       f"</RendimentosDistribuidosPeriodo><AmortizacoesRealizadasPeriodo>{saldo * 0.01:.2f}"
                       f"</AmortizacoesRealizadasPeriodo><RentabilidadePeriodo>0.0118</RentabilidadePeriodo>"
@@ -91,7 +100,8 @@ def informe_xml(e: dict, comp: datetime, k: int, inadimplente: bool = False) -> 
             f"<Entre61e90Dias>0.00</Entre61e90Dias><Entre91e120Dias>{venc * 0.3:.2f}</Entre91e120Dias>"
             f"<Entre121e150Dias>0.00</Entre121e150Dias><Entre151e180Dias>0.00</Entre151e180Dias>"
             f"<Entre181e360Dias>0.00</Entre181e360Dias><Acima361Dias>0.00</Acima361Dias></VencidosNaoPagos>"
-            f"</InfoCreditos></InformeMensalCRI>")
+            f"</InfoCreditos><Passivo><VlrAtualizadoEmissao>{passivo if passivo is not None else soma:.2f}"
+            f"</VlrAtualizadoEmissao></Passivo></InformeMensalCRI>")
 
 
 class Universo:

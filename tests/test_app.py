@@ -51,7 +51,8 @@ def test_painel_com_dados(tmp_path):
                                           "Assembleias", "Avisos e fatos", "Consultar um CRI", "Carteira e fontes",
                                           "Baixar dados"]
     tx = textos(at)
-    assert "subordinação abaixo do mínimo" in tx and "inadimplência" in tx          # alertas do CRI da OPEA
+    assert "série inadimplente" in tx and "inadimplência" in tx                     # alertas do CRI da OPEA
+    assert "abaixo do mínimo" not in tx
     assert "BRVERTCRIEC4" in tx and "não encontrado no Fundos.NET" in tx
     assert "3 de 4 CRIs no Fundos.NET" in tx
 
@@ -71,7 +72,7 @@ def test_tabelas_e_download(tmp_path):
     inf = D.informes(b)
     pn = D.painel(cr, inf)
     opea = pn[pn["codigo_if"] == "24C1976344"].iloc[0]
-    assert opea["folga_subord"] < 0 and "inadimplente" in opea["sinal"]
+    assert "série inadimplente" in opea["sinal"] and "vencidos" in opea["sinal"]
     pag = D.pagamentos(inf, cr)
     assert len(pag) == 3 * 6 and (pag["total"] > 0).all()
     xls = pd.read_excel(io.BytesIO(E.excel([("Pagamentos", pag, "x"), ("Carteira", pn, "y")])), sheet_name=None)
