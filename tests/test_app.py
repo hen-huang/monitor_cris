@@ -47,13 +47,23 @@ def test_painel_com_dados(tmp_path):
     preparar(tmp_path)
     at = rodar_app()
     assert not at.exception, at.exception
-    assert [t.label for t in at.tabs] == ["Hoje", "Carteira", "Pagamentos", "Crédito", "Documentos", "Assembleias",
-                                          "Consultar", "Fontes e dados"]
-    tx = textos(at)
+    tx = textos(at)                                             # página Hoje
     assert "série inadimplente" in tx and "inadimplência" in tx                     # alertas do CRI da OPEA
-    assert "abaixo do mínimo" not in tx
-    assert "BRVERTCRIEC4" in tx and "não encontrado no Fundos.NET" in tx
-    assert "3 de 4 CRIs no Fundos.NET" in tx
+    assert "abaixo do mínimo" not in tx and "3 de 4 CRIs no Fundos.NET" in tx
+    assert "?cri=" in tx                                                            # links para a ficha
+    for pag in ["CRIs", "Ficha do CRI", "Consultar", "Fontes e dados"]:
+        at.session_state["pag"] = pag
+        at.run()
+        assert not at.exception, (pag, at.exception)
+        if pag == "Fontes e dados":
+            tx = textos(at)
+            assert "BRVERTCRIEC4" in tx and "não encontrado no Fundos.NET" in tx
+    at.session_state["pag"] = "Ficha do CRI"
+    at.session_state["ficha_cri"] = "24C1976344"                # ficha de um CRI: tudo dele, sem totais
+    at.run()
+    assert not at.exception, at.exception
+    tx = textos(at)
+    assert "Apelido 344" in tx and "série inadimplente" in tx and "Histórico mensal" in tx and "Cadastro" in tx
 
 
 def test_painel_vazio(tmp_path):
