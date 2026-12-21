@@ -175,10 +175,10 @@ class Cliente:
     def xml(self, doc_id) -> str:
         """XML de um documento estruturado (rendimentos, informes)."""
         r = self._get("downloadDocumento", {"id": int(doc_id)})
-        texto = r.content.decode("utf-8", errors="replace").strip()
+        texto = r.content.decode("utf-8-sig", errors="replace").strip().lstrip("\ufeff").strip()   # alguns têm BOM
         if not texto.startswith("<"):
             try:  # algumas versões do site devolvem o arquivo em base64 entre aspas
-                texto = base64.b64decode(texto.strip('"')).decode("utf-8", errors="replace").strip()
+                texto = base64.b64decode(texto.strip('"')).decode("utf-8-sig", errors="replace").strip().lstrip("\ufeff")
             except Exception:
                 pass
         if not texto.startswith("<"):
