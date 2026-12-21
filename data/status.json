@@ -1,5 +1,5 @@
 {
- "inicio": "2026-12-21 17:06",
+ "inicio": "2026-12-21 17:12",
  "modo": "incremental",
  "cris_resolvidos": 0,
  "documentos_novos": 0,
@@ -7,42 +7,21 @@
  "avisos_lidos": 0,
  "editais_lidos": 0,
  "historico_podado": 0,
- "conferencias_com_atencao": 1,
- "fim": "2026-12-21 17:09",
- "segundos": 192,
+ "conferencias_com_atencao": 0,
+ "fim": "2026-12-21 17:13",
+ "segundos": 45,
  "cris": 79,
- "cris_encontrados": 61,
+ "cris_encontrados": 62,
  "cris_sem_fundosnet": [
   "20J0947707",
   "20J0947706",
   "20J0947705",
   "20I0941573"
  ],
- "chamadas_fundosnet": 246,
- "chamadas_clube": 1,
- "falhas": [
-  {
-   "etapa": "fundosnet_busca",
-   "alvo": "20J0947707",
-   "erro": "ISIN BRHBSCCRIA84 e CETIP 20J0947707 não encontrados no Fundos.NET"
-  },
-  {
-   "etapa": "fundosnet_busca",
-   "alvo": "20J0947706",
-   "erro": "ISIN BRHBSCCRIA92 e CETIP 20J0947706 não encontrados no Fundos.NET"
-  },
-  {
-   "etapa": "fundosnet_busca",
-   "alvo": "20J0947705",
-   "erro": "ISIN BRHBSCCRIAA5 e CETIP 20J0947705 não encontrados no Fundos.NET"
-  },
-  {
-   "etapa": "clube_fii",
-   "alvo": "13A0016692",
-   "erro": "13A0016692: ISIN não informado"
-  }
- ],
- "n_falhas": 4,
+ "chamadas_fundosnet": 62,
+ "chamadas_clube": 0,
+ "falhas": [],
+ "n_falhas": 0,
  "totais": {
   "cris": 79,
   "documentos": 684,
@@ -51,5 +30,5 @@
   "editais": 51,
   "processados": 388
  },
- "ultima_coleta_ok": "2026-12-21 17:09"
+ "ultima_coleta_ok": "2026-12-21 17:13"
 }
