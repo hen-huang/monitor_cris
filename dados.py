@@ -45,7 +45,7 @@ def cris(base: coleta.Base, cart: pd.DataFrame) -> pd.DataFrame:
         oficial = c["codigo_if"].map(ult).fillna("")
         c["isin"] = np.where(oficial != "", oficial, c["isin"])
     c["securitizadora"] = c["nome_fnet"].str.extract(r"^(.+?) CR[IA] ")[0].fillna("")
-    c["rotulo"] = np.where(c["apelido"] != "", c["codigo_if"] + " · " + c["apelido"], c["codigo_if"])
+    c["rotulo"] = np.where(c["apelido"] != "", c["apelido"] + " · " + c["codigo_if"], c["codigo_if"])
     c["link_clube"] = c["codigo_if"].map(link_clube)
     return c
 
@@ -203,7 +203,7 @@ def alertas(pn: pd.DataFrame, avs: pd.DataFrame, ass: pd.DataFrame, ref: date | 
         nivel = "neg" if any(k in r["sinal"] for k in ("inadimplente", "em atraso", "vencidos")) else "warn"
         out.append((nivel, f"<b>{r['rotulo']}</b>: {r['sinal']}", r.get("inf_link", "") or r.get("link_clube", "")))
     if not sem.empty:     # um aviso só para os códigos que o fluxo não conseguiu seguir
-        motivos = sem.groupby(sem["situacao"].replace("", "ainda não procurado"))["codigo_if"].apply(list)
+        motivos = sem.groupby(sem["situacao"].replace("", "ainda não procurado"))["rotulo"].apply(list)
         partes = [f"{m} ({len(c)}): {', '.join(c[:12])}{'…' if len(c) > 12 else ''}" for m, c in motivos.items()]
         out.insert(0, ("warn", f"<b>{len(sem)} código(s) sem certificado no Fundos.NET</b> — " + " · ".join(partes)
                        + ". Se souber o ISIN, preencha a coluna ISIN da planilha (aba Carteira e fontes).", ""))

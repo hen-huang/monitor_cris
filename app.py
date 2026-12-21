@@ -112,9 +112,7 @@ cr, inf, docs, pn, avs, ass, pag, ALERTAS = (_T["cr"], _T["inf"], _T["docs"], _T
 # ───────────────────────────── cabeçalho ─────────────────────────────
 c1, c2 = st.columns([3, 2])
 with c1:
-    st.markdown('<div class="hd-title">Monitor de CRIs</div><div class="hd-sub">IF (CETIP) → Clube FII (ISIN) → '
-                'Fundos.NET · documentos, informe mensal, pagamentos, crédito e assembleias</div>',
-                unsafe_allow_html=True)
+    st.markdown('<div class="hd-title">Monitor de CRIs</div>', unsafe_allow_html=True)
 with c2:
     quando = (viva["fim"] if usando_vivo else "") or SNAP_FIM
     st.markdown(f'<div class="hd-stamp">Coleta: {esc(fdata(quando, hora=True) if quando else "—")}'
@@ -204,7 +202,8 @@ def baixar(itens, arquivo: str, key: str):
 # tabela da carteira (usada em mais de uma aba)
 T_CART = pd.DataFrame({
     "CRI": pn["rotulo"], "ISIN": pn["isin"], "Securitizadora": pn["emissora"].fillna(pn["securitizadora"]),
-    "Emissão/Série": pn["emissao"].astype(str).str.cat(pn["serie"].fillna(pn["serie_clube"]).astype(str), sep=" / "),
+    "Emissão/Série": pn["emissao"].fillna("").astype(str).str.cat(
+        pn["serie"].fillna(pn["serie_clube"]).fillna("").astype(str), sep=" / ").replace(" / ", ""),
     "Classe": pn["classe"], "Lastro": pn["lastro"], "Taxa": pn["taxa"], "Vencimento": pn["vencimento"],
     "Situação": pn["inf_situacao"], "Saldo da série": pn["saldo"], "PU": pn["pu"], "Juros no mês": pn["rendimentos"],
     "Amort. no mês": pn["amortizacoes"], "Subordinação": pn["subordinacao"], "Δ subord.": pn["var_subord"],
