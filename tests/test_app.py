@@ -1,0 +1,89 @@
+"""O painel roda inteiro com dados simulados, vazio e com CRI não encontrado."""
+import io
+import os
+import sys
+from pathlib import Path
+
+import pandas as pd
+import pytest
+from streamlit.testing.v1 import AppTest
+
+RAIZ = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(RAIZ))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import clubefii as C  # noqa: E402
+import coleta  # noqa: E402
+import dados as D  # noqa: E402
+import exportar as E  # noqa: E402
+import fnet  # noqa: E402
+from falso import SEM_FUNDOSNET, SessaoFalsa, Universo  # noqa: E402
+
+CRIS = ["26G3806750", "26G3806752", "24C1976344", SEM_FUNDOSNET[0]]
+
+
+def preparar(tmp, cods=CRIS):
+    (tmp / "cris.csv").write_text("codigo_if;isin;apelido;observacao\n" + "".join(
+        f"{c};;{'Apelido ' + c[-3:]};\n" for c in cods), encoding="utf-8")
+    s = SessaoFalsa(Universo())
+    b = coleta.Base.carregar(tmp / "data")
+    coleta.rodar(b, fnet.Cliente(sessao=s, espera=0), coleta.ler_carteira(tmp / "cris.csv"), C.Clube(sessao=s, espera=0))
+    b.salvar()
+    os.environ.update(MONITOR_DATA_DIR=str(tmp / "data"), MONITOR_CARTEIRA=str(tmp / "cris.csv"), MONITOR_SEM_AUTO="1")
+    return b
+
+
+def rodar_app():
+    at = AppTest.from_file(str(RAIZ / "app.py"), default_timeout=120)
+    at.run()
+    return at
+
+
+def textos(at) -> str:
+    return " ".join(m.value for m in at.markdown) + " ".join(str(c.value) for c in at.caption)
+
+
+def test_painel_com_dados(tmp_path):
+    preparar(tmp_path)
+    at = rodar_app()
+    assert not at.exception, at.exception
+    assert [t.label for t in at.tabs] == ["Hoje", "Carteira", "Pagamentos", "Crédito e subordinação", "Documentos",
+                                          "Assembleias", "Avisos e fatos", "Consultar um CRI", "Carteira e fontes",
+                                          "Baixar dados"]
+    tx = textos(at)
+    assert "subordinação abaixo do mínimo" in tx and "inadimplência" in tx          # alertas do CRI da OPEA
+    assert "BRVERTCRIEC4" in tx and "não encontrado no Fundos.NET" in tx
+    assert "3 de 4 CRIs no Fundos.NET" in tx
+
+
+def test_painel_vazio(tmp_path):
+    (tmp_path / "cris.csv").write_text("codigo_if;isin;apelido;observacao\n", encoding="utf-8")
+    os.environ.update(MONITOR_DATA_DIR=str(tmp_path / "data"), MONITOR_CARTEIRA=str(tmp_path / "cris.csv"),
+                      MONITOR_SEM_AUTO="1")
+    at = rodar_app()
+    assert not at.exception, at.exception
+
+
+def test_tabelas_e_download(tmp_path):
+    b = preparar(tmp_path)
+    cart = coleta.ler_carteira(tmp_path / "cris.csv")
+    cr = D.cris(b, cart)
+    inf = D.informes(b)
+    pn = D.painel(cr, inf)
+    opea = pn[pn["codigo_if"] == "24C1976344"].iloc[0]
+    assert opea["folga_subord"] < 0 and "inadimplente" in opea["sinal"]
+    pag = D.pagamentos(inf, cr)
+    assert len(pag) == 3 * 6 and (pag["total"] > 0).all()
+    xls = pd.read_excel(io.BytesIO(E.excel([("Pagamentos", pag, "x"), ("Carteira", pn, "y")])), sheet_name=None)
+    assert list(xls)[0] == "Leia-me" and len(xls["Pagamentos"]) == 18
+    m = pd.read_excel(io.BytesIO(E.modelo_carteira(cart)), sheet_name=None)
+    assert m["CRIs"]["Código IF"].tolist() == CRIS
+
+
+def test_consulta_avulsa():
+    s = SessaoFalsa(Universo())
+    r = D.consultar("26G3806752", fnet.Cliente(sessao=s, espera=0), C.Clube(sessao=s, espera=0))
+    assert r["isin"] == "BRVERTCRIED2" and r["achado"]["id_fnet"] == "27375"
+    assert r["informe"]["classe"] == "Subordinada" and len(r["documentos"]) > 5
+    with pytest.raises(C.ClubeErro):
+        D.consultar("99Z9999999", fnet.Cliente(sessao=s, espera=0), C.Clube(sessao=s, espera=0))
