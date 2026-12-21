@@ -1,101 +1,33 @@
 {
- "inicio": "2026-12-21 16:36",
- "modo": "completo",
- "cris_resolvidos": 5,
- "documentos_novos": 46,
- "informes_lidos": 20,
+ "inicio": "2026-12-21 16:47",
+ "modo": "incremental",
+ "cris_resolvidos": 0,
+ "documentos_novos": 0,
+ "informes_lidos": 0,
  "avisos_lidos": 0,
- "editais_lidos": 20,
+ "editais_lidos": 11,
  "historico_podado": 0,
- "fim": "2026-12-21 16:40",
- "segundos": 265,
- "cris": 86,
+ "fim": "2026-12-21 16:48",
+ "segundos": 59,
+ "cris": 79,
  "cris_encontrados": 61,
  "cris_sem_fundosnet": [
   "20J0947707",
   "20J0947706",
   "20J0947705",
-  "20I0941573",
-  "25J05591264",
-  "26C04343114",
-  "26D05394636",
-  "26J03778690",
-  "26J05138856",
-  "26K05961653",
-  "24I01465147"
+  "20I0941573"
  ],
- "chamadas_fundosnet": 272,
- "chamadas_clube": 9,
- "falhas": [
-  {
-   "etapa": "fundosnet_busca",
-   "alvo": "20J0947707",
-   "erro": "ISIN BRHBSCCRIA84 não encontrado entre os certificados do Fundos.NET"
-  },
-  {
-   "etapa": "fundosnet_busca",
-   "alvo": "20J0947706",
-   "erro": "ISIN BRHBSCCRIA92 não encontrado entre os certificados do Fundos.NET"
-  },
-  {
-   "etapa": "fundosnet_busca",
-   "alvo": "20J0947705",
-   "erro": "ISIN BRHBSCCRIAA5 não encontrado entre os certificados do Fundos.NET"
-  },
-  {
-   "etapa": "clube_fii",
-   "alvo": "20I0941573",
-   "erro": "20I0941573: ISIN não informado"
-  },
-  {
-   "etapa": "clube_fii",
-   "alvo": "25J05591264",
-   "erro": "25J05591264: página não encontrada (HTTP 404) · código fora do formato usual de 10 caracteres"
-  },
-  {
-   "etapa": "clube_fii",
-   "alvo": "26C04343114",
-   "erro": "26C04343114: página não encontrada (HTTP 404) · código fora do formato usual de 10 caracteres"
-  },
-  {
-   "etapa": "clube_fii",
-   "alvo": "26D05394636",
-   "erro": "26D05394636: página não encontrada (HTTP 404) · código fora do formato usual de 10 caracteres"
-  },
-  {
-   "etapa": "clube_fii",
-   "alvo": "26J03778690",
-   "erro": "26J03778690: página não encontrada (HTTP 404) · código fora do formato usual de 10 caracteres"
-  },
-  {
-   "etapa": "clube_fii",
-   "alvo": "26J05138856",
-   "erro": "26J05138856: página não encontrada (HTTP 404) · código fora do formato usual de 10 caracteres"
-  },
-  {
-   "etapa": "clube_fii",
-   "alvo": "26K05961653",
-   "erro": "26K05961653: página não encontrada (HTTP 404) · código fora do formato usual de 10 caracteres"
-  },
-  {
-   "etapa": "clube_fii",
-   "alvo": "13A0016692",
-   "erro": "13A0016692: ISIN não informado"
-  },
-  {
-   "etapa": "clube_fii",
-   "alvo": "24I01465147",
-   "erro": "24I01465147: página não encontrada (HTTP 404) · código fora do formato usual de 10 caracteres"
-  }
- ],
- "n_falhas": 12,
+ "chamadas_fundosnet": 72,
+ "chamadas_clube": 0,
+ "falhas": [],
+ "n_falhas": 0,
  "totais": {
-  "cris": 86,
+  "cris": 79,
   "documentos": 684,
   "informes": 381,
   "avisos": 17,
-  "editais": 40,
-  "processados": 377
+  "editais": 51,
+  "processados": 388
  },
- "ultima_coleta_ok": "2026-12-21 16:40"
+ "ultima_coleta_ok": "2026-12-21 16:48"
 }
