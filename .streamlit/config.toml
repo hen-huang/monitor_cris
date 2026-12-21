@@ -1,0 +1,38 @@
+# Tema do monitor: claro ou escuro (menu ⋮ → Settings).
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+
+[theme]
+font = "sans-serif"
+baseFontSize = 15
+baseRadius = "small"
+
+[theme.light]
+primaryColor = "#0A4263"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F7FA"
+textColor = "#474644"
+linkColor = "#00A0D7"
+borderColor = "#DCE5EC"
+dataframeHeaderBackgroundColor = "#0A4263"
+dataframeHeaderTextColor = "#FFFFFF"
+dataframeBorderColor = "#DCE5EC"
+chartCategoricalColors = ["#0A4263", "#00A0D7", "#70B4CD", "#474644", "#9BB7C9", "#138A55", "#C8323E"]
+
+[theme.dark]
+primaryColor = "#3DB8E8"
+backgroundColor = "#0E1720"
+secondaryBackgroundColor = "#16222D"
+textColor = "#D8DEE4"
+linkColor = "#3DB8E8"
+borderColor = "#2A3A48"
+dataframeHeaderBackgroundColor = "#0A4263"
+dataframeHeaderTextColor = "#FFFFFF"
+dataframeBorderColor = "#2A3A48"
+chartCategoricalColors = ["#8CC8E8", "#3DB8E8", "#70B4CD", "#D8DEE4", "#9BB7C9", "#3CC487", "#F06A74"]
