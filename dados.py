@@ -218,7 +218,7 @@ def consultar(cod: str, cliente: fnet.Cliente | None = None, clube=None) -> dict
     cliente = cliente or fnet.Cliente(tentativas=2, timeout=(10, 30))
     clube = clube or C.Clube()
     d = clube.isin(cod)
-    achado = coleta.achar_no_fundosnet(cliente, d["isin"], d["if"], d["emissao"])
+    achado = coleta.achar_no_fundosnet(cliente, d["isin"], d["if"], d["emissao"], d["serie"])
     res = {**d, "achado": achado, "documentos": pd.DataFrame(), "informe": None}
     if not achado:
         return res

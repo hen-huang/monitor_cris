@@ -6,6 +6,7 @@ redireciona para /cri/<IF>/isin-<ISIN>. O ISIN também vem na descrição da pá
 """
 from __future__ import annotations
 
+import html as _html
 import re
 import time
 
@@ -44,9 +45,11 @@ def ler_pagina(html: str, url_final: str = "") -> dict:
         if m:
             isin = m.group(1)
     titulo = re.search(r"<title>\s*(.*?)\s*</title>", html or "", re.S | re.I)
-    titulo = re.sub(r"\s+", " ", titulo.group(1)).strip() if titulo else ""
-    emissao = re.search(r"Emiss[aã]o\s+(\d+)", titulo)
-    serie = re.search(r"S[eé]rie\s+([\w-]+)", titulo)
+    titulo = re.sub(r"\s+", " ", _html.unescape(titulo.group(1))).strip() if titulo else ""
+    desc = re.search(r'<meta[^>]+name="description"[^>]+content="([^"]*)"', html or "", re.I)
+    desc = _html.unescape(desc.group(1)) if desc else ""
+    emissao = re.search(r"Emiss[aã]o\s+(\d+)", titulo, re.I) or re.search(r"emiss[aã]o\s+(\d+)", desc, re.I)
+    serie = re.search(r"S[eé]rie\s+([\w-]+)", titulo, re.I) or re.search(r"s[eé]rie\s+([\w-]+)", desc, re.I)
     return {"isin": isin if RX_ISIN.fullmatch(isin or "") else "", "titulo": titulo,
             "emissao": emissao.group(1) if emissao else "", "serie": serie.group(1) if serie else ""}
 

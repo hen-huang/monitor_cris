@@ -133,12 +133,19 @@ class Cliente:
         return docs
 
     # -------------------------------------------------------- certificados
-    def buscar_certificado(self, termo: str) -> list[dict]:
-        """Busca na lista de certificados (CRI/CRA) do Fundos.NET; o ISIN vem no fim do nome.
+    def buscar_certificado(self, termo: str, max_paginas: int = 1) -> list[dict]:
+        """Busca na lista de certificados (CRI/CRA) do Fundos.NET (o termo é procurado dentro do nome, e aceita
+        frases como "FORTE CAP CRI Emissão:1 "); o ISIN da 1ª série vem no fim do nome.
         Devolve [{"id": 27375, "text": "VERTCIASEC CRI Emissão:177 Série(s):1 (+3) ... BRVERTCRIEC4"}]."""
-        r = self._get("listarFundos", {"term": termo, "page": 1, "idTipoFundo": 0, "idAdm": 0, "paraCerts": "true"},
-                      aceitar=lambda r: r.text.lstrip().startswith("{"))
-        return r.json().get("results") or []
+        res: list[dict] = []
+        for pag in range(1, max_paginas + 1):
+            r = self._get("listarFundos", {"term": termo, "page": pag, "idTipoFundo": 0, "idAdm": 0,
+                                           "paraCerts": "true"}, aceitar=lambda r: r.text.lstrip().startswith("{"))
+            j = r.json()
+            res.extend(j.get("results") or [])
+            if not j.get("more") or not j.get("results"):
+                break
+        return res
 
     def listar_certificado(self, id_cert: int | None = None, categoria: int = 0, desde_entrega: datetime | None = None,
                            max_paginas: int = 20) -> list[dict]:

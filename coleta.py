@@ -188,30 +188,71 @@ def _series_do_informe(cliente: fnet.Cliente, id_cert: int) -> list[dict]:
     return R.informe_cri_xml(cliente.xml(inf["id"]), inf["id"])
 
 
-def achar_no_fundosnet(cliente: fnet.Cliente, isin: str, codigo_if: str, emissao: str = "") -> dict | None:
-    """Certificado do Fundos.NET de um CRI: pelo ISIN; se não achar (série que não é a 1ª), pela emissão e
-    confirmação no informe mensal."""
+_RX_SERIES = re.compile(r"S[ée]rie\(s\):\s*(\d+)\s*\(\+(\d+)\)|S[ée]rie:\s*(\d+)")
+_RX_EMISSAO = re.compile(r"Emiss[ãa]o:\s*(\d+)\b")
+
+
+def _cobre_serie(texto: str, serie: str) -> bool | None:
+    """O certificado do Fundos.NET inclui a série? "Série(s):503 (+3)" = séries 503 a 506. None = não dá para saber."""
+    if not str(serie).isdigit():
+        return None
+    m = _RX_SERIES.search(texto or "")
+    if not m:
+        return None
+    n = int(serie)
+    if m.group(3):
+        return int(m.group(3)) == n
+    a, k = int(m.group(1)), int(m.group(2))
+    return a <= n <= a + k
+
+
+def _achado(r: dict, situacao: str) -> dict:
+    return {"id_fnet": str(r["id"]), "nome_fnet": r["text"], "isin_fnet": _isin_do_texto(r["text"]),
+            "situacao": situacao}
+
+
+def achar_no_fundosnet(cliente: fnet.Cliente, isin: str, codigo_if: str, emissao: str = "", serie: str = "") -> dict | None:
+    """Certificado do Fundos.NET de um CRI.
+    1. Pelo ISIN (o nome do certificado traz o ISIN da 1ª série).
+    2. Para as outras séries: securitizadora (nome usado no Fundos.NET para o mesmo prefixo de ISIN) + emissão,
+       e a série dentro da faixa do certificado ("Série(s):503 (+3)" = 503 a 506); confirmado no informe mensal."""
     for r in cliente.buscar_certificado(isin):
         if isin in (r.get("text") or ""):
-            return {"id_fnet": str(r["id"]), "nome_fnet": r["text"], "isin_fnet": _isin_do_texto(r["text"]),
-                    "situacao": "achado pelo ISIN"}
+            return _achado(r, "achado pelo ISIN")
     if not emissao:
         return None
-    candidatos = [r for r in cliente.buscar_certificado(f"Emissão:{emissao}")
-                  if " CRI " in f" {r.get('text', '')} " and f"Emissão:{emissao} " in r.get("text", "") + " "]
-    mesma_sec = [r for r in candidatos if _isin_do_texto(r["text"])[:6] == isin[:6]] or candidatos
-    for r in mesma_sec[:6]:
+    prefixo = isin[:6]
+    nomes: list[str] = []
+    for r in cliente.buscar_certificado(prefixo, max_paginas=2):
+        t = r.get("text") or ""
+        if " CRI " in t and _isin_do_texto(t)[:6] == prefixo:
+            nome = t.split(" CRI ")[0].strip()
+            if nome and nome not in nomes:
+                nomes.append(nome)
+    termos = [f"{n} CRI Emissão:{emissao} " for n in nomes[:3]] or [f"CRI Emissão:{emissao} "]
+    vistos, candidatos = set(), []
+    for termo in termos:
+        for r in cliente.buscar_certificado(termo, max_paginas=15):
+            t = r.get("text") or ""
+            m = _RX_EMISSAO.search(t)
+            if r["id"] in vistos or " CRI " not in t or not m or m.group(1) != str(emissao):
+                continue
+            vistos.add(r["id"])
+            cobre = _cobre_serie(t, serie)
+            if cobre is False:
+                continue
+            candidatos.append((0 if cobre else 1, 0 if _isin_do_texto(t)[:6] == prefixo else 1, r))
+    candidatos.sort(key=lambda c: (c[0], c[1]))
+    for _, _, r in candidatos[:6]:
         try:
             series = _series_do_informe(cliente, int(r["id"]))
-        except (fnet.FnetErro, Exception):  # noqa: BLE001
+        except Exception:  # noqa: BLE001
             series = []
         if any(s["isin"] == isin or s["codigo_if"] == codigo_if for s in series):
-            return {"id_fnet": str(r["id"]), "nome_fnet": r["text"], "isin_fnet": _isin_do_texto(r["text"]),
-                    "situacao": "achado pela emissão (confirmado no informe)"}
-    if len(mesma_sec) == 1 and _isin_do_texto(mesma_sec[0]["text"])[:6] == isin[:6]:
-        r = mesma_sec[0]
-        return {"id_fnet": str(r["id"]), "nome_fnet": r["text"], "isin_fnet": _isin_do_texto(r["text"]),
-                "situacao": "achado pela emissão (sem informe para confirmar)"}
+            return _achado(r, "achado pela emissão e série (confirmado no informe)")
+    cobrem = [r for c, p_, r in candidatos if c == 0 and p_ == 0]
+    if len(cobrem) == 1:
+        return _achado(cobrem[0], "achado pela emissão e série (sem informe para confirmar)")
     return None
 
 
@@ -227,6 +268,9 @@ def resolver(cart: pd.DataFrame, base: Base, cliente: fnet.Cliente | None, clube
         if atual.get("isin") and atual.get("id_fnet"):
             continue
         reg = {c: atual.get(c, "") for c in COLS_CRIS[1:]}
+        if reg["isin"] and not reg["emissao"] and reg.get("titulo_clube"):
+            d = C.ler_pagina(f"<title>{reg['titulo_clube']}</title>")
+            reg.update(titulo_clube=d["titulo"], emissao=d["emissao"], serie_clube=d["serie"])
         if not reg["isin"]:
             if r.get("isin"):
                 reg.update(isin=r["isin"], titulo_clube="ISIN informado na planilha")
@@ -239,7 +283,7 @@ def resolver(cart: pd.DataFrame, base: Base, cliente: fnet.Cliente | None, clube
                     reg["situacao"] = "ISIN não encontrado no Clube FII"
         if reg["isin"] and not reg["id_fnet"] and cliente is not None:
             try:
-                achado = achar_no_fundosnet(cliente, reg["isin"], cod, reg.get("emissao", ""))
+                achado = achar_no_fundosnet(cliente, reg["isin"], cod, reg.get("emissao", ""), reg.get("serie_clube", ""))
             except fnet.FnetErro as e:
                 achado = None
                 falhas.append({"etapa": "fundosnet_busca", "alvo": cod, "erro": str(e)})
