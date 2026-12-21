@@ -265,12 +265,14 @@ def resolver(cart: pd.DataFrame, base: Base, cliente: fnet.Cliente | None, clube
     for _, r in cart.iterrows():
         cod = r["codigo_if"]
         atual = linhas.get(cod, {})
+        if atual.get("isin") and not atual.get("emissao") and atual.get("titulo_clube"):
+            d = C.ler_pagina(f"<title>{atual['titulo_clube']}</title>")       # título guardado com entidades HTML
+            if d["emissao"]:
+                atual.update(titulo_clube=d["titulo"], emissao=d["emissao"], serie_clube=d["serie"])
+                linhas[cod] = atual
         if atual.get("isin") and atual.get("id_fnet"):
             continue
         reg = {c: atual.get(c, "") for c in COLS_CRIS[1:]}
-        if reg["isin"] and not reg["emissao"] and reg.get("titulo_clube"):
-            d = C.ler_pagina(f"<title>{reg['titulo_clube']}</title>")
-            reg.update(titulo_clube=d["titulo"], emissao=d["emissao"], serie_clube=d["serie"])
         if not reg["isin"]:
             if r.get("isin"):
                 reg.update(isin=r["isin"], titulo_clube="ISIN informado na planilha")
@@ -315,7 +317,9 @@ def atualizar_documentos(base: Base, cliente: fnet.Cliente, ids: list[str], falh
     corte = agora() - timedelta(days=JANELA)
     novos, vistos = [], set(d["id"])
     for id_fnet in ids:
-        ult = d.loc[d["id_fnet"] == id_fnet, "data_entrega"].max() if not d.empty else ""
+        datas = d.loc[d["id_fnet"].astype(str) == str(id_fnet), "data_entrega"].dropna().astype(str) if not d.empty \
+            else pd.Series(dtype=str)
+        ult = max((x for x in datas if x.strip()), default="")
         desde = corte if (completo or not ult) else max(corte, datetime.strptime(ult, "%Y-%m-%d %H:%M")
                                                         - timedelta(days=SOBREPOSICAO))
         try:
