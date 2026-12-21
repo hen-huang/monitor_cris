@@ -41,7 +41,7 @@ def test_clube_fii_le_isin_da_pagina_real():
     html = ('<title>26G3806750 - Informações do CRI - Emissão 177, Série 1 | Clube FII</title>'
             '<meta name="description" content="CRI 26G3806750, emissão 177, série 1, ISIN: BRVERTCRIEC4 - Info">')
     d = C.ler_pagina(html, "https://www.clubefii.com.br/cri/26G3806750/isin-BRVERTCRIEC4")
-    assert d == {"isin": "BRVERTCRIEC4", "titulo": "26G3806750 - Informações do CRI - Emissão 177, Série 1 | Clube FII",
+    assert d == {"isin": "BRVERTCRIEC4", "isin_invalido": "", "titulo": "26G3806750 - Informações do CRI - Emissão 177, Série 1 | Clube FII",
                  "emissao": "177", "serie": "1"}
     assert C.ler_pagina(html)["isin"] == "BRVERTCRIEC4"            # sem o redirecionamento
     assert C.codigo_if(" 26g3806750 ") == "26G3806750" and not C.if_valido("XPTO")
@@ -71,7 +71,7 @@ def test_informe_mensal_por_serie(cheia):
     b, r, s = cheia
     i = b.informes
     assert set(i["isin"]) == {"BRVERTCRIEC4", "BRVERTCRIED2", "BRRBRACRIN72"}  # só as séries da carteira
-    assert "BRIMWLCRIK05" not in set(i["isin"])
+    assert "BRIMWLCRIK08" not in set(i["isin"])
     u = i[i["isin"] == "BRRBRACRIN72"].sort_values("competencia").iloc[-1]
     assert u["situacao"] == "Inadimplente" and float(u["subord_atual"]) < float(u["subord_minima"])
     assert float(u["inadimplencia"]) > 0.01 and float(u["inadimplencia_90"]) > 0
@@ -224,3 +224,55 @@ def test_xml_com_bom():
             return Resposta(200, b"\xef\xbb\xbf" + informe_xml(EMISSOES[0], mes_atras(1), 1).encode())
     x = fnet.Cliente(sessao=S(Universo()), espera=0).xml(123)
     assert x.startswith("<") and len(R.informe_cri_xml(x, "123", "1")) == 2
+
+
+def test_isin_digito_verificador():
+    """Validação do ISIN (ISO 6166, Luhn), como no script de coleta de ISIN."""
+    assert C.isin_valido("BRHBSCCRI5A1") and C.isin_valido("BRVERTCRIEC4") and C.isin_valido("BRECOACRAI74")
+    assert not C.isin_valido("BRHBSCCRI5A2") and not C.isin_valido("BRVERTCRIEC") and not C.isin_valido("")
+    assert C.if_valido("CRA025000MJ") and C.if_valido("25J05591264") and not C.if_padrao("25J05591264")
+    d = C.ler_pagina("<title>X</title>", "https://www.clubefii.com.br/cri/X/isin-BRHBSCCRI5A2")
+    assert d["isin"] == "" and d["isin_invalido"] == "BRHBSCCRI5A2"
+
+
+def test_codigos_que_o_clube_nao_resolve(tmp_path):
+    """404, página sem ISIN, código de CRA e código de 11 caracteres; e não repete a busca na rodada seguinte."""
+    s = SessaoFalsa(Universo())
+    clube = C.Clube(sessao=s, espera=0)
+    with pytest.raises(C.ClubeErro, match="ISIN não informado"):
+        clube.isin("20I0941573")
+    with pytest.raises(C.ClubeErro, match="HTTP 404.*fora do formato"):
+        clube.isin("25J05591264")
+    assert clube.isin("CRA025000MJ")["isin"] == "BRECOACRAI74"
+    b = coleta.Base.carregar(tmp_path / "data")
+    cart = pd.DataFrame({"codigo_if": ["26G3806750", "20I0941573", "25J05591264", "CRA025000MJ"],
+                         "isin": [""] * 4, "apelido": [""] * 4, "observacao": [""] * 4})
+    cli = fnet.Cliente(sessao=s, espera=0)
+    coleta.rodar(b, cli, cart, clube)
+    sit = b.cris.set_index("codigo_if")["situacao"]
+    assert sit["20I0941573"] == "Clube FII: ISIN não informado"
+    assert sit["25J05591264"].startswith("Clube FII: página não encontrada")
+    assert sit["CRA025000MJ"] == "não encontrado no Fundos.NET" and sit["26G3806750"] == "achado pelo ISIN"
+    antes = len(s.chamadas)
+    coleta.rodar(b, cli, cart, clube)                         # mesma hora: não procura de novo os que falharam
+    assert s.chamadas[antes:].count("clube") == 0
+    # o ISIN informado na planilha refaz o caminho na hora
+    cart.loc[cart["codigo_if"] == "20I0941573", "isin"] = "BRVERTCRIEC4"
+    coleta.rodar(b, cli, cart, clube)
+    assert b.cris.set_index("codigo_if").loc["20I0941573", "id_fnet"] == "27375"
+    # ISIN com dígito errado na planilha vira aviso, sem consulta
+    cart.loc[cart["codigo_if"] == "25J05591264", "isin"] = "BRHBSCCRI5A2"
+    coleta.rodar(b, cli, cart, clube, completo=True)
+    assert "inválido" in b.cris.set_index("codigo_if").loc["25J05591264", "situacao"]
+
+
+def test_cri_que_sai_da_carteira_sai_da_base(tmp_path):
+    s = SessaoFalsa(Universo())
+    b = coleta.Base.carregar(tmp_path / "data")
+    dois = pd.DataFrame({"codigo_if": ["26G3806750", "24C1976344"], "isin": ["", ""], "apelido": ["", ""],
+                         "observacao": ["", ""]})
+    coleta.rodar(b, fnet.Cliente(sessao=s, espera=0), dois, C.Clube(sessao=s, espera=0))
+    assert (b.documentos["id_fnet"] == "30001").any()
+    coleta.rodar(b, fnet.Cliente(sessao=s, espera=0), dois.iloc[:1], C.Clube(sessao=s, espera=0))
+    assert not (b.documentos["id_fnet"] == "30001").any() and list(b.cris["codigo_if"]) == ["26G3806750"]
+    assert not (b.informes["codigo_if"] == "24C1976344").any()

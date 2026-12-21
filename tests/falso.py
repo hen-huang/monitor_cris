@@ -17,8 +17,8 @@ EMISSOES = [
      "texto": "OPEA CRI Emissão:229 Série:2 LOGISTICA ATLAS 03/2024 BRRBRACRIN72",
      "series": [("24C1976344", "BRRBRACRIN72", "Única", "2")]},
     {"id": 12585, "sec": "ISEC", "emissao": "177", "lastro": "Contrato de locação",   # mesma emissão, outra sec.
-     "texto": "ISEC CRI Emissão:177 Série(s):1 (+1) ESTR Torre Corp 06/2024 BRIMWLCRIK05",
-     "series": [("24F0000001", "BRIMWLCRIK05", "Única", "1"), ("24F0000002", "BRIMWLCRIK13", "Única", "2")]},
+     "texto": "ISEC CRI Emissão:177 Série(s):1 (+1) ESTR Torre Corp 06/2024 BRIMWLCRIK08",
+     "series": [("24F0000001", "BRIMWLCRIK08", "Única", "1"), ("24F0000002", "BRIMWLCRIK16", "Única", "2")]},
     # emissão 1 com centenas de séries: a 505 está no certificado "Série(s):503 (+3)", que traz o ISIN da 503
     {"id": 5811, "sec": "FORTE CAP", "emissao": "1", "lastro": "Loteamento",
      "texto": "FORTE CAP CRI Emissão:1 Série(s):503 (+3) Búzios Beach 02/2021 BRFSECCRIDM2",
@@ -27,7 +27,7 @@ EMISSOES = [
      "texto": "FORTE CAP CRI Emissão:1 Série(s):507 (+7) Quatto Atlantis 02/2021 BRFSECCRIDQ3",
      "series": [("21B0700001", "BRFSECCRIDQ3", "Sênior", "507")]},
 ]
-SEM_FUNDOSNET = ("25A0000009", "BRXXXXCRI009")      # está no Clube FII mas não no Fundos.NET
+SEM_FUNDOSNET = ("25A0000009", "BRXXXXCRI004")      # está no Clube FII mas não no Fundos.NET
 
 
 def mes_atras(m: int) -> datetime:
@@ -195,7 +195,12 @@ class SessaoFalsa:
                         return Resposta(200, pagina_clube(c, isin, e["emissao"], num), f"{url}/isin-{isin}")
             if cod == SEM_FUNDOSNET[0]:
                 return Resposta(200, pagina_clube(cod, SEM_FUNDOSNET[1], "9", "1"), f"{url}/isin-{SEM_FUNDOSNET[1]}")
-            return Resposta(200, "<html><title>Clube FII</title><body>Página não encontrada</body></html>", url)
+            if cod == "20I0941573":            # página existe, mas sem ISIN (como no site)
+                return Resposta(200, "<html><head><title>20I0941573 - CRI | Clube FII</title></head><body>"
+                                     "<li>ISIN</li><li>-</li></body></html>", url)
+            if cod == "CRA025000MJ":           # código de CRA também abre no Clube FII
+                return Resposta(200, pagina_clube(cod, "BRECOACRAI74", "25", "1"), f"{url}/isin-BRECOACRAI74")
+            return Resposta(404, "<html><title>Clube FII</title><body>Página não encontrada</body></html>", url)
         caminho = p.path.rsplit("/", 1)[-1]
         self.chamadas.append(caminho)
         if caminho == "abrirGerenciadorDocumentosCVM":
