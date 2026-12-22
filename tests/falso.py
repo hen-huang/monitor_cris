@@ -104,6 +104,31 @@ def informe_xml(e: dict, comp: datetime, k: int, inadimplente: bool = False, pas
             f"</VlrAtualizadoEmissao></Passivo></InformeMensalCRI>")
 
 
+ADITAMENTO_ANTIGO = [
+    "PRIMEIRO ADITAMENTO AO TERMO DE SECURITIZACAO DE CREDITOS IMOBILIARIOS",
+    "CONSIDERANDO QUE os Titulares dos CRI aprovaram, em Assembleia Especial realizada em 05 de janeiro de 2025,",
+    "a prorrogacao da Data de Vencimento e a alteracao da Remuneracao;",
+    "RESOLVEM as Partes celebrar o presente Aditamento, nos seguintes termos:",
+    "CLAUSULA PRIMEIRA - DAS ALTERACOES",
+    "1.1. A Clausula 6.1 do Termo de Securitizacao passa a vigorar com a seguinte redacao:",
+    "6.1. Os CRI farao jus a juros remuneratorios correspondentes a 100% da Taxa DI, acrescida de spread de 4,50% ao ano.",
+    "1.2. A Data de Vencimento dos CRI passa a ser 15 de julho de 2031.",
+    "1.3. O Anexo II (Cronograma de Pagamentos) e substituido pelo Anexo II deste Aditamento.",
+    "CLAUSULA SEGUNDA - DAS RATIFICACOES",
+    "2.1. Ficam ratificadas todas as demais clausulas do Termo de Securitizacao que nao foram alteradas.",
+]
+ADITAMENTO_RECENTE = [
+    "SEGUNDO ADITAMENTO AO TERMO DE SECURITIZACAO",
+    "CONSIDERANDO QUE a Devedora solicitou a substituicao do imovel dado em garantia;",
+    "CLAUSULA PRIMEIRA - DO OBJETO",
+    "1.1. Fica alterada a Clausula 8.2 do Termo para excluir o Imovel Matricula 1.234 e incluir o Imovel Matricula 5.678",
+    "na Alienacao Fiduciaria de Imovel, mantida a Razao Minima de Garantia de 130%.",
+    "1.2. O Fundo de Reserva passa a ser de R$ 2.000.000,00.",
+    "CLAUSULA SEGUNDA - DAS RATIFICACOES",
+    "2.1. Permanecem inalteradas as demais disposicoes do Termo.",
+]
+
+
 class Universo:
     def __init__(self):
         self.docs: list[dict] = []
@@ -127,6 +152,11 @@ class Universo:
                      ("pdf", pdf(["EDITAL DE CONVOCACAO", "ORDEM DO DIA:",
                                   "(i) aprovar a renuncia (waiver) ao vencimento antecipado da CCB;",
                                   "(ii) autorizar o agente fiduciario a praticar os atos necessarios."])))
+        e = EMISSOES[0]                                  # aditamentos: um antigo (fora dos 6 meses) e um recente
+        self.add(e, "Aditamento de Termo de Securitização", "", "", "10/01/2025", HOJE - timedelta(days=700),
+                 ("pdf", pdf(ADITAMENTO_ANTIGO)))
+        self.add(e, "Aditamento de Termo de Securitização", "", "", HOJE.strftime("%d/%m/%Y"), HOJE - timedelta(days=30),
+                 ("pdf", pdf(ADITAMENTO_RECENTE)))
         e = EMISSOES[1]
         self.add(e, "Fato Relevante", "", "", HOJE.strftime("%d/%m/%Y"), HOJE - timedelta(days=2),
                  ("pdf", pdf(["FATO RELEVANTE", "A securitizadora informa o nao pagamento da parcela devida",
@@ -215,6 +245,9 @@ class SessaoFalsa:
             docs = self.u.docs if params.get("paginaCertificados") == "true" else []
             if params.get("idFundo"):
                 docs = [d for d in docs if str(d["_id_cert"]) == params["idFundo"]]
+            cats = {"19": "Aditamento de Termo de Securitização"}
+            if params.get("idCategoriaDocumento"):
+                docs = [d for d in docs if d["categoriaDocumento"] == cats.get(str(params["idCategoriaDocumento"]))]
             ini, n = int(params.get("s", 0)), int(params.get("l", 200))
             lote = [{k: v for k, v in d.items() if not k.startswith("_")} for d in docs[ini:ini + n]]
             return Resposta(200, json.dumps({"data": lote, "recordsTotal": len(docs)}))

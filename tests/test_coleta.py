@@ -356,3 +356,25 @@ def test_cri_com_dois_cadastros_no_fundosnet(tmp_path):
         assert set(docs.loc[docs["id_fnet"] == "9284", "cris"]) == {"Solfácil · 26G3806750"}
     finally:
         del falso.EMISSOES[-1]
+
+
+def test_aditamentos_historico_inteiro(tmp_path):
+    """Aditamentos de todo o histórico (não só dos 6 meses): texto guardado e resumo; não relê na rodada seguinte."""
+    s = SessaoFalsa(Universo())
+    cli, clube = clientes(s)
+    b = coleta.Base.carregar(tmp_path)
+    coleta.rodar(b, cli, carteira(["26G3806750"]), clube)
+    a = b.aditamentos
+    assert len(a) == 2 and set(a["lido"]) == {"1"} and set(a["id_fnet"]) == {"27375"}
+    for doc_id in a["doc_id"]:
+        assert (tmp_path / "aditamentos" / f"{doc_id}.txt").exists()
+    antigo = a.sort_values("data_entrega").iloc[0]
+    assert "remuneração" in antigo["assuntos"] and "vencimento e prazo" in antigo["assuntos"]
+    b.salvar()
+    b2 = coleta.Base.carregar(tmp_path)
+    coleta.rodar(b2, cli, carteira(["26G3806750"]), clube)
+    p = b2.processados
+    assert set(p.loc[p["etapa"] == "aditamento", "tentativas"]) == {"1"}           # cada PDF lido uma vez só
+    assert set(p.loc[p["etapa"] == "adt_historico", "tentativas"]) == {"1"}        # histórico listado uma vez
+    assert len(b2.aditamentos) == 2
+    assert not [f for f in b2.status["falhas"] if f["etapa"] == "aditamentos"]
