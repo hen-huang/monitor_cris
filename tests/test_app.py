@@ -110,3 +110,17 @@ def test_painel_sem_nenhum_cri(tmp_path):
         at.session_state["pag"] = pag
         at.run()
         assert not at.exception, (pag, at.exception)
+
+
+def test_painel_antes_da_primeira_coleta(tmp_path):
+    """CRIs na planilha, mas a coleta ainda não rodou (nenhum dado): todas as seções abrem."""
+    (tmp_path / "cris.csv").write_text("codigo_if;isin;apelido;observacao\n26G3806750;;Teste;\n22L1211468;;;\n",
+                                       encoding="utf-8")
+    os.environ.update(MONITOR_DATA_DIR=str(tmp_path / "data"), MONITOR_CARTEIRA=str(tmp_path / "cris.csv"),
+                      MONITOR_SEM_AUTO="1")
+    at = AppTest.from_file(str(RAIZ / "app.py"), default_timeout=120).run()
+    assert not at.exception, at.exception
+    for pag in ("CRIs", "Ficha do CRI", "Consultar", "Fontes e dados"):
+        at.session_state["pag"] = pag
+        at.run()
+        assert not at.exception, (pag, at.exception)
