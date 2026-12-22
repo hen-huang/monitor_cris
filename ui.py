@@ -247,6 +247,17 @@ def aplicar():
     .rs {{ margin:2px 0 4px 0; padding-left:2px; list-style:none; }}
     .rs li {{ margin:3px 0; font-size:14px; line-height:1.45; color:{INK}; }}
     .rs li .t {{ color:{NAVY}; font-weight:700; font-size:12px; letter-spacing:.4px; text-transform:uppercase; margin-right:6px; }}
+    .adt {{ background:{CARD}; border:1px solid {LINE}; border-left:3px solid {LINE}; border-radius:8px;
+            padding:9px 14px 8px 14px; margin:0 0 7px 0; }}
+    .adt.rel {{ border-left-color:{WARN}; }}
+    .adt .h {{ display:flex; flex-wrap:wrap; align-items:center; gap:3px 10px; font-size:12.5px; color:{MUTED}; }}
+    .adt .h b {{ color:{NAVY}; font-size:14.5px; font-weight:700; }}
+    .adt .h .chip {{ margin:0; font-size:11.5px; padding:0 8px; }}
+    .adt .h a {{ margin-left:auto; color:{CYAN}; font-weight:600; text-decoration:none; white-space:nowrap; }}
+    .adt .mot {{ font-size:14px; color:{INK}; margin:5px 0 1px 0; line-height:1.45; }}
+    .adt ul {{ margin:3px 0 1px 0; padding-left:18px; }}
+    .adt li {{ font-size:13.5px; line-height:1.45; color:{INK}; margin:1px 0; }}
+    .adt li::marker {{ color:{MUTED}; }}
     .trecho {{ border-left:3px solid {LINE}; padding:4px 10px; margin:3px 0 6px 0; font-size:13.5px; color:{INK}; }}
     </style>
     """, unsafe_allow_html=True)
@@ -326,6 +337,27 @@ def fmes(v) -> str:
 
 def esc(t) -> str:
     return _html.escape(str(t), quote=True).replace("$", "&#36;")
+
+
+def aditamento_html(r) -> str:
+    """Cartão de um aditamento: ordinal, data, aprovação, temas, motivo e o que muda."""
+    data = r["entrega"].strftime("%d/%m/%Y") if pd.notna(r.get("entrega")) else ""
+    temas = [t for t in str(r.get("assuntos") or "").split("; ") if t]
+    cab = [f"<b>{esc((r.get('ordinal') or 'Aditamento').capitalize())}</b>", f"<span>{esc(data)}</span>"]
+    if r.get("aprovacao"):
+        cab.append(f"<span>{esc(r['aprovacao'])}</span>")
+    cab += [f'<span class="chip">{esc(t)}</span>' for t in temas[:4]]
+    if r.get("link"):
+        cab.append(f'<a href="{esc(r["link"])}" target="_blank">abrir ↗</a>')
+    corpo = f'<div class="mot">{esc(r["motivo"])}</div>' if r.get("motivo") else ""
+    alts = [a for a in str(r.get("alteracoes") or "").split("\n") if a.strip()]
+    if alts:
+        corpo += "<ul>" + "".join(f"<li>{esc(a)}</li>" for a in alts[:6]) + "</ul>"
+    if not corpo:
+        txt = "Sem resumo: abra o documento." if str(r.get("lido")) == "1" else "O texto entra numa das próximas coletas."
+        corpo = f'<div class="mot" style="color:{MUTED}">{txt}</div>'
+    rel = " rel" if str(r.get("relevante")) == "1" else ""
+    return f'<div class="adt{rel}"><div class="h">{"".join(cab)}</div>{corpo}</div>'
 
 
 def panel_title(t, extra: str = ""):

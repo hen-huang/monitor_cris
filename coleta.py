@@ -55,11 +55,11 @@ COLS_DOCS = ["id", "id_fnet", "nome_fnet", "categoria", "tipo", "especie", "data
 COLS_AVISOS = ["doc_id", "id_fnet", "data_entrega", "categoria", "assunto", "trecho", "versao_leitura"]
 COLS_EDITAIS = ["doc_id", "id_fnet", "ordem_do_dia"]
 COLS_PROC = ["doc_id", "etapa", "quando", "tentativas", "ok", "erro"]
-COLS_ADT = ["doc_id", "id_fnet", "data_entrega", "data_referencia", "versao", "lido", "paginas", "chars", "assuntos",
-            "resumo", "alteracoes", "resumo_versao"]
+COLS_ADT = ["doc_id", "id_fnet", "data_entrega", "data_referencia", "versao", "lido", "paginas", "chars", "ordinal",
+            "aprovacao", "motivo", "alteracoes", "assuntos", "relevante", "resumo", "resumo_versao"]
 CAT_ADITAMENTO = 19                 # Fundos.NET: "Aditamento de Termo de Securitização"
 NOME_ADITAMENTO = "Aditamento de Termo de Securitização"
-MAX_ADITAMENTOS = 80                # PDFs de aditamento lidos por rodada (o histórico inteiro entra aos poucos)
+MAX_ADITAMENTOS = 40                # PDFs de aditamento lidos por rodada (o histórico inteiro entra aos poucos)
 
 
 def agora() -> datetime:
@@ -719,7 +719,7 @@ def atualizar_aditamentos(base: Base, cliente: fnet.Cliente, ids: list[str], fal
             base.marcar(r["doc_id"], "aditamento", True)
             lidos += 1
         res = R.resumir_aditamento(texto)
-        for k in ("assuntos", "resumo", "alteracoes"):
+        for k in ("ordinal", "aprovacao", "motivo", "alteracoes", "assuntos", "relevante", "resumo"):
             adt.loc[i, k] = res.get(k, "")
         adt.loc[i, "resumo_versao"] = R.ADITAMENTO_VERSAO
     base.aditamentos = adt.reset_index(drop=True)

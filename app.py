@@ -99,8 +99,9 @@ def derivar(_base, _cart, chave: str, ref):
     pn = D.painel(cr, inf)
     avs = D.avisos(_base, docs)
     ass = D.assembleias(_base, docs, ref)
-    return dict(cr=cr, inf=inf, docs=docs, pn=pn, avs=avs, ass=ass, pag=D.pagamentos(inf, cr),
-                alertas=D.alertas(pn, avs, ass, ref))
+    adt = D.aditamentos(_base, cr)
+    return dict(cr=cr, inf=inf, docs=docs, pn=pn, avs=avs, ass=ass, adt=adt, pag=D.pagamentos(inf, cr),
+                alertas=D.alertas(pn, avs, ass, ref, adt))
 
 
 _CHAVE = "|".join([_assinatura(), f"{viva['fim']}:{viva['inicio']}" if usando_vivo else "disco",
@@ -108,6 +109,7 @@ _CHAVE = "|".join([_assinatura(), f"{viva['fim']}:{viva['inicio']}" if usando_vi
 _T = derivar(base, cart, _CHAVE, REF)
 cr, inf, docs, pn, avs, ass, pag, ALERTAS = (_T["cr"], _T["inf"], _T["docs"], _T["pn"], _T["avs"], _T["ass"],
                                              _T["pag"], _T["alertas"])
+adt = _T["adt"]
 
 # ───────────────────────────── cabeçalho ─────────────────────────────
 quando = (viva["fim"] if usando_vivo else "") or SNAP_FIM
@@ -264,6 +266,10 @@ elif PAG == "CRIs":
     if T_CRIS.empty:
         vazio("Sem dados ainda.")
     else:
+        ult_adt = {}
+        for _, a in adt.iterrows():
+            for c in str(a["codigos"]).split(", "):
+                ult_adt.setdefault(c, a["entrega"])
         prox = {}
         for _, a in prox_ass.iterrows():
             for c in cods_de(a["cris"]).split(", "):
@@ -274,13 +280,14 @@ elif PAG == "CRIs":
                           "Pago no mês": T_CRIS["Juros no mês"].fillna(0) + T_CRIS["Amort. no mês"].fillna(0),
                           "Informe": T_CRIS["Competência"], "Vencidos": T_CRIS["Vencidos"],
                           "Δ vencidos": T_CRIS["Δ vencidos"], "Subordinação": T_CRIS["Subordinação"],
-                          "Próx. assembleia": T_CRIS["Código CETIP"].map(prox), "Atenção": T_CRIS["Atenção"],
+                          "Próx. assembleia": T_CRIS["Código CETIP"].map(prox),
+                          "Últ. aditamento": T_CRIS["Código CETIP"].map(ult_adt), "Atenção": T_CRIS["Atenção"],
                           "_cod": T_CRIS["Código CETIP"]})
         t = pd.concat([t[t["Saldo"].notna()], t[t["Saldo"].isna()]])
         urls = t.pop("_cod").map(ficha_link)
         tabela(t, fmts={"Saldo": mi, "PU": lambda v: num(v, 2), "Pago no mês": mi, "Informe": fmes,
                         "Vencidos": lambda v: pct(v, 1), "Δ vencidos": lambda v: pct(v, 1, True),
-                        "Subordinação": lambda v: pct(v, 1), "Próx. assembleia": fdata},
+                        "Subordinação": lambda v: pct(v, 1), "Próx. assembleia": fdata, "Últ. aditamento": fdata},
                cores={"Situação": SIT_COR, "Δ vencidos": lambda v: ui.cor_sinal(v, inverter=True),
                       "Vencidos": lambda v: ui.NEG if not ui.vazio(v) and v >= D.LIMITE_INAD else ui.INK,
                       "Atenção": lambda v: ui.NEG if v else ui.MUTED},
@@ -308,6 +315,7 @@ elif PAG == "Ficha do CRI":
         doc_c = docs[docs["cris"].fillna("").map(lambda v: rot in v.split(", "))] if not docs.empty else docs
         avs_c = avs[avs["cris"].fillna("").map(lambda v: rot in v.split(", "))] if not avs.empty else avs
         ass_c = ass[ass["cris"].fillna("").map(lambda v: rot in v.split(", "))] if not ass.empty else ass
+        adt_c = adt[adt["cris"].fillna("").map(lambda v: rot in v.split(", "))] if not adt.empty else adt
 
         # cabeçalho da ficha
         nome = c["apelido"] or cod
@@ -378,6 +386,14 @@ elif PAG == "Ficha do CRI":
             t["trecho"] = t["trecho"].map(lambda v: corta(v, 260))
             t.columns = ["Entregue", "Tipo", "Assunto", "Trecho", "Link"]
             tabela(t, fmts={"Entregue": fdata}, links={"Link": "abrir"}, cores={"Assunto": ASS_COR}, quebra=True)
+        if not adt_c.empty:
+            n_rel = int((adt_c["relevante"] == "1").sum())
+            panel_title("Aditamentos ao termo", f"{len(adt_c)}" + (f" · {n_rel} com mudança econômica" if n_rel else ""))
+            st.markdown("".join(ui.aditamento_html(r) for _, r in adt_c.head(4).iterrows()), unsafe_allow_html=True)
+            if len(adt_c) > 4:
+                with st.expander(f"Anteriores ({len(adt_c) - 4})"):
+                    st.markdown("".join(ui.aditamento_html(r) for _, r in adt_c.iloc[4:].iterrows()),
+                                unsafe_allow_html=True)
         if not ass_c.empty:
             panel_title("Assembleias", str(len(ass_c)))
             t = ass_c[["data", "tipo", "situacao", "ordem_do_dia", "link_edital", "link_ata"]].copy()
@@ -409,6 +425,7 @@ elif PAG == "Ficha do CRI":
             baixar([("Ficha", T_CRIS[T_CRIS["Código CETIP"] == cod], "Último informe"),
                     ("Histórico", h.drop(columns=["versao_n"], errors="ignore"), "Informe mensal por mês"),
                     ("Documentos", doc_c, "Documentos no Fundos.NET"), ("Avisos", avs_c, "Avisos lidos"),
+                    ("Aditamentos", adt_c.drop(columns=["codigos"], errors="ignore"), "Aditamentos ao termo, com resumo"),
                     ("Assembleias", ass_c, "Assembleias")], f"cri_{cod}", "ficha")
 
 # ───────────────────────────── Consultar ─────────────────────────────

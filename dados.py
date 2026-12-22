@@ -143,6 +143,26 @@ def avisos(base: coleta.Base, docs: pd.DataFrame) -> pd.DataFrame:
     return a.sort_values("entrega", ascending=False).reset_index(drop=True)
 
 
+def aditamentos(base: coleta.Base, cr: pd.DataFrame) -> pd.DataFrame:
+    """Aditamentos ao termo de securitização (histórico inteiro), com o resumo e os CRIs de cada certificado."""
+    cols = ["entrega", "cris", "codigos", "ordinal", "aprovacao", "motivo", "alteracoes", "assuntos", "relevante", "link",
+            "paginas", "lido"]
+    a = base.aditamentos.copy() if base.aditamentos is not None else pd.DataFrame()
+    if a.empty or cr.empty:
+        return pd.DataFrame(columns=cols)
+    pares = coleta.certificados(cr).merge(cr[["codigo_if", "rotulo"]], on="codigo_if")
+    a["cris"] = a["id_fnet"].map(pares.groupby("id")["rotulo"].agg(lambda s: ", ".join(sorted(set(s))))).fillna("")
+    a["codigos"] = a["id_fnet"].map(pares.groupby("id")["codigo_if"].agg(lambda s: ", ".join(sorted(set(s))))).fillna("")
+    a = a[a["cris"] != ""].copy()
+    a["entrega"] = pd.to_datetime(a["data_entrega"], errors="coerce")
+    a["link"] = a["doc_id"].map(fnet.link)
+    for c in cols:
+        if c not in a:
+            a[c] = ""
+    a["_n"] = pd.to_numeric(a["ordinal"].fillna("").str.extract(r"(\d+)")[0], errors="coerce").fillna(0)
+    return a.sort_values(["entrega", "_n"], ascending=False).drop(columns="_n").reset_index(drop=True)
+
+
 def assembleias(base: coleta.Base, docs: pd.DataFrame, ref: date | None = None) -> pd.DataFrame:
     ref = ref or hoje()
     cols = ["data", "cris", "tipo", "documentos", "situacao", "ordem_do_dia", "link_edital", "link_ata", "link"]
@@ -195,7 +215,8 @@ def pagamentos(inf: pd.DataFrame, cr: pd.DataFrame) -> pd.DataFrame:
         .reset_index(drop=True)
 
 
-def alertas(pn: pd.DataFrame, avs: pd.DataFrame, ass: pd.DataFrame, ref: date | None = None) -> list[tuple]:
+def alertas(pn: pd.DataFrame, avs: pd.DataFrame, ass: pd.DataFrame, ref: date | None = None,
+            adt: pd.DataFrame | None = None) -> list[tuple]:
     """(nível, texto, link) da aba Hoje: só risco de crédito, avisos relevantes dos últimos 30 dias e divergência
     na conferência ISIN × CETIP. Assembleias e cadastro têm lugar próprio no painel."""
     ref = ref or hoje()
@@ -214,6 +235,13 @@ def alertas(pn: pd.DataFrame, avs: pd.DataFrame, ass: pd.DataFrame, ref: date | 
                         f"<b>{a['cris']}</b> · {a['categoria']} de {a['entrega']:%d/%m}"
                         + ("" if a["assunto"] in ("outros", "PDF sem texto") else f" sobre <b>{a['assunto']}</b>"),
                         a["link"]))
+    if adt is not None and not adt.empty:
+        rec = adt[adt["entrega"] >= pd.Timestamp(ref) - pd.Timedelta(days=30)]
+        for _, a in rec.iterrows():
+            tema = ", ".join(str(a["assuntos"]).split("; ")[:2]) if a["assuntos"] else ""
+            out.append(("warn" if a["relevante"] == "1" else "info",
+                        f"<b>{a['cris']}</b> · {a['ordinal'] or 'aditamento'} ao termo em {a['entrega']:%d/%m}"
+                        + (f" sobre <b>{tema}</b>" if tema else ""), a["link"]))
     ordem = {"neg": 0, "warn": 1}
     return sorted(out, key=lambda a: ordem.get(a[0], 2))
 
