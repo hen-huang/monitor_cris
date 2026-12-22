@@ -114,7 +114,7 @@ adt = _T["adt"]
 # ───────────────────────────── cabeçalho ─────────────────────────────
 quando = (viva["fim"] if usando_vivo else "") or SNAP_FIM
 n_fnet = int((cr["id_fnet"] != "").sum())
-c1, c2, c3 = st.columns([5, 4, 1.1], vertical_alignment="center")
+c1, c2, c3 = st.columns([4, 4, 1.5], vertical_alignment="center")
 with c1:
     st.markdown('<div class="hd-title">Monitor de CRIs</div>', unsafe_allow_html=True)
 with c2:

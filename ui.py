@@ -167,7 +167,8 @@ def aplicar():
     header[data-testid="stHeader"] {{ background: {CARD}; border-bottom: 1px solid {LINE}; }}
     .hd-title {{ color:{NAVY}; font-weight:800; font-size:24px; line-height:1.1; letter-spacing:-.2px; }}
     .hd-sub   {{ color:{CYAN}; font-weight:700; font-size:14.5px; margin-top:2px; }}
-    .hd-stamp {{ color:{MUTED}; font-size:12.5px; margin:0; text-align:right; line-height:1.45; }}
+    .hd-stamp {{ color:{MUTED}; font-size:12.5px; margin:0; text-align:right; line-height:1.45; white-space:nowrap;
+                 overflow:hidden; text-overflow:ellipsis; }}
     .tw {{ margin-top:10px; }}
     .hd-stamp b {{ color:{INK}; font-weight:600; }}
     [data-testid="stPopoverBody"] {{ min-width: min(760px, 94vw); }}
@@ -199,10 +200,11 @@ def aplicar():
     .tiles.n4 {{ grid-template-columns:repeat(4, minmax(0, 1fr)); }}
     .tiles.n6 {{ grid-template-columns:repeat(6, minmax(0, 1fr)); }}
     .tiles.n5 {{ grid-template-columns:repeat(5, minmax(0, 1fr)); }}
+    @container (max-width: 1100px) {{ .tiles.n6 {{ grid-template-columns:repeat(3, minmax(0, 1fr)); }} }}
     @container (max-width: 760px) {{ .tiles.n6, .tiles.n5, .tiles.n4 {{ grid-template-columns:repeat(2, minmax(0, 1fr)); }} }}
     .tile {{ background:{CARD}; border:1px solid {LINE}; border-radius:8px; padding:10px 14px 11px 14px; min-width:0; }}
     .tile .l {{ color:{MUTED}; font-size:11.5px; font-weight:600; letter-spacing:.6px; text-transform:uppercase;
-               line-height:1.25; }}
+               line-height:1.25; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }}
     .tile .v {{ color:{NAVY}; font-size:23px; font-weight:700; line-height:1.3; white-space:nowrap;
                font-variant-numeric:tabular-nums; margin-top:2px; }}
     .tile .d {{ font-size:12px; font-weight:500; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }}
@@ -383,7 +385,7 @@ def cor_sinal(v, inverter=False):
 def tiles(celulas):
     n = len(celulas)
     cls = f"tiles n{n}" if n in (3, 4, 5, 6) else "tiles"
-    h = "".join(f'<div class="tile"><div class="l">{esc(l)}</div><div class="v">{esc(v)}</div>'
+    h = "".join(f'<div class="tile"><div class="l" title="{esc(l)}">{esc(l)}</div><div class="v">{esc(v)}</div>'
                 f'<div class="d" style="color:{c or MUTED}" title="{esc(d)}">{esc(d)}</div></div>' for l, v, d, c in celulas)
     st.markdown(f'<div class="tw"><div class="{cls}">{h}</div></div>', unsafe_allow_html=True)
 
