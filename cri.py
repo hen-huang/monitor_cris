@@ -196,6 +196,36 @@ def _saldos(linhas: list[dict], vlr_emissao: float | None, ativos: float):
 INFORME_VERSAO = "2"
 
 
+# ------------------------------------------------------------------ aditamentos ao termo de securitização (PDF)
+ADITAMENTO_VERSAO = "0"
+TEMAS_ADITAMENTO = [
+    ("remuneração", r"remunera[çc][ãa]o|juros remunerat|taxa de juros|spread|sobretaxa|IPCA\s*\+|CDI\s*\+|taxa DI"),
+    ("vencimento e prazo", r"data de vencimento|prazo de vencimento|prorroga"),
+    ("amortização e cronograma", r"amortiza[çc][ãa]o|cronograma|tabela de pagamento|anexo .{0,20}fluxo|car[êe]ncia"),
+    ("garantias", r"garantia|aliena[çc][ãa]o fiduci|cess[ãa]o fiduci|fian[çc]a|aval|hipoteca|penhor"),
+    ("fundo de reserva / despesas", r"fundo de reserva|fundo de despesas|fundo de obras|fundo de liquidez"),
+    ("índices e covenants", r"raz[ãa]o (m[íi]nima )?de garantia|[íi]ndice de cobertura|covenant|[íi]ndice financeiro|LTV"),
+    ("vencimento antecipado", r"vencimento antecipado|resgate antecipado|amortiza[çc][ãa]o extraordin"),
+    ("lastro e créditos", r"cr[ée]ditos imobili[áa]rios|lastro|CCI|c[ée]dula de cr[ée]dito|devedor"),
+    ("prestadores", r"agente fiduci[áa]rio|custodiante|escriturador|servicer|substitui[çc][ãa]o d[oa]"),
+    ("valor e quantidade", r"valor total da emiss[ãa]o|quantidade de cri|valor nominal unit|integraliza"),
+    ("séries", r"s[ée]rie"),
+]
+
+
+def resumir_aditamento(texto: str) -> dict:
+    """Primeira versão: temas tocados e frases que dizem o que muda."""
+    t = " ".join((texto or "").split())
+    if len(t) < 200:
+        return {"assuntos": "PDF sem texto", "resumo": "", "alteracoes": ""}
+    corpo = t[:40000]
+    assuntos = [n for n, rx in TEMAS_ADITAMENTO if re.search(rx, corpo, re.I)]
+    frases = re.split(r"(?<=[.;])\s+(?=[A-Z(])", corpo)
+    mud = [f for f in frases if re.search(r"passa(m)? a vigorar|fica(m)? alterad|alterar|inclus[ãa]o|exclus[ãa]o|"
+                                          r"substitui|aprovad|prorroga", f, re.I) and 40 < len(f) < 600]
+    return {"assuntos": "; ".join(assuntos[:6]), "resumo": " • ".join(mud[:4])[:1500], "alteracoes": ""}
+
+
 # ------------------------------------------------------------------ avisos, fatos e comunicados (PDF)
 AVISO_VERSAO = "1"
 ASSUNTOS = [  # na ordem de prioridade: o primeiro que casar é o assunto

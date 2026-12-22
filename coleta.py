@@ -55,6 +55,11 @@ COLS_DOCS = ["id", "id_fnet", "nome_fnet", "categoria", "tipo", "especie", "data
 COLS_AVISOS = ["doc_id", "id_fnet", "data_entrega", "categoria", "assunto", "trecho", "versao_leitura"]
 COLS_EDITAIS = ["doc_id", "id_fnet", "ordem_do_dia"]
 COLS_PROC = ["doc_id", "etapa", "quando", "tentativas", "ok", "erro"]
+COLS_ADT = ["doc_id", "id_fnet", "data_entrega", "data_referencia", "versao", "lido", "paginas", "chars", "assuntos",
+            "resumo", "alteracoes", "resumo_versao"]
+CAT_ADITAMENTO = 19                 # Fundos.NET: "Aditamento de Termo de Securitização"
+NOME_ADITAMENTO = "Aditamento de Termo de Securitização"
+MAX_ADITAMENTOS = 80                # PDFs de aditamento lidos por rodada (o histórico inteiro entra aos poucos)
 
 
 def agora() -> datetime:
@@ -70,10 +75,15 @@ class Base:
     avisos: pd.DataFrame = field(default_factory=lambda: pd.DataFrame(columns=COLS_AVISOS))
     editais: pd.DataFrame = field(default_factory=lambda: pd.DataFrame(columns=COLS_EDITAIS))
     processados: pd.DataFrame = field(default_factory=lambda: pd.DataFrame(columns=COLS_PROC))
+    aditamentos: pd.DataFrame = field(default_factory=lambda: pd.DataFrame(columns=COLS_ADT))
     status: dict = field(default_factory=dict)
 
     ARQUIVOS = {"cris": COLS_CRIS, "documentos": COLS_DOCS, "informes": R.COLS_INFORME, "avisos": COLS_AVISOS,
-                "editais": COLS_EDITAIS, "processados": COLS_PROC}
+                "editais": COLS_EDITAIS, "processados": COLS_PROC, "aditamentos": COLS_ADT}
+
+    @property
+    def pasta_aditamentos(self) -> Path:
+        return self.pasta / "aditamentos"
 
     @classmethod
     def carregar(cls, pasta: Path | str = DATA) -> "Base":
@@ -652,11 +662,89 @@ def atualizar_editais(base: Base, cliente: fnet.Cliente, falhas: list, limite: i
     return lidos
 
 
+def atualizar_aditamentos(base: Base, cliente: fnet.Cliente, ids: list[str], falhas: list,
+                          limite: int = MAX_ADITAMENTOS) -> int:
+    """Aditamentos ao termo de securitização, do histórico inteiro (não só dos 6 meses).
+    1. Uma vez por certificado, lista todos os aditamentos; os novos chegam depois pela coleta de documentos.
+    2. Cada PDF é lido uma vez; o texto fica em data/aditamentos/<id>.txt e o resumo em aditamentos.csv.
+    3. Quando a regra do resumo muda (ADITAMENTO_VERSAO), os resumos são refeitos a partir do texto guardado."""
+    adt = base.aditamentos.copy()
+    conhecidos = set(adt["doc_id"])
+    novos = []
+    for idf in ids:
+        if not base.pendente(f"cert:{idf}", "adt_historico"):
+            continue
+        try:
+            for d in cliente.listar_certificado(int(idf), categoria=CAT_ADITAMENTO, max_paginas=5):
+                x = _doc(d, idf)
+                if x["id"] not in conhecidos:
+                    novos.append(x)
+                    conhecidos.add(x["id"])
+            base.marcar(f"cert:{idf}", "adt_historico", True)
+        except fnet.FnetErro as e:
+            base.marcar(f"cert:{idf}", "adt_historico", False, str(e))
+            falhas.append({"etapa": "aditamentos", "alvo": idf, "erro": str(e)})
+    d = base.documentos
+    if not d.empty:
+        for _, x in d[d["categoria"] == NOME_ADITAMENTO].iterrows():
+            if x["id"] not in conhecidos:
+                novos.append(x.to_dict())
+                conhecidos.add(x["id"])
+    if novos:
+        adt = pd.concat([adt, pd.DataFrame([{
+            "doc_id": x["id"], "id_fnet": x["id_fnet"], "data_entrega": x["data_entrega"],
+            "data_referencia": x["data_referencia"], "versao": x.get("versao", ""), "lido": "0"} for x in novos])],
+            ignore_index=True)
+    pasta = base.pasta_aditamentos
+    lidos = 0
+    for i in adt.sort_values("data_entrega", ascending=False).index:
+        r = adt.loc[i]
+        arq = pasta / f"{r['doc_id']}.txt"
+        if r["lido"] == "1" and r["resumo_versao"] == R.ADITAMENTO_VERSAO:
+            continue
+        if r["lido"] == "1" and arq.exists():                      # só refaz o resumo
+            texto = arq.read_text(encoding="utf-8")
+        else:
+            if lidos >= limite or not base.pendente(r["doc_id"], "aditamento"):
+                continue
+            try:
+                conteudo = cliente.pdf(r["doc_id"])
+                texto, paginas = L.texto_pdf(conteudo, max_paginas=90, max_chars=120000), _paginas(conteudo)
+            except fnet.FnetErro as e:
+                base.marcar(r["doc_id"], "aditamento", False, str(e))
+                continue
+            pasta.mkdir(parents=True, exist_ok=True)
+            arq.write_text(texto, encoding="utf-8")
+            adt.loc[i, ["lido", "paginas", "chars"]] = ["1", str(paginas), str(len(texto))]
+            base.marcar(r["doc_id"], "aditamento", True)
+            lidos += 1
+        res = R.resumir_aditamento(texto)
+        for k in ("assuntos", "resumo", "alteracoes"):
+            adt.loc[i, k] = res.get(k, "")
+        adt.loc[i, "resumo_versao"] = R.ADITAMENTO_VERSAO
+    base.aditamentos = adt.reset_index(drop=True)
+    return lidos
+
+
+def _paginas(conteudo: bytes) -> int:
+    try:
+        import fitz
+        with fitz.open(stream=conteudo, filetype="pdf") as doc:
+            return doc.page_count
+    except Exception:  # noqa: BLE001
+        return 0
+
+
 def podar(base: Base, dias: int = JANELA, cart: pd.DataFrame | None = None) -> int:
     """Guarda só os últimos `dias`: documentos mais velhos saem com o que foi lido deles.
     Com a carteira: CRIs que saíram dela saem também (e os documentos de certificados que nenhum CRI usa)."""
     if cart is not None and not base.cris.empty:
         base.cris = base.cris[base.cris["codigo_if"].isin(cart["codigo_if"])].reset_index(drop=True)
+        usados_adt = set(certificados(base.cris)["id"])
+        fora = base.aditamentos[~base.aditamentos["id_fnet"].astype(str).isin(usados_adt)]
+        for doc_id in fora["doc_id"]:
+            (base.pasta_aditamentos / f"{doc_id}.txt").unlink(missing_ok=True)
+        base.aditamentos = base.aditamentos.drop(fora.index).reset_index(drop=True)
     d = base.documentos
     if d.empty:
         return 0
@@ -694,6 +782,8 @@ def rodar(base: Base, cliente: fnet.Cliente, cart: pd.DataFrame, clube: C.Clube 
     if pdfs:
         etapas += [("avisos_lidos", lambda: atualizar_avisos(base, cliente, falhas, 8 if leve else MAX_AVISOS)),
                    ("editais_lidos", lambda: atualizar_editais(base, cliente, falhas, 4 if leve else MAX_EDITAIS))]
+        if not leve:
+            etapas.append(("aditamentos_lidos", lambda: atualizar_aditamentos(base, cliente, ids, falhas)))
     if not leve:
         etapas.append(("historico_podado", lambda: podar(base, cart=cart)))
     etapas.append(("conferencias_com_atencao", lambda: conferir(base)))
