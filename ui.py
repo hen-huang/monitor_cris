@@ -15,7 +15,7 @@ import streamlit as st
 _JS_TABELAS = r"""
 <script>
 (function () {
-  if (window.__tbFII) { window.__tbFII(); return; }
+  if (window.__tbFII2) { window.__tbFII2(); return; }
   const norm = s => (s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
   const numero = s => (s === undefined || s === null || s === "") ? NaN : Number(s);
   function filtro(txt) {
@@ -75,9 +75,14 @@ _JS_TABELAS = r"""
     rows.forEach(r => corpo.appendChild(r));
   }
   function preparar(tb) {
-    if (tb.dataset.ok) return;
-    tb.dataset.ok = "1";
-    [...tb.tBodies[0].rows].forEach((r, k) => r.dataset.i = k);
+    // o Streamlit pode reaproveitar a mesma tabela ao trocar de seção: refaz os filtros se o conteúdo mudou
+    const assin = [...tb.tHead.rows[0].cells].map(c => c.textContent).join("|") + "#" + tb.tBodies[0].rows.length +
+                  "#" + tb.tBodies[0].textContent.length;
+    if (tb.dataset.ok === assin) return;
+    [...tb.tHead.rows].slice(1).forEach(r => r.remove());
+    [...tb.tHead.rows[0].cells].forEach(c => c.classList.remove("asc", "desc"));
+    tb.dataset.ok = assin;
+    [...tb.tBodies[0].rows].forEach((r, k) => { r.dataset.i = k; r.style.display = ""; });
     const titulos = [...tb.tHead.rows[0].cells];
     const linhas = [...tb.tBodies[0].rows];
     const comFiltro = linhas.length >= 6;                       // tabela pequena não precisa de filtro
@@ -85,7 +90,7 @@ _JS_TABELAS = r"""
     if (fr) fr.className = "filtros";
     titulos.forEach((th, i) => {
       th.title = "Ordenar";
-      th.addEventListener("click", () => ordenar(tb, i, th));
+      if (!th.__ord) { th.__ord = true; th.addEventListener("click", () => ordenar(tb, i, th)); }
       if (!fr) return;
       const c = document.createElement("th");
       // valores da coluna: lista de opções quando são poucos e curtos; senão caixa de texto com sugestões
@@ -123,7 +128,7 @@ _JS_TABELAS = r"""
     });
   }
   const rodar = () => document.querySelectorAll("table.tb.ord").forEach(preparar);
-  window.__tbFII = rodar;
+  window.__tbFII2 = rodar;
   rodar();
   new MutationObserver(() => { clearTimeout(window.__tbFIIt); window.__tbFIIt = setTimeout(rodar, 120); })
     .observe(document.body, { childList: true, subtree: true });
@@ -155,12 +160,11 @@ def aplicar():
 
     st.markdown(f"""
     <style>
-    .block-container {{ padding: 1.1rem 1.4rem 1.6rem 1.4rem; max-width: 100% !important; }}
+    /* a barra do topo (navegação e menu do Streamlit) fica só para ela: o conteúdo começa abaixo, sem sobrepor */
+    .block-container {{ padding: 4.3rem 1.6rem 2rem 1.6rem; max-width: 100% !important; }}
     [data-testid="stVerticalBlock"] {{ gap: 0.45rem; }}
     footer {{ visibility: hidden; }}
-    header[data-testid="stHeader"] {{ background: transparent; height: 2rem; pointer-events: none; }}
-    header[data-testid="stHeader"] [data-testid="stToolbar"] button,
-    header[data-testid="stHeader"] [data-testid="stToolbar"] a {{ pointer-events: auto; }}
+    header[data-testid="stHeader"] {{ background: {CARD}; border-bottom: 1px solid {LINE}; }}
     .hd-title {{ color:{NAVY}; font-weight:800; font-size:24px; line-height:1.1; letter-spacing:-.2px; }}
     .hd-sub   {{ color:{CYAN}; font-weight:700; font-size:14.5px; margin-top:2px; }}
     .hd-stamp {{ color:{MUTED}; font-size:12.5px; margin:0; text-align:right; line-height:1.45; }}
@@ -214,6 +218,7 @@ def aplicar():
     div.tb-wrap table.tb tbody tr:first-child td {{ border-top:none; }}
     div.tb-wrap table.tb .r {{ text-align:right; }}
     div.tb-wrap table.tb.quebra td {{ white-space:normal; max-width:520px; line-height:1.4; padding:7px 12px; height:auto; }}
+    div.tb-wrap table.tb.quebra td.r {{ white-space:nowrap; }}
     div.tb-wrap table.tb tbody tr:hover td {{ background:{SURFACE}; }}
     div.tb-wrap table.tb tr.grupo td {{ background:{SURFACE}; color:{NAVY}; font-weight:800; font-size:12.5px;
                                         letter-spacing:.8px; text-transform:uppercase; height:28px; }}
@@ -459,7 +464,11 @@ _CHAVE = itertools.count()
 
 
 def grafico(fig: go.Figure, titulo: str = "", altura: int = 330, y_fmt: str | None = None):
-    fig.update_layout(**_BASE, height=altura, title=dict(text=titulo, font=dict(size=14, color=NAVY), x=0, y=0.98))
+    fig.update_layout(**_BASE, height=altura)
+    if titulo:      # título numa linha e legenda na linha de baixo, à esquerda: um não cobre o outro em tela estreita
+        fig.update_layout(title=dict(text=titulo, font=dict(size=14, color=NAVY), x=0, xanchor="left", y=1,
+                                     yanchor="top", yref="container", pad=dict(t=6)),
+                          margin=dict(t=62), legend=dict(x=0, xanchor="left", y=1.0, yanchor="bottom"))
     fig.update_xaxes(**_AX)
     if any(t.x is not None and len(t.x) and pd.api.types.is_datetime64_any_dtype(pd.Series(t.x)) for t in fig.data):
         fig.update_xaxes(tickformat="%m/%Y")          # o Plotly escreve os meses em inglês

@@ -46,7 +46,8 @@ def cris(base: coleta.Base, cart: pd.DataFrame) -> pd.DataFrame:
         oficial = c["codigo_if"].map(ult).fillna("")
         c["isin"] = np.where(oficial != "", oficial, c["isin"])
     c["securitizadora"] = c["nome_fnet"].str.extract(r"^(.+?) CR[IA] ")[0].fillna("")
-    c["rotulo"] = np.where(c["apelido"] != "", c["apelido"] + " · " + c["codigo_if"], c["codigo_if"])
+    ap, cod = c["apelido"].fillna("").astype(str), c["codigo_if"].fillna("").astype(str)
+    c["rotulo"] = np.where(ap != "", ap + " · " + cod, cod)
     c["link_clube"] = c["codigo_if"].map(link_clube)
     return c
 
@@ -221,7 +222,8 @@ def alertas(pn: pd.DataFrame, avs: pd.DataFrame, ass: pd.DataFrame, ref: date | 
     na conferência ISIN × CETIP. Assembleias e cadastro têm lugar próprio no painel."""
     ref = ref or hoje()
     out = []
-    com = pn[(pn["sinal"] != "") & (pn["id_fnet"].fillna("") != "")] if "id_fnet" in pn else pn.iloc[0:0]
+    com = (pn[(pn["sinal"] != "") & (pn["id_fnet"].fillna("") != "")] if {"id_fnet", "sinal"} <= set(pn.columns)
+           else pn.iloc[0:0])
     for _, r in com.iterrows():
         nivel = "neg" if any(k in r["sinal"] for k in ("inadimplente", "em atraso", "vencidos")) else "warn"
         out.append((nivel, f"<b>{r['rotulo']}</b> · {r['sinal']}", r.get("inf_link", "") or r.get("link_clube", "")))
