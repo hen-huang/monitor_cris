@@ -71,9 +71,8 @@ def informes(base: coleta.Base) -> pd.DataFrame:
 
 def painel(cr: pd.DataFrame, inf: pd.DataFrame) -> pd.DataFrame:
     """Uma linha por CRI da carteira com o último informe e a variação contra o mês anterior."""
-    if inf.empty:
-        return cr.assign(**{c: np.nan for c in NUM_INF})
-    ult = inf.sort_values("mes").groupby("isin").tail(1).set_index("isin")
+    # sem informe nenhum ainda (primeira coleta): as mesmas colunas, vazias
+    ult = inf.sort_values("mes").groupby("isin").tail(1).set_index("isin") if not inf.empty else pd.DataFrame()
     ant = inf.sort_values("mes").groupby("isin").nth(-2).set_index("isin") if len(inf) > 1 else pd.DataFrame()
     out = cr.copy()
     cols = ["competencia", "emissora", "classe", "serie", "lastro", "taxa", "vencimento", "situacao", "saldo", "pu",
@@ -91,7 +90,10 @@ def painel(cr: pd.DataFrame, inf: pd.DataFrame) -> pd.DataFrame:
     out["var_inad"] = out["inadimplencia"] - out["inad_ant"]
     out["var_subord"] = out["subordinacao"] - out["subord_ant"]
     out["prazo_anos"] = (pd.to_datetime(out["vencimento"]) - pd.Timestamp(hoje())).dt.days / 365.25
-    out["sinal"] = out.apply(sinal, axis=1)
+    out["sinal"] = [sinal(r) for _, r in out.iterrows()]
+    for c in NUM_INF:
+        if c not in out:
+            out[c] = np.nan
     return out
 
 
