@@ -1,15 +1,15 @@
 {
- "inicio": "2026-12-21 17:12",
+ "inicio": "2026-12-21 22:43",
  "modo": "incremental",
  "cris_resolvidos": 0,
- "documentos_novos": 0,
- "informes_lidos": 0,
+ "documentos_novos": 4,
+ "informes_lidos": 3,
  "avisos_lidos": 0,
  "editais_lidos": 0,
  "historico_podado": 0,
  "conferencias_com_atencao": 0,
- "fim": "2026-12-21 17:13",
- "segundos": 45,
+ "fim": "2026-12-21 22:44",
+ "segundos": 66,
  "cris": 79,
  "cris_encontrados": 62,
  "cris_sem_fundosnet": [
@@ -18,17 +18,17 @@
   "20J0947705",
   "20I0941573"
  ],
- "chamadas_fundosnet": 62,
+ "chamadas_fundosnet": 65,
  "chamadas_clube": 0,
  "falhas": [],
  "n_falhas": 0,
  "totais": {
   "cris": 79,
-  "documentos": 684,
-  "informes": 381,
+  "documentos": 688,
+  "informes": 384,
   "avisos": 17,
   "editais": 51,
-  "processados": 388
+  "processados": 391
  },
- "ultima_coleta_ok": "2026-12-21 17:13"
+ "ultima_coleta_ok": "2026-12-21 22:44"
 }
