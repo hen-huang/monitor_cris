@@ -97,3 +97,16 @@ def test_consulta_avulsa():
     assert r["informe"]["classe"] == "Subordinada" and len(r["documentos"]) > 5
     with pytest.raises(C.ClubeErro):
         D.consultar("99Z9999999", fnet.Cliente(sessao=s, espera=0), C.Clube(sessao=s, espera=0))
+
+
+def test_painel_sem_nenhum_cri(tmp_path):
+    """Planilha de CRIs vazia (só o cabeçalho): o painel abre e pede os códigos."""
+    (tmp_path / "cris.csv").write_text("codigo_if;isin;apelido;observacao\n", encoding="utf-8")
+    os.environ.update(MONITOR_DATA_DIR=str(tmp_path / "data"), MONITOR_CARTEIRA=str(tmp_path / "cris.csv"),
+                      MONITOR_SEM_AUTO="1")
+    at = AppTest.from_file(str(RAIZ / "app.py"), default_timeout=120).run()
+    assert not at.exception, at.exception
+    for pag in ("CRIs", "Ficha do CRI", "Consultar", "Fontes e dados"):
+        at.session_state["pag"] = pag
+        at.run()
+        assert not at.exception, (pag, at.exception)
