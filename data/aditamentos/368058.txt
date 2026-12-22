@@ -1,0 +1,2986 @@
+ 
+ 
+ 
+1 
+ 
+SEGUNDO ADITAMENTO AO TERMO DE SECURITIZAÇÃO DE CRÉDITOS 
+IMOBILIÁRIOS DOS 
+ 
+ 
+ 
+CERTIFICADOS DE RECEBÍVEIS IMOBILIÁRIOS  
+DA 1ª SÉRIE DA 11ª EMISSÃO DA 
+ 
+ 
+ 
+ 
+BARI SECURITIZADORA S.A. 
+Companhia Aberta 
+CNPJ/ME nº 10.608.405/0002-41 
+ 
+ 
+ 
+25 de outubro de 2022 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+2 
+ 
+SEGUNDO 
+ADITAMENTO 
+AO 
+TERMO 
+DE 
+SECURITIZAÇÃO 
+DE 
+CRÉDITO 
+IMOBILIÁRIO DAS 1ª SÉRIE DA 11ª EMISSÃO DE CERTIFICADOS DE 
+RECEBÍVEIS IMOBILIÁRIOS DA BARI SECURITIZADORA S.A. 
+ 
+Pelo presente instrumento particular, 
+ 
+(1) 
+BARI SECURITIZADORA S.A., sociedade anônima de capital aberto, com filial 
+na cidade de São Paulo, estado de São Paulo, na Rua Gomes de Carvalho, 1.356, 
+Conjunto 32, Vila Olímpia, CEP 04547-005, inscrita no Cadastro Nacional das Pessoas 
+Jurídicas do Ministério da Economia (“CNPJ”) sob o nº 10.608.405/0002-41, neste ato 
+representada na forma de seu estatuto social (“Securitizadora” ou “Emissora”); e  
+ 
+(2) 
+VÓRTX DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA., 
+instituição financeira com sede situada na cidade de São Paulo, Estado de São Paulo, na 
+Rua Gilberto Sabino, nº 215, 4º andar, CEP 05425-020, inscrita no CNPJ sob o 
+nº 22.610.500/0001-88, neste ato representada na forma de seu estatuto social, na 
+qualidade de agente fiduciário nomeado nos termos do artigo 26, inciso III, da Lei 14.430 
+e da Resolução CVM 17 (“Agente Fiduciário dos CRI”). 
+ 
+CONSIDERANDO QUE: 
+ 
+(A) 
+Em 14 de julho de 2022, a PGE - Cascata Geradora de Energia S.A. (“PGE 
+Cascata”), atuando como emissora, a Oliveira Trust Distribuidora de Títulos 
+e Valores Mobiliários S.A., atuando como agente fiduciário (“Agente Fiduciário 
+das Debêntures”), e a Servtec Investimentos e Participações Ltda. e a PGE 
+– Guaraú Geradora de Energia S.A., atuando como fiadoras (“Fiadoras”), 
+celebraram a “Escritura Particular da 1ª (Primeira) Emissão de Debêntures 
+Simples, da Espécie com Garantia Real, com Garantia Adicional Fidejussória, em 
+Série Única, para Distribuição Pública, com Esforços Restritos, da PGE – Cascata 
+Geradora de Energia S.A.” (“Escritura de Emissão de Debêntures”), conforme 
+aditada em 5 de outubro de 2022, no valor total de R$35.500.000,00 (trinta e 
+cinco milhões e quinhentos mil reais), pela qual a PGE Cascata emitiu debêntures 
+simples, não conversíveis em ações, da espécie com garantia real, com garantia 
+adicional fidejussória, em série única, para distribuição pública, com esforços 
+restritos (“Debêntures”), as quais foram subscritas pela BR Partners Banco de 
+Investimento S.A. (“BR Partners”);  
+ 
+(B) 
+Pelo “Instrumento Particular de Cessão e Transferência de Debêntures”, 
+celebrado, em 5 de outubro de 2022, pela BR Partners, atuando como cedente, 
+pela Emissora, atuando como cessionária, pela PGE Cascata, e pelo Agente 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+3 
+ 
+Fiduciário das Debêntures, atuando como instituição custodiante (“Contrato de 
+Cessão Debêntures”), a BR Partners cedeu, a título oneroso, a totalidade das 
+Debêntures de sua titularidade, totalmente livres e desembaraçadas de quaisquer 
+ônus, gravames ou encargos, judiciais ou extrajudiciais, à Cessionária, nos 
+termos do Contrato de Cessão Debêntures;  
+ 
+(C) 
+A PGE Cascata, na qualidade de titular dos créditos imobiliários oriundos do 
+“Instrumento Particular de Contrato de Locação de Imóvel que entre si celebram 
+Telefônica Brasil S.A. e Paulista Geradora de Energia S.A.”, celebrado em 24 de 
+março de 2020 entre a Telefônica Brasil S.A., atuando como locatária, e a Paulista 
+Geradora de Energia S.A. (“PGE”), atuando como locadora, conforme aditado em 
+05 de setembro de 2022 para prever a cessão das obrigações da PGE para a PGE 
+Cascata, que passou a figurar no instrumento como locadora (“Contrato de 
+Locação”) emitiu, por meio da celebração do “Instrumento Particular de Escritura 
+de Emissão de Cédula de Crédito Imobiliário Fracionária, Sem Garantia Real 
+Imobiliária, sob a Forma Escritural e Outras Avenças”, 1 (uma) cédula de crédito 
+imobiliário fracionária representativa dos Créditos Imobiliários Locação (“CCI 
+Locação”);  
+ 
+(D) 
+Pelo “Instrumento Particular de Cessão e Aquisição de Créditos Imobiliários e 
+Outras Avenças”, celebrado em 5 de outubro de 2022 pela PGE Cascata, atuando 
+como Cedente, pela Emissora, atuando como cessionária, pela PGE, atuando 
+como interveniente anuente, e pelas Fiadoras, atuando como fiadoras (“Contrato 
+de Cessão de Locação”), a PGE Cascata cedeu, a título oneroso, os créditos 
+imobiliários oriundos do Contrato de Locação, representados pela respectiva CCI 
+Locação, à Emissora, nos termos do Contrato de Cessão de Locação; 
+ 
+(E) 
+A Securitizadora adquiriu a totalidade das Debêntures emitidas pela Devedora e 
+dos Créditos Imobiliários Locação representados pela respectiva CCI Locação, 
+tornando-se assim titular dos Créditos Imobiliários, de acordo com os termos da 
+Escritura de Emissão de Debêntures e do Contrato de Cessão de Locação; 
+ 
+(F) 
+A Emissora emitiu, em 5 de outubro de 2022, 1 (uma) cédula de crédito imobiliário 
+integral representativas dos Créditos Imobiliários Debêntures, por meio da 
+celebração do “Instrumento Particular de Escritura de Emissão de Cédula de 
+Crédito Imobiliário Integral, Sem Garantia Real Imobiliária, sob a Forma Escritural 
+e Outras Avenças” (“CCI Debêntures” e, em conjunto com a CCI Locação, as 
+“CCIs”); 
+ 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+4 
+ 
+(G) 
+em 5 de outubro de 2022, a Emissora e o Agente Fiduciário dos CRI firmaram o 
+“Termo de Securitização de Crédito Imobiliário da 1ª série da 11ª Emissão de 
+Certificados de Recebíveis Imobiliários da Bari Securitizadora S.A.” (“Termo de 
+Securitização”) para vincular os créditos imobiliários representados pelas CCIs 
+(“Créditos Imobiliários”) aos certificados de recebíveis imobiliários das 1ª, série 
+da 11ª emissão da Emissora (“CRI”), nos termos da Resolução da CVM nº 60, de 
+23 de dezembro de 2021, e da Lei nº 14.430, de 3 de agosto de 2022; 
+ 
+(H) 
+em 18 de outubro de 2022, a Emissora e o Agente Fiduciário dos CRI firmaram o 
+“Primeiro Aditamento ao Termo de Securitização de Crédito Imobiliário da 1ª série 
+da 11ª Emissão de Certificados de Recebíveis Imobiliários da Bari Securitizadora 
+S.A.” (“Primeiro Aditamento”) para, dentre outros ajustes, realizar determinadas 
+alterações no Termo de Securitização para atualizar o valor total da emissão, o 
+Valor Nominal Unitário dos CRI, com base no saldo devedor das Debêntures na 
+primeira Data de Integralização e o cronograma de pagamento constante do 
+Anexo I ao Termo de Securitização;  
+ 
+(I) 
+as Partes desejam, dentre outros ajustes, realizar determinadas alterações no 
+Termo de Securitização para alterar a quantidade de CRI emitidos, constante no 
+Termo de Securitização, bem como a parcela de CRI a ser integralizada à vista, 
+em moeda corrente nacional; e 
+ 
+(J) 
+tendo em vista que as alterações objeto deste Segundo Aditamento são 
+decorrentes da necessidade de atendimento a exigências da B3, não se faz 
+necessária qualquer deliberação societária adicional da Emissora e/ou aprovação 
+por Assembleia Geral para aprovar as matérias objeto deste Segundo Aditamento 
+(conforme abaixo definido), nos termos da Cláusula 18.10 do Termo de 
+Securitização. 
+ 
+RESOLVEM as Partes celebrar este “Segundo Aditamento ao Termo de Securitização de 
+Crédito Imobiliário da 1ª série da 11ª Emissão de Certificados de Recebíveis Imobiliários 
+da Bari Securitizadora S.A.” (“Segundo Aditamento”) em observância às seguintes 
+cláusulas e condições: 
+ 
+1 
+DEFINIÇÕES 
+ 
+1.1. 
+Os termos utilizados neste Segundo Aditamento que sejam iniciados em letras 
+maiúsculas e não estejam de outra forma definidos no presente Segundo 
+Aditamento terão os significados que lhes foram atribuídos no Termo de 
+Securitização.  
+ 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+5 
+ 
+2 
+REGISTRO DO SEGUNDO ADITAMENTO 
+ 
+2.1 
+Registro. O presente Segundo Aditamento será custodiado pelo Custodiante, 
+conforme definido no Termo de Securitização, e registrado na B3, nos termos da 
+cláusula 17.1 do Termo de Securitização e artigo 26, parágrafo 1º, da Lei 14.430. 
+ 
+3 
+ALTERAÇÕES 
+ 
+3.1 
+As Partes decidem alterar o item (c) da Cláusula 3.2 do Termo de Securitização, 
+o qual passará a vigorar com a seguinte redação: 
+ 
+“3.2. 
+Identificação dos CRI: Os CRI objeto da presente Emissão, cujo 
+lastro será constituído pelos Créditos Imobiliários representados pelas CCIs, 
+conforme previsto neste Termo de Securitização, possuem as seguintes 
+características: 
+ 
+(...) 
+ 
+(c) 
+Quantidade de CRI: A quantidade de CRI emitidos é de 38.973 
+(trinta e oito mil, novecentos e setenta e três) CRI, na data de emissão dos 
+CRI; 
+ 
+(...)” 
+ 
+3.2 
+As Partes decidem alterar a Cláusula 4.3 do Termo de Securitização, a qual 
+passará a vigorar com a seguinte redação: 
+ 
+“4.3. 
+Procedimento de Integralização. A integralização dos CRI será 
+realizada via B3 e os recursos referentes ao valor nominal unitário 
+equivalente a 3.473 (três mil, quatrocentos e setenta e três) CRI serão 
+depositados pelo Coordenador Líder na Conta do Patrimônio Separado, já o 
+montante referente ao valor nominal unitário equivalente a 35.500 (trinta e 
+cinco mil e quinhentos) CRI, serão pagos mediante dação em pagamento das 
+35.500 (trinta e cinco mil e quinhentas) Debêntures.” 
+ 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+6 
+ 
+3.3 
+As Partes decidem alterar a Cláusula 4.4 do Termo de Securitização, a qual 
+passará a vigorar com a seguinte redação: 
+ 
+“4.4. 
+Preço de Integralização e Forma de Integralização: A parcela 
+correspondente a 3.473 (três mil, quatrocentos e setenta e três) CRI será 
+integralizada à vista, em moeda corrente nacional, já a parcela 
+correspondente a 35.500 (trinta e cinco mil e quinhentos) CRI será 
+integralizada mediante dação em pagamento das Debêntures, no ato da 
+subscrição, sendo certo que o Preço de Integralização dos CRI corresponderá 
+ao Valor Nominal Unitário. Caso ocorra a integralização de CRI em mais de 
+uma data, o preço de integralização para os CRI que forem integralizados 
+após a primeira Data de Integralização será o Valor Nominal Unitário dos CRI 
+acrescido da Remuneração calculada pro rata temporis, a partir da primeira 
+Data de Integralização (inclusive) até a data da efetiva integralização dos 
+CRI (exclusive), sendo certo que a referida dação em pagamento ocorrerá 
+antes, ou simultaneamente, à liquidação financeira dos demais CRI, de modo 
+que seu preço de integralização não sofrerá ajuste. Ademais, os CRI poderão 
+ser subscritos com ágio ou deságio, a ser definido no ato de subscrição dos 
+CRI sendo certo que, caso aplicável, o ágio ou deságio deverá ser o mesmo 
+para todos os CRI que sejam integralizados na mesma data.” 
+ 
+3.4 
+As Partes decidem alterar a Cláusula 4.7.5 do Termo de Securitização, a qual 
+passará a vigorar com a seguinte redação: 
+ 
+“4.7.5. 
+Uma vez comprovada a aplicação integral dos recursos oriundos da 
+Emissão, nos termos da Escritura de Emissão de Debêntures, o que será 
+verificado pelo Agente Fiduciário das Debêntures, a Devedora ficará 
+desobrigada com relação às comprovações de que trata o item 4.7.2 acima 
+assim como o Agente Fiduciário das Debêntures ficará desobrigado com 
+relação à verificação de que trata esta Cláusula Quarta.” 
+ 
+4 
+RATIFICAÇÕES 
+ 
+4.1 
+Ficam ratificadas, nos termos em que se encontram redigidas, todas as demais 
+cláusulas, itens, características e condições dos CRI, conforme previstas no Termo 
+de Securitização e no Primeiro Aditamento e eventualmente não expressamente 
+alteradas por este Segundo Aditamento, sendo transcrita no Anexo A ao presente 
+Segundo Aditamento a versão consolidada do Termo de Securitização, refletindo 
+as alterações objeto deste Segundo Aditamento. 
+ 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+7 
+ 
+4.2 
+O Agente Fiduciário dos CRI e a Emissora ratificam e renovam, neste ato, as 
+respectivas declarações que prestaram no Termo de Securitização, as quais 
+permanecem verdadeiras, corretas e plenamente válidas. 
+ 
+5 
+DISPOSIÇÕES GERAIS 
+ 
+5.1 
+Este Segundo Aditamento é firmado em caráter irrevogável e irretratável, 
+obrigando as Partes por si e seus sucessores.  
+ 
+5.2 
+Não se presume a renúncia a qualquer dos direitos decorrentes do Termo de 
+Securitização, do Primeiro Aditamento e do presente Segundo Aditamento. Dessa 
+forma, nenhum atraso, omissão ou liberalidade no exercício de qualquer direito, 
+faculdade ou remédio que caiba ao Agente Fiduciário dos CRI e/ou aos Titulares 
+de CRI, em razão de qualquer inadimplemento das obrigações da Emissora, 
+prejudicará tais direitos, faculdades ou remédios, ou será interpretado como uma 
+renúncia aos mesmos ou concordância com tal inadimplemento, nem constituirá 
+novação ou modificação de quaisquer outras obrigações assumidas pela Emissora 
+ou precedente relacionado a qualquer outro inadimplemento ou atraso. 
+ 
+5.3 
+As Partes reconhecem, desde já, que o presente Segundo Aditamento é parte 
+integrante do Termo de Securitização e constitui título executivo extrajudicial, 
+inclusive para os fins e efeitos dos artigos 784 e seguintes do Código de Processo 
+Civil e as obrigações nele contidas estão sujeitas a execução específica, sem que 
+isso signifique renúncia a qualquer outra ação ou providência, judicial ou não, que 
+objetive resguardar direitos decorrentes do Termo de Securitização, conforme 
+aditado. 
+ 
+5.4 
+Se uma ou mais disposições aqui contidas for considerada inválida, ilegal ou 
+inexequível em qualquer aspecto das leis aplicáveis, a validade, legalidade e 
+exequibilidade das demais disposições aqui contidas não serão afetadas ou 
+prejudicadas a qualquer título, comprometendo-se as partes, em boa fé, a 
+substituir a disposição afetada por outra que, na medida do possível, produza o 
+mesmo efeito. 
+ 
+6 
+LEI APLICÁVEL E FORO 
+ 
+6.1 
+Este Segundo Aditamento é regido pelas leis da República Federativa do Brasil. 
+ 
+6.2 
+A Securitizadora e o Agente Fiduciário dos CRI elegem o Foro da Comarca da 
+Capital do Estado de São Paulo, Brasil, como o único competente para dirimir 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+8 
+ 
+quaisquer questões ou litígios decorrentes do Termo de Securitização, do Primeiro 
+Aditamento e do presente Segundo Aditamento, renunciando expressamente a 
+qualquer outro, por mais privilegiado que seja. 
+ 
+Estando assim, as Partes, certas e ajustadas, firmam este Segundo Aditamento por meio 
+de plataforma de assinatura digital certificada pela ICP-Brasil, nos termos da Medida 
+Provisória 2.200-2 de 24 de agosto de 2001, juntamente com 2 (duas) testemunhas 
+abaixo identificadas, que também o assinam. 
+ 
+São Paulo, 25 de outubro de 2022. 
+ 
+(as assinaturas seguem nas páginas seguintes) 
+ 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+9 
+ 
+(Página de Assinaturas do Segundo Aditamento ao Termo de Securitização de Crédito 
+Imobiliário da 1ª série da 11ª Emissão de Certificados de Recebíveis Imobiliários da Bari 
+Securitizadora S.A.) 
+ 
+ 
+BARI SECURITIZADORA S.A. 
+ 
+ 
+________________________________ 
+Nome: Iasmin Pereira de Toledo 
+Cargo: Coordenadora Jurídica 
+CPF/ME: 364.185.348-67 
+E-mail: 
+iasmin.toledo@barisecuritizadora.com.br  
+________________________________ 
+Nome: Henrique Sangenetto Pinto  
+Cargo: Coordenador Financeiro  
+CPF/ME: 153.063.457-19  
+E-mail: 
+henrique.sangenetto@barisecuritizadora.co
+m.br 
+ 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+10 
+ 
+(Página de Assinaturas do Segundo Aditamento ao Termo de Securitização de Crédito 
+Imobiliário da 1ª série da 11ª Emissão de Certificados de Recebíveis Imobiliários da Bari 
+Securitizadora S.A.) 
+ 
+ 
+ 
+VÓRTX DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.  
+ 
+ 
+ 
+________________________________ 
+Nome: Ana Eugenia de Jesus Souza  
+Cargo: Procuradora 
+CPF/ME: 009.635.843-24  
+E-mail: eq@vortx.com.br  
+________________________________ 
+Nome: Brenda Ribeiro de Oliveira  
+Cargo: Procuradora 
+CPF/ME: 446.451.268-22 
+E-mail: bro@vortx.com.br  
+ 
+ 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+11 
+ 
+(Página de Assinaturas do Segundo Aditamento ao Termo de Securitização de Crédito 
+Imobiliário da 1ª série da 11ª Emissão de Certificados de Recebíveis Imobiliários da Bari 
+Securitizadora S.A.) 
+ 
+ 
+ 
+Testemunhas: 
+ 
+ 
+________________________________ 
+Nome: 
+Marcos 
+Augusto 
+Coelho 
+do 
+Nascimento  
+CPF/ME: 013.097.798-56  
+E-mail: marcos@tecniplan.com.br 
+________________________________ 
+Nome: Marcella Coselli Marcondes 
+CPF/ME: 405.744.398-38 
+E-mail: 
+marcella.marcondes@brpartners.com.br  
+ 
+ 
+ 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+12 
+ 
+ANEXO A 
+ 
+CONSOLIDAÇÃO DO TERMO DE SECURITIZAÇÃO DE CRÉDITO IMOBILIÁRIO DA 
+1ª SÉRIE DA 11ª EMISSÃO DE CERTIFICADOS DE RECEBÍVEIS IMOBILIÁRIOS 
+DA BARI SECURITIZADORA S.A. 
+ 
+ 
+[Segue na página seguinte] 
+ 
+ 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+13 
+ 
+TERMO DE SECURITIZAÇÃO DE CRÉDITOS IMOBILIÁRIOS DOS 
+ 
+ 
+ 
+CERTIFICADOS DE RECEBÍVEIS IMOBILIÁRIOS  
+DA 1ª SÉRIE DA 11ª EMISSÃO DA 
+ 
+ 
+ 
+ 
+BARI SECURITIZADORA S.A. 
+Companhia Aberta 
+CNPJ/ME nº 10.608.405/0002-41 
+ 
+ 
+ 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+14 
+ 
+TERMO DE SECURITIZAÇÃO DE CRÉDITOS IMOBILIÁRIOS DA 1ª SÉRIE DA 11ª 
+EMISSÃO 
+DE 
+CERTIFICADOS 
+DE 
+RECEBÍVEIS 
+IMOBILIÁRIOS 
+DA 
+BARI 
+SECURITIZADORA S.A. 
+Pelo presente instrumento particular e na melhor forma de direito, como companhia 
+Securitizadora emissora dos CRI (conforme abaixo definido): 
+BARI SECURITIZADORA S.A., sociedade anônima de capital aberto, com filial na 
+cidade de São Paulo, estado de São Paulo, na Rua Gomes de Carvalho, 1.356, Conjunto 
+32, Vila Olímpia, CEP 04547-005, inscrita no Cadastro Nacional das Pessoas Jurídicas do 
+Ministério da Economia (“CNPJ/ME”) sob o n° 10.608.405/0002-41, neste ato 
+representada na forma de seu Estatuto Social (“Emissora” ou “Securitizadora”); e  
+e, na qualidade de agente fiduciário nomeado nos termos da Resolução CVM nº 17/21: 
+VÓRTX DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA., 
+instituição financeira com sede situada na cidade de São Paulo, Estado de São Paulo, na 
+Rua Gilberto Sabino, nº 215, 4º andar, CEP 05425-020, inscrita no CNPJ sob o 
+nº 22.610.500/0001-88, neste ato representada na forma de seu contrato social, na 
+qualidade de agente fiduciário nomeado nos termos do artigo 26, inciso III, da Lei 14.430 
+e da Resolução CVM 17 (“Agente Fiduciário dos CRI”).  
+A Emissora e o Agente Fiduciário dos CRI, adiante designados em conjunto como “Partes” 
+e individualmente como “Parte”, firmam o presente Termo, de acordo com o artigo 22 
+da Lei 14.430, a Resolução CVM n° 60/21, bem como em consonância com o estatuto 
+social da Emissora, para formalizar a securitização dos Créditos Imobiliários 
+representados pelas CCI e a correspondente emissão dos CRI pela Emissora, de acordo 
+com as seguintes cláusulas e condições.  
+CONSIDERANDO QUE: 
+ 
+(A) 
+Em 14 de julho de 2022, a Devedora, o Agente Fiduciário das Debêntures, a 
+Servtec Investimentos e Participações Ltda. e a PGE – Guaraú Geradora de 
+Energia S.A. celebraram a “Escritura Particular da 1ª (Primeira) Emissão de 
+Debêntures Simples, da Espécie com Garantia Real, com Garantia Adicional 
+Fidejussória, em Série Única, para Distribuição Pública, com Esforços Restritos, 
+da PGE – Cascata Geradora de Energia S.A.” (“Escritura de Emissão de 
+Debêntures”), no valor total de R$35.500.000,00 (trinta e cinco milhões e 
+quinhentos mil reais), pela qual a Devedora emitiu debêntures simples, não 
+conversíveis em ações, da espécie com garantia real, com garantia adicional 
+fidejussória, em série única, para distribuição pública, com esforços restritos 
+(“Debêntures”), as quais foram subscritas, pela BR Partners; 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+15 
+ 
+ 
+(B) 
+Os recursos líquidos captados pela Devedora serão destinados integral e 
+exclusivamente nos termos da Cláusula 4.6 do presente Termo de 
+Securitização; 
+ 
+(C) 
+Pelo “Instrumento Particular de Cessão e Transferência de Debêntures”, 
+celebrado nesta data pela BR Partners, atuando como Cedente, pela Emissora, 
+atuando como Cessionária, pela Devedora, e pelo Custodiante, atuando como 
+instituição custodiante (“Contrato de Cessão Debêntures”), a BR Partners 
+cedeu, a título oneroso, a totalidade das Debêntures de sua titularidade, 
+totalmente livres e desembaraçadas de quaisquer ônus, gravames ou 
+encargos, judiciais ou extrajudiciais, à Cessionária, nos termos do Contrato de 
+Cessão Debêntures; 
+ 
+(D) 
+A Devedora, na qualidade de titular dos créditos imobiliários oriundos do 
+Contrato de Locação (conforme abaixo definido) emitiu, por meio da celebração 
+do “Instrumento Particular de Escritura de Emissão de Cédula de Crédito 
+Imobiliário Fracionária, Sem Garantia Real Imobiliária, sob a Forma Escritural 
+e Outras Avenças”, 1 (uma) cédula de crédito imobiliário fracionária 
+representativa dos Créditos Imobiliários Locação (conforme abaixo definidos);  
+ 
+(E) 
+Pelo “Instrumento Particular de Cessão e Aquisição de Créditos Imobiliários e 
+Outras Avenças”, celebrado nesta data pela Devedora, atuando como Cedente, 
+pela Emissora, atuando como cessionária, pela PGE, atuando como 
+interveniente anuente, e pelas Fiadoras, atuando como fiadoras (“Contrato de 
+Cessão de Locação”), a Devedora cedeu, a título oneroso, os créditos 
+imobiliários oriundos do Contrato de Locação, representados pela respectiva 
+CCI Locação (conforme abaixo definida), à Cessionária, nos termos do Contrato 
+de Cessão de Locação; 
+ 
+(F) 
+A Securitizadora adquiriu a totalidade das Debêntures emitidas pela Devedora 
+e dos Créditos Imobiliários Locação representados pela respectiva CCI Locação, 
+tornando-se assim titular dos Créditos Imobiliários (conforme definido abaixo), 
+de acordo com os termos da Escritura de Emissão de Debêntures e do Contrato 
+de Cessão de Locação; 
+ 
+(G) 
+A Securitizadora, nos termos do artigo 18, da Lei nº 14.430, de 3 de agosto 
+de 2022, tem por objeto a aquisição e securitização de créditos imobiliários e 
+a emissão, no mercado financeiro e de capitais, de certificados de recebíveis 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+16 
+ 
+imobiliários, podendo emitir outros títulos de crédito, realizar negócios e 
+prestar serviços compatíveis com as suas atividades; 
+ 
+(H) 
+A Emissora emitirá 1 (uma) cédula de crédito imobiliário integral 
+representativas dos Créditos Imobiliários Debêntures (conforme abaixo 
+definidos), por meio da celebração do “Instrumento Particular de Escritura de 
+Emissão de Cédula de Crédito Imobiliário Integral, Sem Garantia Real 
+Imobiliária, sob a Forma Escritural e Outras Avenças”; e 
+ 
+(I) 
+A Securitizadora tem a intenção de vincular os Créditos Imobiliários aos CRI, 
+representado pelas CCIs, nos termos da Resolução CVM 60 e da Lei 14.430, 
+para que sirvam de lastro para emissão dos certificados de recebíveis 
+imobiliários da 1ª série da 11ª emissão da Emissora (“CRI”), os quais serão 
+distribuídos por meio de oferta pública com esforços restritos de colocação, 
+nos termos da Instrução da CVM nº 476, de 16 de janeiro de 2009 (“Instrução 
+CVM 476”) e deste Termo de Securitização. 
+As Partes celebram o presente “Termo de Securitização de Crédito Imobiliário das 1ª 
+série da 11ª Emissão de Certificados de Recebíveis Imobiliários da Bari Securitizadora 
+S.A.” (“Termo de Securitização” ou “Termo”), para vincular os Créditos Imobiliários, 
+representado pelas CCIs, aos certificados de recebíveis imobiliários da 1ª série da 11ª 
+emissão da Emissora, nos termos do artigo 24 da Lei 14.430, da Instrução CVM 476, da 
+Resolução CVM 60, e das demais disposições legais aplicáveis e cláusulas abaixo 
+redigidas. 
+1. CLÁUSULA PRIMEIRA – DAS DEFINIÇÕES 
+1.1. 
+Os termos abaixo listados, no singular ou no plural, terão os significados que 
+lhes são aqui atribuídos quando iniciados com letra maiúscula no corpo deste Termo:  
+“Agente 
+Fiduciário 
+das 
+Debêntures” 
+ou 
+“Custodiante” 
+Significa a OLIVEIRA TRUST DISTRIBUIDORA DE 
+TÍTULOS E VALORES MOBILIÁRIOS S.A., instituição 
+financeira, com domicílio na cidade de São Paulo, Estado 
+de São Paulo, na Rua Joaquim Floriano, 1.052, 13º 
+andar, Itaim Bibi, CEP 04534-004, inscrita no CNPJ/ME 
+sob o número 36.113.876/0004-34. 
+“Agente 
+Fiduciário 
+dos 
+CRI” 
+Significa a VÓRTX DISTRIBUIDORA DE TÍTULOS E 
+VALORES 
+MOBILIÁRIOS 
+LTDA., 
+qualificada 
+no 
+preâmbulo deste Termo de Securitização, ou qualquer 
+outra instituição que venha a substitui-la nos termos da 
+Cláusula 10.6 abaixo, na qualidade de representante da 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+17 
+ 
+comunhão dos Titulares de CRI.  
+“Amortização dos CRI” 
+A amortização do Valor Nominal Unitário Atualizado dos 
+CRI, nos termos da Cláusula 5.6 abaixo.  
+“ANBIMA” 
+A Associação Brasileira das Entidades dos Mercados 
+Financeiro e de Capitais – ANBIMA, pessoa jurídica de 
+direito privado com sede na Cidade do Rio de Janeiro, 
+Estado do Rio de Janeiro, na Avenida República do Chile, 
+230, 
+13º 
+andar, 
+inscrita 
+no 
+CNPJ 
+sob 
+o 
+nº 34.271.171/0001-77. 
+“Anexos” 
+Os anexos ao presente Termo de Securitização, cujos 
+termos são parte integrante e complementar deste Termo 
+de Securitização para todos os fins e efeitos de direito. 
+ 
+“Assembleia de Titulares 
+de CRI” ou “Assembleia 
+Geral” 
+A assembleia geral de Titulares de CRI realizada na forma 
+da Cláusula Décima Segunda deste Termo. 
+“B3” 
+Significa a B3 S.A. – BRASIL, BOLSA, BALCÃO – 
+BALCÃO B3, com sede na cidade de São Paulo, Estado 
+de São Paulo, na Praça Antônio Prado, nº 48, 7° andar, 
+inscrita no CNPJ sob o nº 09.346.601/0001-25, a qual 
+disponibiliza sistema de registro e de liquidação 
+financeira de ativos financeiros, autorizada a funcionar 
+pelo Banco Central do Brasil e pela CVM. 
+“Banco Liquidante” 
+Significa o ITAÚ UNIBANCO S.A., instituição financeira 
+com sede na Cidade de São Paulo, Estado de São Paulo, 
+na Praça Alfredo Egydio de Souza Aranha, nº 100 – Torre 
+Itausa, inscrita no CNPJ/ME sob o nº 60.701.190/0001-
+04, 
+responsável 
+pelas 
+liquidações 
+financeiras 
+da 
+Emissora, contratado pela Emissora para operacionalizar 
+o pagamento e a liquidação de quaisquer valores devidos 
+pela Emissora aos Titulares de CRI, executados por meio 
+dos sistemas da B3.  
+“CCI Debêntures” 
+Significa a cédula de crédito imobiliário a ser emitida, nos 
+termos da Escritura de Emissão de CCI Debêntures, de 
+acordo com as normas previstas na Lei 10.931, 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+18 
+ 
+representativa da totalidade dos Créditos Imobiliários 
+Debêntures. 
+“CCI Locação” 
+Significa a cédula de crédito imobiliário a ser emitida, nos 
+termos da Escritura de Emissão de CCI Locação, de 
+acordo com as normas previstas na Lei 10.931, 
+representativa da fração dos Créditos Imobiliários 
+Locação. 
+“CCIs” ou “Cédulas de 
+Crédito Imobiliário” 
+Significam as cédulas de crédito imobiliário a serem 
+emitidas 
+pela 
+Emissora 
+e 
+pela 
+Devedora, 
+respectivamente, nos termos das Escrituras de Emissão 
+de CCI, de acordo com as normas previstas na Lei 
+10.931, representativa da integralidade dos Créditos 
+Imobiliários.  
+“CMN” 
+Conselho Monetário Nacional. 
+“CNPJ/ME” 
+O Cadastro Nacional da Pessoa Jurídica do Ministério da 
+Economia. 
+“Código ANBIMA” 
+O “Código ANBIMA para Ofertas Públicas”, em vigor 
+nesta data. 
+“Código Civil” 
+A Lei nº 10.406, de 10 de janeiro de 2002. 
+“Código de Processo Civil” 
+A Lei nº 13.105, de 16 de março de 2015. 
+“COFINS” 
+Contribuição para o Financiamento da Seguridade Social. 
+“Comunicado 
+de 
+Encerramento” 
+O comunicado de encerramento da Oferta Restrita, na 
+forma do artigo 8º da Instrução CVM 476. 
+ 
+“Comunicado de Início” 
+O comunicado de início da Oferta Restrita, na forma do 
+artigo 7º-A da Instrução CVM 476. 
+ 
+“Conta Centralizadora” 
+Significa a Conta Corrente nº 60938-7, agência 8541, 
+mantida pela Devedora, junto ao Itaú Unibanco S.A. 
+(341), mas não 
+movimentável por esta, cedida 
+fiduciariamente em favor da Emissora no âmbito do 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+19 
+ 
+Contrato de Cessão Fiduciária, na qual serão depositados 
+os Créditos Imobiliários Locação e os Direitos Creditórios. 
+“Conta 
+do 
+Patrimônio 
+Separado”  
+Significa a Conta Corrente nº 516.95-7, Agência nº 3721, 
+mantida pela Securitizadora junto ao Itaú Unibanco S.A. 
+(341), atrelada ao Patrimônio Separado dos CRI, na qual 
+serão realizados todos os pagamentos referentes aos 
+Créditos 
+Imobiliários 
+Debêntures 
+devidos 
+à 
+Securitizadora pela Devedora e para a qual serão 
+transferidos 
+os 
+Créditos 
+Imobiliários 
+Locação 
+arrecadados na Conta Centralizadora, até a quitação 
+integral de todas as obrigações relacionadas aos CRI.  
+“Contrato 
+de 
+Cessão 
+Debêntures” 
+O “Instrumento Particular de Cessão e Transferência de 
+Debêntures”, celebrado na presente data entre a BR 
+Partners, atuando como cedente, a Emissora, atuando 
+como cessionária, a Devedora e o Custodiante, na 
+qualidade de agente fiduciário das Debêntures e 
+instituição custodiante das CCIs.  
+“Contrato de Cessão de 
+Locação” 
+O “Instrumento Particular de Cessão e Aquisição de 
+Créditos Imobiliários e Outras Avenças”, celebrado na 
+presente data entre a Devedora, na qualidade de 
+cedente, a Emissora, na qualidade de Cessionária, a 
+Servtec e a PGE Guaraú, na qualidade de fiadoras, e a 
+PGE, na qualidade de interveniente anuente. 
+“Contrato de Distribuição” 
+O “Contrato de Coordenação e Distribuição, sob o Regime 
+de Garantia Firme de Colocação, de Certificados de 
+Recebíveis Imobiliários da 1ª Série da 11ª Emissão da 
+Bari Securitizadora S.A.”, a ser celebrado entre a 
+Emissora, o Coordenador Líder e a Devedora, atuando 
+como interveniente anuente.  
+“Contrato de Locação” 
+ 
+Significa o Instrumento Particular de Contrato de 
+Locação de Imóvel que entre si celebram Telefônica 
+Brasil S.A. e Paulista Geradora de Energia S.A.” 
+celebrado em 24 de março de 2020 entre a Vivo e a PGE, 
+conforme aditado em 05 de setembro de 2022 para 
+prever a cessão das obrigações da PGE para a PGE 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+20 
+ 
+Cascata, que passou a figurar no instrumento como 
+locadora.  
+“Contratos de Cessão” 
+Significa, em conjunto, (i) o Contrato de Cessão 
+Debêntures; e (ii) o Contrato de Cessão de Locação. 
+“Contratos de Garantia” 
+Significam, em conjunto, (i) o “Instrumento Particular 
+de Cessão Fiduciária de Direitos Creditórios e Outras 
+Avenças”, celebrado em 18 de julho de 2022, aditado em 
+5 de outubro de 2022, entre a Devedora e a PGE, 
+atuando como cedentes, a Securitizadora, atuando como 
+credor fiduciário, e o Agente Fiduciário das Debêntures, 
+atuando como interveniente anuente, representando os 
+debenturistas (“Contrato de Cessão Fiduciária”); e (ii) o 
+“Instrumento Particular de Alienação Fiduciária de Ações 
+em Garantia sob Condição Suspensiva e Outras 
+Avenças”, celebrado em 18 de julho de 2022, aditado em 
+5 de outubro de 2022, entre a PGE, atuando como 
+alienante, o Agente Fiduciário das Debêntures, atuando 
+como 
+interveniente 
+anuente, 
+representando 
+os 
+debenturistas, a Securitizadora, atuando como credor 
+fiduciário, e a Devedora, na qualidade de interveniente 
+anuente (“Contrato de Alienação Fiduciária de Ações”).  
+“Coordenador Líder” ou 
+“BR Partners”  
+Significa o BR PARTNERS BANCO DE INVESTIMENTO 
+S.A., instituição integrante do sistema de distribuição de 
+valores mobiliários, com sede na cidade de São Paulo, 
+Estado de São Paulo, na Avenida Brigadeiro Faria Lima, 
+nº 3.732, 28º Andar, Itaim Bibi, CEP 04.538-132, inscrita 
+no CNPJ/ME sob o nº 13.220.493/0001-17.  
+“CPF/ME” 
+O Cadastro Nacional de Pessoas Físicas do Ministério da 
+Economia. 
+“Créditos do Patrimônio 
+Separado” 
+Significa (i) todos os valores e créditos decorrentes dos 
+Créditos Imobiliários representados pelas CCIs e oriundos 
+das Debêntures e do Contrato de Locação; (ii) a Conta do 
+Patrimônio Separado e todos os valores que venham a ser 
+depositados na Conta do Patrimônio Separado, incluindo o 
+Fundo de Despesas e Fundo de Reserva; (iii) as Garantias; 
+bem como (iv) todos os bens e/ou direitos decorrentes dos 
+itens (i) a (iii) acima, conforme aplicável, que integram o 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+21 
+ 
+Patrimônio Separado dos CRI da presente Emissão. 
+ 
+“Créditos Imobiliários” 
+Significa, em conjunto: (i) os Créditos Imobiliários 
+Debêntures; e (ii) os Créditos Imobiliários Locação. 
+"Créditos 
+Imobiliários 
+Debêntures" 
+ 
+Significam os créditos imobiliários relativos às debêntures 
+simples, não conversíveis em ações, da espécie com 
+garantia real, com garantia adicional fidejussória, em série 
+única, para distribuição pública, com esforços restritos, 
+nos termos da Escritura de Emissão de Debêntures e 
+demais acessórios devidos no âmbito das Debêntures a 
+partir da Data de Emissão das Debêntures.  
+ 
+"Créditos 
+Imobiliários 
+Locação" 
+Significa o fluxo da totalidade dos aluguéis, devidos a 
+partir da data de início do prazo da locação, da Multa 
+Compensatória (Conforme definido no Contrato de Cessão 
+de Locação) e de todos e quaisquer outros direitos 
+creditórios devidos pela Locatária ou titulados pela 
+Devedora por força do Contrato de Locação, incluindo 
+principal e acessórios, tais como, mas não limitados a, 
+atualização monetária, juros remuneratórios, encargos 
+moratórios, 
+demais 
+encargos 
+contratuais 
+e 
+legais, 
+seguros, penalidades, multas e/ou indenizações (inclusive 
+em caso de desapropriação).  
+ 
+ 
+“CRI” 
+Os Certificados de Recebíveis Imobiliários da 1ª Série da 
+11ª Emissão, emitidos pela Emissora com lastro nos 
+Créditos Imobiliários representados pelas CCIs, nos 
+termos do artigo 6º da Lei 9.514 e do artigo 20 da Lei 
+14.430, e ofertados publicamente, sob regime de 
+garantia firme de colocação.  
+“CRI em Circulação” 
+Para fins de quórum, todos os CRI subscritos e 
+integralizados, excluídos aqueles mantidos em tesouraria 
+pela Emissora, e os de titularidade da Devedora e/ou das 
+Fiadoras e de sociedades ligadas à Devedora e/ou às 
+Fiadoras, assim entendidas as empresas que sejam 
+subsidiárias, controladas, direta ou indiretamente, 
+empresas sob controle comum ou qualquer de seus 
+diretores, conselheiros, acionistas ou pessoa que esteja 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+22 
+ 
+em situação de conflito de interesses, para fins de 
+determinação de quórum em assembleias.  
+“CSLL” 
+A Contribuição Social sobre o Lucro Líquido. 
+“CVM”  
+A Comissão de Valores Mobiliários. 
+“Data de Amortização dos 
+CRI” 
+Cada uma das datas de pagamento da Amortização dos 
+CRI, conforme tabela prevista no Anexo I deste Termo 
+de Securitização. 
+“Data de Aniversário” 
+A data de cada pagamento, conforme tabela prevista no 
+Anexo I. 
+“Data de Emissão das 
+Debêntures” 
+A data de emissão das Debêntures, qual seja, 15 de julho 
+de 2022. 
+“Data de Emissão dos 
+CRI” 
+A data de emissão dos CRI, qual seja, o dia 5 de outubro 
+de 2022. 
+“Data de Integralização” 
+Qualquer 
+data 
+em 
+que 
+ocorra 
+a 
+subscrição 
+e 
+integralização de CRI, à vista e em moeda corrente 
+nacional, no ato da subscrição pelos Investidores. 
+“Data de Pagamento da 
+Remuneração” 
+Considerar-se-á data de pagamento da remuneração, as 
+datas previstas no Anexo I a este Termo de 
+Securitização, observadas as hipóteses de Resgate 
+Antecipado dos CRI e liquidação do Patrimônio Separado, 
+previstas neste Termo de Securitização.  
+“Data de Pagamento dos 
+CRI” 
+Data de Pagamento dos CRI conforme Anexo I deste 
+Termo de Securitização.  
+“Data de Vencimento dos 
+CRI” 
+A data de vencimento dos CRI, ou seja, 17 de julho de 
+2036, observadas as hipóteses de Resgate Antecipado 
+dos CRI e liquidação do Patrimônio Separado, previstas 
+neste Termo de Securitização. 
+“Debêntures” 
+As 35.500 (trinta e cinco mil e quinhentas) debêntures 
+simples, não conversíveis em ações, da espécie com 
+garantia real, com garantia adicional fidejussória, em série 
+única, para distribuição pública, com esforços restritos, 
+nos termos da Escritura de Emissão de Debêntures, da 1ª 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+23 
+ 
+emissão da Devedora no âmbito da Escritura de Emissão 
+de Debêntures (conforme definido abaixo). 
+ 
+ 
+“Despesas” 
+São as despesas do Patrimônio Separado, conforme 
+descritas na Cláusula Décima Terceira. 
+“Despesas Adicionais” 
+Tem o significado atribuído na Cláusula 13.10.9. 
+“Despesas Recorrentes” 
+Tem o significado atribuído na Cláusula 13.10.8. 
+“Devedora” 
+ou 
+“PGE 
+Cascata” 
+Significa a PGE CASCATA GERADORA DE ENERGIA 
+S.A., por ações sem registro de companhia aberta perante 
+a CVM, com sede na cidade de São Paulo, Estado de São 
+Paulo, na Rua Iguatemi, n° 192 – Conj. 132 – Sala 8 – 
+Itaim Bibi, CEP 01451-010, inscrita no CNPJ/ME sob o nº 
+42.914.980/0001-88, 
+com 
+seus 
+atos 
+constitutivos 
+devidamente 
+arquivados 
+na 
+JUCESP 
+sob 
+o 
+NIRE 
+35300573773;  
+ 
+“Dia Útil” ou “Dias Úteis” 
+Significa qualquer dia exceto sábados, domingos ou 
+feriados declarados nacionais. Quando a indicação de 
+prazo 
+contado 
+por 
+dia 
+no 
+presente 
+Termo 
+de 
+Securitização não vier acompanhada da indicação de “dia 
+útil”, entende-se que o prazo é contado em dias corridos.  
+“Documentos da 
+Operação” 
+Significa, em conjunto: (i) a Escritura de Emissão de 
+Debêntures; (iii) o Contrato de Locação; (v) a Escritura 
+de Emissão de CCI Debêntures; (vi) a Escritura de 
+Emissão de CCI Locação; (vii) os Contratos de Cessão; 
+(viii) os Contratos de Garantia; (ix) o Contrato de 
+Distribuição; (x) o presente Termo de Securitização; 
+(xi) as declarações dos investidores profissionais que 
+vierem a subscrever aos CRI; (xii) a declaração de 
+veracidade a ser emitida pela PGE Cascata e pelas 
+Fiadoras; (xiii) as declarações exigidas pela Escritura de 
+Emissão de Debêntures e pela Resolução CVM nº 60; e 
+(xiv) os boletins de subscrição dos CRI.  
+“Emissão” 
+A presente emissão dos CRI, a qual constitui a 1ª Série 
+da 
+11ª 
+Emissão 
+de 
+Certificados 
+de 
+Recebíveis 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+24 
+ 
+Imobiliários da Bari Securitizadora S.A., objetos do 
+presente Termo de Securitização. 
+“Emissora” ou 
+“Securitizadora” 
+A BARI SECURITIZADORA S.A., acima qualificada, na 
+qualidade de emissora dos CRI. 
+“Encargos Moratórios” 
+Os valores devidos em caso de impontualidade no 
+pagamento de quaisquer parcelas dos CRI devidas em 
+decorrência de atraso no pagamento dos Créditos 
+Imobiliários pela Devedora, hipótese em que serão 
+devidos aos Titulares de CRI os encargos moratórios 
+previstos na Cláusula 4.17 da Escritura de Emissão de 
+Debêntures, independentemente de aviso, notificação ou 
+interpelação judicial ou extrajudicial (i) juros de mora de 
+1% (um por cento) ao mês calculados pro rata die, desde 
+a data de inadimplemento até a data do efetivo 
+pagamento; (ii) multa não compensatória de 2% (dois 
+por cento); e (iii) atualização monetária pela variação 
+acumulada do IPCA/IBGE. 
+“Escritura de Emissão de 
+Debêntures” 
+Significa o “Instrumento Particular de Escritura da 1ª 
+Emissão de Debêntures Simples, Não Conversíveis em 
+Ações, da Espécie com Garantia Real, com Garantia 
+Adicional Fidejussória, em Série Única, para Distribuição 
+Pública com Esforços Restritos, da PGE – Cascata 
+Geradora de Energia S.A.”, celebrada em 14 de julho de 
+2022 e aditada em 5 de outubro de 2022, entre a 
+Devedora, atuando como emissora, o Agente Fiduciário 
+das Debêntures, e a Servtec e a PGE Guaraú, atuando 
+como fiadoras.  
+“Escritura de Emissão de 
+CCI Debêntures” 
+Significa o “Instrumento Particular de Emissão de Cédula 
+de Crédito Imobiliário Integral, sem Garantia Real 
+Imobiliária, sob a Forma Escritural e Outras Avenças”, 
+celebrado na presente data entre a Securitizadora, 
+atuando como Emitente, o Custodiante, atuando como 
+instituição custodiante, e a Devedora, atuando como 
+interveniente anuente, por meio do qual a CCI foi emitida 
+para 
+representar 
+os 
+correspondentes 
+Créditos 
+Imobiliários Debêntures, nos termos da Lei 14.430.  
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+25 
+ 
+“Escritura de Emissão de 
+CCI Locação” 
+Significa o “Instrumento Particular de Emissão de Cédula 
+de Crédito Imobiliário Fracionária, sem Garantia Real 
+Imobiliária, sob a Forma Escritural e Outras Avenças”, 
+celebrado na presente data entre a Devedora, atuando 
+como 
+Emitente, 
+a 
+Emissora, 
+atuando 
+como 
+securitizadora, o Custodiante, atuando como instituição 
+custodiante e a PGE, atuando como interveniente 
+anuente, por meio do qual a CCI Locação foi emitida para 
+representar os correspondentes Créditos Imobiliários 
+Locação, nos termos da Lei 14.430.  
+“Escriturador” 
+Significa o ITAÚ CORRETORA DE VALORES S.A., 
+instituição financeira, inscrita no CNPJ/ME sob o nº 
+61.194.353/0001-64, com sede na Cidade de São Paulo, 
+Estado de São Paulo, na Av. Brigadeiro Faria Lima, nº 
+3.400, 10º andar, CEP 04.538-132, responsável pela 
+escrituração dos CRI da Emissora. 
+“Escrituras de Emissão de 
+CCI” 
+Significa, em conjunto: (i) a Escritura de Emissão de CCI 
+Debêntures; e (ii) a Escritura de Emissão de CCI 
+Locação. 
+“Evento 
+de 
+Recompra 
+Compulsória Automática” 
+e “Evento de Recompra 
+Compulsória 
+Não-
+Automática” 
+Os eventos que podem ensejar a recompra compulsória 
+automática e não automática dos CRI, conforme 
+previstos no Contrato de Cessão de Locação.  
+“Eventos de Liquidação do 
+Patrimônio Separado” 
+Os eventos que poderão ensejar a assunção imediata da 
+administração do Patrimônio Separado pelo Agente 
+Fiduciário dos CRI e a sua consequente liquidação em 
+favor dos Titulares de CRI, conforme previstos deste 
+Termo de Securitização. 
+“Eventos de Vencimento 
+Antecipado” 
+Os eventos que podem ensejar o vencimento antecipado 
+automático 
+ou 
+não 
+automático 
+das 
+Debêntures, 
+conforme previstos nos itens 6.1 e 6.2 da Escritura de 
+Emissão de Debêntures, bem como os eventos que 
+podem ensejar a recompra compulsória dos Créditos 
+Imobiliários Locação, conforme previstos nos itens 5.1.1 
+e 5.1.2 do Contrato de Cessão de Locação.  
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+26 
+ 
+“Fiadoras” 
+Significam, em conjunto, (i) SERVTEC INVESTIMENTOS 
+E PARTICIPAÇÕES LTDA., sociedade limitada, com sede 
+na cidade de São Paulo, na Rua Iguatemi nº 192, 13° 
+andar, Conj. 131, Sala 01, Itaim Bibi, inscrita no CNPJ/ME 
+sob o número 35.223.866/0001-46 (“Servtec”); e (ii) a 
+PGE Guaraú.  
+ 
+“Fundo de Despesas” 
+Fundo para o pagamento das Despesas a ser constituído 
+na Conta do Patrimônio Separado, no valor total de 
+R$ 80.000,00 (oitenta mil reais).  
+ 
+“Fundo de Reserva” 
+O fundo de reserva, que será constituído pela Devedora 
+em até 90 (noventa) dias antes da primeira Data de 
+Pagamento da Remuneração no âmbito dos CRI para 
+cobrir eventual inadimplemento de obrigações pecuniárias 
+por parte da Devedora no âmbito dos CRI e para 
+pagamento das Despesas de insuficiência do Fundo de 
+Despesas e inadimplemento da obrigação de pagamento 
+destas pela Devedora. Este fundo e será formado 
+incialmente mediante aporte de recursos na Conta do 
+Patrimônio Separado, no valor mínimo equivalente às 3 
+(três) próximas parcelas subsequentes de pagamento dos 
+CRI.  
+ 
+“Garantia Fidejussória” 
+A garantia fidejussória de fiança prestada pelas Fiadoras, 
+descrita 
+na 
+Cláusula 
+Oitava 
+deste 
+Termo 
+de 
+Securitização. 
+“Garantia Firme” 
+A garantia firme prestada pelo Coordenador Líder para a 
+colocação dos CRI equivalentes a R$39.282.263,91 
+(trinta e nove milhões, duzentos e oitenta e dois mil, 
+duzentos e sessenta e três reais e noventa e um 
+centavos) na primeira Data de Integralização, no âmbito 
+da Oferta Restrita.  
+“Garantias” 
+Significam as Garantias Reais e a Garantia Fidejussória, 
+em conjunto.  
+“Garantias Reais” 
+As garantias descritas na Cláusula Oitava deste Termo 
+de Securitização.  
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+27 
+ 
+“IBGE” 
+Instituto Brasileiro de Geografia e Estatística. 
+“Imóvel 
+Lastro” 
+ou 
+“Imóvel” 
+Significa o imóvel localizado no município de Mairiporã, 
+na região da derivação da água do Reservatório 
+Atibainha para a calha do Rio Juqueri, no terreno 
+localizado na Estrada do Rio Acima, s/nº, CEP 7600-000, 
+no município de Mairiporã, estado de São Paulo. Inicia 
+pelo ponto AJ, de coordenadas 7.424.770,548-N e 
+343.863,878-E; daí com ângulo interno de 178º28’55’’ e 
+distância de 6,44 metros segue até o ponto AK, de 
+coordenadas 7.424.773,518-N e 343.858,161-E; daí 
+com ângulo interno 164º39’22’’ e distância de 4,17 segue 
+até o ponto AM, de coordenadas 7.424.779,515-N e 
+343.849,609-E; daí com ângulo interno de 187º1’16’’ e 
+distância de 8,50 metros segue até o ponto AN, de 
+coordenadas 7.424.785,727-N e 343.843,813-E; daí o 
+ângulo interno de 179º47’34’’ e distância de 6,48 metros 
+segue até o ponto AO, de coordenadas 7.424.790,614-N 
+e 343.839,559-E; daí com o ângulo interno de 80º27’42’’ 
+e distância de 44,34 metros segue até o ponto BI, de 
+coordenadas 7.424.757,547-N e 343.807,577-E; daí 
+com ângulo interno de 178º18’12’’ e distância de 22,69 
+metros segue até o ponto BJ, de coordenadas 
+7.424.740,094-N e 343.822,072-E; daí com ângulo 
+interno de 150º53’59’’ e distância de 10,68 metros segue 
+até o ponto BK, de coordenadas 7.424.732,888-N e 
+343.829,960-E; daí com ângulo interno de 137º47’40’’ e 
+distância 6,18 metros segue até o ponto BL, de 
+coordenadas 7.424.727,031-N e 343.831,918-E; daí 
+com ângulo interno de 122º49’8’’ e distância de 1,83 
+metros segue até o ponto BM, de coordenadas 
+7.424.725,396-N e 343.831,200-E; daí com ângulo 
+interno de 171º53’57’’ e distância de 3,82 metros segue 
+até o ponto BN, de coordenadas 7.424.722,208-N e 
+343.833,307-E; daí com ângulo interno de 161º55’46’’ e 
+distância de 12,92 metros segue até o ponto BO, de 
+coordenadas 7.424.712,225-N e 343.841,512-E; daí 
+com ângulo interno de 165º40’7’’ e distância de 36,94 
+metros segue até o ponto BP, de coordenadas 
+7.424.677,795-N e 343.854,888-E; daí com ângulo 
+interno de 26º46’04’’ e distância de 93,19 metros segue 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+28 
+ 
+até o ponto AJ, início desta descrição perimetral 
+encerrando a área de 2.800,00 m2 (dois mil e oitocentos 
+metros quadrados)”. Esse imóvel é parte de área maior 
+objeto da matrícula nº 35.446, do Ofício de Registro de 
+Imóveis da Cidade de Mairiporã, Estado de São Paulo. 
+(Não consta o cadastramento deste imóvel na Prefeitura 
+de Mairiporã ou no INCRA), conforme consta na 
+matrícula constante no Anexo VI a este Termo. O direito 
+real de uso do Imóvel foi concedido pela Companhia de 
+Saneamento Básico do Estado de São Paulo – SABESP 
+(“SABESP”) à PGE, por meio do “Instrumento Particular 
+de Concessão de Direito Real de Uso e Concessão de Uso 
+de Imóveis – SABESP”, celebrado entre a SABESP, na 
+qualidade de concedente, e a PGE, na qualidade de 
+concessionária, em 01 de dezembro de 2014 (“Contrato 
+de Concessão”). 
+“Instrução CVM 476” 
+A Instrução CVM nº 476, de 16 de janeiro de 2009. 
+“Investidores” 
+Os investidores, pessoas físicas ou jurídicas, fundos de 
+investimentos, 
+ou 
+quaisquer 
+outros 
+veículos 
+de 
+investimento que possam investir em certificados de 
+recebíveis imobiliários, desde que se enquadrem no 
+conceito de Investidor Qualificado ou de Investidor 
+Profissional, nos termos da Resolução CVM 30. 
+ 
+“Investimentos 
+Permitidos” 
+Significam 
+as 
+aplicações 
+financeiras 
+permitidas, 
+realizadas 
+com 
+os 
+valores 
+mantidos 
+na 
+Conta 
+Centralizadora e da Conta do Patrimônio Separado e que 
+deverão ser resgatáveis de maneira que estejam 
+imediatamente disponíveis nas referidas contas, quais 
+sejam: (i) cédulas de depósito bancário; e (ii) operações 
+compromissadas com liquidez diária, emitidos pelo Itaú 
+Unibanco S.A.  
+“Investidores 
+Profissionais” 
+Os investidores que atendam às características de 
+investidor profissional, assim definidos nos termos do 
+artigo 11 da Resolução CVM 30.  
+“Investidores 
+Os investidores que atendam às características de 
+investidor qualificado, assim definidos nos termos do 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+29 
+ 
+Qualificados” 
+artigo 12 da Resolução CVM 30.  
+“IOF/Câmbio” 
+O Imposto sobre Operações Financeiras de Câmbio. 
+“IOF/Títulos” 
+O Imposto sobre Operações Financeiras com Títulos e 
+Valores Mobiliários. 
+“IPCA” 
+O Índice Nacional de Preços ao Consumidor Amplo – 
+IPCA, divulgado pelo Instituto Brasileiro de Geografia e 
+Estatística – IBGE. 
+“IRPJ” 
+O Imposto de Renda da Pessoa Jurídica.  
+“IRRF” 
+O Imposto de Renda Retido na Fonte. 
+“ISS” 
+O Imposto Sobre Serviços de qualquer natureza. 
+“JUCESP” 
+A Junta Comercial do Estado de São Paulo. 
+“Lei 8.981” 
+A Lei nº 8.981, de 20 de janeiro de 1995. 
+ 
+“Lei 10.931” 
+A Lei nº 10.931, de 2 de agosto de 2004. 
+ 
+“Lei 11.033” 
+A Lei nº 11.033, de 21 de dezembro de 2004. 
+ 
+“Lei 14.430” 
+A Lei nº 14.430, de 3 de agosto de 2022.  
+ 
+“Lei das Sociedades por 
+Ações” 
+A Lei nº 6.404, de 15 de dezembro de 1976. 
+“Locatária” ou “Vivo” 
+Significa a TELEFÔNICA BRASIL S.A., sociedade 
+anônima, com sede na Av. Engenheiro Luiz Carlos 
+Berrini, nº 1.376, Bairro Cidade Monções, Cidade de São 
+Paulo, Estado de São Paulo - SP, inscrita no CNPJ/ME sob 
+o nº 02.558.157/0001-62. 
+“MDA” 
+O MDA - Módulo de Distribuição de Ativos, administrado e 
+operacionalizado pela B3. 
+ 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+30 
+ 
+“Normas Anticorrupção” 
+Normas relativas a atos de corrupção em geral e atos 
+lesivos à administração pública, nacionais e estrangeiras, 
+incluindo, mas não se limitando às previstas na a Lei n.º 
+12.846, de 1º de agosto de 2013, Decreto Federal 
+nº 11.129, de 11 de julho de 2022 (“Decreto 11.129”), 
+Lei n.º 8.429, de 2 de junho de 1992, Lei n.º 8.666, de 
+21 de junho de 1993 e Lei n.º 13.303, de 30 de junho de 
+2016 e do Foreign Corrupt Practices Act (FCPA), da OECD 
+Convention on Combating Bribery of Foreign Public 
+Officials in International Business Transactions e do UK 
+Bribery Act (UKBA). 
+“Obrigações Garantidas” 
+Significam, em conjunto, o cumprimento (a) de todas as 
+obrigações, principais e/ou acessórias, presentes e/ou 
+futuras assumidas pela PGE Cascata perante os 
+Debenturistas no âmbito da Escritura de Emissão de 
+Debêntures, incluindo, mas não se limitando, ao 
+pagamento do Valor Nominal Unitário (conforme definido 
+na Escritura de Emissão de Debêntures) e/ou do Valor 
+Nominal Unitário Atualizado das Debêntures (conforme 
+definido na Escritura de Emissão de Debêntures), Juros 
+Remuneratórios das Debêntures (conforme definido na 
+Escritura de Emissão de Debêntures), Prêmio de Resgate 
+Antecipado Facultativo Total (conforme definido na 
+Escritura 
+de 
+Emissão 
+de 
+Debêntures), 
+Encargos 
+Moratórios (conforme definido na Escritura de Emissão 
+de Debêntures) e demais montantes de qualquer 
+natureza devidos aos Debenturistas no âmbito da 
+Escritura de Emissão de Debêntures e dos demais 
+Documentos da Oferta (conforme definido na Escritura 
+de Emissão de Debêntures), incluindo ainda, sem 
+limitação, penalidades, indenizações, tributos, taxas, 
+despesas, custas, honorários advocatícios razoáveis 
+(contratuais ou arbitrados em juízo), comissões e demais 
+encargos contratuais e legais previstos, bem como todo 
+e 
+qualquer 
+custo 
+ou 
+despesa 
+incorrido 
+pelos 
+Debenturistas 
+em 
+decorrência 
+de 
+processos, 
+procedimentos 
+e/ou 
+outras 
+medidas 
+judiciais 
+ou 
+extrajudiciais necessários à salvaguarda dos direitos e 
+prerrogativas 
+dos 
+Debenturistas 
+no 
+âmbito 
+dos 
+Documentos da Oferta, conforme venham a ser 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+31 
+ 
+prorrogados, alterados e/ou aditados de tempos em 
+tempos; (b) cumprimento fiel e integral de todas as 
+obrigações, principais e acessórias, presentes e futuras, 
+assumidas e que venham a ser assumidas pela PGE 
+Cascata no Contrato de Cessão de Locação, incluindo, 
+mas não se limitando ao pagamento da totalidade do 
+Valor de Recompra Compulsória (conforme definido no 
+Contrato de Cessão de Locação), Multa Indenizatória 
+(conforme definida no Contrato de Cessão de Locação), 
+e das demais obrigações pecuniárias da Devedora 
+previstas no Contrato de Cessão de Locação, bem como 
+(c) de todas obrigações de ressarcimento de toda e 
+qualquer importância que o Agente Fiduciário das 
+Debêntures e/ou a Emissora e/ou o Agente Fiduciários 
+dos CRI e/ou os titulares dos CRI venham a desembolsar 
+em virtude da constituição, manutenção e/ou eventual 
+excussão das Garantias Reais e todos e quaisquer 
+tributos 
+e 
+despesas 
+judiciais 
+e/ou 
+extrajudiciais 
+incidentes sobre a excussão das Garantias Reais 
+(conforme definido abaixo), nos termos dos respectivos 
+contratos, do Contrato de Cessão e da Escritura de 
+Emissão de Debêntures (em conjunto, e, quando 
+referidas em conjunto com as Obrigações Garantidas 
+Debêntures, as “Obrigações Garantidas”). 
+“Oferta de Resgate 
+Antecipado” 
+A oferta irrevogável de resgate antecipado total dos CRI 
+feita pela Emissora, nos termos do Edital de Oferta de 
+Resgate Antecipado, com o consequente resgate dos CRI 
+dos Titulares de CRI que aderirem à Oferta de Resgate 
+Antecipado.  
+“Oferta Restrita” 
+A oferta pública com esforços restritos de colocação dos 
+CRI, realizada nos termos da Instrução CVM 476 e da 
+Resolução CVM 60, a qual (i) será destinada aos 
+Investidores Profissionais; (ii) será intermediada pelo 
+Coordenador Líder; e (iii) estará automaticamente 
+dispensada de registro perante a CVM. 
+“Operação de 
+Securitização” 
+A operação de securitização de recebíveis do imobiliários 
+que resultará na emissão dos CRI aos quais os Créditos 
+Imobiliários serão vinculados como lastro. 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+32 
+ 
+“Participantes Especiais” 
+As 
+outras 
+instituições 
+integrantes 
+do 
+sistema 
+de 
+distribuição, habilitadas e autorizadas pela CVM para 
+participar da distribuição de títulos e valores mobiliários, 
+nos termos da legislação em vigor, que venham a ser 
+convidadas pelo Coordenador Líder para participar do 
+processo de distribuição dos CRI, nos termos do Contrato 
+de Distribuição e de cada Termo de Adesão, a ser celebrado 
+com cada Participante Especial. 
+ 
+“Patrimônio Separado” 
+O patrimônio único e indivisível em relação aos CRI, 
+constituído pelos Créditos do Patrimônio Separado dos 
+CRI, em decorrência da instituição do Regime Fiduciário 
+dos CRI, o qual não se confunde com o patrimônio 
+comum da Emissora e destina-se exclusivamente à 
+liquidação dos CRI aos quais está afetado, bem como ao 
+pagamento dos respectivos custos de administração, 
+despesas e obrigações fiscais da Emissão dos CRI, nos 
+termos deste Termo de Securitização e do artigo 27 da 
+Lei 14.430. 
+“Período de Capitalização” 
+Como sendo o intervalo de tempo que se inicia (i) na 
+primeira Data de Integralização (inclusive) e termina na 
+Data de Pagamento da Remuneração (exclusive) 
+imediatamente subsequente, no caso do primeiro 
+Período de Capitalização; ou (ii) na Data de Pagamento 
+da Remuneração (inclusive), e termina na Data de 
+Pagamento 
+da 
+Remuneração 
+imediatamente 
+subsequente ou na Data de Vencimento (exclusive), 
+conforme 
+o 
+caso, 
+para 
+os 
+demais 
+Períodos 
+de 
+Capitalização. Cada Período de Capitalização sucede o 
+anterior sem solução de continuidade, até a Data de 
+Vencimento ou a data do resgate antecipado dos CRI, 
+conforme o caso. 
+“PGE” 
+Significa a PAULISTA GERADORA DE ENERGIA S.A., 
+companhia sem registro de companhia aberta perante a 
+CVM, com sede na Rua Iguatemi, n° 192 – Conj. 132 – 
+Sala 8 – Itaim Bibi, CEP 01451-010, na Cidade de São 
+Paulo, Estado de São Paulo, inscrita no CNPJ/ME sob o 
+nº 10.369.246/0001-99. 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+33 
+ 
+“PIS” 
+Contribuição ao Programa de Integração Social. 
+“Preço de Integralização” 
+Na primeira Data de Integralização, o Valor Nominal 
+Unitário de cada CRI; e após a primeira Data de 
+Integralização, o montante correspondente ao Valor 
+Nominal Unitário, acrescido da respectiva Remuneração 
+pro-rata 
+temporis 
+desde 
+a 
+primeira 
+Data 
+de 
+Integralização até a data da efetiva integralização, nos 
+termos da Cláusula Quarta do presente Termo de 
+Securitização. 
+“Regime Fiduciário” 
+ 
+O regime fiduciário instituído pela Emissora sobre os 
+Créditos Imobiliários representados pelas CCIs e pelas 
+Garantias, conforme declarado por declaração assinada 
+nos moldes do Anexo X a este Termo de Securitização, 
+bem como todos e quaisquer direitos, garantias, 
+privilégios, preferências, prerrogativas e ações inerentes 
+aos Créditos Imobiliários, tais como multas, juros, 
+penalidades, 
+indenizações 
+e 
+demais 
+acessórios 
+eventualmente 
+devidos, 
+originados 
+dos 
+Créditos 
+Imobiliários, da Conta do Patrimônio Separado e das 
+Garantias, na forma do artigo 24 da Lei 14.430. 
+“Remuneração” 
+Tem o significado atribuído na Cláusula 5.2 abaixo. 
+“Remuneração 
+das 
+Debêntures” 
+Sobre o Valor Nominal Unitário Atualizado das Debêntures 
+incidirão juros remuneratórios, correspondente a 8,3036% 
+(oito inteiros e três mil e trinta e seis décimos de milésimos 
+por cento) ao ano. A Remuneração das Debêntures 
+utilizará base 252 (duzentos e cinquenta e dois) Dias Úteis 
+e será calculada de forma exponencial e cumulativa pro 
+rata temporis, por Dias Úteis decorridos, incidentes sobre 
+o Valor Nominal Unitário Atualizado das Debêntures desde 
+a Primeira Data de Integralização das Debêntures ou da 
+Data de Pagamento da Remuneração das Debêntures 
+(conforme 
+abaixo 
+definida) 
+imediatamente 
+anterior, 
+conforme o caso, paga ao final de cada Período de 
+Capitalização ou na data do efetivo pagamento das 
+Debêntures resultante de Oferta de Resgate Antecipado, 
+na data de um eventual Resgate Antecipado Facultativo 
+Total ou, ainda, na data de pagamento decorrente de 
+vencimento antecipado, em razão da ocorrência de um dos 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+34 
+ 
+Eventos de Vencimento Antecipado descritos na Escritura 
+de Emissão de Debêntures, o que ocorrer primeiro. 
+ 
+“Resgate Antecipado” 
+O resgate antecipado dos CRI vinculados ao presente 
+Termo de Securitização, nos termos da Cláusula 6.1 
+abaixo. 
+“Resgate 
+Antecipado 
+Obrigatório dos CRI” 
+Tem o significado definido na Cláusula 6.1.1. abaixo 
+“Resolução CVM 17” 
+A Resolução da CVM n° 17, de 9 de fevereiro de 2021. 
+“Resolução CVM 30” 
+A Resolução da CVM nº 30, de 11 de maio de 2021. 
+“Resolução CVM 44” 
+A Resolução da CVM nº 44, de 23 de agosto de 2021. 
+“Resolução CVM 60” 
+A Resolução da CVM nº 60, de 23 de dezembro de 2021. 
+“Resolução CVM 80” 
+A Resolução da CVM nº 80, de 29 de março de 2021. 
+“RFB” 
+Receita Federal do Brasil. 
+“SPEs” 
+Significa, em conjunto com a PGE Cascata, a PGE Guaraú 
+Geradora de Energia S.A., sociedade por ações sem 
+registro de companhia aberta perante a CVM, com sede 
+na Rua Iguatemi nº 192, 13° andar, cj. 132, Itaim Bibi, 
+CEP 01451-010, na Cidade de São Paulo, Estado de São 
+Paulo, inscrita no CNPJ/ME) sob o nº 43.261.542/0001-
+20 (“PGE Guaraú”). 
+“Spread” 
+O valor equivalente a 8,3036% (oito inteiros e três mil e 
+trinta e seis décimos de milésimos por cento) ao ano, 
+base 252 (duzentos e cinquenta e dois) Dias Úteis, 
+conforme fórmula prevista na Cláusula 5.2 abaixo.  
+“Taxa Substitutiva” 
+O novo parâmetro de remuneração a ser aplicado, no 
+caso de extinção, indisponibilidade temporária ou 
+ausência de apuração do IPCA, ou, ainda, no caso de sua 
+extinção ou impossibilidade de sua aplicação por 
+imposição legal ou determinação judicial, conforme 
+disposto na Cláusula 5.1.2. 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+35 
+ 
+“Taxa de Administração” 
+A taxa a ser paga pela Devedora à Emissora pela 
+administração do Patrimônio Separado, no valor de 
+R$ 3.200,00 (três mil e duzentos reais) por mês, a ser 
+paga anualmente no 1º (primeiro) Dia Útil contado da 
+primeira Data de Integralização dos CRI, e as demais 
+serem pagas anualmente, nas mesmas datas dos anos 
+subsequentes, até o resgate total dos CRI. A referida 
+despesa será acrescida dos seguintes impostos: ISS, 
+CSLL, PIS, COFINS, IRRF e quaisquer outros tributos que 
+venham a incidir sobre os valores, conforme o caso, nas 
+alíquotas vigentes na data de cada pagamento, bem 
+como atualizadas monetariamente pelo.  
+“Termo” ou “Termo de 
+Securitização”  
+o 
+presente 
+“Termo 
+de 
+Securitização 
+de 
+Crédito 
+Imobiliário da 1ª série da 11ª Emissão de Certificados de 
+Recebíveis Imobiliários da Bari Securitizadora S.A.” e 
+seus eventuais aditamentos  
+“Titulares de CRI” 
+ 
+Os Investidores que tenham subscrito e integralizado os 
+CRI no âmbito da Oferta Restrita ou qualquer outro 
+investidor que venha a ser titular de CRI. 
+“Valor da Cessão” 
+Conforme disposto na Cláusula 13.2. 
+“Valor Mínimo do Fundo 
+de Reserva” 
+O valor equivalente às 3 (três) próximas parcelas 
+subsequentes de pagamento dos CRI. 
+“Valor Nominal Unitário” 
+O valor nominal unitário de cada CRI, na Data de 
+Emissão, qual seja R$ 1.007,93533771 (mil e sete reais 
+e noventa e três centavos), na primeira Data de 
+Integralização.  
+“VX Informa” 
+A 
+plataforma 
+digital 
+disponibilizada 
+pelo 
+Agente 
+Fiduciário 
+dos 
+CRI 
+em 
+seu 
+website 
+(https://vortx.com.br), 
+para 
+comprovação 
+do 
+cumprimento 
+das 
+obrigações 
+assumidas 
+neste 
+instrumento e nos demais Documentos da Operação, 
+referentes ao envio de documentos e informações 
+periódicas. Para a realização do cadastro é necessário 
+acessar https://portal.vortx.com.br/register e solicitar 
+acesso ao sistema.  
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+36 
+ 
+1.2. 
+Exceto se expressamente indicado: (i) palavras e expressões em maiúsculas, 
+não definidas neste Termo de Securitização, terão o significado previsto acima; e (ii) o 
+masculino incluirá o feminino e o singular incluirá o plural. 
+1.3. 
+Todos os prazos aqui estipulados serão contados em dias corridos, exceto se 
+expressamente indicado de modo diverso. Na hipótese de qualquer data aqui prevista 
+não ser Dia Útil, haverá prorrogação para o primeiro Dia Útil subsequente, sem qualquer 
+penalidade. 
+2. CLÁUSULA SEGUNDA – DO OBJETO E DOS CRÉDITOS IMOBILIÁRIOS 
+2.1. 
+Vinculação dos Créditos Imobiliários aos CRI: A Emissora realiza, neste ato, 
+em caráter irrevogável e irretratável, a vinculação dos Créditos Imobiliários, 
+representados pelas CCIs, aos CRI, observado o disposto na Cláusula 2.1.1 abaixo. 
+2.1.1. O Valor Total da Emissão será de R$39.282.263,91 (trinta e nove milhões, 
+duzentos e oitenta e dois mil, duzentos e sessenta e três reais e noventa e um centavos) 
+na primeira Data de Integralização.  
+2.1.2. Sem prejuízo do presente Termo de Securitização vincular as partes desde a data 
+de sua assinatura, este Termo de Securitização e a emissão dos CRI serão eficazes a 
+partir da Data de Emissão dos CRI. 
+2.1.3. Para fins da Lei 14.430, a Emissora declara que são vinculados ao presente Termo 
+de Securitização os Créditos Imobiliários representados pelas CCIs, devidos 
+exclusivamente pela Devedora, nos termos das CCIs, da Escritura de Emissão de 
+Debêntures e do Contrato de Cessão de Locação. 
+2.1.4.  Origem dos Créditos Imobiliários: As CCIs, representativas dos Créditos 
+Imobiliários, foram emitidas pela Securitizadora e pela Devedora, sob a forma escritural, 
+nos termos da Lei 10.931 e das Escrituras de Emissão de CCI. 
+2.1.5. Aquisição dos Créditos Imobiliários. Os Créditos Imobiliários são decorrentes dos 
+Créditos Imobiliários Debêntures oriundos das Debêntures cedidas para a Securitizadora 
+por meio do Contrato de Cessão Debêntures, bem como decorrentes dos Créditos 
+Imobiliários Locação oriundos do Contrato de Locação que, por sua vez, foram cedidos 
+para a Securitizadora por meio do Contrato de Cessão de Locação. 
+2.1.5.1. 
+As Debêntures foram cedidas pelo então debenturista à Emissora, 
+pelo montante equivalente ao valor nominal unitário atualizado correspondente 
+a 35.500 (trinta e cinco mil e quinhentas) Debêntures, mediante dação em 
+pagamento da totalidade dos CRI da 1ª Série da 11ª Emissão da Emissora, nos 
+termos do Contrato de Cessão Debêntures. 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+37 
+ 
+2.1.5.2. 
+Os Créditos Imobiliários Locação materializados pela Escritura de 
+Emissão de CCI Locação foram cedidos pela Devedora à Emissora pelo valor 
+total de R$3.500.000,00 (três milhões e quinhentos mil reais). 
+2.1.6. Os Créditos Imobiliários representados pelas CCIs, vinculados ao presente Termo 
+de Securitização, bem como suas características específicas, estão descritos no 
+Anexo IV.1 e IV.2 ao presente Termo de Securitização, nos termos do item 2, do Anexo 
+III, da Resolução CVM 60, em adição às características descritas neste Termo de 
+Securitização.  
+2.1.7. 
+As Escrituras de Emissão de CCI encontram-se devidamente custodiadas 
+junto ao Custodiante, tendo sido as CCIs devidamente registradas na B3 nos termos dos 
+parágrafos 3º e 4º do artigo 18 da Lei 10.931. 
+2.1.8. 
+Uma vez devidamente custodiado este Termo de Securitização, o Custodiante 
+prestará à Emissora declaração elaborada nos moldes do Anexo III a este Termo de 
+Securitização. 
+2.1.9. 
+O Custodiante (i) verificará os requisitos formais do lastro das CCIs; (ii) fará 
+a custódia de uma via eletrônica das Escrituras de Emissão de CCI; e (iii) diligenciará 
+para que as CCIs sejam atualizadas, em caso de eventual alteração das Escrituras de 
+Emissão de CCI. 
+2.2. 
+A Escritura de Emissão de CCI Debêntures, constantes do Anexo IV.1 a este 
+Termo de Securitização, emitida pela Securitizadora, conta com as seguintes 
+características principais, sendo certo que as demais características constam na Escritura 
+de Emissão de CCI Debêntures e na Escritura de Emissão de Debêntures: 
+(i) 
+Credor: a Securitizadora; 
+(ii) 
+Devedor: a Devedora; 
+(iii) 
+Valor: O valor total da CCI Debêntures será, na Data de Emissão da CCI, 
+de R$35.500.000,00 (trinta e cinco milhões e quinhentos mil reais), 
+correspondentes a 100% (cem por cento) do valor de face dos créditos 
+imobiliários devidos pela Devedora no âmbito da Escritura de Emissão de 
+Debêntures.  
+(iv) 
+Número e Série da CCI: A CCI Debêntures terá a série e o número 
+indicados na CCI; 
+(v) 
+Data de Vencimento dos Créditos Imobiliários Debêntures: A Data de 
+Vencimento da CCI Debêntures é 15 de julho de 2036. 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+38 
+ 
+(vi) 
+Atualização 
+Monetária, 
+Remuneração 
+e 
+Pagamento 
+dos 
+Créditos 
+Imobiliários Debêntures: Os Créditos Imobiliários Debêntures e, por 
+consequência, a CCI Debêntures que os representar, não serão objeto de 
+atualização monetária. A remuneração do Crédito Imobiliário Debêntures 
+e, consequentemente, da CCI Debêntures que o representar, será 
+calculada e cobrada nos termos da Escritura de Emissão de Debêntures, 
+conforme descrito na Escritura de Emissão de CCI Debêntures; 
+(vii) 
+Pagamento da Remuneração dos Créditos Imobiliários: serão pagos a 
+partir da Data de Integralização, nas datas de pagamento constantes da 
+Escritura de Emissão de CCI Debêntures, conforme Anexo IV da Escritura 
+de Emissão de Debêntures; 
+(viii) 
+Encargos moratórios: Multa moratória de 2% (dois por cento) sobre o 
+valor total da parcela da remuneração atualizada em atraso, valor este 
+que ainda será acrescido de juros de 1% (um por cento) ao mês, calculado 
+pro rata die, e correção monetária com base no IPCA, sempre 
+proporcionalmente em relação aos dias de atraso; 
+(ix) 
+Garantias: Os Créditos Imobiliários Debêntures contam com garantias 
+reais e fidejussórias nos termos da Escritura de Emissão de Debêntures; 
+e 
+(x) 
+Instituição Custodiante: Oliveira Trust Distribuidora de Títulos e Valores 
+Mobiliários S.A., acima qualificada. 
+2.3. 
+A Escritura de Emissão de CCI Locação, constantes do Anexo IV.2 a este 
+Termo de Securitização, emitida pela Devedora, conta com as seguintes características 
+principais, sendo certo que as demais características constam na Escritura de Emissão 
+de CCI Locação e no Contrato de Locação: 
+(i) 
+Credor: a Devedora; 
+(ii) 
+Devedor: a Vivo; 
+(iii) 
+Valor: O valor total da CCI Locação será, na Data de Emissão da 
+CCI, de R$ 3.500.000,00 (três milhões e quinhentos mil reais), 
+correspondente a 42,01% (quarenta e dois inteiros e um centésimo 
+por cento) do valor de face dos créditos imobiliários devidos pela 
+Locatária no âmbito do Contrato de Locação; 
+(iv) 
+Número e Série da CCI: A CCI Locação terá a série e o número 
+indicados na CCI. 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+39 
+ 
+(v) 
+Data de Vencimento dos Créditos Imobiliários Locação: A Data de 
+Vencimento da CCI Locação é 15 de julho de 2036; 
+(vi) 
+Atualização Monetária, Remuneração e Pagamento dos Créditos 
+Imobiliários Locação: Os Créditos Imobiliários Locação e, por 
+consequência, a CCI Locação que os representar, serão objeto de 
+atualização monetária, conforme descrito no Anexo III da Escritura 
+de Emissão de CCI Locação. A remuneração do Crédito Imobiliário 
+Locação e as periodicidades de pagamento dos Créditos Imobiliários 
+Locação, consequentemente, da CCI Locação que o representar, 
+será calculada e cobrada nos termos do Anexo III da Escritura de 
+Emissão de CCI Locação; 
+(vii) 
+Pagamento da Remuneração dos Créditos Imobiliários: A Data da 
+primeira parcela devida da CCI Locação será em 15 de agosto de 
+2023, e a Data de Vencimento da CCI Locação será em 15 de julho 
+de 2036; 
+(viii) Encargos moratórios: Multa moratória de 2% (dois por cento) sobre 
+o valor total da parcela da remuneração atualizada em atraso, valor 
+este que ainda será acrescido de juros de 1% (um por cento) ao 
+mês, calculado pro rata die, e correção monetária com base no 
+IPCA/IBGE, sempre proporcionalmente em relação aos dias de 
+atraso; 
+(ix) 
+Garantias: Os Créditos Imobiliários Locação contam com garantia 
+fidejussória; e 
+(x) 
+Instituição Custodiante: Oliveira Trust Distribuidora de Títulos e 
+Valores Mobiliários S.A., acima qualificada. 
+2.4. 
+Os pagamentos recebidos relativos aos Créditos Imobiliários serão 
+computados e integrarão o lastro dos CRI até sua integral liquidação. Todos e quaisquer 
+recursos relativos aos pagamentos dos Créditos Imobiliários estão expressamente 
+vinculados aos CRI, por força do Regime Fiduciário constituído pela Securitizadora, em 
+conformidade com o presente Termo de Securitização, não estando sujeitos a qualquer 
+tipo de retenção, desconto ou compensação com ou em decorrência de outras obrigações 
+da Securitizadora. Neste sentido, os Créditos Imobiliários: 
+(i) 
+constituem Patrimônio Separado, não se confundindo com o patrimônio 
+comum da Securitizadora em nenhuma hipótese; 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+40 
+ 
+(ii) 
+permanecerão segregados do patrimônio comum da Securitizadora até o 
+pagamento integral da totalidade dos CRI; 
+(iii) 
+destinam-se exclusivamente ao pagamento dos CRI e dos custos da 
+administração do Patrimônio Separado nos termos deste Termo de 
+Securitização; 
+(iv) 
+estão isentos e imunes de qualquer ação ou execução promovida por 
+credores da Securitizadora, por mais privilegiados que sejam; 
+(v) 
+não podem ser utilizados na prestação de garantias e não podem ser 
+excutidos por quaisquer credores da Securitizadora, por mais privilegiados 
+que sejam; e 
+(vi) 
+somente respondem pelas obrigações decorrentes dos CRI. 
+2.4.1. 
+A Emissora será a única e exclusiva responsável pela administração e 
+cobrança da totalidade dos Créditos Imobiliários, observado que, nos termos do artigo 
+12 da Resolução CVM 17, em caso de inadimplemento nos pagamentos relativos aos 
+CRI, o Agente Fiduciário dos CRI deverá realizar os procedimentos de execução dos 
+Créditos Imobiliários.  
+2.5. 
+Custódia. O Custodiante será responsável pela custódia dos Documentos da 
+Operação até a Data de Vencimento ou até a data de liquidação total do Patrimônio 
+Separado.  
+2.5.1. 
+Os Documentos da Operação deverão ser mantidos pelo Custodiante, que 
+será fiel depositário com as funções de: (i) receber via digital dos Documentos da 
+Operação, os quais evidenciam a existência dos Créditos Imobiliários; (ii) fazer a 
+custódia dos Documentos da Operação até a Data de Vencimento ou a data de liquidação 
+total do Patrimônio Separado; e (iii) diligenciar para que sejam mantidos, às suas 
+expensas, atualizados e em perfeita ordem, os Documentos da Operação.  
+2.6. 
+Procedimentos de Cobrança e Pagamento. O pagamento dos Créditos 
+Imobiliários deverá ocorrer nas respectivas datas de pagamento dos Créditos 
+Imobiliários previstas na Escritura de Emissão de Debêntures e no Contrato de Locação.  
+2.6.1. 
+Até a quitação integral das Obrigações Garantidas, a Emissora obriga-se a 
+manter os Créditos Imobiliários, a Conta do Patrimônio Separado, as Garantias, bem 
+como todos os direitos, bens e pagamentos, a qualquer título, deles decorrentes, 
+agrupados no Patrimônio Separado, constituídos especialmente para esta finalidade, na 
+forma descrita no presente Termo de Securitização. 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+41 
+ 
+2.6.2. 
+Conforme definido no Contrato de Cessão de Locação, quaisquer recursos 
+relativos ao pagamento dos Créditos Imobiliários Locação em razão do cumprimento das 
+obrigações pecuniárias assumidas pela Vivo deverão ser depositados na Conta do 
+Centralizadora, de titularidade da Devedora, mas não movimentável por esta, cedida 
+fiduciariamente em favor da Emissora, no âmbito do Contrato de Cessão Fiduciária, até 
+a data de pagamento.  
+2.6.2.1. 
+A Emissora, como parte autorizada a movimentar a Conta Centralizadora, 
+obriga-se a verificar mensalmente os valores totais depositados pela Vivo referentes ao 
+Contrato de Locação e aos Contratos Cedidos (conforme definido abaixo), segregar de 
+tal montante global os valores correspondentes aos Créditos Imobiliários Locação, 
+conforme Escritura de Emissão de CCI Locação e a transferir, em até 2 (dois) Dias Úteis 
+contados da data em que seja apurado na referida conta o valor equivalente a 100% 
+(cem por cento) dos Créditos Imobiliários Locação mensais, referido montante para a 
+Conta do Patrimônio Separado, que deverá ser destinado ao pagamento da CCI Locação 
+e, consequentemente, da respectiva parcela dos CRI. 
+2.6.2.2. 
+Caso a Emissora não recepcione os recursos dos Créditos Imobiliários 
+Locação na Conta Centralizadora até o referido dia, a Emissora estará isenta de 
+quaisquer penalidades em razão do descumprimento de obrigações a ela imputadas 
+referentes ao não cumprimento do prazo acima previsto, sendo que a Devedora se 
+responsabiliza pelo não cumprimento destas obrigações pecuniárias, sendo certo que os 
+Encargos Moratórios devidos à Emissora serão repassados aos Titulares de CRI, 
+conforme pagos pela Devedora à Emissora. 
+2.6.3. 
+As atribuições de controle e cobrança dos Créditos Imobiliários em caso de 
+inadimplências, perdas ou liquidação da Devedora caberão à Emissora, conforme 
+procedimentos previstos na legislação aplicável, desde que aprovado dessa forma em 
+Assembleia. Adicionalmente, nos termos do artigo 12 da Resolução CVM 17, no caso de 
+inadimplemento nos pagamentos relativos aos CRI, o Securitizadora, na qualidade de 
+credor fiduciário, deverá realizar os procedimentos de execução dos Créditos 
+Imobiliários, incluindo, mas não se limitando, à excussão das Garantias, de modo a 
+garantir a satisfação do crédito dos Titulares de CRI. Os recursos obtidos com o 
+recebimento e cobrança dos créditos serão depositados diretamente na Conta do 
+Patrimônio Separado, sem ordem de preferência ou subordinação entre si, 
+permanecendo segregados de outros recursos. 
+2.7. 
+Níveis de Concentração dos Créditos Imobiliários do Patrimônio Separado. Os 
+Créditos Imobiliários são concentrados na Devedora, como emissora das Debêntures e 
+cedente dos Créditos Imobiliários Locação devidos no âmbito do Contrato de Cessão de 
+Locação, e na Locatária, como devedora do Contrato de Locação. 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+42 
+ 
+3. CLÁUSULA TERCEIRA – CARACTERÍSTICAS DA EMISSÃO E DOS CRI 
+3.1. 
+Aprovação Societária da Emissora. A Emissora está autorizada a realizar, nos 
+termos do seu estatuto social, e da legislação aplicável, a emissão dos CRI. Ademais, a 
+Emissão e a Oferta Restrita foram aprovadas em deliberação tomada de forma genérica, 
+pelo conselho de administração da Emissora, conforme a ata de reunião do conselho de 
+administração da Emissora, realizada em 29 de agosto de 2022 e protocolada para 
+arquivamento na Junta Comercial do Estado do Paraná sob o código PRE2201972710, 
+por meio da qual foi autorizada a emissão de certificados de recebíveis imobiliários da 
+Emissora até o limite de R$30.000.000.000,00 (trinta bilhões de reais), sendo que, até 
+a presente data, a emissão de certificados de recebíveis imobiliários da Emissora, já 
+considerando os CRI objeto desta Emissão, não atingiu este limite.  
+3.2. 
+Identificação dos CRI: Os CRI objeto da presente Emissão, cujo lastro será 
+constituído pelos Créditos Imobiliários representados pelas CCIs, conforme previsto 
+neste Termo de Securitização, possuem as seguintes características: 
+(a) 
+Emissão: Esta é a 11ª (décima primeira) emissão de CRI da Emissora; 
+(b) 
+Séries: Esta é a 1ª (primeira) série no âmbito da 11ª (décima primeira) 
+emissão da Emissora; 
+(c) 
+Quantidade de CRI: A quantidade de CRI emitidos é de 38.973 (trinta e 
+oito mil, novecentos e setenta e três) CRI, na data de emissão dos CRI; 
+(d) 
+Valor Total da Emissão: O valor dos CRI emitidos no âmbito desta 
+Emissão, corresponde a R$39.282.263,91 (trinta e nove milhões, duzentos 
+e oitenta e dois mil, duzentos e sessenta e três reais e noventa e um 
+centavos) na primeira Data de Integralização; 
+(e) 
+Valor Nominal Unitário: R$ 1.007,93533771 (mil e sete reais e noventa 
+e três centavos), na primeira Data de Integralização;  
+(f) 
+Regime de Colocação: Observados os termos e condições previstos no 
+Contrato de Distribuição, os CRI serão objeto de distribuição pública, com 
+esforços restritos de distribuição, nos termos da Instrução CVM 476, sob 
+regime de garantia firme de colocação; 
+(g) 
+Atualização Monetária: O Valor Nominal Unitário dos CRI será atualizado 
+mensalmente, a partir da primeira Data de Integralização dos CRI, pela 
+variação do IPCA, conforme disposto na Cláusula 5.1 abaixo;  
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+43 
+ 
+(h) 
+Remuneração dos CRI: Os CRI da Primeira Série farão jus à 
+Remuneração dos CRI calculada e paga nos termos das Cláusulas 5.2 e 5.3 
+abaixo; 
+(i) 
+Regime Fiduciário: o Regime Fiduciário instituído pela Emissora sobre os 
+Créditos Imobiliários na forma do artigo 25, da Lei 14.430, com a 
+consequente constituição do Patrimônio Separado dos CRI; 
+(j) 
+Garantia Flutuante: Não há garantia flutuante e não existe qualquer tipo 
+de regresso contra o patrimônio da Emissora; 
+(k) 
+Depósito para Distribuição, Negociação, Custódia Eletrônica e 
+Liquidação Financeira: os CRI serão depositados para (a) distribuição no 
+mercado primário, por meio do MDA, administrado e operacionalizado pela 
+B3, sendo a distribuição liquidada financeiramente por meio da B3; e 
+(b) negociação no mercado secundário por meio do CETIP21, administrado 
+e operacionalizado pela B3, sendo as negociações e os eventos de 
+pagamento liquidados financeiramente e a custódia eletrônica dos CRI 
+realizada por meio da B3; 
+(l) 
+Data de Emissão: 5 de outubro de 2022; 
+(m) 
+Local de Emissão: São Paulo – SP; 
+(n) 
+Data de Vencimento e Prazo dos CRI: A Data de Vencimento dos CRI 
+será 17 de julho de 2036, tendo prazo de duração de 5.034 (cinco mil e 
+trinta e quatro) dias corridos contados da Data de Emissão;  
+(o) 
+Coobrigação da Emissora: Não há; 
+(p) 
+Possibilidade de Aquisição Facultativa dos CRI: É vedada a ocorrência 
+de aquisição facultativa, inclusive a critério exclusivo da Emissora;  
+(q) 
+Amortização dos CRI: A Amortização dos CRI será realizada nos termos 
+das Cláusula 5.6 deste Termo de Securitização; 
+(r) 
+Resgate Antecipado Obrigatório dos CRI: O Resgate Antecipado 
+Obrigatório será realizado nos termos das Cláusulas6.1.1, 6.1.2, 6.1.3, 
+6.1.4 e 6.1.5 deste Termo de Securitização;  
+(s) 
+Oferta de Resgate Antecipado dos CRI: A Oferta de Resgate 
+Antecipado será realizada nos termos da Cláusula 6.2 deste Termo de 
+Securitização; 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+44 
+ 
+(t) 
+Prorrogação dos Prazos: Considerar-se-ão prorrogados os prazos 
+referentes ao pagamento de qualquer obrigação prevista neste Termo de 
+Securitização até o 1º (primeiro) Dia Útil subsequente, se o seu vencimento 
+coincidir com dia que não seja Dia Útil, não sendo devido qualquer 
+acréscimo aos valores a serem depositados; 
+(u) 
+Pagamentos: Os pagamentos dos Créditos Imobiliários Debêntures serão 
+depositados diretamente na Conta do Patrimônio Separado, já os 
+pagamentos dos Créditos Imobiliários Locação serão depositados 
+diretamente na Conta Centralizadora e transferidos, pela Emissora, para a 
+Conta do Patrimônio Separado; 
+(v) 
+Código ISIN dos CRI: BRASTECRI1N8; e 
+(w) 
+Ordem de Alocação dos Pagamentos: Os valores integrantes do 
+Patrimônio Separado, inclusive, sem limitação, aqueles recebidos em razão 
+do pagamento dos Créditos Imobiliários, representados pelas CCIs, e/ou 
+decorrentes das Garantias, deverão ser aplicados de acordo com a seguinte 
+ordem de prioridade de pagamentos, de forma que cada item somente será 
+pago caso haja recursos disponíveis após o cumprimento do item anterior: 
+(i) pagamento das Despesas em aberto, em caso de insuficiência do Fundo 
+de Despesas e inadimplemento da obrigação de seu pagamento pela PGE 
+Cascata; (ii) Encargos Moratórios e demais encargos devidos e não pagos 
+sob as obrigações decorrentes dos CRI, nos termos deste Termo, se 
+aplicável; (iii) pagamento da Remuneração dos CRI vencidas e não pagas; 
+(iv) pagamento da amortização dos CRI vencida e não paga; 
+(v) Remuneração dos CRI; (vi) amortização do Valor Nominal Unitário dos 
+CRI; (vii) recomposição dos Fundo de Reserva; e (viii) Resgate Antecipado 
+dos CRI ou Amortização Extraordinária dos CRI, conforme aplicável.  
+3.3. 
+Depósito. Observada a cláusula 3.3.1 abaixo, os CRI serão depositados para 
+distribuição, liquidação, negociação e custódia eletrônica na B3 e distribuídos com a 
+intermediação dos Coordenadores e dos Participantes Especiais, instituições integrantes 
+do sistema de distribuição de valores mobiliários. 
+3.3.1. Os CRI serão depositados: 
+(i) 
+para distribuição no mercado primário por meio do MDA, administrado e 
+operacionalizado pela B3, sendo a distribuição liquidada financeiramente 
+por meio da B3; e 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+45 
+ 
+(ii) 
+para negociação no mercado secundário, por meio do CETIP21, 
+administrado e operacionalizado pela B3, sendo as negociações e os 
+eventos de pagamento liquidados financeiramente e a custódia eletrônica 
+dos CRI realizada por meio da B3. 
+3.3.2. Os CRI da presente Emissão, ofertados nos termos da Oferta Restrita, somente 
+poderão ser negociados nos mercados regulamentados de valores mobiliários entre 
+Investidores Qualificados depois de decorridos 90 (noventa) dias da data de subscrição 
+dos CRI pelos Investidores Profissionais, exceção feita aos CRI subscritos pelos 
+Coordenadores em decorrência do exercício de garantia firme de colocação, observadas 
+as condições dispostas no parágrafo único do artigo 13, da Instrução CVM 476. 
+3.3.3. Os CRI serão emitidos na forma nominativa e escritural. Para todos os fins de 
+direito, a titularidade dos CRI será comprovada: (i) pelo extrato de posição de ativos 
+emitido pela B3, enquanto os CRI estiverem custodiados eletronicamente na B3; ou (ii) 
+por extrato emitido pelo Escriturador, tendo como base os dados da B3, enquanto os 
+CRI estiverem eletronicamente custodiados na B3. 
+3.4. 
+Distribuição Parcial. Não haverá a possibilidade de distribuição parcial dos 
+CRI no âmbito da Oferta. 
+3.5. 
+Banco Liquidante. O Banco Liquidante foi contratado pela Emissora, 
+observada a Cláusula Décima Terceira deste Termo de Securitização, para 
+operacionalizar o pagamento e a liquidação de quaisquer valores devidos pela Emissora 
+aos Investidores, executados por meio do sistema da B3, conforme o caso, sendo-lhe 
+devida, para tanto, remuneração conforme previsto na Cláusula 13.10.7(iv), abaixo. O 
+Banco Liquidante não será responsável pelo controle e cobrança dos créditos gerados 
+pelos CRI, sendo tal atribuição de responsabilidade da Emissora.  
+3.6. 
+Escriturador. O Escriturador atuará como registrador dos CRI, para fins de 
+custódia eletrônica, sendo-lhe devida, para tanto, remuneração conforme previsto na 
+Cláusula 13.10.7(v), abaixo.  
+3.7. 
+Classificação de Risco dos CRI Os CRI não serão objeto de classificação de 
+risco. As informações acima prestadas devem ser cuidadosamente analisadas pelos 
+potenciais Investidores Profissionais e não possuem o escopo ou função de orientação 
+de investimento ou desinvestimento, pelo Agente Fiduciário dos CRI. 
+3.8. 
+Vantagens e Restrições dos CRI: Não haverá qualquer tipo de preferência, 
+prioridade ou subordinação entre os Titulares de CRI. A cada CRI em Circulação caberá 
+um voto nas deliberações da Assembleia Geral dos Titulares de CRI.  
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+46 
+ 
+3.9. 
+Classificação dos CRI. Para fins das “Regras e Procedimentos para 
+Classificação de CRI e CRA” da ANBIMA e nos termos do parágrafo 7º do artigo 6 do 
+Código ANBIMA de Ofertas Públicas, os CRI são classificados como:  
+(i) 
+Categoria: Corporativo, uma vez que são CRI oriundos de atividades 
+comerciais que englobam todos os segmentos imobiliários;  
+(ii) 
+Concentração: Concentrados, uma vez que mais do que 20% (vinte por 
+cento) dos Créditos Imobiliários são devidos pela Devedora; 
+(iii) 
+Segmento: Infraestrutura, uma vez que no Imóvel Lastro será construída 
+uma Central Geradora Hidrelétrica Cascata (“CGH Cascata”) com potência 
+instalada total de 2.9 MW, localizada no sistema da Cantareira, Estado de 
+São Paulo; e 
+(iv) 
+Tipo de contrato com lastro: “d - Híbridos”, uma vez que os CRI são 
+lastreados nos Créditos Imobiliários Locação oriundos do Contrato de 
+Locação, e nos Créditos Imobiliários Debêntures, os quais são valores 
+mobiliários representativos de dívida. 
+3.9.1. 
+Esta classificação foi realizada no momento inicial da Oferta Restrita, estando 
+as características deste papel sujeitas a alterações. 
+4. CLÁUSULA QUARTA – FORMA DE DISTRIBUIÇÃO. INTEGRALIZAÇÃO DOS 
+CRI E DESTINAÇÃO DOS RECURSOS 
+4.1. 
+A distribuição dos CRI será realizada nos termos Instrução CVM 476, estando, 
+assim, automaticamente dispensada de registro da Oferta Restrita perante a CVM, nos 
+termos do artigo 6º da Instrução CVM 476. Não obstante, a Oferta Restrita deverá ser 
+registrada perante a ANBIMA, nos termos do Código ANBIMA, para fins de envio de 
+informações à base de dados da ANBIMA. 
+4.2. 
+A Oferta Restrita será conduzida de acordo com o plano de distribuição 
+constante no Contrato de Distribuição e conforme os seguintes termos: 
+(a) 
+A Oferta Restrita é destinada apenas a Investidores Profissionais.  
+(b) 
+Em atendimento ao que dispõe a Instrução CVM 476, os CRI desta Emissão 
+serão ofertados a, no máximo, 75 (setenta e cinco) Investidores 
+Profissionais e subscritos por, no máximo, 50 (cinquenta) Investidores 
+Profissionais. 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+47 
+ 
+(c) 
+Os CRI serão subscritos e integralizados à vista pelos Investidores, pelo 
+Preço de Integralização, devendo os investidores por ocasião da subscrição 
+fornecer, por escrito, declaração: 
+(i) 
+de que estão cientes de que a Oferta Restrita não foi 
+registrada na CVM; 
+(ii) 
+de que estão cientes de que os CRI ofertados estão sujeitos 
+às restrições de negociação previstas na Instrução CVM 476; e 
+(iii) 
+atestando a sua condição de Investidor Profissional, nos 
+termos do artigo 11 da Resolução CVM 30 
+(d) 
+Em conformidade com o artigo 7º-A da Instrução CVM 476, o início da 
+Oferta Restrita será informado pelo Coordenador Líder à CVM, por meio da 
+Comunicação de Início. 
+(e) 
+A distribuição pública dos CRI será encerrada quando da subscrição e 
+integralização da totalidade dos CRI, nos termos do Contrato de 
+Distribuição. 
+(f) 
+Em conformidade com o artigo 8º da Instrução CVM 476, o encerramento 
+da Oferta Restrita deverá ser informado pelo Coordenador Líder à CVM por 
+meio da Comunicação de Encerramento. 
+(g) 
+Caso a Oferta Restrita não seja encerrada dentro de 6 (seis) meses da data 
+de seu início, o Coordenador Líder deverá realizar a comunicação prevista 
+no item (f) acima, com os dados disponíveis à época, complementando-a 
+semestralmente, até o seu encerramento, observado o prazo máximo de 
+24 (vinte e quatro) meses, conforme prevista na Instrução CVM 476.  
+(h) 
+Os CRI somente poderão ser negociados nos mercados regulamentados de 
+valores mobiliários depois de decorridos 90 (noventa) dias contados da 
+data de cada subscrição ou aquisição dos CRI pelo Investidor. 
+(i) 
+Os CRI somente poderão ser negociados entre Investidores Qualificados 
+4.3. 
+Procedimento de Integralização. A integralização dos CRI será realizada via 
+B3 e os recursos referentes ao valor nominal unitário equivalente a 3.473 (três mil, 
+quatrocentos e setenta e três) CRI serão depositados pelo Coordenador Líder na Conta 
+do Patrimônio Separado, já o montante referente ao valor nominal unitário equivalente 
+a 35.500 (trinta e cinco mil e quinhentos) CRI, serão pagos mediante dação em 
+pagamento das 35.500 (trinta e cinco mil e quinhentas) Debêntures.  
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+48 
+ 
+4.3.1. 
+A integralização dos CRI será realizada por intermédio dos procedimentos 
+estabelecidos pela B3, sendo permitido ágio ou deságio na integralização dos CRI, desde 
+que aplicado de forma igualitária à totalidade dos CRI integralizados em uma mesma 
+Data de Integralização. 
+4.4. 
+Preço de Integralização e Forma de Integralização: A parcela correspondente 
+a 3.473 (três mil, quatrocentos e setenta e três) CRI será integralizada à vista, em 
+moeda corrente nacional, já a parcela correspondente a 35.500 (trinta e cinco mil e 
+quinhentos) CRI será integralizada mediante dação em pagamento das Debêntures, no 
+ato da subscrição, sendo certo que o Preço de Integralização dos CRI corresponderá ao 
+Valor Nominal Unitário. Caso ocorra a integralização de CRI em mais de uma data, o 
+preço de integralização para os CRI que forem integralizados após a primeira Data de 
+Integralização será o Valor Nominal Unitário dos CRI acrescido da Remuneração 
+calculada pro rata temporis, a partir da primeira Data de Integralização (inclusive) até 
+a data da efetiva integralização dos CRI (exclusive), sendo certo que a referida dação 
+em pagamento ocorrerá antes, ou simultaneamente, à liquidação financeira dos demais 
+CRI, de modo que seu preço de integralização não sofrerá ajuste. Ademais, os CRI 
+poderão ser subscritos com ágio ou deságio, a ser definido no ato de subscrição dos CRI 
+sendo certo que, caso aplicável, o ágio ou deságio deverá ser o mesmo para todos os 
+CRI que sejam integralizados na mesma data.  
+4.5. 
+Os recursos obtidos pela Emissora com a distribuição dos CRI, líquidos dos 
+custos da distribuição, serão utilizados para o pagamento (i) do Preço da Cessão das 
+Debêntures, no âmbito do Contrato de Cessão Debêntures, e (ii) do Valor de Cessão, no 
+âmbito do Contrato de Cessão de Locação.  
+4.6. 
+A totalidade dos recursos captados pela Devedora no âmbito da Escritura de 
+Emissão de Debêntures, excluídos os custos incorridos para pagamento das despesas 
+decorrentes da Emissão e da Oferta Restrita, serão destinados pela Devedora à 
+(i) realização de investimentos futuros e/ou reembolso de gastos e/ou despesas 
+relacionadas ao desenvolvimento do Projeto (conforme definido na Escritura de Emissão 
+de Debêntures), por meio da construção, realização de obras civis e da implantação, 
+aquisição e/ou construção de estruturas fixas inerentes aos imóveis que compõem o 
+Projeto; e (ii) reembolso de despesas de natureza imobiliária incorridas e desembolsadas 
+pela Emissora no Projeto em prazo igual ou inferior a 23 (vinte e três) meses de 
+antecedência à data de encerramento da distribuição dos CRI, conforme descritos no 
+Anexo VIII ao presente Termo de Securitização.  
+4.6.1. Com relação aos investimento futuros e as despesas relacionados ao 
+desenvolvimento do Projeto, a Devedora enviará ao Agente Fiduciário das Debêntures, 
+à Securitizadora e ao Agente Fiduciário dos CRI, semestralmente, no último dia dos 
+meses de abril e outubro, relatório com descrição detalhada e exaustiva da destinação 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+49 
+ 
+futura, nos termos do Anexo VI à Escritura de Emissão de Debêntures, descrevendo os 
+valores e percentuais destinados ao Projeto aplicados no respectivo período, juntamente 
+com os respectivos Documentos Comprobatórios e demais documentos que julgar 
+necessário para acompanhamento da utilização dos recursos oriundos das Debêntures. 
+Adicionalmente, sempre que razoavelmente solicitado por escrito pelo Agente Fiduciário 
+das Debêntures ou pelo Agente Fiduciário dos CRI incluindo, sem limitação, para fins de 
+atendimento a exigências de órgãos reguladores e fiscalizadores, a Devedora deverá 
+entregar ao Agente Fiduciário, em até 10 (dez) Dias Úteis do recebimento da solicitação 
+- ou em prazo menor, conforme comprovadamente exigido pelos referidos órgãos - cópia 
+dos Documentos Comprobatórios que julgar necessário para acompanhamento da 
+Destinação de Recursos.  
+4.7. 
+As Partes reconhecem desde já que o cronograma estabelecido nos 
+Documentos da Operação para a aplicação dos recursos nos termos do item 4.6 acima 
+é meramente indicativo, de modo que, caso, por qualquer motivo, ocorra qualquer atraso 
+ou antecipação do cronograma indicativo: (i) não será necessário, previamente à 
+respectiva alteração, notificar a Securitizadora e/ou o Agente Fiduciário dos CRI, 
+tampouco aditar a Escritura de Emissão de Debêntures e/ou o Termo de Securitização 
+e/ou as Escrituras de Emissão de CCI e/ou o Contrato de Locação e/ou os Contratos de 
+Cessão; e (ii) não restará configurada qualquer hipótese de vencimento antecipado das 
+Debêntures ou resgate antecipado dos CRI. 
+4.7.1. 
+A Devedora deverá prestar contas à Securitizadora com cópia ao Agente 
+Fiduciário dos CRI sobre os investimentos futuros e as despesas relacionadas ao 
+desenvolvimento do Projeto: (i) semestralmente, até o último dia dos meses de junho e 
+dezembro, a partir da Data de Emissão (“Período de Verificação”) devendo a primeira 
+prestação de contas ser realizada até o último dia do mês de janeiro de 2023, por meio 
+do envio de relatório substancialmente na forma prevista na Escritura de Emissão de 
+Debêntures (“Relatório de Verificação”), informando o valor total dos recursos oriundos 
+da Emissão efetivamente destinado pela Devedora para o Imóvel Lastro durante o 
+Período de Verificação imediatamente anterior à data do Relatório de Verificação, 
+acompanhado dos Documentos Comprobatórios; e (ii) sempre que for solicitado pela 
+Securitizadora e/ou pelo Agente Fiduciário dos CRI, inclusive em razão do 
+questionamento de qualquer um dos órgãos reguladores e/ou fiscalizadores, em até 10 
+(dez) Dias Úteis contados da referida solicitação ou em prazo inferior caso necessário, e 
+desde que razoável, para atender a determinação dos órgãos reguladores e/ou 
+fiscalizadores.  
+4.7.2. 
+A Devedora prestará contas à Securitizadora e ao Agente Fiduciário dos CRI 
+por meio da apresentação do Relatório de Verificação, além das notas fiscais e de seus 
+arquivos no formato “XML” de autenticação das notas fiscais, comprovando os 
+pagamentos e/ou demonstrativos contábeis que demonstrem a correta destinação dos 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+50 
+ 
+recursos, atos societários e demais documentos comprobatórios que o Agente Fiduciário 
+dos CRI julgar necessário para acompanhamento da utilização dos recursos oriundos da 
+Escritura de Emissão de Debêntures (“Documentos Comprobatórios”). 
+4.7.3. 
+A Devedora será responsável pela custódia e guarda dos Documentos 
+Comprobatórios e quaisquer outros documentos que comprovem a utilização dos 
+recursos relativos às Debêntures, nos termos da Escritura de Emissão de Debêntures. 
+4.7.4. 
+Caberá à Devedora a verificação e análise da veracidade dos Documentos 
+Comprobatórios encaminhados, originais ou cópias, em via física ou eletrônica, 
+atestando, inclusive, que estes não foram objeto de fraude ou adulteração, não cabendo 
+ao Agente Fiduciário dos CRI e à Securitizadora a responsabilidade por verificar a 
+validade, qualidade, veracidade ou completude das informações técnicas e financeiras 
+de tais documentos.  
+4.7.5. 
+Uma vez comprovada a aplicação integral dos recursos oriundos da Emissão, 
+nos termos da Escritura de Emissão de Debêntures, o que será verificado pelo Agente 
+Fiduciário das Debêntures, a Devedora ficará desobrigada com relação às comprovações 
+de que trata o item 4.7.2 acima, assim como o Agente Fiduciário das Debêntures ficará 
+desobrigado com relação à verificação de que trata esta Cláusula Quarta. 
+4.7.6. 
+A Devedora se obriga, em caráter irrevogável e irretratável, a indenizar os 
+Titulares de CRI, a Securitizadora, os Debenturistas, o Agente Fiduciário das Debêntures 
+e o Agente Fiduciário dos CRI por todos e quaisquer prejuízos, danos, perdas, custos 
+e/ou despesas (incluindo custas judiciais e honorários advocatícios) que vierem a, 
+comprovadamente, incorrer em decorrência da utilização dos recursos oriundos das 
+Debêntures de forma diversa da estabelecida nesta Cláusula 4.7.6, exceto em caso de 
+comprovada fraude, dolo ou má-fé dos Titulares de CRI, da Securitizadora, dos 
+Debenturistas, do Agente Fiduciário das Debêntures ou do Agente Fiduciário dos CRI. 
+4.8. 
+A Devedora declarou que as despesas e/ou gastos a serem objeto de 
+reembolso nos termos acima não estão vinculadas a qualquer outra emissão de 
+certificados de recebíveis imobiliários com lastro em créditos imobiliários na destinação. 
+Ademais, com base nas informações prestadas pela Devedora, a Emissora declara que 
+não tem conhecimento de que as despesas a serem objeto de reembolso estejam 
+vinculadas a qualquer outra emissão de certificados de recebíveis imobiliários lastreados 
+em créditos imobiliários na destinação.  
+4.9. 
+Ainda, as Debêntures emitidas pela Devedora poderão ser caracterizadas 
+como “debêntures verdes”, com base em: (i) parecer independente de segunda opinião 
+emitido por empresa de consultoria especializada, contratada pela Emissora, com base 
+nas diretrizes dos Green Bond Principles, Social Bond Principles e Sustainable Bond 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+51 
+ 
+Guidelines, todos de 2021, conforme atualizadas, emitidas pela International Capital 
+Market Association; e (ii) marcação nos sistemas da B3 – Segmento Cetip UTVM como 
+título verde, com base em requerimentos desta. 
+5. CLÁUSULA QUINTA –ATUALIZAÇÃO MONETÁRIA DOS CRI, REMUNERAÇÃO 
+DOS CRI E AMORTIZAÇÃO DOS CRI 
+5.1. 
+Atualização Monetária dos CRI. O Valor Nominal Unitário dos CRI ou o saldo 
+do Valor Nominal Unitário, conforme aplicável, dos CRI será atualizado monetariamente 
+pela variação do Índice Nacional de Preços ao Consumidor Amplo (“IPCA”), apurado e 
+divulgado mensalmente pelo Instituto Brasileiro de Geografia e Estatística (“IBGE”), 
+calculada de forma exponencial e cumulativa pro rata temporis por Dias Úteis, desde a 
+Primeira Data de Integralização até a Data de Aniversário pela variação acumulada 
+mensal ("Atualização Monetária"), sendo o produto da atualização incorporado ao Valor 
+Nominal Unitário dos CRI ou seu saldo, conforme o caso, automaticamente ("Valor 
+Nominal Unitário Atualizado"). O Valor Nominal Unitário Atualizado dos CRI será 
+calculado de acordo com a seguinte fórmula:  
+ 
+𝑉𝑁𝑎= 𝑉𝑁𝑒× 𝐶 
+Onde: 
+VNa = Valor Nominal Unitário Atualizado calculado com 8 (oito) casas decimais, sem 
+arredondamento;  
+C = Fator acumulado das variações mensais do índice utilizado calculado com 8 (oito) 
+casas decimais, sem arredondamento, apurado da seguinte forma:.  
+ 
+𝐶= ∏[( 𝑁𝐼𝑘
+𝑁𝐼𝑘−1
+)
+𝑑𝑢𝑝
+𝑑𝑢𝑡
+]
+𝑛
+𝑘=1
+ 
+ 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+52 
+ 
+Onde: 
+n = número total de índices utilizados na Atualização Monetária, sendo “n” um número 
+inteiro; 
+dup = número de Dias Úteis entre a Primeira Data de Integralização ou a última Data 
+de Aniversário (conforme abaixo definida) e a data de cálculo, limitado ao número total 
+de Dias Úteis de vigência do índice utilizado, sendo “dup” um número inteiro; 
+dut = número de Dias Úteis entre a última Data de Aniversário, inclusive, e a próxima 
+Data de Aniversário, exclusive, sendo “dut” um número inteiro; 
+NIk = valor do número-índice do IPCA do mês imediatamente anterior ao mês de 
+atualização, caso a atualização seja em data anterior ou na própria Data de Aniversário. 
+Após a Data de Aniversário, valor do número-índice do mês de atualização; 
+NIk-1 = valor do número-índice do IPCA do mês anterior ao mês “k”. 
+Sendo que: 
+O fator resultante da expressão abaixo descrita é considerado com 8 (oito) casas 
+decimais, sem arredondamento: 
+ 
+( 𝑁𝐼𝑘
+𝑁𝐼𝑘−1
+)
+𝑑𝑢𝑝
+𝑑𝑢𝑡
+ 
+ 
+O número-índice do IPCA/IBGE deverá ser utilizado considerando-se idêntico número de 
+casas decimais daquele divulgado pelo IBGE. 
+Os valores dos finais de semana ou feriados serão iguais ao valor do Dia Útil 
+subsequente, apropriando o pro rata do último Dia Útil anterior; 
+O produto é executado a partir do fator mais recente, acrescentando-se, em seguida, os 
+mais remotos. Os resultados intermediários são calculados com 16 (dezesseis) casas 
+decimais, sem arredondamento; 
+A aplicação do IPCA incidirá no menor período permitido pela legislação em vigor, sem 
+necessidade de ajuste à Escritura de Emissão ou qualquer outra formalidade; 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+53 
+ 
+Considera-se como mês de atualização, o período mensal compreendido entre duas 
+datas de aniversários consecutivas das Debêntures. 
+5.1.1. Se até a Data de Aniversário dos CRI o NIk não houver sido divulgado, deverá 
+ser utilizado em substituição a NIk na apuração do Fator “C” um número-índice projetado 
+calculado com base na última projeção disponível divulgada pela ANBIMA (“Número 
+Índice Projetado” e “Projeção”, respectivamente) da variação percentual do IPCA, 
+conforme fórmula a seguir: 
+ 
+𝑵𝑰𝒌𝒑= 𝑵𝑰𝒌−𝟏× (𝟏+ 𝒑𝒓𝒐𝒋𝒆çã𝒐) 
+ 
+Onde: 
+NIkp = Número Índice Projetado do IPCA para o mês de atualização, calculado com 2 
+(duas) casas decimais, com arredondamento; 
+Projeção = variação percentual projetada pela ANBIMA referente ao mês de atualização; 
+Observação: 
+a) 
+O Número Índice Projetado será utilizado, provisoriamente, enquanto não houver 
+sido divulgado o número-índice correspondente ao mês de atualização, não sendo, 
+porém, devida nenhuma compensação entre a Emissora e os Titulares do CRI 
+quando da divulgação posterior do IPCA que seria aplicável; e 
+b) 
+O número índice do IPCA, bem como as projeções de sua variação, deverão ser 
+utilizados considerando idêntico o número de casas decimais divulgado pelo órgão 
+responsável por seu cálculo/apuração. 
+5.1.2. a ausência de apuração e/ou divulgação do IPCA por prazo superior a 10 (dez) 
+Dias Úteis contados da data esperada para sua apuração e/ou divulgação ou, ainda, na 
+hipótese de sua extinção ou inaplicabilidade por disposição legal ou determinação judicial 
+(“Período de Ausência do IPCA”), o IPCA deverá ser substituído pelo devido substituto 
+legal ou, no caso de inexistir substituto legal para o IPCA, o Agente Fiduciário deverá, 
+no prazo de até 2 (dois) Dias Úteis a contar do Período de Ausência do IPCA, convocar 
+Assembleia Geral de Titulares do CRI para definir, de comum acordo com a Emissora, 
+observados a boa-fé, a regulamentação aplicável, o novo parâmetro a ser aplicado, o 
+qual deverá refletir parâmetros utilizados em operações similares existentes à época 
+(“Taxa Substitutiva”). Até a deliberação da Taxa Substitutiva, será utilizada para o 
+cálculo do valor de quaisquer obrigações pecuniárias previstas n Escritura de Emissão 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+54 
+ 
+de Debêntures, a mesma variação produzida pelo último IPCA divulgado, não sendo 
+devidas quaisquer compensações entre a Emissora e os Titulares de CRI, quando da 
+divulgação posterior do IPCA. 
+ 
+5.1.3. Caso o IPCA venha a ser divulgado antes da realização da Assembleia Geral de 
+Titulares de CRI referida na cláusula anterior, a Assembleia Geral de Titulares de CRI 
+não será mais realizada e o IPCA, a partir do retorno de sua divulgação, voltará a ser 
+utilizado para o cálculo da Atualização Monetária desde o dia de sua indisponibilidade, 
+não sendo devidas quaisquer compensações entre a Emissora e os Titulares de CRI. 
+ 
+5.1.4. Caso não haja acordo sobre a Taxa Substitutiva entre os Titulares de CRI e a 
+Emissora, na Assembleia Geral de Titulares de CRI convocada para este fim, inclusive 
+no caso de não obtenção de quórum de deliberação e/ou de instalação, a totalidade dos 
+CRI deverá ser, observado o disposto na Escritura de Emissão de Debêntures, nas regras 
+expedidas pelo CMN e na regulamentação aplicável, resgatada antecipadamente, em até 
+20 (vinte) Dias Úteis contados da referida Assembleia Geral de Debenturistas, e, 
+consequentemente, canceladas pela Emissora, sem multa ou prêmio de qualquer 
+natureza, pelo Valor Nominal Unitário Atualizado, acrescido da Remuneração, calculada 
+pro rata temporis, a partir da Primeira Data de Integralização ou da última Data de 
+Pagamento, até a data do efetivo resgate, sem prejuízo do pagamento dos Encargos 
+Moratórios, quando for o caso e de quaisquer outros valores eventualmente devidos pela 
+Emissora nos termos deste termo de Securitização. Para realização do referido resgate, 
+será utilizada para cálculo do valor devido aos Titulares de CRI, a mesma taxa produzida 
+pelo último IPCA divulgado na data do efetivo resgate. 
+ 
+5.1.5. Caso os CRI não sejam resgatados na forma e prazo estabelecidos na Cláusula 
+5.1.4 acima, inclusive caso tal resgate não seja legalmente possível, o Valor Nominal 
+Unitário Atualizado deverá ser atualizado com base no último IPCA divulgado até que 
+seja possível resgatar os CRI, nos termos legais, por meio de deliberação em nova 
+Assembleia Geral a ser convocada. 
+ 
+5.1.6. Caso o IPCA volte a ser divulgado ou caso venha a ser estabelecido um 
+substituto legal para o IPCA mesmo após a determinação da Taxa Substitutiva, o IPCA 
+voltará, desde o dia de sua divulgação, ou, conforme o caso, o seu substituto legal 
+passará, desde a data em que passe a viger, a ser utilizado para o cálculo da Atualização 
+Monetária, sendo, portanto, dispensada a realização da Assembleia Geral de 
+Debenturistas para deliberar sobre este assunto. 
+5.2. 
+Remuneração dos CRI. Sobre o Valor Nominal Unitário Atualizado dos CRI, 
+incidirão juros remuneratórios correspondentes a 8,3036% (oito inteiros e três mil e 
+trinta e seis décimos de milésimos por cento) ao ano (“Sobretaxa”). A Remuneração dos 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+55 
+ 
+CRI utilizará base 252 (duzentos e cinquenta e dois) Dias Úteis e será calculada de forma 
+exponencial e cumulativa pro rata temporis, por Dias Úteis decorridos, incidentes sobre 
+o Valor Nominal Unitário Atualizado dos CRI desde a Primeira Data de Integralização ou 
+da Data de Pagamento da Remuneração dos CRI (conforme abaixo definida) 
+imediatamente anterior, conforme o caso, paga ao final de cada Período de Capitalização 
+(conforme abaixo definido) ou na data do efetivo pagamento das Debêntures resultante 
+de Oferta de Resgate Antecipado, na data de um eventual Resgate Antecipado 
+Facultativo Total ou, ainda, na data de pagamento decorrente de vencimento antecipado, 
+em razão da ocorrência de um dos Eventos de Inadimplemento (conforme abaixo 
+definidos) descritos na Escritura de Emissão de Debêntures, o que ocorrer primeiro 
+(“Remuneração dos CRI” ou "Remuneração"). 
+5.3. 
+A Remuneração dos CRI será calculada de acordo com a seguinte fórmula:  
+J = VNa x (FatorJuros – 1) 
+J = valor unitário da Remuneração dos CRI devida em cada data de pagamento de tal 
+remuneração, calculado com 8 (oito) casas decimais, sem arredondamento; 
+ 
+VNa = Valor Nominal Unitário Atualizado dos CRI, informado/calculado com 8 (oito) 
+casas decimais, sem arredondamento; 
+FatorJuros = fator de juros fixos calculado com 9 (nove) casas decimais, com 
+arredondamento, apurado da seguinte forma 
+ 
+ 
+ 
+ 
+ 
+Sendo que: 
+Spread = 8,3036; e 
+n = número de dias úteis entre a Primeira Data de Integralização ou a Data de 
+Pagamento da Remuneração imediatamente anterior, conforme o caso, e a data 
+de cálculo, sendo “n” um número inteiro.  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
++
+=
+252
+1
+100
+n
+spread
+d
+FatorSprea
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+56 
+ 
+5.4. 
+Período de Capitalização. Define-se “Período de Capitalização” como o 
+intervalo de tempo que se inicia na Primeira Data de Integralização dos CRI, no caso do 
+primeiro Período de Capitalização, ou na Data de Pagamento da Remuneração 
+imediatamente anterior (inclusive), nos demais Períodos de Capitalização, e termina na 
+Data de Pagamento da Remuneração correspondente ao Período de Capitalização em 
+questão (exclusive). Cada Período de Capitalização sucede o anterior sem solução de 
+continuidade. 
+5.5. 
+Periodicidade de Pagamento da Remuneração: Os valores relativos à 
+Remuneração deverão ser pagos mensalmente, sempre nas datas previstas na tabela 
+do Anexo I, sendo o primeiro pagamento em 17 de agosto de 2023 e o último 
+pagamento na Data de Vencimento dos CRI, na data de eventual Aquisição Facultativa 
+das Debêntures, na data do efetivo pagamento das CRI resultante de Oferta de Resgate 
+Antecipado, na data de um eventual Resgate Antecipado dos CRI ou, ainda, na data de 
+pagamento decorrente de vencimento antecipado, em razão da ocorrência de um dos 
+Eventos de Inadimplemento descritos na Escritura de Emissão de Debêntures, ou, ainda, 
+na data de pagamento decorrente de Recompra Compulsória, nos termos do Contrato 
+de Cessão de Locação (cada uma, uma “Data de Pagamento da Remuneração”). 
+5.6. 
+Amortização do Valor Nominal Unitário dos CRI: Sem prejuízo dos 
+pagamentos decorrentes de eventual Resgate Antecipado dos CRI, ou Oferta de Resgate 
+Antecipado dos CRI, nos casos em que ocorrer, com relação aos Créditos Imobiliários, 
+um Resgate Antecipado Facultativo Total (conforme definido na Escritura de Emissão de 
+Debêntures), um resgate em decorrência de uma Oferta de Resgate Antecipado 
+(conforme definido na Escritura de Emissão de Debêntures), ou um resgate em razão de 
+declaração de vencimento antecipado das Debêntures, nos termos previstos no Contrato 
+de Cessão Debêntures, uma Recompra Compulsória (conforme definido no Contrato de 
+Cessão de Locação), uma Recompra Facultativa (conforme definido no Contrato de 
+Cessão de Locação) e na legislação aplicável, o Valor Nominal Atualizado será amortizado 
+mensalmente, nas datas previstas na tabela do Anexo I ao presente Termo de 
+Securitização, sendo o primeiro pagamento devido em 17 de agosto de 2023, e o último 
+na Data de Vencimento dos CRI, (”Amortização dos CRI”).  
+5.7. 
+Prorrogação de Prazos. Considerar-se-ão prorrogados os prazos referentes 
+ao pagamento de qualquer obrigação pecuniária relativa aos CRI (inclusive, referentes 
+ao pagamento de qualquer obrigação pecuniária da Emissora no âmbito deste Termo de 
+Securitização), sem que haja qualquer acréscimo aos valores a serem pagos, até o 
+primeiro Dia Útil imediatamente subsequente, caso a respectiva data de pagamento não 
+seja Dia Útil. 
+5.8. 
+Os pagamentos dos CRI ou outros necessários à viabilização da amortização 
+e/ou Remuneração, sob regime fiduciário em Patrimônio Separado dos CRI, conforme 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+57 
+ 
+descrito neste Termo de Securitização, não contam com nenhuma espécie de garantia 
+nem coobrigação da Emissora. 
+5.9. 
+Encargos Moratórios. Sem prejuízo da Remuneração dos CRI, da Atualização 
+Monetária dos CRI, ocorrendo atraso imputável à Emissora no pagamento de qualquer 
+quantia devida aos Investidores, o valor em atraso ficará sujeito, independentemente 
+de aviso, interpelação ou notificação judicial ou extrajudicial, a: (a) multa moratória 
+convencional, irredutível e de natureza não compensatória, de 2% (dois por cento) sobre 
+o valor devido e não pago; e (b) juros de mora calculados pro rata temporis desde a 
+data do inadimplemento até a data do efetivo pagamento, à taxa de 1% (um por cento) 
+ao mês sobre o montante devido e não pago; além das despesas incorridas para 
+cobrança (“Encargos Moratórios”). 
+5.10. 
+Atraso no Recebimento dos Pagamentos. Sem prejuízo do disposto na 
+Cláusula 5.9, acima, o não comparecimento do Investidor para receber o valor 
+correspondente a qualquer das obrigações pecuniárias devidas pela Emissora, nas datas 
+previstas neste Termo de Securitização ou em comunicado publicado pela Emissora, não 
+lhe dará direito ao recebimento de qualquer acréscimo relativo ao atraso no 
+recebimento, sendo-lhe, todavia, assegurados os direitos adquiridos até a data do 
+respectivo vencimento ou pagamento. 
+5.11. 
+Local de Pagamento. Os pagamentos dos CRI serão efetuados pela Emissora, 
+utilizando-se os procedimentos adotados pela B3, para os CRI que estiverem custodiados 
+eletronicamente na B3. Caso por qualquer razão, qualquer um dos CRI não esteja 
+custodiado eletronicamente na B3, na data de seu pagamento, a Emissora deixará, na 
+respectiva Conta do Patrimônio Separado, o valor correspondente ao respectivo 
+pagamento à disposição do respectivo Titular de CRI. Nesta hipótese, a partir da referida 
+data de pagamento, não haverá qualquer tipo de acréscimo sobre o valor colocado à 
+disposição do Titular de CRI na respectiva Conta do Patrimônio Separado. 
+5.12. 
+Atraso nos pagamentos devidos pela Devedora. Caso a Devedora não cumpra 
+quaisquer obrigações pecuniárias devidas por força da Escritura de Emissão de 
+Debêntures ou do Contrato de Cessão de Locação, incluindo, sem limitação, o 
+pagamento de amortização de principal e Remuneração das Debêntures, das despesas 
+da Oferta Restrita e da Emissão ou, ainda, pagamentos devidos em razão de vencimento 
+antecipado das Debêntures, na forma da Escritura de Emissão de Debêntures, a 
+recompra compulsória, nos termos do Contrato de Cessão de Locação, a Emissora e o 
+Agente Fiduciário dos CRI deverão adotar todos as medidas judiciais cabíveis para a 
+cobrança do Crédito Imobiliário. 
+5.13. 
+Na hipótese de pagamento de parcela ou da totalidade do Crédito Imobiliário 
+devido, a Emissora deverá ratear os recursos recebidos aos Titulares de CRI, na 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+58 
+ 
+proporção de CRI detidos por cada Investidor, com as consequentes amortizações 
+proporcionais dos CRI, conforme aplicável. 
+6. CLÁUSULA SEXTA – DO RESGATE ANTECIPADO, DA OFERTA DE RESGATE E 
+DA MULTA INDENIZATÓRIA  
+6.1. 
+Resgate Antecipado: A Securitizadora deverá realizar o resgate antecipado 
+unilateral da totalidade dos CRI nas seguintes hipóteses: (i) caso seja declarado o 
+vencimento antecipado e/ou recompra compulsória dos Créditos Imobiliários (a) em 
+decorrência de um Evento de Vencimento Antecipado nos termos e prazos previstos na 
+Escritura de Emissão de Debêntures; ou (b) em decorrência de um Evento de Recompra 
+Compulsória e/ou de Multa Indenizatória, nos termos e prazos previstos no Contrato de 
+Cessão de Locação; ou (ii) caso seja realizado o resgate antecipado das Debêntures 
+pela Devedora, observado que na hipótese de Resgate Antecipado Facultativo 
+Total (conforme definido na Escritura de Emissão de Debêntures), será devido um 
+prêmio pela Devedora, calculado nos termos da Escritura de Emissão de Debêntures; ou 
+(iii) caso seja realizada a Recompra Facultativa (conforme definido no Contrato de 
+Cessão de Locação), dos Créditos Imobiliários decorrentes do Contrato de Cessão de 
+Locação, observado que na hipótese de Recompra Facultativa, será devido um prêmio 
+pela Devedora, calculado nos termos do Contrato de Cessão de Locação. 
+6.1.1. Resgate Antecipado dos CRI em decorrência do Resgate Antecipado Facultativo 
+Total das Debêntures e da Recompra Facultativa. Nos termos da Escritura de Emissão 
+de Debêntures e do Contrato de Cessão de Locação, a Devedora poderá, a partir de 17 
+de agosto de 2023 (inclusive), a qualquer momento e independentemente da vontade 
+da Emissora, e consequentemente, dos Titulares de CRI, realizar o resgate antecipado 
+facultativo da totalidade das Debêntures e/ou a Recompra Facultativa (conforme definido 
+no Contrato de Cessão de Locação), com o consequente resgate obrigatório dos CRI, 
+observados os termos e condições descritos a seguir (“Resgate Antecipado Obrigatório 
+dos CRI”). 
+6.1.2. Para consecução do Resgate Antecipado Obrigatório dos CRI em decorrência do 
+Resgate Antecipado Facultativo Total das Debêntures e da Recompra Facultativa, a 
+Emissora, em conjunto com o Agente Fiduciário, deverá publicar em seu website, às 
+expensas do Fundo de Despesas, comunicado aos Titulares de CRI, com 30 (trinta) dias 
+de antecedência da data do efetivo Resgate Antecipado Obrigatório dos CRI da totalidade 
+dos CRI, informando (i) a Data do Resgate Antecipado Obrigatório dos CRI, que deverá 
+ser um Dia Útil; (ii) a menção de que o valor correspondente ao pagamento será 
+equivalente: (a) ao Valor Nominal Unitário Atualizado dos CRI acrescido (b) da 
+Remuneração dos CRI, calculada pro rata temporis desde a Primeira Data de 
+Integralização, ou a respectiva Data de Pagamento imediatamente anterior, conforme o 
+caso, até a data do efetivo Resgate Antecipado Obrigatório dos CRI; (c) de eventuais 
+DocuSign Envelope ID: 31DE8680-18EE-4A16-B283-C85F3FA156A1
+
+ 
+ 
+ 
+59 
+ 
+Encargos Moratórios (se houver) (“Valor do Resgate Antecipado Obrigatório dos CRI”)., 
+acrescido de prêmio de resgate, calculado conforme abaixo; e (iii) quaisquer outras 
+informações necessárias à operacionalização do Resgate Antecipado Obrigatório dos CRI. 
+As informações contidas no referido comunicado deverão ser idênticas às informações 
+contidas no comunicado a ser enviado pela Devedora à Emissora, na qualidade de titular 
+das Debêntures e de cessionária do Contrato de Cessão de Locação, nos termos da 
+Escritura de Emissão de Debêntures e do Contrato de Cessão de Locação, referente ao 
+resgate antecipado das Debêntures e ao resgate facultativo da CCI Locação, observado 
+que o pagamento Valor do Resgate Antecipado Obrigatório dos CRI deverá ocorrer no 
+Dia Útil imediatamente posterior à data do pagamento dos valores devidos em razão do 
+resgate antecipado das Debêntures ou do resgate facultativo da CCI Locação pela 
+Devedora à Emissora. 
+6.1.3. Em razão do Resgate Antecipado Obrigatório dos CRI, com o consequente 
+cancelamento dos CRI, os Investidores farão jus ao pagamento do Valor do Resgate 
+Antecipado Obrigatório dos CRI acrescido de prêmio de resgate flat incidente sobre o 
+Valor do Resgate Antecipado Obrigatório dos CRI, correspondente a 0,75% (setenta e 
+cinco centésimos por cento) ao ano multiplicado pela duration remanescente dos CRI, 
+conforme fórmula a seguir:  
+7.  
+8. P = i x duration x pUr 
+9. Sendo que: 
+10. P = prêmio do Resgate Antecipado Obrigatório dos CRI, calculado com 8 (oito) 
+cas

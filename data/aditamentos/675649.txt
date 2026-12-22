@@ -1,0 +1,2365 @@
+ 
+1 
+SEGUNDO ADITAMENTO AO TERMO DE SECURITIZAÇÃO DE CRÉDITOS IMOBILIÁRIOS, EM SÉRIE ÚNICA, DA 
+100ª (CENTÉSIMA) EMISSÃO DA CANAL SECURITIZADORA S.A., COM LASTRO EM CRÉDITOS IMOBILIÁRIOS 
+DEVIDOS PELA FGR INCORPORAÇÕES S.A. 
+ 
+Pelo presente instrumento particular, 
+ 
+CANAL COMPANHIA DE SECURITIZAÇÃO, sociedade por ações com registro de companhia securitizadora 
+perante a Comissão de Valores Mobiliários (“CVM”), categoria S1, sob o número 94, e devidamente autorizada 
+a funcionar como companhia securitizadora nos termos da Resolução CVM nº 60, de 23 de dezembro de 2021, 
+com sede na cidade de São Paulo, Estado de São Paulo, na Rua Professor Atílio Innocenti, nº 474, Conjunto 
+1009 e 1010, Vila Nova Conceição, CEP 04.538-001, inscrita no Cadastro Nacional de Pessoa Jurídica do 
+Ministério da Fazenda (“CNPJ”) sob o nº 41.811.375/0001-19, neste ato representada na forma de seu 
+estatuto social (“Emissora” ou “Securitizadora”); e 
+ 
+na qualidade de agente fiduciário nomeado nos termos da Lei nº 14.430, e da Resolução CVM 17: 
+ 
+OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., instituição financeira, com filial 
+situada na Capital do Estado de São Paulo, na Avenida das Nações Unidas, nº 12.901, 11º andar, conjuntos 
+1101 e 1102, torre norte, Centro Empresarial das Nações Unidas (CENU), Brooklin. CEP: 04.578-910, inscrita 
+no CNPJ sob o nº 36.113.876/0004-34, neste ato representada na forma de seu estatuto social (“Agente 
+Fiduciário”); 
+ 
+vêm, por este, e na melhor forma de direito, celebrar o presente “Segundo Aditamento ao Termo de 
+Securitização de Certificados de Recebíveis Imobiliários da 100ª(centésima) Emissão, em Série Única, da 
+Canal Companhia de Securitização, Lastreados em Créditos Imobiliários Devidos pela FGR Incorporações 
+S.A.” (“Segundo Aditamento” ou “Aditamento”), nos termos da com a Lei nº 14.430 (conforme definida 
+abaixo), a Resolução CVM 60 (conforme definida abaixo), a Resolução CVM 160 (conforme definida abaixo) e 
+demais disposições legais aplicáveis e as cláusulas abaixo redigidas. 
+ 
+CONSIDERANDO QUE: 
+ 
+(i) 
+em 29 de maio de 2024, as Partes formalizaram o “Termo de Securitização de Certificados de 
+Recebíveis Imobiliários da 100ª(centésima) Emissão, em Série Única, da Canal Companhia de Securitização, 
+Lastreados em Créditos Imobiliários Devidos pela FGR Incorporações S.A.” (“Termo de Securitização”); 
+ 
+(ii) 
+em 06 de junho de 2024, as Partes formalizaram o “Primeiro Aditamento ao Termo de Securitização 
+de Certificados de Recebíveis Imobiliários da 100ª(centésima) Emissão, em Série Única, da Canal Companhia 
+de Securitização, Lastreados em Créditos Imobiliários Devidos pela FGR Incorporações S.A.” (“Primeiro 
+Aditamento ao Termo de Securitização”), em razão de determinadas solicitações realizadas pela a B3 S.A. – 
+
+ 
+2 
+Brasil, Bolsa, Balcão (“B3”) no Termo de Securitização em 05 de junho de 2024 e a inclusão da possibilidade 
+de distribuição parcial da Oferta (conforme definida no Termo de Securitização); 
+ 
+(iii) 
+em razão de novas solicitações realizadas pela a B3 no Termo de Securitização em 07 de junho de 
+2024, as Partes resolvem celebrar o presente Segundo Aditamento ao Termo de Securitização; e 
+ 
+(iv) 
+as Partes desejam consolidar as alterações realizadas no Termo de Securitização, em decorrência 
+deste aditamento, na forma do Anexo A deste Aditamento, sendo certo que a Emissora está autorizada a 
+celebrar este Aditamento sem a necessidade de qualquer aprovação pelos Titulares de CRI (conforme 
+definidos no Termo de Securitização), tendo em vista que os CRI (conforme definidos no Termo de 
+Securitização) ainda não foram subscritos e integralizados e/ou de aprovação societária adicional da 
+Emissora. 
+ 
+1. 
+DAS DEFINIÇÕES 
+ 
+1.1. 
+ Exceto se definido de forma distinta neste Segundo Aditamento, todas as expressões aqui iniciadas 
+em maiúsculo terão significado a eles atribuído no Termo de Securitização. 
+ 
+2. 
+DAS ALTERAÇÕES À ESCRITURA 
+2.1. 
+Em razão do motivo exposto no item (iii) acima, as Partes resolvem alterar o item 9 da Cláusula 3.1. 
+e a Cláusula 6.1. do Termo de Securitização, as quais passarão a vigorar com as seguintes novas redações:  
+ 
+“9. 
+Amortização Programada: Sem prejuízo dos pagamentos em decorrência de 
+Vencimento Antecipado, Amortização Antecipada, Resgate Antecipado dos CRI, 
+Amortização Antecipada Obrigatória Cash Sweep e da Amortização Antecipada 
+Obrigatória Recomposição o saldo do Valor Nominal Unitário será amortizado, conforme 
+fórmula da Cláusula 6.1 e tabela constante no Anexo I a este Termo de Securitização 
+(sendo que cada data em que houver amortização “Data de Amortização” e que, quando 
+em conjunto com Data de Pagamento da Remuneração denominada “Data de 
+Pagamento”).” 
+ 
+“6.1. 
+Amortização Programada dos CRI: Sem prejuízo dos pagamentos em decorrência 
+de Vencimento Antecipado, Amortização Antecipada, Resgate Antecipado dos CRI, 
+Amortização Antecipada Obrigatória Cash Sweep e da Amortização Antecipada 
+Obrigatória Recomposição o saldo do Valor Nominal Unitário será amortizado, conforme 
+tabela constante no Anexo I a este Termo de Securitização (sendo que cada data em que 
+houver amortização “Data de Amortização” e que, quando em conjunto com Data de 
+Pagamento da Remuneração denominada “Data de Pagamento”). O cálculo da 
+amortização será realizado com base na seguinte fórmula:” 
+ 
+
+ 
+3 
+3. 
+DAS RATIFICAÇÕES 
+3.1. 
+Ficam ratificadas, nos termos em que se encontram redigidas, todas as cláusulas, itens, 
+características e condições constantes do Termo de Securitização que não tenham sido expressamente 
+alteradas por este Segundo Aditamento. 
+ 
+4. 
+DAS DISPOSIÇÕES GERAIS 
+4.1. 
+Divisibilidade: Se uma ou mais disposições aqui contidas forem consideradas inválidas, ilegais ou 
+inexequíveis em qualquer aspecto das leis aplicáveis, a validade, a legalidade e a exequibilidade das demais 
+disposições não serão afetadas ou prejudicadas a qualquer título. 
+ 
+4.2. 
+Sucessão: O presente Segundo Aditamento é celebrado em caráter irrevogável e irretratável, 
+vinculando as respectivas Partes, seus eventuais sucessores ou cessionários, conforme o caso, a qualquer 
+título, respondendo a Parte que descumprir qualquer de suas cláusulas, termos ou condições pelos prejuízos, 
+perdas e danos diretos a que der causa, na forma da legislação aplicável. 
+ 
+4.3. 
+Cessão pelas Partes: A Emitente e a Credora não poderão ceder, gravar ou transigir com seus direitos, 
+deveres e obrigações assumidas neste Segundo Aditamento, salvo com a anuência prévia, expressa e por 
+escrito da outra Parte, dos eventuais sucessores ou cessionários, conforme o caso. 
+ 
+4.4. 
+Novação: O não exercício por qualquer das Partes de qualquer dos direitos que lhe sejam assegurados 
+por este Segundo Aditamento ou pela lei, bem como a sua tolerância com relação à inobservância ou 
+descumprimento de qualquer condição ou obrigação aqui ajustada pela outra Parte, não constituirão novação, 
+nem prejudicarão o seu posterior exercício, a qualquer tempo. 
+ 
+4.5. 
+Vigor: Este Aditamento entra em vigor na data de sua assinatura e finda com o cumprimento, pelas 
+Partes, de todas as suas obrigações aqui previstas, não podendo, entretanto, ser rescindido até que as Partes 
+tenham cumprido com todas as suas obrigações aqui previstas. 
+ 
+4.5. 
+Cumulatividade: Os direitos, recursos e poderes estipulados neste Segundo Aditamento são 
+cumulativos e não exclusivos de quaisquer outros direitos, recursos ou poderes estipulados pela lei. 
+ 
+4.6. 
+Título Executivo Extrajudicial: Este Segundo Aditamento e os CRI constituem títulos executivos 
+extrajudiciais, nos termos do inciso III do artigo 784 do Código de Processo Civil, reconhecendo as Partes, 
+desde já, que, independentemente de quaisquer outras medidas cabíveis, as obrigações assumidas nos termos 
+deste Segundo Aditamento comportam execução específica e se submetem às disposições dos artigos 497 e 
+seguintes do Código de Processo Civil, sem prejuízo do direito de declarar o Vencimento Antecipado das Notas 
+Comerciais (conforme definido no Termo de Securitização) e, consequentemente, dos CRI nos termos do 
+Termo de Securitização (conforme definido no Termo de Securitização). 
+ 
+
+ 
+4 
+4.7. 
+Irrevogabilidade: Este Segundo Aditamento é firmado em caráter irrevogável e irretratável, 
+obrigando as Partes por si e seus sucessores. 
+ 
+4.8. 
+Dia Útil: Para os fins deste Segundo Aditamento, considera-se “Dia Útil” qualquer dia que não seja 
+sábado, domingo ou feriado declarado nacional na República Federativa do Brasil. 
+ 
+4.9. 
+Legislação Aplicável: Este Segundo Aditamento é regido pelas leis da República Federativa do Brasil. 
+ 
+4.10. 
+Assinatura Digital: As Partes reconhecem que as declarações de vontade das partes contratantes 
+mediante assinatura digital presumem-se verdadeiras em relação aos signatários quando é utilizado (i) o 
+processo de certificação disponibilizado pela Infraestrutura de Chaves Públicas Brasileira – ICP-Brasil; ou (ii) 
+outro meio de comprovação da autoria e integridade do documento em forma eletrônica, desde que admitido 
+como válido pelas partes ou aceito pela pessoa a quem for oposto o documento, conforme admitido pelo 
+artigo 10 e seus parágrafos da Medida Provisória nº 2.200, de 24 de agosto de 2001, em vigor no Brasil, 
+reconhecendo essa forma de contratação em meio eletrônico, digital e informático como válida e plenamente 
+eficaz, constituindo título executivo extrajudicial para todos os fins de direito. Na forma acima prevista, o 
+presente Segundo Aditamento, e seus anexos, podem ser assinados digitalmente, por meio eletrônico, 
+conforme disposto nesta Cláusula. 
+ 
+4.11. 
+Proteção de Dados: As Partes consentem, de maneira livre, esclarecida e inequívoca, com a utilização 
+de seus dados pessoais para a realização da operação de crédito ora estabelecida, nos termos e propósitos 
+contidos nos Documentos da Operação, autorizando, expressamente, desde já, o compartilhamento destas 
+informações com as demais partes envolvidas na Oferta. 
+ 
+4.12. 
+Foro: Fica eleito o foro da Comarca de São Paulo, Estado de São Paulo, para dirimir quaisquer dúvidas 
+ou controvérsias oriundas deste Segundo Aditamento, com renúncia expressa a qualquer outro, por mais 
+privilegiado que seja ou possa vir a ser. 
+ 
+E, por estarem assim, justas e contratadas, as Partes assinam este Segundo Aditamento em forma eletrônica, 
+juntamente com 2 (duas) testemunhas abaixo identificadas. 
+ 
+São Paulo/SP, 07 de junho de 2024. 
+(O restante da página foi intencionalmente deixado em branco.) 
+ 
+ 
+
+ 
+5 
+(Página 1/3 de assinatura do “Segundo Aditamento ao Termo de Securitização de Certificados de Recebíveis 
+Imobiliários da 100ª(centésima) Emissão, em Série Única, da Canal Companhia de Securitização, Lastreados 
+em Créditos Imobiliários Devidos pela FGR Incorporações S.A.”) 
+ 
+ 
+CANAL COMPANHIA DE SECURITIZAÇÃO 
+Emissora 
+ 
+ 
+ 
+Nome:  
+Cargo:  
+ 
+Nome:  
+Cargo:  
+ 
+
+ 
+6 
+(Página 2/3 de assinatura do “Segundo Aditamento ao Termo de Securitização de Certificados de Recebíveis 
+Imobiliários da 100ª(centésima) Emissão, em Série Única, da Canal Companhia de Securitização, Lastreados 
+em Créditos Imobiliários Devidos pela FGR Incorporações S.A.”) 
+ 
+ 
+ 
+OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. 
+Agente Fiduciário 
+ 
+ 
+ 
+Nome:  
+Cargo:  
+ 
+Nome:  
+Cargo:  
+ 
+ 
+ 
+
+ 
+7 
+(Página 3/3 de assinatura do “Segundo Aditamento ao Termo de Securitização de Certificados de Recebíveis 
+Imobiliários da 100ª(centésima) Emissão, em Série Única, da Canal Companhia de Securitização, Lastreados 
+em Créditos Imobiliários Devidos pela FGR Incorporações S.A.”) 
+ 
+ 
+1.________________________________ 
+Nome:  
+RG:  
+CPF:  
+2.________________________________ 
+Nome: 
+RG: 
+CPF: 
+ 
+ 
+ 
+
+ 
+8 
+ 
+ANEXO A 
+ 
+TERMO DE SECURITIZAÇÃO DE CRÉDITOS IMOBILIÁRIOS 
+ 
+ 
+para emissão de 
+ 
+EM SÉRIE ÚNICA, DA 100ª (CENTÉSIMA) EMISSÃO DA 
+ 
+ 
+CANAL COMPANHIA DE SECURITIZAÇÃO  
+como Emissora 
+ 
+ 
+LASTREADOS EM CRÉDITOS IMOBILIÁRIOS DEVIDOS PELA  
+FGR INCORPORAÇÕES S.A. 
+ 
+ 
+celebrado com a 
+ 
+ 
+OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.  
+como Agente Fiduciário 
+ 
+07 de junho de 2024 
+ 
+ 
+ 
+ 
+
+ 
+9 
+TERMO DE SECURITIZAÇÃO DE CRÉDITOS IMOBILIÁRIOS, EM SÉRIE ÚNICA, DA 100ª (CENTÉSIMA) EMISSÃO 
+DA CANAL SECURITIZADORA S.A., COM LASTRO EM CRÉDITOS IMOBILIÁRIOS DEVIDOS PELA FGR 
+INCORPORAÇÕES S.A. 
+ 
+Pelo presente instrumento particular, 
+ 
+CANAL COMPANHIA DE SECURITIZAÇÃO, sociedade por ações com registro de companhia securitizadora 
+perante a Comissão de Valores Mobiliários (“CVM”), categoria S1, sob o número 94, e devidamente autorizada 
+a funcionar como companhia securitizadora nos termos da Resolução CVM nº 60, de 23 de dezembro de 2021, 
+com sede na cidade de São Paulo, Estado de São Paulo, na Rua Professor Atílio Innocenti, nº 474, Conjunto 
+1009 e 1010, Vila Nova Conceição, CEP 04.538-001, inscrita no Cadastro Nacional de Pessoa Jurídica do 
+Ministério da Fazenda (“CNPJ”) sob o nº 41.811.375/0001-19, neste ato representada na forma de seu 
+estatuto social (“Emissora” ou “Securitizadora”); e 
+ 
+na qualidade de agente fiduciário nomeado nos termos da Lei nº 14.430, e da Resolução CVM 17: 
+ 
+OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., instituição financeira, com filial 
+situada na Capital do Estado de São Paulo, na Avenida das Nações Unidas, nº 12.901, 11º andar, conjuntos 
+1101 e 1102, torre norte, Centro Empresarial das Nações Unidas (CENU), Brooklin. CEP: 04.578-910, inscrita 
+no CNPJ sob o nº 36.113.876/0004-34, neste ato representada na forma de seu estatuto social (“Agente 
+Fiduciário”); 
+ 
+vêm, por este, e na melhor forma de direito, celebrar o presente “Termo de Securitização de Certificados 
+de Recebíveis Imobiliários da 100ª(centésima) Emissão, em Série Única, da Canal Companhia de 
+Securitização, Lastreados em Créditos Imobiliários Devidos pela FGR Incorporações S.A.” (“Termo de 
+Securitização”), para vincular os Créditos Imobiliários, representados pela CCI, (conforme definido abaixo) 
+aos certificados de recebíveis imobiliários da 100ª (centésima) emissão da Securitizadora, de acordo com a 
+Lei nº 14.430 (conforme definida abaixo), a Resolução CVM 60 (conforme definida abaixo), a Resolução CVM 
+160 (conforme definida abaixo) e demais disposições legais aplicáveis e as cláusulas abaixo redigidas. 
+ 
+1. 
+CLÁUSULA PRIMEIRA – DEFINIÇÕES 
+ 
+1.1. 
+Definições: Para os fins deste Termo de Securitização, adotam-se as seguintes definições, sem 
+prejuízo daquelas que forem estabelecidas no corpo do presente: 
+ 
+1.1.1. 
+Exceto se expressamente indicado: (i) palavras e expressões em maiúsculas, não 
+definidas neste Termo de Securitização, terão o significado previsto nos Documentos da Operação 
+(conforme definidos abaixo); e (ii) o masculino incluirá o feminino e o singular incluirá o plural. 
+Todas as referências contidas neste Termo de Securitização a quaisquer outros contratos ou 
+
+ 
+10 
+documentos significam uma referência a tais contratos ou documentos da maneira que se encontrem 
+em vigor, conforme aditados e/ou modificados. 
+ 
+“Ações” 
+Significam 100% (cem por cento) das ações representativas do 
+capital social do Garantidor Cessão Fiduciária de titularidade da 
+Devedora; 
+“Alienação Fiduciária de Ações” 
+Significa a alienação fiduciária de 100% (cem por cento) das Ações 
+do Garantidor Cessão Fiduciária de titularidade da Devedora e do 
+Garantidor Alienação Fiduciária, em garantia das Obrigações 
+Garantidas, conforme abaixo descritas, nos termos do Contrato de 
+Alienação Fiduciária; 
+“Amortização 
+Antecipada 
+Facultativa da Nota Comercial”: 
+Significa a possibilidade da Devedora, a seu exclusivo critério e, 
+independentemente da anuência da Securitizadora ou dos 
+Titulares de CRI, realizar, mediante aviso prévio com, no mínimo, 
+30 (trinta) dias de antecedência da data efetiva da Amortização 
+Antecipada Facultativa da Nota Comercial, à Securitizadora, com 
+cópia ao Agente Fiduciário, de realizar a amortização antecipada 
+da Nota Comercial, sujeita ao atendimento das condições 
+dispostas no Termo de Emissão, nos termos do Termo de Emissão;  
+“Amortização 
+Antecipada 
+Obrigatória Cash Sweep”: 
+Significa que, mensalmente, em cada data de pagamento das 
+Notas Comerciais, após o pagamento dos valores descritos na 
+Cascata de Pagamento da Cessão Fiduciária, 100% (cem por cento) 
+dos recursos que sobejarem na Conta Centralizadora decorrentes 
+dos Direitos Creditórios, observado o disposto no Contrato de 
+Cessão Fiduciária, serão utilizados pela Securitizadora para a 
+amortização antecipada parcial obrigatória das Notas Comerciais, 
+nos termos do Termo de Emissão, e, consequentemente, a 
+Securitizadora deverá promover amortização do Valor Nominal 
+Unitário de todos os CRI, proporcionalmente ao valor das Notas 
+Comerciais objeto da Amortização Antecipada Obrigatória Cash 
+Sweep; 
+“Amortização 
+Antecipada 
+Obrigatória Recomposição”: 
+Significa que, mensalmente, em cada Data de Verificação Direito 
+Creditório, caso não seja verificado o Índice de Cobertura, a 
+Devedora será notificada e deverá realizar a amortização 
+antecipada obrigatória das Notas Comerciais em montante 
+equivalente ao necessário para o reestabelecimento do Índice de 
+Cobertura, nos termos previstos no Termo de Emissão e, 
+consequentemente, 
+a 
+Securitizadora 
+deverá 
+promover 
+amortização do Valor Nominal Unitário de todos os CRI, 
+
+ 
+11 
+proporcionalmente ao valor das Notas Comerciais objeto da 
+Amortização Antecipada Obrigatória Recomposição; 
+“Agente Fiduciário”: 
+Significa a OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E 
+VALORES MOBILIÁRIOS S.A., qualificada no preâmbulo deste 
+Termo de Securitização; 
+“Amortização Programada dos CRI”: 
+Tem seu significado disposto na Cláusula 6.1 deste Termo de 
+Securitização; 
+“ANBIMA”: 
+Significa a ASSOCIAÇÃO BRASILEIRA DAS ENTIDADES DOS 
+MERCADOS FINANCEIRO E DE CAPITAIS, pessoa jurídica de direito 
+privado, com sede na cidade do Rio de Janeiro, estado do Rio de 
+Janeiro, na Praia de Botafogo, 501, bloco II, conjunto 704, 
+Botafogo, 
+CEP 
+22250-911, 
+inscrita 
+no 
+CNPJ 
+sob 
+o 
+nº 
+34.271.171/0001-77; 
+“Anúncio de Encerramento’: 
+Significa o anúncio de encerramento da Oferta a ser 
+disponibilizado nos websites da Emissora da B3 e da CVM, 
+informando o encerramento da Oferta, nos termos do artigo 76 da 
+Resolução CVM 160; 
+“Anúncio de Início”: 
+Significa o anúncio de início da Oferta a ser disponibilizado nos 
+websites da Emissora, da B3 e da CVM, informando os termos, 
+condições e início da Oferta, nos termos do artigo 59, parágrafo 
+3º, da Resolução CVM 160; 
+“Assembleia Especial de Titulares de 
+CRI” ou “Assembleia Especial”: 
+Significa a assembleia especial de titulares de CRI, a ser realizada 
+em conformidade com a Cláusula Décima Segunda deste Termo de 
+Securitização;  
+“Auditor do Patrimônio Separado”:  
+Significa 
+a 
+UHY 
+BENDORAYTES 
+& 
+CIA 
+AUDITORES 
+INDEPENDENTES, com sede na cidade do Rio de Janeiro, estado 
+do Rio de Janeiro, na Avenida Lucídio Cabral de Mello Neto, 850, 
+bloco 3 - salas. 1301 a 1305, CEP 22775-057, inscrita no CNPJ sob 
+o nº 42.170.852/0001-77, ou outro auditor independente que 
+venha a substitui-la, contratada pela Securitizadora para ser a 
+responsável por auditar as demonstrações financeiras do 
+Patrimônio Separado, ou quem vier a sucedê-la; 
+“Autoridade”: 
+Qualquer autoridade fiscal, administrativa e/ou judicial ou 
+qualquer órgão regulatório ou autorregulatório; 
+“Aval”: 
+Significa o aval em favor da Securitizadora e, consequentemente, 
+dos titulares dos CRI e do Patrimônio Separado, prestado pelos 
+Avalistas, de forma irrevogável e irretratável, obrigando-se como 
+fiadores e principais pagadores, coobrigados e solidariamente 
+
+ 
+12 
+responsáveis com a Devedora como garantia do fiel, integral e 
+pontual pagamento da totalidade das Obrigações Garantidas;  
+“Avalista Pessoa Jurídica”: 
+Significa a FGR PARTICIPAÇÕES S.A., com sede na cidade de 
+Aparecida de Goiânia, estado de Goiás, na Primeira Avenida, s/nº, 
+quadra 01-B, lote 17, sala 20, Condomínio Cidade Empresarial, 
+Cidade Vera Cruz, CEP 74.935-900, inscrita no CNPJ sob o nº 
+07.719.761/0001-47; 
+“Avalistas Pessoa Física”: 
+Significam, em conjunto, (i) o GUILHERME PEIXOTO DE 
+CARVALHO CRAVEIRO, residente e domiciliado no município de 
+Goiânia, estado de Goiás, na Rua Sistina, Q5, L9, s/nº, Loteamento 
+Jardins Itália, CEP 74000001, portador da cédula de identidade RG 
+nº 1218932 SPTC GO e inscrito no CPF sob n° 294.983.091-91, 
+casado em comunhão parcial de bens com a HELISA HELENA 
+ACCIOLY CRAVEIRO, portadora da cédula de identidade RG nº 
+1603418 DGPC GO e inscrita no CPF sob n° 467.264.461-87 
+(“Helisa”); (ii) o RODOLFO DAFICO BERNARDES DE OLIVEIRA, 
+residente e domiciliado no município de Goiânia, estado de Goiás, 
+Ala dos Jequitibas, Q22, L58, s/nº, Jardim Florença, CEP 
+74351019, portador da cédula de identidade RG nº 1917144 DGPC 
+GO e inscrito no CPF sob n° 330.948.371-15, casado em comunhão 
+parcial de bens com a VIVIANE SAHIUM PUPINI BERNARDES, 
+portadora da cédula de identidade RG nº 1947420 e inscrita no CPF 
+sob n° 574491981-34; (iii) o ANDRE PEIXOTO DE CARVALHO 
+CRAVEIRO, residente e domiciliado no município de Goiânia, 
+estado de Goiás, Ala dos Geranios, Q4, L15/16, s/nº, Residencial 
+Jardins Viena, portador da cédula de identidade RG nº 1913950 
+SSP GO e inscrito no CPF sob n° 767.651.641-20, casado em 
+comunhão parcial de bens com a CAROLINA CAETANO COSTA 
+CRAVEIRO, portadora da cédula de identidade RG nº 3476874 SSP 
+GO e inscrita no CPF sob n° 838.556.451-91; e (iv) o FREDERICO 
+PEIXOTO DE CARVALHO CRAVEIRO, residente e domiciliado no 
+município de Goiânia, estado de Goiás, Ala das Hortências, Q10, 
+L1-3, s/nº, Residencial Jardins Viena, CEP 74935186, portador da 
+cédula de identidade RG nº 5115 CREA GO e inscrito no CPF sob n° 
+387.800.621-72, casado em comunhão parcial de bens com a ANA 
+PAULA DE ARAÚJO REZENDE MACHADO CRAVEIRO, portadora da 
+cédula de identidade RG nº 1669872 e inscrita no CPF sob n° 
+893598601-15. 
+
+ 
+13 
+“Avalistas”: 
+Significam, em conjunto, o Avalista Pessoa Jurídica e os Avalistas 
+Pessoa Física; 
+“B3”: 
+Significa a B3 S.A. – BRASIL, BOLSA, BALCÃO – BALCÃO B3, 
+instituição devidamente autorizada pelo BACEN para a prestação 
+de serviços de depositária de ativos escriturais e liquidação 
+financeira, com sede na Cidade de São Paulo, Estado de São Paulo, 
+na Praça Antônio Prado, 48, 7º andar, Centro, CEP 01010-901, 
+inscrita no CNPJ sob o nº 09.346.601/0001-25; 
+"BACEN" 
+É o Banco Central do Brasil; 
+“Agente de Liquidação” 
+Significa a OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E 
+VALORES MOBILIÁRIOS S.A., acima qualificada; . 
+“CCI” 
+Significa a cédula de crédito imobiliário representativas dos 
+Créditos Imobiliários, emitida pela Emissora, nos termos da 
+Escritura de CCI; 
+“Cessão Fiduciária”: 
+Significa a cessão fiduciária dos Direitos Creditórios pelo 
+Garantidor Cessão Fiduciária em garantia ao pagamento fiel, 
+pontual e integral das Obrigações Garantidas, observada a 
+Condição Suspensiva (conforme definida no Contrato de Cessão 
+Fiduciária), nos termos do Contrato de Cessão Fiduciária; 
+“CETIP21”: 
+É o CETIP21 – Títulos e Valores Mobiliários, ambiente de 
+negociação 
+secundária 
+de 
+títulos 
+e 
+valores 
+mobiliários 
+administrado e operacionalizado pela B3; 
+“CNPJ”: 
+É o Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda; 
+“CPF”: 
+É o Cadastro Nacional de Pessoas Físicas do Ministério da Fazenda; 
+“Código de Processo Civil”: 
+É a Lei nº 13.105, de 16 de março de 2015, conforme alterada; 
+“Compradores”: 
+Significam 
+os 
+terceiros 
+compradores 
+das 
+Unidades 
+dos 
+Empreendimentos da Garantidor Cessão Fiduciária; 
+“Coordenador Líder”: 
+Significa a GUIDE INVESTIMENTOS S.A. CORRETORA DE VALORES, 
+sociedade por ações com sede no município de São Paulo, estado 
+de São Paulo, na Avenida Brigadeiro Faria Lima, nº 3064, 12º 
+andar, 
+bairro 
+Itaim 
+Bibi, 
+inscrita 
+no 
+CNPJ 
+sob 
+o 
+nº 
+65.913.436/0001-17; 
+“Coligada” 
+Significam as pessoas, físicas ou jurídicas, que detiverem 
+participação representativa de 20% (vinte por cento) ou mais das 
+ações ou quotas que compuserem o capital social de determinada 
+sociedade, e a referida sociedade em que detém tal participação; 
+“Conta Centralizadora”: 
+A conta corrente nº 98285-3, agência 3100, do Itaú Unibanco S/A 
+(341), de titularidade da Emissora, na qual os recursos oriundos 
+
+ 
+14 
+dos Créditos Imobiliários, representados pela CCI, serão 
+depositados; 
+“Contrato de Alienação Fiduciária” 
+Significa o “Instrumento Particular de Alienação Fiduciária de 
+Ações em Garanta e Outras Avenças”, celebrado entre o 
+Garantidor Cessão Fiduciária, a Devedora e a Emissora; 
+“Contrato(s) de Compra e Venda”: 
+Significam os “Instrumento Particular de Contrato de Compra e 
+Venda de Imóvel”, celebrados entre os Compradores e a 
+Garantidor Cessão Fiduciária; 
+“Contrato de Cessão Fiduciária”: 
+Significa o “Instrumento Particular de Cessão Fiduciária, Sob 
+Condição Suspensiva, em Garantia e Outras Avenças”, celebrado 
+entre o Garantidor, a Devedora, na qualidade de interveniente 
+anuente, e a Securitizadora, em 29 de maio de 2024; 
+“Contrato de Distribuição”: 
+Significa o “Contrato de Coordenação, Colocação e Distribuição 
+Pública, sob o Regime de Melhores Esforços de Colocação, de 
+Certificados de Recebíveis Imobiliários da 100ª (centésima) 
+Emissão, em Série Única, da Canal Companhia de Securitização, 
+Lastreados 
+em 
+Créditos 
+Imobiliários 
+Devidos 
+pela 
+FGR 
+Incorporações S.A.”, a ser celebrado entre a Credora, o 
+Coordenador Líder, a Emitente e os Avalistas, em 29 de maio de 
+2024;  
+“Controle” 
+bem 
+como 
+seus 
+correlatos, 
+“Controlador(a)” 
+e 
+“Controlada” 
+Significa a titularidade de direitos de sócio ou acionista que 
+assegurem, de modo permanente, direta ou indiretamente, (a) de 
+maneira uniforme, a preponderância de voto decisivo, inclusive, 
+sem limitação, representativo de maioria, em todas as matérias 
+de competência das assembleias gerais ordinárias, extraordinárias 
+e especiais; (b) a eleição da maioria dos membros da 
+administração; e/ou (c) o uso do poder para dirigir as atividades 
+sociais e orientar o funcionamento dos órgãos de determinada 
+pessoa jurídica; 
+“Créditos Imobiliários”:  
+Significam os créditos imobiliários decorrentes da Nota Comercial, 
+incluindo, mas não se limitando, a obrigação de pagamento pela 
+Devedora do valor nominal unitário da Nota Comercial, da 
+remuneração da Nota Comercial, bem como todos e quaisquer 
+outros direitos creditórios devidos pela Devedora por força da Nota 
+Comercial, e a totalidade dos respectivos acessórios, tais como 
+encargos 
+moratórios, 
+multas, 
+penalidades, 
+indenizações, 
+despesas, custas, honorários, e demais encargos contratuais e 
+legais previstos nos termos do Termo de Emissão; 
+“CRI”: 
+Significam os certificados de recebíveis imobiliários, em série 
+
+ 
+15 
+única, da 100ª (centésima) emissão da Securitizadora, emitidos 
+nos termos do presente Termo de Securitização; 
+“CRI em Circulação”: 
+Para fins de quórum, todos os CRI subscritos e integralizados, 
+excluídos (i) os que sejam de titularidade (direta ou indireta) da 
+Emissora ou da Devedora, (ii) os que sejam de titularidade (direta 
+ou indireta) de sociedades ou veículos de investimento ligados à 
+Emissora, à Devedora ou de fundos de investimento administrados 
+por sociedades ou veículos de investimento ligados à Emissora ou 
+à Devedora, assim entendidas sociedades ou veículos de 
+investimento que sejam subsidiárias, coligadas, Controladas, 
+direta ou indiretamente, sociedades ou veículos de investimento 
+sob Controle comum, incluindo, sem limitação, quotistas e/ou 
+acionistas, conforme o caso, ou de suas Controladas, ou (iii) 
+qualquer de seus diretores, conselheiros, acionistas, bem como 
+seus cônjuges, companheiros, ascendentes, descendentes e 
+colaterais até o 2º (segundo) grau; e (iv) pessoa que esteja em 
+situação de conflito de interesses, para fins de determinação de 
+quórum em assembleias; 
+“CVM”: 
+É a Comissão de Valores Mobiliários; 
+“Data de Aniversário” 
+Cada Data de Cálculo da Remuneração dos CRI, conforme Anexo I 
+deste Termo de Securitização; 
+“Data de Emissão”: 
+A data de emissão dos CRI, qual seja, 29 de maio de 2024; 
+“Data(s) de Integralização”: 
+As datas de subscrição e integralização dos CRI que ocorrerão 
+durante todo o Prazo de Colocação dos CRI, nos termos da 
+Resolução CVM 160, observados os eventos que ensejam o 
+encerramento da Oferta, conforme previstos no Contrato de 
+Distribuição (cada uma, uma “Data de Integralização”); 
+“Data 
+de 
+Pagamento 
+da 
+Remuneração”: 
+Cada Data de Pagamento da Remuneração dos CRI, conforme 
+Anexo I deste Termo de Securitização;  
+“Data de Vencimento Final”: 
+A data de vencimento efetiva dos CRI, qual seja, 18 de junho de 
+2041; 
+“Data 
+de 
+Verificação 
+Direito 
+Creditório”: 
+Significa a data de verificação do Índice de Cobertura pelo 
+Servicer, que deverá ocorrer mensalmente, todo dia 10 (dez), ou 
+no dia útil seguinte, caso dia 10 (dez) não seja um dia útil; 
+“Decreto nº 11.129”: 
+Decreto nº 11.129, de 11 de julho de 2022; 
+“Despesas”: 
+Significam as despesas previstas na Cláusula Décima Terceira 
+deste Termo de Securitização; 
+“Destinação de Recursos” 
+Tem seu significado disposto na Cláusula 2.7. abaixo; 
+“Devedora”: 
+Significa a FGR INCORPORAÇÕES S.A., com sede na cidade de 
+
+ 
+16 
+Aparecida de Goiânia, estado de Goiás, na Avenida Primeira 
+Avenida, s/nº, quadra 01-B, lotes 16, 17 e 18, Condomínio 
+Empresarial Village, CEP 74.934-600, inscrita no CNPJ sob o nº 
+02.171.304/0001-47; 
+“Dia Útil”: 
+Todo dia que não seja sábado, domingo ou feriado declarado 
+nacional na República Federativa do Brasil; 
+“Direitos Creditórios Existentes”: 
+Significam os direitos creditórios oriundos dos Contratos de 
+Compra e Venda celebrados com os Compradores das Unidades dos 
+Empreendimentos do Garantidor Cessão Fiduciária, conforme 
+definidas no Anexo I-A do Contrato de Cessão Fiduciária, os quais 
+incluem, inclusive, mas sem limitação a valores de principal, e 
+seus acessórios, tais como atualização monetária, encargos 
+moratórios, multas, penalidades, indenizações, seguros, despesas, 
+custas, garantias e demais encargos contratuais e legais previstos 
+nos respectivos Contratos de Compra e Venda; 
+“Direitos Creditórios Futuros”: 
+Significam os direitos creditórios oriundos dos Contratos de 
+Compra e Venda a serem celebrados com os Compradores das 
+Unidades ainda não comercializadas do Garantidor Cessão 
+Fiduciária, conforme definidas no Anexo I-B do Contrato de Cessão 
+Fiduciária, os quais incluirão inclusive, mas sem limitação a 
+valores de principal, e seus acessórios, tais como atualização 
+monetária, 
+encargos 
+moratórios, 
+multas, 
+penalidades, 
+indenizações, seguros, despesas, custas, garantias e demais 
+encargos contratuais e legais previstos nos respectivos Contratos 
+de Compra e Venda a serem celebrados; 
+“Direitos Creditórios”: 
+Significam, em conjunto, os Direitos Creditórios Existentes e os 
+Direitos Creditórios Futuros; 
+“Distribuição Parcial”:  
+Significa a possibilidade de distribuição parcial dos CRI, admitida 
+nos termos dos artigos 73 e 74 da Resolução CVM 160, sendo que a 
+manutenção da Oferta está condicionada à subscrição e 
+integralização do Montante Mínimo;  
+“Documentos da Operação”: 
+Em conjunto: (i) o Termo de Emissão; (ii) o Contrato de Cessão 
+Fiduciária; (iii) o Termo de Securitização; (iv) o Contrato de 
+Distribuição; (v) a Escritura de Emissão de CCI; (vi) o Contrato de 
+Alienação Fiduciária; (vii) o anúncio de início da Oferta; (viii) o 
+anúncio de encerramento da Oferta; e (ix) os demais instrumentos 
+e/ou eventuais aditamentos celebrados no âmbito da Emissão e da 
+Oferta;  
+
+ 
+17 
+“Efeito Adverso Relevante”: 
+Significa qualquer circunstância ou fato, atual ou contingente, 
+alteração ou efeito sobre a Devedora e os Avalistas, que modifique 
+adversamente a condição econômica, financeira, operacional, 
+jurídica, bem como os negócios e a reputação da Devedora e dos 
+Avalistas, e, adicionalmente, que prejudique ou possa prejudicar 
+a capacidade da Devedora e dos Avalistas de cumprirem com suas 
+obrigações financeiras decorrentes dos Documentos da Operação; 
+“Emissora” ou “Securitizadora”:  
+É a CANAL COMPANHIA DE SECURITIZAÇÃO, acima qualificada; 
+“Emissão”: 
+A emissão dos CRI; 
+“Empreendimentos 
+Imobiliários 
+Alvo”: 
+Significam os empreendimentos imobiliários, conforme descritos 
+no Anexo I ao Termo de Emissão, cuja construção e/ou reforma 
+serão a destinação dos recursos oriundos das Notas Comerciais, 
+conforme 
+cronograma 
+para 
+o 
+desenvolvimento 
+dos 
+empreendimentos imobiliários constantes no Anexo II ao Termo de 
+Emissão; 
+“Empreendimento 
+Cessão 
+Fiduciária”: 
+Significa o empreendimento imobiliário residencial que está sendo 
+desenvolvido pelo Garantidor Cessão Fiduciária, conforme 
+identificado no Anexo IV do Contrato de Cessão Fiduciária; 
+“Escritura de Emissão de CCI”: 
+Significa o “Instrumento Particular de Emissão de Cédula de 
+Crédito Imobiliário Integral, sem Garantia Real Imobiliária, sob a 
+Forma Escritural” celebrado em 29 de maio de 2024, entre a 
+Instituição Custodiante e a Securitizadora; 
+“Escriturador” 
+Significa a OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E 
+VALORES MOBILIÁRIOS S.A., acima qualificada; 
+“Eventos 
+de 
+Vencimento 
+Antecipado”: 
+Significam os Eventos de Vencimento Antecipado da Nota 
+Comercial não automáticos descritos na Cláusula 6. 1 do Termo de 
+Emissão; 
+“Fundo de Despesas”: 
+Significa o fundo de despesas que será formado na Conta 
+Centralizadora no montante de R$ 150.000,00 (cento e cinquenta 
+mil reais) para constituição de um fundo de despesas, para o 
+pagamento das Despesas vinculadas à emissão dos CRI, sendo que, 
+caso o montante do Fundo de Despesas fique inferior a 
+R$ 50.000,00 (cinquenta mil reais), deverá ser recomposto nos 
+termos previstos na Cláusula 13.7. deste Termo de Securitização; 
+“Fundo de Reserva”: 
+Significa o fundo de juros que será formado na Conta 
+Centralizadora no montante equivalente à 2 (duas) parcelas 
+vincendas de juros remuneratórios e amortização programada dos 
+CRI, para formação do fundo de reserva, cujos recursos serão 
+destinados a garantir o pagamento das parcelas mensais dos CRI;  
+
+ 
+18 
+“Garantias”: 
+Significam, em conjunto, o Aval, a Cessão Fiduciária, a Alienação 
+Fiduciária o Fundo de Reserva e o Fundo de Despesas, constituídos 
+em garantia ao fiel cumprimento das Obrigações Garantidas; 
+“Garantidor Alienação Fiduciária”: 
+Significa a MARKET EMPREENDEDORA S.A., inscrita no CNPJ sob 
+nº 03.780.699/0001-48, com sede na Avenida Primeira Avenida, 
+s/n, quadra 01-B, lotes 16/17/18, sala 15, Condomínio Cidade 
+Empresarial, Bairro Cidade Vera Cruz, Aparecida de Goiânia-GO, 
+Cep: 74.934-600; 
+“Garantidor Cessão Fiduciária”: 
+Significa a FGR URBANISMO CENTRO-SUL S.A., inscrita no CNPJ 
+sob o n° 06.067.082/0001-78, com sede na QSHCS CR, Quadra 502, 
+Bloco C, Loja 37, Parte 2694, Asa Sul, Brasília-DF, CEP 70.330-530; 
+“Grupo Econômico” 
+Significa qualquer sociedade Controlada ou Coligada, conforme 
+aplicável (diretas ou indiretas), qualquer Controlador (ou grupo de 
+Controle) ou de sociedades sob Controle comum; 
+“Índice de Cobertura”: 
+Significa que a todo tempo até o adimplemento integral das 
+Obrigações Garantidas, a Devedora deverá assegurar que a razão 
+entre: entre: (a) o saldo devedor dos Direitos Creditórios, elegíveis 
+conforme definido na Cláusula 1.3, do Contrato de Cessão 
+Fiduciária, trazidos a valor presente pela taxa de remuneração dos 
+CRI, no período compreendido entre a data de vencimento de cada 
+parcela e a data de pagamento das Notas Comerciais 
+imediatamente anterior (inclusive) à respectiva Data de 
+Verificação Direito Creditório (conforme definido abaixo), e (b) o 
+saldo devedor dos CRI na data de pagamento das Notas Comerciais 
+imediatamente anterior (inclusive) à respectiva Data de 
+Verificação Direito Creditório, deve representar, no mínimo, 135% 
+(cento e trinta e cinco por cento). A fórmula que será utilizada 
+para a verificação do cumprimento do Índice de Cobertura está 
+disposta na Cláusula 1.5.1. do Contrato de Cessão Fiduciária; 
+“Imóveis Destinação”: 
+Significam 
+os 
+imóveis 
+em 
+que 
+estão 
+localizados 
+os 
+Empreendimentos Imobiliários Alvo; 
+“Instituição Custodiante” 
+Significa a OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E 
+VALORES MOBILIÁRIOS S.A., acima qualificada; 
+“Investidores”: 
+São os Investidores Profissionais;  
+“Investidores Profissionais”: 
+Significam os investidores profissionais, conforme definidos no 
+artigo 11 da Resolução CVM 30; 
+“Investimentos Permitidos”: 
+Significa que os recursos depositados na Conta Centralizadora da 
+operação, incluindo o Fundo de Reserva, Fundo de Despesas, 
+recebíveis arrecadados e quaisquer valores recebidos no 
+
+ 
+19 
+Patrimônio Separado, poderão ser aplicados em instrumentos 
+financeiros com classificação de baixo risco e liquidez diária, de 
+emissão de instituições financeiras de primeira linha, tais como 
+títulos públicos, títulos e valores mobiliários e outros instrumentos 
+financeiros de renda fixa de emissão de instituições financeiras de 
+primeira linha e/ou fundos de renda fixa, administrados por 
+instituições financeiras de primeira linha, sendo vedada a 
+aplicação de recursos no exterior; 
+“JUCESP”: 
+É a Junta Comercial do Estado de São Paulo; 
+“Lei nº 6.385”: 
+É a Lei nº 6.385, de 7 de dezembro de 1976, conforme alterada; 
+“Lei nº 6.404”: 
+É a Lei nº 6.404, de 15 de dezembro de 1976, conforme alterada; 
+“Lei nº 9.613”: 
+É a Lei nº 9.613, de 3 de março de 1998, conforme alterada; 
+“Lei nº 10.406” 
+É a Lei nº 10.406, de 10 de janeiro de 2002, conforme em vigor; 
+“Lei nº 10.931”: 
+É a Lei nº 10.931, de 2 de agosto de 2004, conforme alterada; 
+“Lei nº 11.101”: 
+É a Lei nº 11.101, de 9 de fevereiro de 2005, conforme alterada; 
+“Lei nº 12.846”: 
+É a Lei nº 12.846 de 1º de agosto de 2013, conforme alterada; 
+“Lei nº 14.430”: 
+É a Lei nº 14.430, de 3 de agosto de 2022; 
+“Legislação Anticorrupção”:  
+Significam as normas que versam sobre atos de corrupção e atos 
+lesivos contra a administração pública, na forma do disposto em 
+todos os dispositivos legais e regulatórios, nacionais e 
+estrangeiros, relativos à prática de corrupção ou atos lesivos à 
+administração pública, incluindo, sem limitação, o Código Penal 
+Brasileiro, a Lei nº 8.429, de 2 de junho de 1992, conforme em 
+vigor, a Lei nº 9.613, a Lei nº 12.846, a Lei nº 12.529, de 30 de 
+novembro de 2011, conforme alterada e em vigor, o Decreto nº 
+11.129, e, conforme aplicável, o US Foreign Corrupt Practices Act 
+of 1977, OECD Convention on Combating Bribery of Foreign Public 
+Officials in International Business Transactions e o UK Bribery Act; 
+“Legislação Socioambiental”:  
+Significa a legislação ambiental, incluindo, sem limitação, o 
+disposto na Política Nacional do Meio Ambiente, nas Resoluções do 
+CONAMA – Conselho Nacional do Meio Ambiente e nas demais 
+legislações e regulamentações ambientais supletivas, todas as 
+determinações dos órgãos municipais, estaduais e federais que 
+subsidiariamente venham a legislar ou regulamentar as normas 
+ambientais em vigor, e a legislação e regulamentação trabalhista, 
+especialmente aquelas relativas a saúde e segurança ocupacional, 
+não incentivo à prostituição, não utilização de mão-de-obra 
+infantil e/ou em condição análoga à de escravo ou aos direitos dos 
+silvícolas, em especial, mas não se limitando, ao direito sobre as 
+
+ 
+20 
+áreas de ocupação indígena, assim declaradas pela autoridade 
+competente; 
+“MDA”: 
+É o MDA – Módulo de Distribuição de Ativos, administrado e 
+operacionalizado pela B3; 
+“Montante Mínimo”: 
+Significa o montante mínimo de 85.000 (oitenta e cinco mil) CRI, 
+ao qual a manutenção da Oferta está condicionada, considerando 
+a possibilidade de Distribuição Parcial;  
+“Nota Comercial” 
+Significa a nota comercial escritural, em série única, de emissão 
+privada da Devedora, nos termos do Termo de Emissão;  
+“Obrigações Garantidas”:  
+Significam todas as obrigações assumidas pela Devedora por 
+ocasião da emissão das Notas Comerciais e dos CRI, incluindo, mas 
+não se limitando, ao adimplemento das obrigações pecuniárias, 
+principais ou acessórias, conforme previsto nos Documentos da 
+Operação, tais como os montantes devidos a título do Valor 
+Nominal Unitário das Notas Comerciais (conforme definido no 
+Termo de Emissão), da Remuneração, da Atualização Monetária e 
+dos Encargos Moratórios relativos à estas Notas Comerciais e aos 
+CRI, bem como a qualquer dos demais Documentos da Operação, 
+quando devidos, seja nas respectivas datas de pagamento ou em 
+decorrência de Vencimento Antecipado; (ii) dos custos e despesas 
+incorridos e a serem incorridos em relação à emissão dos CRI e ao 
+Patrimônio Separado, que sejam de responsabilidade da Emitente, 
+bem como em relação à cobrança dos créditos imobiliários lastro 
+dos CRI e excussão das garantias, incluindo, mas não se limitando, 
+a penas convencionais, honorários advocatícios, custas e despesas 
+judiciais ou extrajudiciais; (iii) quaisquer outras obrigações 
+pecuniárias assumidas pela Devedora nos termos do Termo de 
+Emissão e de quaisquer dos Documentos da Operação, incluindo 
+obrigações de pagar honorários, despesas, custos, encargos, 
+tributos, reembolsos ou indenizações, nos termos previstos no 
+Termo de Emissão ou em qualquer dos demais Documentos da 
+Operação; e (iv) as obrigações de ressarcimento de toda e 
+qualquer importância que a Securitizadora e/ou o Agente 
+Fiduciário e/ou os titulares de CRI, razoável e comprovadamente 
+venham, de forma justificada, a desembolsar nos termos do Termo 
+de Emissão e dos demais Documentos da Operação, conforme 
+aplicável, para a defesa de seus interesses, preservação ou 
+exercício 
+de 
+seus 
+direitos, 
+para 
+cobrança, 
+judicial 
+ou 
+extrajudicial, e/ou em decorrência da constituição, manutenção, 
+
+ 
+21 
+realização, consolidação e/ou excussão ou execução de qualquer 
+das Garantias; 
+“Oferta”: 
+Significa os CRI que serão objeto de emissão e oferta pública de 
+distribuição sob o rito de registro automático de distribuição, sob 
+regime de melhores esforços de colocação, nos termos da 
+Resolução CVM 160;  
+“Ônus” 
+Significa a alienação, venda, cessão, transferência, permuta, 
+conferência 
+ao 
+capital, 
+comodato, 
+empréstimo, 
+locação, 
+arrendamento, dação em pagamento, endosso, desconto ou 
+qualquer outra forma de transferência, inclusive por meio de 
+redução de capital, ou constituição de qualquer ônus (exceto pelas 
+próprias Garantias); 
+“Ordem 
+de 
+Prioridade 
+de 
+Pagamentos”: 
+Significa a ordem de aplicação dos Créditos Imobiliários, 
+representados pela CCI, conforme descrito na Cláusula 9.4 deste 
+Termo de Securitização; 
+“Patrimônio Separado”: 
+É o patrimônio constituído após a instituição do regime fiduciário, 
+na forma do artigo 25 da Lei nº 14.430, composto pelos Créditos 
+Imobiliários, representados pela CCI, pela Conta Centralizadora e 
+pelas Garantias, os quais não se confundem com o patrimônio 
+comum da Securitizadora e se destinam exclusivamente à 
+liquidação dos CRI a que estão afetados, bem como ao pagamento 
+dos respectivos custos de manutenção e administração e 
+obrigações fiscais; 
+“Período de Capitalização”: 
+Significa (i) no caso do primeiro Período de Capitalização, o 
+intervalo de tempo que se inicia na primeira Data de 
+Integralização (inclusive) e termina na primeira Data de 
+Aniversário (exclusive); e (ii) no caso dos demais Períodos de 
+Capitalização, o intervalo de tempo que se inicia na Data de 
+Aniversário imediatamente anterior (inclusive) e termina na Data 
+de Aniversário subsequente (exclusive). Cada Período de 
+Capitalização sucede o anterior sem solução de continuidade, até 
+a Data de Vencimento Final 
+“Prazo de Colocação”: 
+Os CRI deverão ser distribuídas em até 180 (cento e oitenta) dias 
+contados da divulgação do Anúncio de Início observado o prazo 
+mínimo de 3 (três) dias úteis contados da divulgação do Anúncio 
+de Início, exceto se todos os CRI objeto da Oferta tiverem sido 
+distribuídos em prazo menor, nos termos do parágrafo 4º do artigo 
+59 da Resolução CVM nº 160; 
+
+ 
+22 
+“Preço de Integralização”: 
+Tem o significado que lhe é atribuído na Cláusula 4.2 deste Termo 
+de Securitização; 
+“Regime Fiduciário”: 
+É o regime fiduciário sobre os Créditos Imobiliários, representados 
+pela CCI, na forma do artigo 25 da Lei nº 14.430, representados 
+integralmente pela Nota Comercial, pela Conta Centralizadora e 
+pelas Garantias, segregando-os do patrimônio comum da Emissora, 
+até o pagamento integral dos CRI, para constituição do Patrimônio 
+Separado; 
+“Remuneração”: 
+A remuneração dos CRI, correspondente aos juros remuneratórios 
+mencionados no subitem 8 da Cláusula 3.1. deste Termo, 
+calculada de acordo com a Cláusula 5.1 deste Termo; 
+“Resgate Antecipado dos CRI”: 
+Tem o significado que lhe é atribuído na Cláusula 6.3. deste Termo 
+de Securitização; 
+“Resgate Antecipado Facultativo da 
+Nota Comercial”: 
+Significa a possibilidade da Devedora, a seu exclusivo critério e, 
+independentemente da anuência da Securitizadora ou dos 
+Titulares de CRI, realizar, mediante aviso prévio com, no mínimo, 
+30 (trinta) dias de antecedência da data efetiva do Resgate 
+Antecipado Facultativo da Nota Comercial, à Securitizadora, com 
+cópia ao Agente Fiduciário, de realizar o resgate antecipado da 
+Nota Comercial, sujeito ao atendimento das condições dispostas 
+no Termo de Emissão;  
+“Resolução CVM 17”: 
+A Resolução da CVM nº 17, de 9 de fevereiro de 2021, conforme 
+alterada; 
+“Resolução CVM 27”: 
+A Resolução da CVM nº 27, de 08 de abril de 2021, conforme 
+alterada; 
+“Resolução CVM 30”: 
+A Resolução da CVM nº 30, de 11 de maio de 2021, conforme 
+alterada; 
+“Resolução CVM 35”: 
+É a Resolução da CVM nº 35, de 26 de maio de 2021, conforme em 
+vigor; 
+“Resolução CVM 44”: 
+É a Resolução da CVM nº 44, de 23 de agosto de 2021, conforme 
+em vigor; 
+“Resolução CVM 60”: 
+É a Resolução da CVM nº 60, de 23 de dezembro de 2021, conforme 
+em vigor; 
+“Resolução CVM 80”: 
+É a Resolução da CVM nº 80, de 29 de março de 2022, conforme 
+em vigor; 
+“Resolução CVM 160”: 
+É a Resolução da CVM nº 160, de 13 de julho de 2022, conforme 
+em vigor; 
+“Termo de Emissão”: 
+Significa o “Termo de Emissão da 1ª (Primeira) Emissão de Notas 
+Comerciais, em Série Única, para Colocação Privada, da FGR 
+
+ 
+23 
+Incorporações S.A.”, celebrado na presente data, entre a 
+Devedora e a Emissora; 
+“Titulares de CRI”: 
+Os investidores subscritores e detentores dos CRI, conforme o 
+caso; 
+“Unidades”:  
+Significam as unidades dos Empreendimentos do Garantidor Cessão 
+Fiduciária; 
+“Valor de Amortização Antecipada”  Tem seu significado disposto na Cláusula 6.4 abaixo; 
+“Valor do Fundo de Reserva CRI”: 
+Significa o montante de R$ 3.512.678,57 (três milhões, quinhentos 
+e doze mil mil, seiscentos e setenta e oito Reais e cinquenta e sete 
+centavos); 
+“Valor de Resgate Antecipado”: 
+Tem seu significado disposto na Cláusula 6.4 abaixo; 
+“Valor Mínimo Fundo de Despesas”: Significa o montante de R$ 50.000,00 (cinquenta mil reais); 
+“Valor Nominal Unitário”: 
+É o valor nominal unitário de cada CRI, correspondente a 
+R$ 1.000,00 (mil reais), na Data de Emissão; 
+“Valor Total da Oferta”: 
+É o valor total da Emissão, correspondente a R$ 185.000.000,00 
+(cento e oitenta e cinco milhões de reais), na Data de Emissão. 
+Observado que o Valor Total da Emissão poderá ser diminuído, 
+desde que observado o Montante Mínimo diminuída em virtude da 
+Distribuição Parcial; 
+“Valor da Nota Comercial”: 
+Significa o valor a ser pago pela Emissora à Devedora em razão da 
+subscrição da Nota Comercial, nos termos do Termo de Emissão; 
+“Vencimento Antecipado”: 
+Significa o vencimento antecipado da Nota Comercial (e, 
+consequentemente, dos CRI), na ocorrência de quaisquer dos 
+Eventos de Vencimento Antecipado, conforme previstos nesse 
+Termo de Securitização e observado o disposto na Cláusula 6.2. 
+deste Termo de Securitização; 
+ 
+1.2. 
+Prazos: Todos os prazos aqui estipulados serão contados em dias corridos, exceto se expressamente 
+indicado de modo diverso. Na hipótese de qualquer data aqui prevista não ser Dia Útil, haverá prorrogação 
+para o primeiro Dia Útil subsequente, sem qualquer penalidade e/ou acréscimo aos valores a serem pagos. 
+ 
+1.3. 
+Aprovação da Emissão: A Emissão e a Oferta foram devidamente aprovadas de acordo com as 
+deliberações tomadas pela diretoria da Emissora, reunida em Reunião de Diretoria da Emissora, a ser 
+protocolada na JUCESP.  
+ 
+1.4. 
+Autorização da Devedora: A emissão das Notas Comerciais foi realizada com base na deliberação da 
+Assembleia Geral Extraordinária da Devedora realizada em 14 de maio de 2024 e devidamente arquivada na 
+Junta Comercial do Estado de Goiás (“JUCEG”) sob nº 20241658012, na qual foram aprovadas, dentre outras 
+matérias, (i) a realização da Emissão, conforme o disposto no artigo 45 da Lei nº 14.195, de 26 de agosto de 
+2021, conforme em vigor; (ii) a outorga da Alienação Fiduciária de Ações em garantia das Obrigações 
+
+ 
+24 
+Garantidas; e (iii) a autorização aos representantes da Devedora para adotarem todas e quaisquer medidas 
+e celebrar todos os documentos necessários à Emissão das Notas Comerciais e à Oferta, incluindo, sem 
+limitação, o Termo de Emissão. 
+ 
+1.5. 
+Autorização das Garantias: (1) O Aval prestado pelo Avalista Pessoa Jurídica foi realizado com base 
+na deliberação da Assembleia Geral Extraordinária do Avalista Pessoa Jurídica realizada em 14 de maio de 
+2024 e devidamente arquivada na JUCEG sob nº 20241658268, na qual foram aprovadas, dentre outras 
+matérias, (i) a outorga do Aval; e (ii) a autorização aos representantes do Avalista Pessoa Jurídica para 
+adotarem todas e quaisquer medidas e celebrar todos os documentos necessários ao Aval, incluindo, sem 
+limitação, o Termo de Emissão; (2) A Cessão Fiduciária outorgada pelo Garantidor Cessão Fiduciária foi 
+realizado com base na deliberação da Assembleia Geral Extraordinária do Garantidor Cessão Fiduciária 
+realizada em 14 de maio de 2024 e devidamente arquivada na Junta Comercial, Industrial e Serviços do 
+Distrito Federal (“JUCIS-DF”) sob nº 2544041, na qual foram aprovadas, dentre outras matérias, (i) a Cessão 
+Fiduciária; e (ii) a autorização aos representantes do Garantidor Cessão Fiduciária para adotarem todas e 
+quaisquer medidas e celebrar todos os documentos necessários para a Cessão Fiduciária, incluindo, sem 
+limitação, o Contrato de Cessão Fiduciária; e (3) A Alienação Fiduciária de Ações outorgada pela Devedora e 
+pelo Garantidor Alienação Fiduciária foi realizado com base nas deliberações (a) da Assembleia Geral 
+Extraordinária do Garantidor Alienação Fiduciária realizada em 22 de maio de 2024, a ser devidamente 
+arquivada na JUCEG, na qual foram aprovadas, dentre outras matérias, (i) A Alienação Fiduciária de Ações; e 
+(ii) a autorização aos representantes do Garantidor Alienação Fiduciária para adotarem todas e quaisquer 
+medidas e celebrar todos os documentos necessários para a Alienação Fiduciária de Ações, incluindo, sem 
+limitação, o Contrato de Alienação Fiduciária; e (b) da Assembleia Geral Extraordinária da Devedora realizada 
+em 22 de maio de 2024 e devidamente arquivada na JUCEG sob nº 20241763614 em 27 de maio de 2024, na 
+qual foram aprovadas, dentre outras matérias, (i) A Alienação Fiduciária de Ações; e (ii) a autorização aos 
+representantes da Devedora para adotarem todas e quaisquer medidas e celebrar todos os documentos 
+necessários para a Alienação Fiduciária de Ações, incluindo, sem limitação, o Contrato de Alienação 
+Fiduciária. 
+ 
+2. CLÁUSULA SEGUNDA - OBJETO E CRÉDITOS IMOBILIÁRIOS 
+ 
+2.1. 
+Objeto: Pelo presente Termo de Securitização, a Emissora vincula os Créditos Imobiliários 
+representados pela CCI, em caráter irrevogável e irretratável, sem qualquer coobrigação por parte da 
+Emissora, CRI objeto desta Emissão, cujas características são descritas na Cláusula 3.1 deste Termo de 
+Securitização. 
+ 
+2.2. 
+Créditos Imobiliários Vinculados: A Emissora declara que, pelo presente Termo de Securitização, 
+foram vinculados à presente emissão de CRI os Créditos Imobiliários, representados pela CCI.  
+ 
+
+ 
+25 
+2.2.1. 
+As características dos Créditos Imobiliários, representados pela CCI, vinculados a este 
+Termo de Securitização, estão perfeitamente descritas e individualizadas no Anexo VIII deste Termo 
+de Securitização.  
+ 
+2.2.2. 
+A Emissora declara que os Créditos Imobiliários, representados pela CCI, não se 
+encontram vinculados a nenhuma outra emissão de certificados de recebíveis imobiliários. 
+ 
+2.2.3. 
+O presente Termo de Securitização será custodiado pela Custodiante. 
+ 
+2.3. 
+Características dos Créditos Imobiliários: Os Créditos Imobiliários, representados pela CCI, foram 
+adquiridos pela Emissora nos termos dos Termos de Emissão e estão representados pelas Notas Comerciais. 
+ 
+2.4. 
+Vinculação dos Créditos Imobiliários aos CRI: Os pagamentos relativos aos Créditos Imobiliários, 
+representados pela CCI, serão computados e integrarão o lastro dos CRI até sua integral liquidação. Todos e 
+quaisquer recursos relativos aos pagamentos dos Créditos Imobiliários, representados pela CCI, estão 
+expressamente vinculados aos CRI por força do Regime Fiduciário constituído pela Emissora, não estando 
+sujeitos a qualquer tipo de retenção, desconto ou compensação com ou em decorrência de outras obrigações 
+da Emissora. Neste sentido, os Créditos Imobiliários, as Garantias, o Fundo de Despesas, bem como a Conta 
+Centralizadora: 
+ 
+(a) 
+constituem Patrimônio Separado, não se confundindo com o patrimônio comum da 
+Emissora em nenhuma hipótese; 
+ 
+(b) 
+permanecerão segregados do patrimônio comum da Emissora até o pagamento integral da 
+totalidade dos CRI e das demais Obrigações Garantidas; 
+ 
+(c) 
+destinam-se exclusivamente ao pagamento dos CRI e das demais Obrigações Garantidas, 
+bem como dos respectivos custos da administração do Patrimônio Separado; 
+ 
+(d) 
+estão isentos e imunes de qualquer ação ou execução promovida por credores da Emissora; 
+ 
+(e) 
+não podem ser utilizados na prestação de garantias e não podem ser excutidos por 
+quaisquer credores da Emissora, por mais privilegiados que sejam; e 
+ 
+(f) 
+somente respondem pelas obrigações decorrentes dos CRI a que estão vinculados e das 
+demais Obrigações Garantidas. 
+ 
+2.5. 
+Aquisição dos Créditos Imobiliários: Os Créditos Imobiliários, decorrentes das Notas Comerciais, foram 
+adquiridos pela Emissora nos termos da Termo de Emissão, mediante a subscrição da totalidade das Notas 
+Comerciais pela Emissora, por meio da assinatura do boletim de subscrição da Nota Comercial, sendo certo 
+
+ 
+26 
+que tal aquisição ocorreu anteriormente à efetiva emissão dos CRI, as quais serão integralizadas conforme 
+ocorra a integralização dos CRI, observadas as condições previstas na Termo de Emissão. 
+ 
+2.5.1. 
+Considerando o disposto na Cláusula 2.5 acima, a emissão dos CRI será precedida da 
+efetiva transferência à Emissora dos Créditos Imobiliários, decorrentes das Notas Comerciais, que 
+lastreiam os CRI. Assim, todas as condições para o aperfeiçoamento da transferência dos Créditos 
+Imobiliários, que lastreiam os CRI, à Emissora serão observadas anteriormente à efetiva emissão e 
+distribuição dos CRI. 
+ 
+2.6. 
+Administração Ordinária dos Créditos Imobiliários: As atividades relacionadas à administração dos 
+Créditos Imobiliários serão exercidas pela Emissora, incluindo-se nessas atividades, principalmente, mas sem 
+limitação: o recebimento, de forma direta e exclusiva, de todos os pagamentos que vierem a ser efetuados 
+por conta dos Créditos Imobiliários na Conta Centralizadora, deles dando quitação. 
+ 
+2.7. 
+Destinação de Recursos: Os recursos líquidos captados pela Devedora por meio das Notas Comerciais 
+serão utilizados diretamente pela Devedora ou por meio das suas controladas (“Subsidiárias”) para a 
+construção e/ou reforma dos empreendimentos imobiliários identificados no Anexo Anexo I ao Termo de 
+Emissão (“Imóveis Destinação” e “Empreendimentos Imobiliários Alvo”, respectivamente), conforme 
+cronograma para o desenvolvimento dos empreendimentos imobiliários constantes no Anexo II ao Termo de 
+Emissão (“Cronograma da Destinação de Recursos” e “Destinação de Recursos”, respectivamente).  
+ 
+2.7.1. 
+Os recursos acima mencionados referentes aos Empreendimentos Imobiliários Alvo, se 
+for o caso, serão transferidos para as empresas controladas pela Devedora por meio de: (i) 
+aumento de capital das Subsidiárias; (ii) adiantamento para futuro aumento de capital (“AFAC”) 
+das Subsidiárias; ou (iii) qualquer outra forma permitida em lei. 
+ 
+2.7.2. 
+O Termo de Emissão será aditado, sem a necessidade de aprovação pela Securitizadora 
+ou em Assembleia Especial de Titulares de CRI, caso a Devedora deseje alterar, a qualquer 
+tempo, a proporção à ser destinada aos Empreendimentos Imobiliários Alvos ou o cronograma 
+de alocação dos recursos captados conforme descrita no Anexo I ao Termo de Emissão. 
+ 
+2.7.3. 
+Qualquer alteração dos percentuais indicados no Anexo I ao Termo de Emissão como 
+proporção dos recursos captados a ser destinada nos termos da Cláusula 2.7. acima será 
+formalizada por meio de aditamento ao Termo de Emissão, bem como o aditamento a qualquer 
+outro Documento da Operação que se faça necessário. 
+ 
+2.7.4. 
+A comprovação da Destinação de Recursos na forma da Cláusula 2.7. acima será, 
+exclusivamente, feita por meio da apresentação de relatório acerca da aplicação dos recursos 
+obtidos com as Notas Comerciais, nos termos do Anexo III ao Termo de Emissão (“Relatório de 
+Verificação”), informando o valor total destinado no período, bem como por meio do envio dos 
+
+ 
+27 
+respectivos contratos / instrumentos / compromissos / notas fiscais e seus arquivos XML de 
+autenticação (conforme aplicável) / faturas / comprovantes de pagamento, termos de 
+quitação, o respectivo cronograma físico-financeiro e relatório de obras ocorridos no semestre 
+imediatamente anterior, bem como cópia do(s) ato(s) societário(s) relativo(s) ao(s) aumento(s) 
+de capital, AFAC ou qualquer outra forma permitida em lei, respectivo(s) comprovante(s) de 
+transferência dos recursos da Devedora às Subsidiárias, cópia das demonstrações financeiras 
+e/ou balanços e extratos que demonstrem as transferências para tais controladas pela 
+Devedora, entre outros documentos relacionados à Destinação de Recursos que demonstrem a 
+precisa descrição de sua aplicação incorrida no semestre anterior, obrigando-se a Devedora a 
+enviar à Securitizadora e à Agente Fiduciário semestralmente no dia 15 dos meses de julho e 
+janeiro relativo aos períodos findos em junho e dezembro ("Data de Verificação"), sendo a 
+primeira verificação em 15 de janeiro de 2025, até a data de vencimento final dos CRI ou até 
+a utilização da totalidade dos recursos obtidos pela Emissora no âmbito desta Emissão, o que 
+ocorrer primeiro. O cronograma indicativo previsto no Anexo II ao Termo de Emissão 
+(“Cronograma Indicativo”) é meramente tentativo e indicativo e, portanto, se, por qualquer 
+motivo, a Devedora não utilize de imediato os valores desembolsados no âmbito das Notas 
+Comerciais, tais valores poderão ficar no caixa da Devedora e caso assim permaneçam por uma 
+ou mais Datas de Verificação, a Devedora deverá informar tal fato ao Agente Fiduciário em 
+cada uma das Datas de Verificação, observada a necessidade de aditamento do Termo de 
+Emissão prevista na Cláusula 2.7.1. acima. Adicionalmente, a verificação da observância ao 
+Cronograma da Destinação de Recursos deverá ser realizada de maneira agregada, de modo que 
+a destinação de um montante diferente daquele previsto no Cronograma da Destinação de 
+Recursos para um determinado semestre poderá ser compensada nos semestres seguintes. 
+ 
+2.7.5. 
+A Devedora comprometeu-se a apresentar ao Agente Fiduciário, sempre que o Agente 
+Fiduciário for demandado por autoridades ou órgãos reguladores, regulamentos, leis ou 
+determinações judiciais, administrativas ou arbitrais, a comprovação da destinação dos 
+recursos por meio de envio de documentos que comprovem o emprego dos recursos oriundos 
+das Notas Comerciais nas atividades indicadas acima.  
+ 
+2.7.6. 
+Na hipótese acima, o Agente Fiduciário deverá encaminhar à Devedora uma cópia da 
+notificação feita pelas respectivas autoridades ou órgãos reguladores, em até 1 (um) Dia Útil 
+da data em que for recebida pelo Agente Fiduciário. Os documentos que comprovem a 
+destinação dos recursos deverão ser enviados pela Devedora ao Agente Fiduciário em até 10 
+(dez) dias corridos a contar da respectiva data de recebimento, pela Devedora, da solicitação 
+feita pelo Agente Fiduciário ou em menor prazo, caso assim seja necessário para fins de 
+cumprimento tempestivo, pelo Agente Fiduciário, de quaisquer solicitações efetuadas por 
+autoridades ou órgãos reguladores, regulamentos, leis ou determinações judiciais, 
+administrativas ou arbitrais.  
+ 
+
+ 
+28 
+2.7.7. 
+O Agente Fiduciário dos CRI verificará semestralmente a destinação de recursos nos 
+termos previstos acima comprometendo-se a, ao longo da vigência dos CRI, desempenhar as 
+funções previstas no artigo 11 da Resolução CVM 17, envidando os seus melhores esforços para 
+obtenção da documentação necessária a fim de proceder com a verificação da destinação dos 
+recursos e na forma do Ofício-Circular nº 1/2021-CVM/SER. Adicionalmente, o Agente Fiduciário 
+deverá tratar todas e quaisquer informações recebidas nos termos desta Cláusula em caráter 
+sigiloso, com o fim exclusivo de verificar o cumprimento da destinação de recursos aqui 
+estabelecida, salvo no caso previsto na cláusula 2.7.4 e 2.7.5 ou, ainda, em caso de alteração 
+da norma em que impele na obrigação de divulgação dos dados da Destinação de Recursos. 
+ 
+2.7.8. 
+A Devedora se obrigou, em caráter irrevogável e irretratável, a indenizar a 
+Securitizadora, os Titulares de CRI e o Agente Fiduciário por todos e quaisquer prejuízos, danos, 
+perdas, custos e/ou despesas (incluindo custas judiciais e honorários advocatícios) que vierem 
+a, comprovadamente, incorrer em decorrência da utilização dos recursos oriundos das Notas 
+Comerciais de forma diversa da estabelecida nesta cláusula, exceto em caso de comprovada 
+fraude, dolo ou má-fé da Securitizadora, dos titulares de CRI ou do Agente Fiduciário dos CRI.  
+ 
+2.7.9. 
+A Emissora declara que os valores a serem gastos na Destinação de Recursos não foram 
+objeto de destinação no âmbito de outras emissões de certificados de recebíveis imobiliários 
+lastreados em dívidas da Emissora, conforme previsto no Anexo I ao Termo de Emissão. 
+ 
+2.7.10. A Devedora obriga-se a comprovar a Destinação de Recursos até a Data de Vencimento 
+da Notas Comercias (conforme definido no Termo de Emissão), permanecendo aplicável ainda 
+que as Notas Comerciais seja objeto de vencimento antecipado, amortização ou resgate 
+antecipado. 
+ 
+2.7.11. A Destinação de Recursos poderá ser alterada por deliberação dos titulares dos CRI 
+inclusive para fins de inclusão de imóveis adicionais. 
+ 
+2.7.12. Caberá à Devedora a verificação e análise da veracidade dos documentos 
+encaminhados, não cabendo ao Agente Fiduciário dos CRI e à Securitizadora a responsabilidade 
+de verificar a sua suficiência, validade, qualidade, veracidade ou completude das informações 
+técnicas e financeiras neles constantes, tais como notas fiscais, faturas e/ou comprovantes de 
+pagamento e/ou demonstrativos contábeis da Emitente. 
+ 
+2.7.13. Em atendimento ao disposto na Resolução do Conselho Monetário Nacional (“CMN”) nº 
+5.118, de 1º de fevereiro de 2024, conforme alterada (“Resolução CMN 5.118”), os recursos 
+líquidos captados por meio da emissão das Notas Comerciais não poderão ser direcionados pela 
+Devedora e/ou por suas Subsidiárias em operações imobiliárias (compra de imóvel ou locação 
+de imóvel) cuja contraparte seja parte relacionada à Devedora e/ou suas Subsidiárias, 
+
+ 
+29 
+observado que a expressão "parte relacionada" aqui referida terá o significado a ela atribuído 
+no respectivo Pronunciamento Técnico do Comitê de Pronunciamentos Contábeis, recepcionado 
+pela CVM.  
+ 
+3. CLÁUSULA TERCEIRA - IDENTIFICAÇÃO DOS CRI E FORMA DE DISTRIBUIÇÃO 
+ 
+3.1. 
+Características dos CRI: Os CRI objeto da presente emissão, cujo lastro se constitui pelos Créditos 
+Imobiliários, possuem as seguintes características:  
+ 
+1. Emissão: 100ª; 
+ 
+2. Série: Única; 
+ 
+3. Quantidade de CRI: 185.000 (cento e oitenta e cinco mil) CRI, observada a possibilidade de 
+Distribuição Parcial; 
+ 
+4. Valor Total: R$ 185.000.000,00 (cento e oitenta e cinco milhões de reais), na Data de Emissão, 
+observada a possibilidade de Distribuição Parcial; 
+ 
+5. Valor Nominal Unitário: R$ 1.000,00 (mil reais), na Data de Emissão;  
+ 
+6. Prazo da Emissão e Data de Vencimento Final: 6.229 (seis mil, duzentos e vinte e nove) dias corridos, 
+contados a partir da Data de Emissão, vencendo em 18 de junho de 2041, ressalvadas as hipóteses de 
+resgate antecipado da totalidade dos CRI;  
+ 
+7. Atualização Monetária: O Valor Nominal Unitário (ou o saldo do Valor Nominal Unitário, conforme 
+aplicável) dos CRI será atualizado monetariamente mensalmente pela variação positiva do IPCA, desde 
+a Data de Início da Rentabilidade, até a data de seu efetivo pagamento; 
+ 
+8. Remuneração: Sobre o Valor Nominal Unitário Atualizado ou saldo do Valor Nominal Unitário 
+Atualizado incidirão juros remuneratórios correspondentes a 9,00% (nove inteiros por cento) ao ano, 
+com base 365 (trezentos e sessenta e cinco) dias corridos, desde a primeira Data de Integralização dos 
+CRI ou desde a Data de Pagamento da Remuneração imediatamente anterior, inclusive, conforme o 
+caso, até a data de cálculo, conforme fórmula disposta na Cláusula 5.1.1. deste Termo de Securitização. 
+ 
+9. Amortização Programada: Sem prejuízo dos pagamentos em decorrência de Vencimento Antecipado, 
+Amortização Antecipada, Resgate Antecipado dos CRI, Amortização Antecipada Obrigatória Cash Sweep 
+e da Amortização Antecipada Obrigatória Recomposição o saldo do Valor Nominal Unitário será 
+amortizadas mensalmente, conforme tabela constante no Anexo I a este Termo de Securitização (sendo 
+
+ 
+30 
+que cada data em que houver amortização “Data de Amortização” e que, quando em conjunto com Data 
+de Pagamento da Remuneração denominada “Data de Pagamento”); 
+ 
+10.Periodicidade de Pagamento de Remuneração: Mensalmente, conforme as datas estipuladas no Anexo 
+I; 
+ 
+11.Ambiente de Depósito, Distribuição, Negociação, Custódia Eletrônica e Liquidação Financeira: B3; 
+ 
+12.Data de Emissão: 29 de maio de 2024; 
+ 
+13.Local de Emissão: São Paulo/SP; 
+ 
+14.Garantias: Os CRI não contam com garantia. Os Créditos Imobiliários, por sua vez, contam com as 
+garantias do Aval, Cessão Fiduciária, da Alienação Fiduciária de Ações, do Fundo de Reserva e Fundo de 
+Despesas; 
+ 
+15. Coobrigação da Emissora: Não há; 
+ 
+16. Carência para Pagamento da Remuneração: Não há; 
+ 
+17. Forma: Os CRI serão emitidos de forma nominativa e escritural e sua titularidade será comprovada 
+por extrato emitido pela B3 enquanto estiverem eletronicamente custodiados na B3. Adicionalmente, 
+caso aplicável, será considerado comprovante, o extrato expedido pelo Escriturador, considerando as 
+informações prestadas pela B3, quando estiverem eletronicamente custodiados na B3;  
+ 
+18. Distribuição Parcial: a Oferta poderá ser concluída mesmo em caso de distribuição parcial dos CRI, 
+nos termos dos artigos 73 e 74, da Resolução CVM 160, desde que haja a colocação de CRI em montante 
+ao Montante Mínimo. Em caso de colocação apenas do Montante Mínimo no âmbito da Oferta, eventual 
+saldo dos CRI não colocado no âmbito da Oferta será cancelado pela Emissora, observado o disposto 
+neste Termo de Securitização. Sendo certo que, em caso de Distribuição Parcial, o presente Termo será 
+objeto de aditamento sem necessidade de aprovação do Titulares de CRI em Assembleia Especial;  
+ 
+19. Classificação dos CRI: De acordo com as regras de classificação da ANBIMA, os CRI se classificam 
+como Corporativo/Concentrado/Outros/Outros. Essa classificação foi realizada no momento inicial da 
+Oferta, estando as características deste papel sujeitas a alterações; 
+ 
+20. Local de Pagamento: B3; e 
+ 
+
+ 
+31 
+21.Direito ao recebimento: Farão jus ao recebimento de qualquer valor devido os titulares dos CRIs nos 
+termos desse Termo de Securitização aqueles que sejam titulares dos CRIs ao final do dia útil 
+imediatamente anterior à respectiva data do pagamento. 
+ 
+3.2. 
+Depósito dos CRI: Os CRI serão depositados para: (i) distribuição pública no mercado primário por 
+meio do MDA, administrado e operacionalizado pela B3, sendo a distribuição liquidada financeiramente de 
+acordo com os procedimentos da B3; e (ii) negociação no mercado secundário, observado o disposto neste 
+Termo, por meio do CETIP21, administrado e operacionalizado pela B3, sendo as negociações liquidadas 
+financeiramente e os CRI custodiados eletronicamente na B3. A distribuição será intermediada pelo 
+Coordenador Líder, nos termos da Resolução CVM 160. 
+ 
+3.3. 
+Oferta dos CRI: Os CRI serão objeto de distribuição pública, sob o rito de registro automático de 
+distribuição, nos termos da Resolução CVM 160, destinada exclusivamente a Investidores Profissionais. A 
+Oferta será realizada sob o regime de melhores esforços de colocação com relação ao valor total da Oferta 
+(“Oferta”), nos termos da Resolução CVM 160, com a intermediação do Coordenador Líder, sob o regime de 
+melhores esforços de colocação, nos termos do “Contrato de Coordenação, Colocação e Distribuição Pública, 
+sob o Regime de Melhores Esforços de Colocação, de Certificados de Recebíveis Imobiliários da 
+100ª(centésima) Emissão, em Série Única, da Canal Companhia de Securitização, Lastreados em Créditos 
+Imobiliários Devidos pela FGR Incorporações S.A.” (“Contrato de Distribuição”), celebrado entre a Emissora, 
+o Coordenador Líder, a Devedora e os Avalistas, em 29 de maio de 2024. 
+ 
+3.3.1. 
+Rito de Registro da Oferta: A Oferta não está sujeita à análise prévia da CVM e seu 
+registro será obtido de forma automática, nos termos do artigo 26, inciso VIII, alínea (a), da 
+Resolução CVM 160, por se tratar de oferta de CRI emitidos por companhia securitizadora registrada 
+perante a CVM, destinada exclusivamente Investidores Profissionais. 
+ 
+3.3.2. 
+Dispensa de Prospectos, Lâmina e Documento de Aceitação da Oferta: Nos termos do 
+artigo 9º da Resolução CVM 160, os valores mobiliários destinados exclusivamente a Investidores 
+Profissionais podem ser ofertados ao público sem a divulgação de um prospecto e documento de 
+aceitação da Oferta, desde que o Investidor seja informado que (i) foi dispensada divulgação de um 
+prospecto para a realização da Oferta; (ii) a CVM não realizou análise dos Documentos da Operação 
+nem de seus termos e condições; e (iii) há restrições que se aplicam à revenda dos valores 
+mobiliários, nos termos do artigo 86, inciso II, da Resolução CVM 160. 
+ 
+3.3.3. 
+Divulgação dos Documentos e Informações da Oferta: Nos termos do artigo 13 da 
+Resolução CVM 160, as divulgações requeridas pela Resolução CVM 160 devem ser feitas, com 
+destaque e sem restrições de acesso, na página da rede mundial de computadores: (i) do 
+Coordenador Líder; (ii) da Emissora; (iii) da B3; e (iv) da CVM. Adicionalmente, a critério da 
+Emissora, a divulgação poderá ser feita em quaisquer outros meios que entender necessários para 
+atender os fins da Oferta, observados os termos da Resolução CVM 160, inclusive a divulgação em 
+
+ 
+32 
+outros meios de comunicação e mídias digitais, nos termos do artigo 13, parágrafo 1º, da Resolução 
+CVM 160. 
+ 
+3.3.4. 
+Registro da Oferta na ANBIMA: A Oferta será objeto de registro na ANBIMA, nos termos 
+do artigo 20 do “Código ANBIMA de Ofertas Públicas” e artigo 15 do “Código ANBIMA de Regras e 
+Procedimentos de Ofertas Públicas” ambos em vigor desde 01 de fevereiro de 2024 (“Código 
+ANBIMA”), no prazo máximo de 07 (sete) dias a contar da data de divulgação do anúncio de 
+encerramento da Oferta. 
+ 
+3.3.5. 
+Depósito para Distribuição e Negociação: Os CRI serão depositados: (i) para 
+distribuição no mercado primário por meio do MDA administrado e operacionalizado pela B3, sendo 
+a liquidação financeira realizada por meio da B3; e (ii) para negociação no mercado secundário, por 
+meio do CETIP21, administrado e operacionalizado pela B3, sendo a liquidação financeira e a 
+custódia eletrônica dos CRI realizada por meio da B3, observado o disposto abaixo. 
+ 
+3.3.5.1. 
+A negociação dos CRI observar-se-á os prazos previstos no artigo 86, inciso 
+II, da Resolução CVM 160.  
+ 
+3.3.6. 
+Prazo Máximo de Distribuição: A subscrição ou aquisição dos CRI objeto da distribuição 
+deve ser realizada no prazo máximo de 180 (cento e oitenta) dias contado da data de divulgação do 
+Anúncio de Início. 
+ 
+3.4. 
+Declarações: Para fins de atender o que prevê a Resolução CVM 60, seguem como Anexo II, Anexo III, 
+Anexo IV ao presente Termo de Securitização, declaração emitida pela Emissora, pelo Agente Fiduciário e 
+pelo Custodiante, respectivamente. 
+ 
+4. CLÁUSULA QUARTA - SUBSCRIÇÃO, INTEGRALIZAÇÃO E TITULARIDADE DOS CRI 
+ 
+4.1. 
+Subscrição dos CRI: Os CRI serão subscritos pelos Investidores Profissionais, conforme ordens de 
+investimento enviadas. Nos termos da Resolução CVM 27, a Oferta não contará com a assinatura de boletins 
+de subscrição para a integralização pelos Investidores dos CRI subscritos.  
+ 
+4.2. 
+Integralização dos CRI: A integralização dos CRI será realizada à vista, no ato da subscrição, em moeda 
+corrente nacional, conforme estabelecido no pedido de reserva ou intenção de investimento (i) pelo Valor 
+Nominal Unitário, na primeira Data de Integralização, ou (ii) após a primeira Data de Integralização, pelo 
+Valor Nominal Unitário Atualizado acrescido da Remuneração, calculada pro rata temporis desde a data da 
+primeira integralização dos CRI ou a última Data de Pagamento, ou da última incorporação de Atualização 
+Monetária ou Amortização, conforme o caso, até a data de sua efetiva integralização (“Preço de 
+Integralização”), sendo permitida a aplicação de ágio ou deságio. Caso aplicável, o ágio ou deságio será 
+aplicado de forma igualitária à totalidade dos CRI e, consequentemente, à Nota Comercial, em cada Data de 
+
+ 
+33 
+Integralização. O ágio ou o deságio, conforme o caso, serão aplicados na ocorrência de uma ou mais condições 
+objetivas de mercado, incluindo mas não se limitando a, às seguintes: (i) alteração na taxa do Sistema 
+Especial de Liquidação e de Custódia (SELIC); (ii) alteração nas taxas de juros dos títulos do Tesouro Nacional; 
+ou (iii) alteração no IPCA e/ou na Taxa DI, sendo certo que o preço da oferta será único, e, portanto, eventual 
+ágio ou deságio deverá ser aplicado de forma igualitária à totalidade dos CRI (e, consequentemente, à Nota 
+Comercial) integralizados em cada Data de Integralização, nos termos do artigo 61 da Resolução CVM 160.  
+ 
+4.3. 
+Titularidade dos CRI: A titularidade dos CRI será comprovada pelo extrato em nome de cada titular e 
+emitido pela B3, quando os CRI estiverem custodiados eletronicamente na B3. Adicionalmente, caso 
+aplicável, será considerado comprovante, o extrato expedido pelo Escriturador, considerando as informações 
+prestadas pela B3, quando estiverem custodiados eletronicamente na B3. 
+ 
+5. 
+CLÁUSULA QUINTA – ATUALIZAÇÃO MONETÁRIA E FORMA DE CÁLCULO DA REMUNERAÇÃO DOS CRI  
+ 
+5.1. 
+Atualização Monetária: O Valor Nominal Unitário (ou o saldo do Valor Nominal Unitário, conforme 
+aplicável) dos CRI será atualizado monetariamente mensalmente pela variação positiva do Índice Nacional de 
+Preços ao Consumidor Amplo, apurado e divulgado pelo Instituto Brasileiro de Geografia e Estatística – IBGE 
+(“IPCA” e “Atualização Monetária”, respectivamente), calculado de forma exponencial e cumulativa pro rata 
+temporis por dias corridos, desde a primeira Data de Integralização ou desde a última Data de Aniversário da 
+Remuneração, o que ocorrer por último, inclusive, até a próxima Data de Aniversário, exclusive (“Valor 
+Nominal Unitário Atualizado”), sendo que o produto da Atualização Monetária será incorporado 
+automaticamente ao Valor Nominal Unitário (ou ao saldo do Valor Nominal Unitário, conforme aplicável), 
+conforme a fórmula abaixo:  
+VNa = VNe x C 
+ 
+onde: 
+ 
+VNa = Valor Nominal Unitário Atualizado dos CRI ou saldo do Valor Nominal Unitário Atualizado, 
+calculado com 8 (oito) casas decimais, sem arredondamento; 
+ 
+VNe = Valor Nominal Unitário ou saldo do Valor Nominal Unitário, após a última incorporação de 
+Atualização Monetária ou amortização, conforme o caso, o que ocorrer por último, calculado 
+com 8 (oito) casas decimais, sem arredondamento; e 
+ 
+C = fator acumulado das variações mensais positivas do IPCA utilizado, calculado com 8 (oito) 
+casas decimais, sem arredondamento, apurado da seguinte forma: 
+ 
+ 
+ 
+ 
+
+ 
+34 
+𝐶= ∏( 𝑁𝐼𝑘
+𝑁𝐼𝑘−1
+)
+𝐷𝑐𝑝
+𝐷𝑐𝑡
+𝑛
+𝑘=1
+ 
+ 
+ 
+ 
+ 
+onde: 
+ 
+n = número total de variações mensais consideradas na Atualização Monetária dos CRI, sendo “n” 
+um número inteiro; 
+ 
+NIK = valor do número-índice do IPCA divulgado no mês anterior à Data de Aniversário. 
+Exemplificadamente, para a Data de Aniversário que ocorre em 15 de julho de 2024, será 
+utilizado o NIk correspondente ao número índice do IPCA referente a maio de 2024 e divulgado 
+em junho de 2024.  
+ 
+NIK-1 = valor do número-índice utilizado no mês anterior ao mês “k”.  
+ 
+Dcp = número de dias corridos entre a Primeira Data de Integralização dos CRI ou a última Data 
+de Aniversário (inclusive), o que ocorrer por último, e a e a data de cálculo, exclusive, sendo 
+“Dcp” um número inteiro.  
+ 
+Dct = número de dias corridos contados entre a última Data de Aniversário, inclusive, e a próxima 
+Data de Aniversário dos CRI, exclusive, sendo “Dct” um número inteiro. Para o primeiro período, 
+o Dct a ser considerado é de 31 dias. 
+ 
+Sendo que: 
+ 
+i. O número-índice do IPCA deverá ser utilizado considerando idêntico número de casas decimais 
+divulgado pelo IBGE; 
+ 
+ii. Considera-se como mês de atualização, o período mensal compreendido entre duas Datas de 
+Aniversário consecutivas dos CRI; 
+ 
+iii. O fator resultante da expressão: (
+𝑁𝐼𝑘
+𝑁𝐼𝑘−1
+)
+𝐷𝑐𝑝
+𝐷𝑐𝑡
+ é considerado com 8 (oito) casas decimais, 
+sem arredondamento; 
+ 
+
+ 
+35 
+iv. O produtório é executado a partir do fator mais recente, acrescentando-se, em seguida, os 
+mais remotos. Os resultados intermediários são calculados com 16 (dezesseis) casas decimais, 
+sem arredondamento 
+ 
+v. A aplicação do IPCA incidirá no menor período permitido pela legislação em vigor, sem 
+necessidade de qualquer formalidade; 
+ 
+5.1.1. 
+No caso de indisponibilidade temporária do IPCA quando do pagamento de qualquer 
+obrigação pecuniária prevista neste Termo de Securitização, será utilizada, em sua substituição, 
+para a apuração do IPCA, a projeção do IPCA divulgada pela ANBIMA, não sendo devidas quaisquer 
+compensações financeiras, aos Titulares de CRI por parte da Securitizadora, quando da 
+divulgação posterior do IPCA.  
+ 
+5.1.2. 
+Na ausência de apuração e/ou divulgação do IPCA na data do cálculo da Atualização 
+Monetária, será utilizado a variação do último número-índice divulgado. Caso a não divulgação 
+do IPCA por prazo superior a 15 (quinze) dias após a data esperada para sua divulgação, ou, 
+ainda, no caso de sua extinção ou por imposição legal ou determinação judicial, o IPCA deverá 
+ser substituído pela (i) a taxa que vier legalmente a substituir o IPCA; ou (ii) no caso de inexistir 
+substituto legal para o IPCA, a Credora ou o Agente Fiduciário dos CRI, conforme o caso, deverá 
+convocar, em até 5 (cinco) Dias Úteis contados da data em que tomar conhecimento de quaisquer 
+dos eventos referidos acima, Assembleia de titulares de CRI, a qual terá como objeto a 
+deliberação pelos titulares dos CRI, de comum acordo com a Credora e a Emitente, sobre o novo 
+parâmetro de remuneração dos CRI, e consequentemente das Notas Comerciais (“Taxa 
+Substitutiva”).  
+ 
+5.1.3. 
+Até a deliberação da Taxa Substitutiva ou indisponibilidade temporária ou ausência de 
+apuração do IPCA por menos de 15 (quinze) dias após a data esperada para sua divulgação, será 
+utilizada, para o cálculo do valor de quaisquer obrigações previstas neste Termo de Emissão, a 
+variação do último valor de IPCA divulgado oficialmente, até a data da definição ou aplicação, 
+conforme o caso, do novo parâmetro, não sendo devidas quaisquer compensações financeiras 
+entre a Credora e os titulares de CRI quando da divulgação posterior da taxa/índice de 
+remuneração/atualização que seria aplicável. 
+ 
+5.1.4. 
+Caso o IPCA volte a ser divulgado antes da realização da Assembleia Especial de 
+titulares de CRI, a referida assembleia deverá ser cancelada, e o IPCA, a partir da data de sua 
+divulgação, passará a ser novamente utilizada para o cálculo do Valor Nominal Unitário 
+Atualizado. 
+ 
+
+ 
+36 
+5.1.5. 
+Caso, na Assembleia Especial de Titulares de CRI prevista na Cláusula 5.1.2. acima, 
+não haja acordo sobre a Taxa Substitutiva do IPCA entre a Devedora e os titulares de CRI 
+representando, no mínimo, 2/3 dos CRI em Circulação, ou caso não haja quórum para instalação 
+e/ou deliberação em segunda convocação, a Devedora se obriga, desde já, a resgatar a 
+totalidade das Notas Comerciais e, consequentemente a Emissora dos CRI, sem multa ou prêmio 
+de qualquer natureza, com seu consequente cancelamento, no prazo de até 30 (trinta) dias 
+contado da data da realização da Assembleia Especial de Titulares de CRI prevista na Cláusula 
+5.1.2. acima, ou da data em que referida assembleia deveria ter ocorrido, ou na Data de 
+Vencimento, o que ocorrer primeiro, pelo Valor Nominal Unitário Atualizado ou saldo do Valor 
+Nominal Unitário Atualizado dos CRI, acrescido da Remuneração, calculada pro rata temporis 
+desde a Data de Início da Rentabilidade ou a Data de Pagamento da Remuneração dos CRI, 
+conforme aplicável, imediatamente anterior, conforme o caso, até a data do efetivo pagamento, 
+e de Encargos Moratórios, se for o caso. Para cálculo da remuneração dos CRI, incluindo os CRI 
+a serem resgatados e, consequentemente, canceladas, para cada dia do Período de Ausência do 
+IPCA serão utilizadas as projeções ANBIMA para o IPCA, coletadas com o Comitê de 
+Acompanhamento Macroeconômico da ANBIMA.  
+ 
+5.2. 
+Remuneração: Sem prejuízo da Atualização Monetária prevista nos termos da Cláusula 5.1 acima, 
+sobre o Valor Nominal Unitário Atualizado ou saldo do Valor Nominal Unitário Atualizado, conforme o caso, 
+incidirão juros remuneratórios correspondentes a 9,00% (nove inteiros por cento) ao ano, com base 365 
+(trezentos e sessenta e cinco) dias corridos (“Remuneração”), calculada de forma exponencial e cumulativa, 
+pro rata temporis por dias corridos, incidentes sobre o Valor Nominal Atualizado, a partir da primeira Data 
+de Integralização dos CRI (inclusive) ou da Data de Aniversário imediatamente anterior, inclusive, conforme 
+o caso, até a data de cálculo, conforme fórmula abaixo: 
+ 
+ 
+ 
+𝐽 = 𝑉𝑁𝑎 × (𝐹𝑎𝑡𝑜𝑟 𝐽𝑢𝑟𝑜𝑠−1) 
+ 
+onde, 
+ 
+J = valor unitário dos juros remuneratórios devidos no final do Período de Capitalização, 
+calculado com 8 (oito) casas decimais, sem arredondamento; 
+ 
+VNa = conforme definido na cláusula 5.1 acima  
+ 
+Fator Juros = fator de juros fixos calculado com 9 (nove) casas decimais, com arredondamento, 
+apurado da seguinte forma: 
+ 
+
+ 
+37 
+𝐹𝑎𝑡𝑜𝑟 𝐽𝑢𝑟𝑜𝑠 = (𝑆𝑝𝑟𝑒𝑎𝑑
+100
++ 1)
+𝐷𝑐𝑝
+365
+ 
+ 
+onde: 
+ 
+spread = 9,0000 (nove); e 
+ 
+Dcp = conforme definido na cláusula 5.1 acima.  
+ 
+5.3. 
+Datas de Pagamento da Remuneração: A Remuneração será paga nos dias previstos no cronograma de 
+pagamento dos CRI previsto no Anexo I, sendo que haverá incorporação de juros na data e condições indicadas 
+no referido anexo. 
+ 
+ 
+6. CLÁUSULA SEXTA – AMORTIZAÇÃO E RESGATE ANTECIPADO DOS CRI E VENCIMENTO ANTECIPADO 
+ 
+6.1. 
+Amortização Programada dos CRI: Sem prejuízo dos pagamentos em decorrência de Vencimento 
+Antecipado, Amortização Antecipada, Resgate Antecipado dos CRI, Amortização Antecipada Obrigatória Cash 
+Sweep e da Amortização Antecipada Obrigatória Recomposição o saldo do Valor Nominal Unitário será 
+amortizado, conforme tabela constante no Anexo I a este Termo de Securitização (sendo que cada data em 
+que houver amortização “Data de Amortização” e que, quando em conjunto com Data de Pagamento da 
+Remuneração denominada “Data de Pagamento”). O cálculo da amortização será realizado com base na 
+seguinte fórmula: 
+ 
+𝐴𝑀𝑖= 𝑉𝑁𝑎× (𝑇𝑎𝑖) 
+ 
+Onde: 
+Ami = Valor unitário da i-ésima parcela de amortização. Valor em reais, calculado com 8 (oito) 
+casas decimais, sem arredondamento. 
+ 
+VNa = Valor Nominal Unitário Atualizado dos CRI, calculado com 8 (oito) casas decimais, sem 
+arredondamento. 
+ 
+Tai =i-ésima taxa de amortização, expressa em percentual, com 4 (quatro) casas decimais, de 
+acordo com a tabela constante no Anexo I deste Termo de Securitização. 
+ 
+6.2. 
+Amortização Antecipada Obrigatória dos CRI: Sem prejuízo da Amortização Programada dos CRI nos 
+termos da Cláusula 6.1. acima, os CRI serão amortizados de forma antecipada nas seguintes hipóteses:  
+ 
+
+ 
+38 
+(i) 
+Amortização Antecipada Facultativa das Notas Comerciais: A Devedora poderá, a seu 
+exclusivo critério, realizar a amortização antecipada facultativa das Notas Comerciais, limitada a 
+98% (noventa e oito por cento) do saldo do Valor Nominal Unitário das Notas Comerciais 
+(“Amortização Antecipada Facultativa das Notas Comerciais”). Por ocasião da Amortização 
+Antecipada Facultativa das Notas Comerciais, o valor devido pela Devedora será equivalente ao (a) 
+Valor Nominal Unitário Atualizado das Notas Comerciais (ou saldo do Valor Nominal Unitário 
+Atualizado das Notas Comerciais, conforme o caso) a serem amortizadas, acrescido (b) da 
+remuneração das Notas Comerciais e demais encargos devidos e não pagos até a data da 
+Amortização Antecipada Facultativa das Notas Comerciais, calculada pro rata temporis desde a 
+Primeira Data de Integralização das Notas Comerciais (conforme definido no Termo de Emissão), ou 
+a Data de Pagamento da Remuneração das Notas Comerciais (conforme definido no Termo de 
+Emissão) imediatamente anterior, conforme o caso, até a data da efetiva Amortização Antecipada 
+Facultativa das Notas Comerciais, incidente sobre o Valor Nominal Unitário Atualizado das Notas 
+Comerciais (ou saldo do Valor Nominal Unitário Atualizado das Notas Comerciais) e (c)acrescido do 
+Prêmio (conforme definido no Termo de Emissão) e demais encargos devidos no âmbito da emissão, 
+conforme descrito na tabela constante da Cláusula 5.1. do Termo de Emissão, sobre o montante a 
+ser objeto da Amortização Antecipada Facultativa das Notas Comerciais (“Valor da Amortização 
+Antecipada Facultativa das Notas Comerciais”), nos termos da Cláusula 5.2. do Termo de Emissão; 
+ 
+(ii) 
+Amortização Antecipada Obrigatória Cash Sweep: Mensalmente, em cada Data de Pagamento, 
+após o pagamento dos valores descritos na Cascata de Pagamento da Cessão Fiduciária, 100% (cem 
+por cento) dos recursos que sobejarem na Conta Centralizadora decorrentes dos Direitos 
+Creditórios, observado o disposto no Contrato de Cessão Fiduciária, serão utilizados pela 
+Securitizadora para a amortização antecipada parcial obrigatória das Notas Comerciais, sendo, 
+neste caso, o valor devido pela Devedora equivalente ao (a) Valor Nominal Unitário Atualizado das 
+Notas Comerciais (ou saldo do Valor Nominal Unitário Atualizado das Notas Comerciais, conforme o 
+caso) a serem amortizadas, acrescido (b) da remuneração das Notas Comerciais e demais encargos 
+devidos e não pagos até a data da Amortização Antecipada Obrigatória Cash Sweep, calculada pro 
+rata temporis desde a Primeira Data de Integralização das Notas Comerciais (conforme definido no 
+Termo de Emissão), ou a Data de Pagamento da Remuneração das Notas Comerciais (conforme 
+definido no Termo de Emissão) imediatamente anterior, conforme o caso, até a data da efetiva 
+Amortização Antecipada Obrigatória Cash Sweep, incidente sobre o Valor Nominal Unitário 
+Atualizado das Notas Comerciais (ou saldo do Valor Nominal Unitário Atualizado das Notas 
+Comerciais), sem o acréscimo do Prêmio (conforme definido no Termo de Emissão) (“Amortização 
+Antecipada Obrigatória Cash Sweep”), nos termos da Cláusula 5.3. do Termo de Emissão; e  
+ 
+(iii) 
+Amortização Antecipada Obrigatória Recomposição: Mensalmente, em cada Data de 
+Verificação Direito Creditório (conforme definido no Termo de Emissão), caso não seja verificado o 
+Índice de Cobertura, a Devedora será notificada e deverá realizar a amortização antecipada 
+obrigatória das Notas Comerciais em montante equivalente ao necessário para o reestabelecimento 
+
+ 
+39 
+do Índice de Cobertura, conforme definido na Cláusula 4.8. do Termo de Emissão, sendo que o valor 
+a ser pago será equivalente ao (a) Valor Nominal Unitário Atualizado das Notas Comerciais (ou saldo 
+do Valor Nominal Unitário Atualizado das Notas Comerciais, conforme o caso) a serem amortizadas, 
+acrescido (b) da remuneração das Notas Comerciais e demais encargos devidos e não pagos até a 
+data da Amortização Antecipada Obrigatória Recomposição, calculada pro rata temporis desde a 
+Primeira Data de Integralização das Notas Comercias (conforme definido no Termo de Emissão), ou 
+a Data de Pagamento da Remuneração das Notas Comerciais (conforme definido no Termo de 
+Emissão) imediatamente anterior, conforme o caso, até a data da efetiva Amortização Antecipada 
+Obrigatória Recomposição, incidente sobre o Valor Nominal Unitário Atualizado das Notas 
+Comerciais (ou saldo do Valor Nominal Unitário Atualizado das Notas Comerciais), sem o acréscimo 
+do Prêmio (conforme definido no Termo de Emissão) (“Amortização Antecipada Obrigatória 
+Recomposição”), nos termos da Cláusula 5.4. do Termo de Emissão. 
+ 
+6.2.1. No caso de pagamento antecipado dos Créditos Imobiliários mencionada na Cláusula 6.2. 
+acima, os CRI serão amortizados parcialmente no montante dos Créditos Imobiliários que venham a 
+ser recebidos pela Emissora para realização da amortização extraordinária obrigatória dos CRI 
+prevista na Cláusula 6.2. acima, sendo que tal montante deve ser limitado a 98% (noventa e oito 
+por cento) do saldo devedor dos CRI. Caso ocorra um evento de amortização extraordinária 
+obrigatória dos CRI prevista na Cláusula 6.2. acima, a Emissora deverá comunicar a B3, com cópia 
+ao Agente Fiduciário, com no mínimo 3 (três) Dias Úteis de antecedência da data do evento. 
+ 
+6.3. 
+Resgate Antecipado dos CRI: Os CRI serão resgatados de forma antecipada e obrigatória nos casos de 
+Vencimento Antecipado da Nota Comercial, caso ocorra um Resgate Antecipado Facultativo da Nota 
+Comercial, conforme previsto abaixo; ou ainda no caso de recebimento antecipado dos Créditos Imobiliários 
+de forma total, por qualquer outro motivo (“Resgate Antecipado dos CRI”). Para realização do Resgate 
+Antecipado dos CRI, a B3 será comunicada, com cópia ao Agente Fiduciário, com antecedência mínima de 3 
+(três) Dias Úteis contados da data do evento.  
+ 
+6.4. 
+O valor do Resgate Antecipado Facultativo da Nota Comercial e da Amortização Antecipada 
+Facultativa da Nota Comercial, conforme aplicável, devido pela Devedora será equivalente ao saldo devedor 
+dos CRI, além de eventuais Despesas e/ou encargos moratórios devidos e não pagos (“Valor de Resgate 
+Antecipado” e “Valor de Amortização Antecipada”, respectivamente): 
+ 
+6.5. 
+Vencimento Antecipado da Nota Comercial: Nos termos do Termo de Emissão, vencerão 
+antecipadamente a Nota Comercial e, consequentemente, dos CRI, na ocorrência de qualquer um dos eventos 
+listados nesta Cláusula 6.5. (“Eventos de Vencimento Antecipado" e “Vencimento Antecipado”, 
+respectivamente):  
+ 
+
+ 
+40 
+(a) com relação a Devedora, pedido de falência, apresentação de requerimento de 
+recuperação judicial ou propositura de plano de recuperação extrajudicial, dissolução, 
+liquidação ou procedimento equivalente, formulado pela Devedora, ou pedido de falência 
+da Devedora formulado por terceiros, salvo se este for efetuado por erro ou má-fé, desde 
+que validamente comprovado o erro ou má-fé dentro do prazo legal de contestação do 
+referido requerimento e seja obtido efeitos suspensivos; 
+ 
+(b) em relação ao Avalista Pessoa Jurídica e/ou ao Garantidor Cessão Fiduciária, pedido 
+de evento análogo à falência, apresentação de requerimento de recuperação judicial ou 
+propositura de plano de recuperação extrajudicial, dissolução, liquidação ou 
+procedimento equivalente, formulados pelo Avalista Pessoa Jurídica e/ou Pelo Garantidor 
+Cessão Fiduciária, ou pedido de falência do Avalista Pessoa Jurídica e/ou do Garantidor 
+Cessão Fiduciária formulados por terceiros, salvo se este for efetuado por erro ou má-fé, 
+desde que validamente comprovado o erro ou má-fé dentro do prazo legal de contestação 
+do referido requerimento; 
+ 
+(c) o descumprimento pela Devedora e/ou pelos Avalistas e/ou pelo Garantidor Cessão 
+Fiduciária de qualquer obrigação pecuniária, principais ou acessórias, prevista no Termo 
+de Emissão e/ou nos demais Documentos da Operação de que seja parte, que não seja 
+sanado em até 02 (dois) Dias Úteis contado da data estipulada para pagamento;  
+ 
+(d) transferência, cessão de qualquer forma ou promessa de cessão a terceiros, pela 
+Devedora e/ou pelos Avalistas e/ou pelo Garantidor Cessão Fiduciária, dos direitos e 
+obrigações assumidos nos termos do Termo de Emissão e/ou nos demais Documentos da 
+Operação de que seja parte, sem a prévia autorização dos titulares de CRI reunidos em 
+assembleia; 
+ 
+(e) se a Cessão Fiduciária, a Alienação Fiduciária, o Termo de Emissão ou qualquer dos 
+Documento da Operação for objeto de questionamento judicial pela Devedora, pelos 
+Avalistas ou qualquer parte a ela relacionada; 
+ 
+(f) 
+anulação, invalidade, nulidade ou inexequibilidade de qualquer um dos Documento 
+da Operação, ou de qualquer cláusula que cause impacto negativo aos CRI, que não seja 
+revertida pelas Partes no prazo de 10 (dez) Dias Úteis;  
+ 
+(g) caso a Devedora e/ ou o Avalista Pessoa Jurídica e/ou o Garantidor Cessão Fiduciária 
+esteja em mora com as Obrigações Garantidas e distribua dividendos, juros sobre o capital 
+próprio ou qualquer outra participação no lucro prevista nos documentos societários da 
+Devedora e/ou da Avalista Pessoa Jurídica e/ou do Garantidor Cessão Fiduciária, exceto 
+os dividendos obrigatórios por lei e os juros sobre capital próprio imputados aos dividendos 
+
+ 
+41 
+obrigatórios nos termos da Lei nº 6.404, de 15 de dezembro de 1976, conforme alterada 
+(“Lei das Sociedades por Ações”); 
+ 
+(h) com relação às garantias, cessão, venda, alienação ou qualquer outra forma de 
+transferência disposição, ou constituição de hipoteca, penhor, alienação fiduciária, cessão 
+fiduciária, usufruto, fideicomisso, promessa de venda, opção de compra, direito de 
+primeira oferta ou de primeira recusa, direitos de preferência, encargo, gravame ou ônus, 
+arresto, sequestro ou penhora judicial ou extrajudicial, voluntário ou involuntário, ou 
+outro ato que tenha efeito prático similar a qualquer das expressões acima, exceto pelas 
+Garantias; 
+ 
+(i) 
+em relação à Cessão Fiduciária: (1) (1.i) for objeto de questionamento judicial e/ou 
+extrajudicial por terceiros; (1.ii) se não for mantida de forma válida, plena, eficaz e 
+exequível; ou (1.iii) de qualquer forma, deixar de existir ou for rescindida; ou (2) se alterar 
+ou tentar alterar a forma de pagamento dos Direitos Creditórios sem autorização dos 
+Titulares dos CRI;  
+ 
+(j) 
+alteração ou modificação do objeto social da Devedora e/ou do Avalista Pessoa 
+Jurídica e/ou do Garantidor Cessão Fiduciária de modo a alterar significativamente o seu 
+ramo de atividade; 
+ 
+(k) caso a Devedora não cumpra com a Destinação dos Recursos prevista no Termo de 
+Emissão; 
+ 
+(l) 
+redução de capital em uma única operação ou em um conjunto de operações, até a 
+data de vencimento final dos CRI, da Devedora e/ou do Avalista Pessoa Jurídica e/ou do 
+Garantidor Cessão Fiduciária, levando em consideração o capital social desta nesta data, 
+sem a prévia autorização dos titulares de CRI reunidos em assembleia, sendo permitida a 
+redução de capital decorrente de prejuízo acumulado; 
+ 
+(m) não cumprimento pela Devedora e/ou pelos Avalistas e/ou pelo Garantidor Cessão 
+Fiduciária de qualquer obrigação não pecuniária, prevista no Termo de Emissão e/ou nos 
+demais Documentos da Operação, desde que não sanada no prazo de 15 (quinze) Dias 
+Corridos contados de respectiva comunicação nesse sentido recebida pela Securitizadora, 
+prorrogáveis por mais 15 (quinze) Dias Corridos caso a obrigação não pecuniária em 
+questão envolva prazos com terceiros; 
+ 
+(n) existência em face da Devedora e/ou dos Avalistas e/ou do Garantidor Cessão 
+Fiduciária de qualquer decisão judicial de exigibilidade imediata, cujos efeitos não 
+tenham sido suspensos em até 15 (quinze) Dias Úteis da respectiva decisão, que tenha 
+
+ 
+42 
+determinado a invalidade, nulidade ou inexequibilidade total e/ou parcial do Termo de 
+Emissão ou de qualquer Documento da Operação, ou de qualquer uma de suas disposições, 
+que impacte nas obrigações pactuadas no Termo de Emissão ou qualquer Documento da 
+Operação;  
+ 
+(o) vencimento antecipado de dívidas e/ou obrigações financeiras, envolvendo valor, 
+individual ou em conjunto, igual ou superior ao Valor de Corte (conforme definido abaixo), 
+da Devedora e/ou dos Avalistas e/ou do Garantidor Cessão Fiduciária no âmbito de 
+mercado financeiro e de capitais brasileiro ou internacional;  
+ 
+(p) caso os Direitos Creditórios sejam reclamados por terceiros conforme decisão judicial 
+ou arbitral, ainda que em caráter liminar, que não seja suspensa ou revertida de forma 
+definitiva no prazo previsto na legislação aplicável; 
+ 
+(q)  protesto legítimo de títulos contra a Devedora ou contra os Avalistas ou contra o 
+Garantidor Cessão Fiduciária, cujo valor individual ou agregado devido e não pago 
+ultrapasse a importância correspondente a R$ 3.000.000,00 (três milhões de reais), 
+atualizado anualmente pela variação positiva do IPCA a partir da Data de Emissão ("Valor 
+de Corte"), salvo se, no prazo de até 15 (quinze) Dias Úteis contados da data do protesto, 
+tal protesto (i) tenha sido cancelado, (ii) sustado, ou (iii) teve sua exigibilidade suspensa 
+por decisão judicial ou (iv) seja objeto de discussão e caso a Devedora apresente garantias 
+em juízo em montante equivalente ao débito do credor e desde que aceitas pelo juiz;  
+ 
+(r) 
+inadimplemento de qualquer obrigação pecuniária da Devedora e/ou das Avalistas 
+e/ou do Garantidor Cessão Fiduciária com instituições financeiras ou que tenham sido 
+originadas no mercado financeiro ou de capitais, que não tenham sido sanados dentro do 
+prazo de cura previsto em tais instrumentos, envolvendo valor, individual ou em conjunto, 
+igual ou superior ao Valor de Corte; 
+ 
+(s) 
+inadimplemento de quaisquer obrigações pecuniárias da Devedora ou das Avalistas 
+com fornecedores ou prestadores de serviços envolvendo valor, individual ou em conjunto, 
+igual ou superior ao Valor de Corte, que não tenham sidos sanados no prazo de cura de 5 
+(cinco) Dias Úteis contados do inadimplemento;  
+ 
+(t) 
+não cumprimento pela Devedora ou pelos Avalistas ou pelo Garantidor Cessão 
+Fiduciária de decisão judicial (transitada em julgado ou cujos efeitos não tenham sido 
+suspensos no prazo legal aplicável a respectiva decisão e/ou sentença desfavorável 
+irrecorrível), administrativa ou arbitral final, que, individualmente ou em conjunto, 
+resulte em obrigação de pagamento pela Devedora ou pelos Avalistas ou pelo Garantidor 
+Cessão Fiduciária de valor unitário ou agregado igual ou superior ao Valor de Corte; 
+
+ 
+43 
+ 
+(u) comprovação de que qualquer das declarações prestadas pela Devedora no Termo de 
+Emissão e/ou nos demais Documentos da Operação é inconsistente à época em que foram 
+prestadas, exceto se for sanada em até 10 (dez) Dias Úteis contados da ocorrência do 
+evento que ocasionou a inconsistência ou incompletude da declaração;  
+ 
+(v) inobservância pela Devedora, pelos Avalistas, pelo Garantidor Cessão Fiduciária e/ou 
+qualquer de suas respectivas controladas, seus empregados, executivos, diretores, 
+administradores, sócios, representantes legais e procuradores agindo em seu nome das 
+normas que lhe são aplicáveis que versam sobre atos de corrupção e atos lesivos contra a 
+administração pública, na forma do disposto em todos os dispositivos legais e regulatórios, 
+nacionais e estrangeiros, relativos à prática de corrupção ou atos lesivos à administração 
+pública, incluindo, sem limitação, o Código Penal Brasileiro, a Lei nº 8.429, de 2 de junho 
+de 1992, conforme em vigor, a Lei nº 9.613, a Lei nº 12.846, a Lei nº 12.529, de 30 de 
+novembro de 2011, conforme alterada e em vigor, o Decreto nº 11.129, e, conforme 
+aplicável, o US Foreign Corrupt Practices Act of 1977, OECD Convention on Combating 
+Bribery of Foreign Public Officials in International Business Transactions e o UK Bribery 
+Act (“Legislação Anticorrupção”), conforme constatado em decisão de segunda instância; 
+ 
+(w) decisão judicial, em segunda instância, referente à inobservância da Legislação 
+Socioambiental pela Devedora, pelos Avalistas, pelo Garantidor Cessão Fiduciária e/ou por 
+qualquer de suas respectivas controladas, seus empregados, executivos, diretores, 
+administradores, sócios, representantes legais e procuradores agindo em seu nome, em 
+especial, mas não se limitando à saúde e segurança ocupacional e ao crime contra o meio 
+ambiente, violação à legislação que trata do combate ao trabalho infantil, ao trabalho 
+análogo ao escravo, ao proveito criminoso da prostituição ou danos ao meio ambiente pela 
+Devedora, bem como se incentivarem, de qualquer forma, a prostituição ou utilizar em 
+suas atividades mão-de-obra infantil (salvo na condição de aprendiz em conformidade com 
+as leis aplicáveis) e/ou em condição análoga a de escravo; 
+ 
+(x) caso seja proferida decisão, em qualquer instância, condenando a Devedora e/ou os 
+Avalistas e/ou o Garantidor Cessão Fiduciária, seus empregados, executivos, diretores, 
+administradores, sócios, representantes legais e procuradores agindo em seu nome, ou 
+qualquer de suas respectivas controladas pelos crimes (a) contra a economia popular, a fé 
+pública e o patrimônio público; (b) contra o patrimônio privado, o sistema financeiro, o 
+mercado de capitais e os previstos na lei que regula a falência; (c) contra a saúde pública; 
+(d) eleitorais; (e) de lavagem ou ocultação de bens, direitos e valores; (f) de tráfico de 
+entorpecentes e drogas afins, racismo, tortura, terrorismo e hediondos; e/ou (g) 
+praticados por organização criminosa, quadrilha ou bando; 
+ 
+
+ 
+44 
+(y) realização de qualquer operação de cisão, incorporação ou reorganização societária 
+da Devedora e/ou do Avalista Pessoa Jurídica e/ou do Garantidor Cessão Fiduciária sem a 
+prévia autorização dos titulares de CRI reunidos em assembleia;  
+ 
+(z) 
+não obtenção, não renovação, cassação, perda ou suspensão de quaisquer licenças, 
+autorizações e/ou alvarás necessárias para o regular exercício das atividades 
+desenvolvidas pela Devedora e/ou pelo Avalista Pessoa Jurídica e/ou pelo Garantidor 
+Cessão Fiduciária, que afetem de forma material as atividades da Devedora e/ou do 
+Avalista Pessoa Jurídica e/ou do Garantidor Cessão Fiduciária por prazo superior a 30 
+(trinta) dias corridos contados a partir da data em que as atividades forem suspensas ou 
+interrompidas, exceto caso a Devedora e/ou o Avalista Pessoa Jurídica e/ou o Garantidor 
+Cessão Fiduciária comprove que a não obtenção, não renovação, cassação, perda ou 
+suspensão decorre de atrasos ou exigências formuladas pelo órgão público competente 
+pela concessão das respectivas licenças, autorizações e/ou alvarás;  
+ 
+(aa) fusão, cisão, incorporação, alteração ou transferência do controle direto ou indireto 
+da Devedora; 
+ 
+(bb) se a Devedora e/ou os Avalistas e/ou o Garantidor Cessão Fiduciária incorrerem em 
+qualquer uma das causas previstas nos artigos 333 e 1425 do Código Civil, observados os 
+prazos de cura previstos nos respectivos Documentos da Operação; 
+ 
+(cc) desapropriação, confisco de bens ou qualquer outra medida de qualquer entidade 
+governamental brasileira e que causem um Efeito Adverso Relevante na Devedora e/ou 
+nos Avalistas e/ou no Garantidor Cessão Fiduciária. Para fins do Termo de Emissão 
+entende-se por “Efeito Adverso Relevante” entende por qualquer circunstância ou fato, 
+atual ou contingente, alteração ou efeito sobre a Devedora, os Avalistas e o Garantidor 
+Cessão Fiduciária, que modifique adversamente a condição econômica, financeira, 
+operacional, jurídica, bem como os negócios e a reputação da Devedora, dos Avalistas e 
+do Garantidor Cessão Fiduciária, e, adicionalmente, que prejudique ou possa prejudicar a 
+capacidade da Devedora e dos Avalistas de cumprirem com suas obrigações financeiras 
+decorrentes dos Documentos da Operação; 
+ 
+(dd) cessão, venda, alienação, oneração e/ou qualquer forma de transferência, pela 
+Devedora diretamente por qualquer meio, de forma gratuita ou onerosa, que 
+representem, no mínimo, 25% (vinte e cinco inteiros por cento) da totalidade do ativo da 
+Devedora, exceto em relação: (a) à alienação de ativos pelas sociedades exploradoras de 
+empreendimentos imobiliários controladas pela Devedora no curso normal dos seus 
+negócios; ou (b) à alienação de ações/quotas de sociedades controladas pela Devedora no 
+
+ 
+45 
+curso normal dos seus negócios, os quais ficam expressamente permitidos, 
+independentemente de aprovação da Securitizadora; 
+ 
+(ee) comprovação de que qualquer das declarações prestadas pela Devedora e/ou pelos 
+Avalistas e/ou pelo Garantidor Cessão Fiduciária no Termo de Emissão e/ou nos demais 
+Documentos da Operação é falsa ou revelem-se enganosas na data em que forem 
+prestadas;  
+ 
+(ff) ocorrência de um Efeito Adverso Relevante; e 
+ 
+(gg) caso o Índice de Cobertura da Cessão Fiduciária não seja cumprido e a Devedora não 
+realize a Amortização Antecipada Obrigatória Recomposição, nos termos previstos na 
+Cláusula 5.4 do Termo de Emissão e no Contrato de Cessão Fiduciária. 
+ 
+ 
+6.5.1. 
+Caso ocorra qualquer dos eventos listados na Cláusula 6.1. do Termo de Emissão, desde 
+que não sanados nos respectivos prazos de cura, quando aplicáveis, a Emissora deverá convocar 
+Assembleia Especial de Titulares de CRI para deliberar acerca da não ocorrência do Vencimento 
+Antecipado, sendo que a não ocorrência do Vencimento Antecipado deverá ser aprovada por 
+titulares de CRI reunidos em Assembleia Especial de Titulares de CRI. Nas hipóteses (i) de não 
+instalação da Assembleia Especial de Titulares de CRI por falta de quórum em segunda convocação, 
+ou (ii) de instalada, não ser aprovado o exercício da faculdade prevista acima pelo quórum mínimo 
+de deliberação, inclusive se por falta de quórum de deliberação em segunda convocação, a Emissora 
+deverá declarar a ocorrência do Vencimento Antecipado da Nota Comercial e, consequentemente 
+dos CRI: 
+ 
+6.5.2. 
+Em caso de ocorrência ou decretação do Vencimento Antecipado da Nota Comercial, 
+pela Emissora, conforme aplicável, das obrigações decorrentes da Nota Comercial, a Devedora 
+obriga-se a resgatar a Nota Comercial, com o seu consequente cancelamento, pelo valor 
+correspondente ao saldo devedor dos CRI e, caso sejam devidos, aos tributos, encargos moratórios, 
+multas, despesas, penalidades e demais encargos contratuais e legais do Patrimônio Separado 
+previstos no Termo de Emissão e no presente Termo de Securitização ou na legislação aplicável, 
+calculados, apurados ou incorridos, conforme o caso, até a data do efetivo pagamento.  
+ 
+6.5.3. 
+Nas deliberações em assembleia de Titulares de CRI relativas às hipóteses de 
+decretação de Vencimento Antecipado, as deliberações deverão ser aprovadas, seja em primeira 
+convocação da assembleia de titulares de CRI ou em qualquer outra subsequente, por Titulares de 
+CRI que representem, no mínimo, 50% (cinquenta por cento) dos presentes, observada a presença 
+mínima de 30% (trinta por cento) dos CRI em Circulação.  
+ 
+
+ 
+46 
+6.5.4. 
+Caso a Devedora, por qualquer motivo, solicite ao Titular dos CRI a renúncia ou o 
+perdão temporário (waiver) para o cumprimento das obrigações da Devedora previstas no Termo de 
+Emissão, tal solicitação poderá ser aprovada por Titulares de CRI, que representem, no mínimo, 50% 
+(cinquenta por cento) dos presentes, observada a presença mínima de 30% (trinta por cento) dos 
+CRI em Circulação.  
+ 
+6.5.5. Na hipótese de ocorrência ou decretação do vencimento antecipado da Nota Comercial e, 
+consequentemente, dos CRI, a Devedora pagará o montante de que trata a Cláusula 6.5.3, acima, 
+em até 2 (dois) Dias Úteis contados da data do envio de comunicação por escrito, pela Emissora à 
+Devedora, informando sobre a ocorrência do vencimento antecipado das obrigações decorrentes da 
+Nota Comercial. A B3 deverá ser comunicada, por meio de correspondência da Emissora, com cópia 
+ao Escriturador, ao Banco Liquidante e ao Agente Fiduciário, da ocorrência do vencimento 
+antecipado, imediatamente após a declaração do vencimento antecipado. 
+ 
+7. CLÁUSULA SÉTIMA – OBRIGAÇÕES DA EMISSORA  
+ 
+7.1. 
+Fatos Relevantes acerca dos CRI e da própria Emissora: A Emissora obriga-se a informar todos os fatos 
+relevantes acerca dos CRI e da própria Emissora mediante publicação no jornal de publicação de seus atos 
+societários, assim como imediatamente informar tais fatos diretamente ao Agente Fiduciário por meio de 
+comunicação por escrito. 
+ 
+7.2. 
+Fornecimento de Informações Relativas aos Créditos Imobiliários: A Emissora obriga-se a fornecer aos 
+Titulares de CRI e ao Agente Fiduciário, no prazo de 15 (quinze) dias corridos contados do recebimento da 
+respectiva solicitação, todas as informações relativas aos Créditos Imobiliários, desde que estas estejam 
+disponíveis ou sejam disponibilizadas à Emissora por parte da Devedora.  
+ 
+7.2.1. 
+A Emissora obriga-se, ainda, a (a) prestar, fornecer ou permitir o acesso do Agente 
+Fiduciário, em 5 (cinco) Dias Úteis contados da data de solicitação fundamentada deste, a todas as 
+informações e documentos necessários ao desempenho de suas funções relativas aos CRI; 
+(b) encaminhar ao Agente Fiduciário, na mesma data de suas publicações, os atos e decisões da 
+Emissora destinados aos Titulares de CRI que venham a ser publicados; e (c) informar ao Agente 
+Fiduciário a ocorrência de qualquer dos eventos que sejam de seu conhecimento, que permitam a 
+antecipação dos Créditos Imobiliários, conforme previsto no Termo de Emissão e neste Termo de 
+Securitização, imediatamente após tomar conhecimento de sua ocorrência, não sendo considerados 
+para esta finalidade os prazos e/ou períodos de cura estipulados, bem como as medidas 
+extrajudiciais e judiciais que tenham e venham a ser tomadas pela Emissora.  
+ 
+7.3. 
+Relatório Anual: A Emissora obriga-se desde já a informar e enviar o organograma, todos os dados 
+financeiros e atos societários necessários à realização do relatório anual, conforme Resolução CVM 17, que 
+venham a ser solicitados pelo Agente Fiduciário, os quais deverão ser devidamente encaminhados pela 
+
+ 
+47 
+Emissora em até 30 (trinta) dias corridos antes do encerramento do prazo para disponibilização na CVM. O 
+organograma do grupo societário da Emissora deverá conter, inclusive, Controladores, Controladas, controle 
+comum, Coligadas, e integrante de bloco de controle, no encerramento de cada exercício social. No mesmo 
+prazo acima, enviar declaração assinada pelo(s) representante(s) legal(is) da Securitizadora, na forma do seu 
+estatuto social, atestando (i) que permanecem válidas as disposições contidas nos documentos da emissão; e 
+(ii) a não ocorrência de qualquer das hipóteses de vencimento antecipado e inexistência de descumprimento 
+de obrigações da Securitizadora perante os investidores.  
+ 
+7.4. 
+Prestadores de Serviços: A Emissora obriga-se a contratar, às expensas da Devedora e, caso a Devedora 
+não realize o pagamento de tais custos, às expensas do Patrimônio Separado, todos os prestadores de serviços 
+necessários à presente Emissão, incluindo, sem limitação, o Agente Fiduciário, o Banco Liquidante dos CRI, o 
+Escriturador, o Custodiante, bem como as instituições intermediárias contratadas para distribuir os CRI no 
+mercado primário, desde que previamente aprovado pela Emissora. 
+ 
+7.5. 
+Responsabilidade da Emissora: A Emissora obriga-se, neste ato, em caráter irrevogável e irretratável, 
+a cuidar para que as operações que venha a praticar no ambiente B3 sejam sempre amparadas pelas boas 
+práticas de mercado, com plena e perfeita observância das normas aplicáveis à matéria, isentando o Agente 
+Fiduciário de toda e qualquer responsabilidade por reclamações, prejuízos, perdas e danos, lucros cessantes 
+e/ou emergentes a que o não respeito às referidas normas der causa, desde que comprovadamente não 
+tenham sido gerados por atuação do Agente Fiduciário. 
+ 
+7.6. 
+Leis Ambientais e Trabalhistas: A Emissora obriga-se a cumprir integralmente as leis, regulamentos e 
+demais normas ambientais, previdenciárias e trabalhistas em vigor, relativa à saúde e segurança ocupacional, 
+inclusive no que se refere à inexistência de trabalho infantil e análogo a de escravo, assim como não adotar 
+ações que incentivem a prostituição, em especial com relação aos seus projetos e atividades de qualquer 
+forma beneficiados pela Emissão. 
+ 
+7.7. 
+Legislação Anticorrupção: A Emissora obriga-se a observar e cumprir e fazer suas respectivas 
+subsidiárias, seus conselheiros, diretores e funcionários cumprirem as normas aplicáveis que versam sobre 
+atos de corrupção e atos lesivos contra a administração pública, na forma da Legislação Anticorrupção, sem 
+prejuízo das demais legislações anticorrupção, conforme aplicável, especialmente à Securitizadora, na 
+medida em que: (i) adotam programa de integridade, nos termos do Decreto nº 11.129, visando a garantir o 
+fiel cumprimento das leis indicadas anteriormente; (ii) conhecem e entendem as disposições das leis 
+anticorrupção dos países em que fazem negócios, bem como não adotam quaisquer condutas que infrinjam 
+as leis anticorrupção desses países, sendo certo que executam as suas atividades em conformidade com essas 
+leis; (iii) seus funcionários, executivos, diretores, administradores, representantes legais e procuradores, no 
+melhor do seu conhecimento, não foram condenados por decisão administrativa definitiva ou judicial 
+transitada em julgado em razão da prática de atos ilícitos previstos nos normativos indicados anteriormente, 
+bem como nunca incorreram em tais práticas; e (iv) adotam as diligências apropriadas para contratação e 
+
+ 
+48 
+supervisão de terceiros, tais como fornecedores e prestadores de serviço, de forma a instruir que estes não 
+pratiquem qualquer conduta relacionada à violação dos normativos referidos anteriormente. 
+ 
+7.8. 
+Obrigações da Emissora: A Emissora, ainda, obriga-se a: 
+ 
+(a) 
+não realizar negócios e/ou operações (i) alheios ao objeto social definido em seu estatuto 
+social; (ii) que não estejam expressamente previstos e autorizados em seu estatuto social; ou (iii) 
+que não tenham sido previamente autorizados com a estrita observância dos procedimentos 
+estabelecidos em seu estatuto social, sem prejuízo do cumprimento das demais disposições 
+estatutárias, legais e regulamentares aplicáveis; 
+ 
+(b) 
+não praticar qualquer ato em desacordo com seu estatuto social, com este Termo de 
+Securitização e/ou com os demais Documentos da Operação, em especial os que possam, direta ou 
+indiretamente, comprometer o pontual e integral cumprimento das obrigações assumidas neste 
+Termo de Securitização; 
+ 
+(c) 
+não pagar dividendos com os recursos vinculados ao Patrimônio Separado; 
+ 
+(d) 
+manter ou fazer com que seja mantido em adequado funcionamento, diretamente ou por 
+meio de seus agentes, serviço de atendimento aos Titulares de CRI; e 
+ 
+(e) 
+submeter, na forma da lei, suas contas e demonstrações contábeis, inclusive aquelas 
+relacionadas ao Patrimônio Separado, a exame pelo Auditor Independente do Patrimônio Separado. 
+ 
+7.9. 
+Declarações da Emissora: A Emissora neste ato declara que: 
+ 
+(a) 
+é uma companhia securitizadora de créditos imobiliários devidamente registrada na CVM 
+na categoria “S1”, nos termos da Resolução CVM 60, e em funcionamento de acordo com a legislação 
+e regulamentação em vigor;  
+ 
+(b) 
+está devidamente autorizada e obteve todas as licenças e autorizações necessárias à 
+celebração dos Documentos da Operação de que é parte, à assunção e ao cumprimento das 
+obrigações dele decorrentes, tendo sido satisfeitos todos os requisitos contratuais, legais e 
+estatutários necessários para tanto; 
+ 
+(c) 
+a celebração dos Documentos da Operação de que é parte e o cumprimento das obrigações 
+nela assumidas (i) não violam qualquer disposição contida em seus documentos societários; (ii) não 
+violam qualquer lei, regulamento, decisão judicial, administrativa ou arbitral, a que esteja 
+vinculado; (iii) não exigem consentimento, ação ou autorização de qualquer natureza que não tenha 
+sido obtida; (iv) não infringem qualquer contrato ou instrumento do qual a Emissora seja parte e/ou 
+
+ 
+49 
+pelo qual qualquer de seus ativos esteja sujeito; (v) não resultarão em vencimento antecipado de 
+qualquer obrigação estabelecida em qualquer contrato ou instrumento do qual a Emissora seja parte 
+e/ou pelo qual qualquer de seus ativos esteja sujeito; (vi) não resultarão na criação de qualquer 
+ônus; (vii) não infringem qualquer disposição legal ou regulamentar a que a Emissora e/ou qualquer 
+de seus ativos esteja sujeito; e (viii) não infringem qualquer ordem, decisão ou sentença 
+administrativa, judicial ou arbitral que afete a Emissora e/ou qualquer de seus ativos; 
+ 
+(d) 
+os seus representantes legais ou mandatários que assinam os Documentos da Operação de que 
+é parte têm poderes estatutários legitimamente outorgados para assumir as obrigações 
+estabelecidas nos Documentos da Operação de que é parte; 
+ 
+(e) 
+(i) possui registro atualizado junto à CVM, (ii) não apresenta pendências junto a esta 
+autarquia, bem como (iii) até a presente data não tem conhecimento da existência de 
+questionamento judiciais por parte de investidores; 
+ 
+(f) 
+não há qualquer ação judicial, procedimento administrativo ou arbitral, inquérito ou outro 
+tipo de investigação governamental, cuja decisão desfavorável possa vir a afetar a capacidade da 
+Emissora de cumprir as obrigações por ela assumidas no âmbito dos Documentos da Operação ou 
+possam vir a afetar os Créditos Imobiliários ou, ainda que indiretamente, o presente Termo de 
+Securitização, conforme aplicável;  
+ 
+(g) 
+não há qualquer ligação entre a Emissora e o Agente Fiduciário que impeça o Agente Fiduciário 
+ou a Emissora de exercer plenamente suas funções;  
+ 
+(h) 
+não pratica crime contra o Sistema Financeiro Nacional, nos termos da Lei nº 7.492, de 16 
+de junho de 1986, conforme em vigor, e lavagem de dinheiro, nos termos da Lei nº 9.613, conforme 
+em vigor; 
+ 
+(i) 
+a Emissora e suas Controladas atuam em conformidade e cumprem, na realização de suas 
+atividades, as disposições da Legislação Anticorrupção, bem como orienta os seus conselheiros, 
+diretores, funcionários e, quando necessário, eventuais subcontratados a observarem as normas 
+aplicáveis que versam sobre atos de corrupção e atos lesivos contra a administração pública, na 
+forma da Legislação Anticorrupção; 
+ 
+(j) 
+está ciente e concorda com todos os termos, prazos, cláusulas e condições do Termo 
+de Emissão e dos demais Documentos da Operação; 
+ 
+(k) 
+todos os alvarás, licenças, concessões, permissões, autorizações ou aprovações 
+necessárias ao seu funcionamento foram regularmente obtidos e encontram-se atualizados, vigentes 
+e válidos; 
+
+ 
+50 
+ 
+(l) 
+os Créditos Imobiliários encontram-se livres e desembaraçados de quaisquer ônus, 
+gravames ou restrições de n

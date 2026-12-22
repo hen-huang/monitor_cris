@@ -1,0 +1,2374 @@
+ 
+ 
+1 
+ 
+ 
+SEGUNDO ADITAMENTO AO TERMO DE SECURITIZAÇÃO DE CRÉDITOS 
+IMOBILIÁRIOS DOS CERTIFICADOS DE RECEBÍVEIS IMOBILIÁRIOS EM 2 (DUAS) 
+SÉRIES DA 125ª (CENTÉSIMA VIGÉSIMA QUINTA) EMISSÃO DA VERT COMPANHIA 
+SECURITIZADORA LASTREADOS EM CRÉDITOS IMOBILIÁRIOS DEVIDOS PELO 
+BANCO AGIBANK S.A. 
+ 
+Pelo presente instrumento particular e na melhor forma de direito, as partes:  
+ 
+VERT COMPANHIA SECURITIZADORA, sociedade por ações com registro de companhia 
+securitizadora categoria “S2” perante a Comissão de Valores Mobiliários (“CVM”) sob o código CVM 
+nº 680, com sede na cidade de São Paulo, Estado de São Paulo, na Rua Cardeal Arcoverde, 2.365, 11º 
+andar, Pinheiros, CEP. 05.407-003, inscrita no Cadastro Nacional de Pessoa Jurídica do Ministério da 
+Fazenda (“CNPJ”) sob o nº 25.005.683/0001-09 e perante a Junta Comercial do Estado de São Paulo 
+(“JUCESP”) sob o NIRE 35.300.492.307, neste ato representada na forma de seu estatuto social 
+(“Emissora” ou “Securitizadora”); e  
+ 
+OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., 
+sociedade por ações, com filial situada na cidade de São Paulo, Estado de São Paulo, na Rua Joaquim 
+Floriano, nº 1052, sala 132, CEP 04534-004, inscrita no CNPJ sob o nº 36.113.876/0004-34, neste ato 
+representada na forma de seu estatuto social, na qualidade de agente fiduciário nomeado nos termos do 
+artigo 26, inciso III, da Lei 14.430 (conforme abaixo definido) e da Resolução CVM 17 (conforme 
+abaixo definido) (“Agente Fiduciário”).  
+ 
+CONSIDERANDO QUE 
+ 
+(i) 
+em 24 de janeiro de 2024, as Partes celebraram o “Termo de Securitização dos Certificados de 
+Recebíveis Imobiliários, em 2 (Duas) Séries, da 125ª (Centésima Vigésima Quinta) Emissão da 
+Vert Companhia Securitizadora Lastreados em Créditos Imobiliários devidos pelo Banco 
+Agibank S.A.” (“Termo de Securitização”), que rege os termos e condições dos certificados de 
+recebíveis imobiliários da 125ª (centésima vigésima quinta) emissão da Emissora (“CRI”); 
+ 
+(ii) 
+em 04 de março de 2024, as Partes celebraram o “Primeiro Aditamento ao Termo de 
+Securitização dos Certificados de Recebíveis Imobiliários, em 2 (Duas) Séries, da 125ª 
+(Centésima Vigésima Quinta) Emissão da Vert Companhia Securitizadora Lastreados em 
+Créditos Imobiliários devidos pelo Banco Agibank S.A.” (“Primeiro Aditamento”), de forma a 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+2 
+ 
+ 
+ajustar determinadas redações, bem como para ajustar a planilha de Despesas Iniciais e 
+Despesas Recorrentes, disposto no Anexo IX do Termo de Securitização; 
+ 
+(iii) 
+as Partes, em conjunto com a Devedora e o Coordenador Líder (conforme definidos no Termo 
+de Securitização), decidem aditar o Termo de Securitização de forma a ajustar determinadas 
+redações, bem como para ajustar o Valor Nominal Unitário dos CRI 2ª Série; 
+ 
+(iv) 
+as Partes dispuseram de tempo e condições adequadas para a avaliação e discussão de todas as 
+cláusulas do presente Segundo Aditamento, cuja celebração, execução e extinção são pautadas 
+pelos princípios da igualdade, probidade, lealdade e boa-fé; e 
+ 
+(v) 
+os CRI ainda não foram subscritos e integralizados, de modo que não se faz necessária a 
+realização de Assembleia de Titulares de CRI (conforme definido no Termo de Securitização) 
+ou deliberação societária adicional da Emissora para aprovar as matérias objeto deste 
+aditamento. 
+ 
+RESOLVEM, de comum acordo e sem quaisquer restrições, celebrar o presente “Segundo Aditamento 
+ao Termo de Securitização dos Certificados de Recebíveis Imobiliários, em 2 (Duas) Séries, da 125ª 
+(Centésima Vigésima Quinta) Emissão da Vert Companhia Securitizadora Lastreados em Créditos 
+Imobiliários devidos pelo Banco Agibank S.A.” (“Segundo Aditamento”), observadas as cláusulas, 
+condições e características abaixo. 
+ 
+1. 
+DEFINIÇÕES 
+ 
+1.1 
+Os termos iniciados por letra maiúscula utilizados neste Segundo Aditamento que não 
+estiverem aqui definidos têm o significado que lhes foi atribuído no Termo de Securitização. 
+ 
+2. 
+ALTERAÇÕES 
+ 
+2.1 
+Resolvem as Partes ajustar a definição de “Distribuição Parcial” e “Valor Nominal 
+Unitário”, conforme disposta na Cláusula 1.1, que vigorará conforme abaixo: 
+ 
+‘“Distribuição Parcial”: significa a possibilidade de distribuição parcial dos CRI, na 
+forma dos artigos 73 e 74 da Resolução CVM 160, desde que haja a colocação de CRI 
+equivalente ao Montante Mínimo e que o valor total dos CRI alocados nos CRI 1ª Série 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+3 
+ 
+ 
+seja necessariamente um múltiplo de R$50.000,00 (cinquenta mil reais) e o valor total dos 
+CRI 2ª Série alocado seja necessariamente um múltiplo de R$300.000,00 (trezentos mil 
+reais); 
+ 
+(...) 
+ 
+“Valor Nominal Unitário”: significa o valor nominal unitário dos CRI, correspondente à 
+R$1.000,00 (mil reais) para os CRI 1ª Série, e correspondente à R$100.000,00 (cem mil 
+reais) para os CRI 2ª Série, na Data de Emissão dos CRI;” 
+ 
+2.2 
+Resolvem as Partes alterar os itens (ii), (iv), (v) e (xxi) da Cláusula 3.1.2, que vigorará 
+conforme abaixo: 
+ 
+“3.1.2 
+Características dos CRI. Os CRI objeto da presente Emissão, cujo lastro será 
+constituído pelos Créditos Imobiliários representados pelas CCI, conforme previsto neste 
+Termo de Securitização, possuem as seguintes características: 
+ 
+(...) 
+ 
+(ii)  
+Valor Total da Emissão. O Valor Total da Emissão será de, inicialmente, 
+R$200.000.000,00 (duzentos milhões de reais) na Data de Emissão, observado o Sistema 
+de Vasos Comunicantes e que o Valor Total da Emissão poderá ser diminuído, em virtude 
+da Distribuição Parcial, desde que observado o Montante Mínimo e desde que o valor 
+total dos CRI 1ª Série alocado seja necessariamente um múltiplo de R$50.000,00 
+(cinquenta mil reais) e o valor total dos CRI 2ª Série alocado seja necessariamente um 
+múltiplo de R$300.000,00 (trezentos mil reais), sendo certo que não haverá hipótese de 
+lote adicional, nos termos do artigo 50 da Resolução CVM 160; 
+ 
+(...) 
+ 
+(iv) 
+Quantidade de CRI. Serão emitidos, no máximo, 150.200 (cento e cinquenta mil 
+e duzentos) CRI 1ª Série e, no máximo, 999 (novecentos e noventa e nove) CRI 2ª Série, 
+observado o Sistema de Vasos Comunicantes, o Valor Total da Oferta, bem como a 
+possibilidade de Distribuição Parcial, desde que respeitado e o Montante Mínimo e que o 
+valor total dos CRI 1ª Série alocado seja necessariamente um múltiplo de R$50.000,00 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+4 
+ 
+ 
+(cinquenta mil) e o valor total dos CRI 2ª Série alocado seja necessariamente um múltiplo 
+de R$300.000,00 (trezentos mil reais); 
+ 
+(v)  
+Valor Nominal Unitário: Os CRI 1ª Série terão valor nominal unitário de 
+R$1.000,00 (mil reais) e os CRI 2ª Série terão valor nominal unitário de R$100.000,00 
+(cem mil reais) na Data de Emissão dos CRI; 
+ 
+(...) 
+ 
+(xxi) 
+Distribuição Parcial. A Oferta dos CRI poderá ser concluída mesmo em caso de 
+distribuição parcial dos CRI, na forma dos artigos 73 e 74 da Resolução CVM 160, desde que 
+haja a colocação de CRI equivalente ao Montante Mínimo. O Investidor poderá, nos termos 
+do artigo 74 da Resolução CVM 160, no ato de aceitação, condicionar sua adesão à Oferta 
+desde que haja distribuição: (i) da totalidade dos CRI ofertados; ou (ii) de uma proporção ou 
+quantidade mínima dos CRI originalmente objeto da Oferta, definida a critério do Investidor 
+na respectiva Ordem de Investimento, observado o Montante Mínimo e desde que o valor 
+total dos CRI 1ª Série seja necessariamente um múltiplo de R$50.000,00 (cinquenta mil 
+reais) e o valor total dos CRI 2ª Série alocado seja necessariamente um múltiplo de 
+R$300.000,00 (trezentos mil reais).” 
+ 
+2.3 
+Resolvem as Partes alterar a Cláusula 6.6, que vigorará conforme abaixo: 
+ 
+“6.6. 
+Procedimento de Alocação da Oferta. Caso após a primeira Data de 
+Integralização ainda exista saldo remanescente de CRI a ser ofertado, o Coordenador 
+Líder realizará o procedimento de consolidação de todas as ordens de investimento, de 
+todos os termos de aceitação e/ou demais documentos de aceitação (em conjunto “Ordens 
+de Investimento”) recebidas no âmbito da Oferta e realizará a alocação dos CRI por 
+ordem cronológica, sendo certo que poderão ser adotados critérios que melhor atendam 
+os interesses do Devedor, dos Investidores e da Oferta, e que até a divulgação do Anúncio 
+de Encerramento, o Coordenador Líder deverá definir, de comum acordo com a 
+Securitizadora e o Devedor, a demanda final dos CRI, observada a possibilidade de 
+Distribuição Parcial, desde que observado o Montante Mínimo (“Procedimento de 
+Alocação”) e desde que os CRI 1ª Série alocados sejam um múltiplo de R$50.000,00 
+(cinquenta mil reais) e os CRI 2ª Série alocados sejam necessariamente um múltiplo de 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+5 
+ 
+ 
+R$300.000,00 (trezentos mil reais). As Ordens de Investimento canceladas, por qualquer 
+motivo, serão desconsideradas na alocação cronológica das Ordens de Investimento.” 
+ 
+2.4 
+Resolvem as Partes ajustar o Anexo IV e Anexo IX do Termo de Securitização, que 
+vigorarão conforme versão consolidada do Termo de Securitização disposta no Anexo A ao presente 
+Segundo Aditamento. 
+ 
+3. 
+RATIFICAÇÕES 
+ 
+3.1 
+Ficam ratificadas, nos termos em que se encontram redigidas, todas as demais 
+Cláusulas, itens, características e condições constantes do Termo de Securitização, conforme previstas 
+no Termo de Securitização e eventualmente não expressamente alteradas por este Segundo Aditamento, 
+sendo transcritas no Anexo A ao presente Segundo Aditamento a versão consolidada do Termo de 
+Securitização, refletindo as alterações objeto deste Segundo Aditamento. 
+ 
+3.2 
+Sem prejuízo do disposto na Cláusula 3.1 acima, a Emissora e o Agente Fiduciário 
+ratificam e renovam, neste ato, as respectivas declarações e garantias que prestaram no Termo de 
+Securitização, as quais permanecem suficientes, precisas, consistentes, verdadeiras, corretas, 
+atualizadas e plenamente válidas e eficazes nesta data. 
+ 
+4. 
+DISPOSIÇÕES GERAIS 
+ 
+4.1 
+Este Segundo Aditamento é firmado em caráter irrevogável e irretratável, obrigando as 
+Partes por si e seus sucessores e cessionários.  
+ 
+4.2 
+Este Segundo Aditamento será registrado na B3 pela Emissora, nos termos do §1º do 
+artigo 26 da Lei 14.430, e custodiado junto ao Custodiante, devendo a Emissora, portanto, entregar ao 
+Custodiante 1 (uma) via digital deste Segundo Aditamento. 
+ 
+4.3 
+Os direitos de cada Parte previstos neste Segundo Aditamento são cumulativos com 
+outros direitos previstos em lei, a menos que expressamente os excluam e só admitem renúncia por 
+escrito e específica. O não exercício, total ou parcial, de qualquer direito decorrente do presente 
+Segundo Aditamento não implicará novação da obrigação ou renúncia ao respectivo direito por seu 
+titular nem qualquer alteração aos termos deste Segundo Aditamento. 
+ 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+6 
+ 
+ 
+4.4 
+As Partes desde já acordam que o presente Segundo Aditamento poderá ser assinado 
+eletronicamente, com ou sem certificado digital validado pela Infraestrutura de Chaves Públicas 
+Brasileira – ICP-Brasil, nos termos do artigo 10º, parágrafo segundo, da Medida Provisória 2.200-2 de 
+24 de agosto de 2001 e demais alterações posteriores, e reconhecem que este Segundo Aditamento, 
+assinado digitalmente, (i) é válido e eficaz, representando fielmente os direitos e obrigações assumidos 
+pelas Partes; e (ii) tem valor probante, pois está apto a conservar a integridade de seu conteúdo e é 
+idôneo para comprovar a autoria das assinaturas dos representante legais das Partes, desde já 
+renunciando a qualquer direito de alegar o contrário e assumindo o ônus da prova em sentido contrário.  
+ 
+4.5 
+A Emissora e o Agente Fiduciário convencionam que, para todos os fins de direito: (i) 
+a data de início da produção de efeitos do presente Segundo Aditamento será a data do presente 
+documento, ainda que a Emissora ou o Agente Fiduciário venha a assinar eletronicamente este 
+instrumento em data posterior, por qualquer motivo, hipótese em que a Emissora e o Agente Fiduciário, 
+desde logo, concorda com a retroação dos efeitos deste Segundo Aditamento para a data aqui 
+mencionada; e (ii) o local de celebração deste Segundo Aditamento será a cidade de São Paulo, Estado 
+de São Paulo, ainda que qualquer signatário se encontre em localidade diversa por ocasião da assinatura 
+eletrônica deste instrumento. 
+ 
+5. 
+LEI E FORO 
+ 
+5.1 
+A Emissora e o Agente Fiduciário elegem o foro da cidade de São Paulo, Estado de São 
+Paulo, como competente para dirimir toda e qualquer disputa decorrente do presente Segundo 
+Aditamento, renunciando a qualquer outro, por mais privilegiado que possa ser. 
+ 
+5.2 
+Este Segundo Aditamento rege-se pelas leis brasileiras. 
+ 
+E, por estarem assim, justas e contratadas, a Emissora e o Agente Fiduciário assinam este Segundo 
+Aditamento em 1 (uma) via eletrônica, dispensada a assinatura de testemunhas, nos termos do artigo 
+784, §4º do Código de Processo Civil.  
+ 
+São Paulo, 20 de março de 2024. 
+ 
+(assinaturas nas páginas seguintes) 
+ 
+ 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+7 
+ 
+ 
+(Página de Assinatura do “Segundo Aditamento ao Termo de Securitização dos Certificados de 
+Recebíveis Imobiliários, em 2 (Duas) Séries, da 125ª (Centésima Vigésima Quinta) Emissão da 
+Vert Companhia Securitizadora Lastreados em Créditos Imobiliários devidos pelo Banco Agibank 
+S.A.”) 
+ 
+ 
+ 
+VERT COMPANHIA SECURITIZADORA 
+ 
+ 
+ 
+ 
+  
+ 
+  
+ 
+ 
+ 
+ 
+OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. 
+ 
+ 
+ 
+ 
+  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+8 
+ 
+ 
+ANEXO A AO SEGUNDO ADITAMENTO AO TERMO DE SECURITIZAÇÃO 
+ 
+TERMO DE SECURITIZAÇÃO CONSOLIDADO 
+ 
+(restante da página intencionalmente deixado em branco) 
+ 
+ 
+ 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+9 
+ 
+ 
+ 
+TERMO DE SECURITIZAÇÃO DE CRÉDITOS IMOBILIÁRIOS DOS CERTIFICADOS 
+DE RECEBÍVEIS IMOBILIÁRIOS EM 2 (DUAS) SÉRIES DA 125ª (CENTÉSIMA 
+VIGÉSIMA QUINTA) EMISSÃO DA VERT COMPANHIA SECURITIZADORA 
+LASTREADOS EM CRÉDITOS IMOBILIÁRIOS DEVIDOS PELO BANCO AGIBANK 
+S.A. 
+ 
+Pelo presente instrumento particular e na melhor forma de direito, as partes:  
+ 
+VERT COMPANHIA SECURITIZADORA, sociedade por ações com registro de companhia 
+securitizadora categoria “S2” perante a Comissão de Valores Mobiliários (“CVM”) sob o código 
+CVM nº 680, com sede na cidade de São Paulo, Estado de São Paulo, na Rua Cardeal Arcoverde, 
+2.365, 11º andar, Pinheiros, CEP. 05.407-003, inscrita no Cadastro Nacional de Pessoa Jurídica do 
+Ministério da Fazenda (“CNPJ”) sob o nº 25.005.683/0001-09 e perante a Junta Comercial do 
+Estado de São Paulo (“JUCESP”) sob o NIRE 35.300.492.307, neste ato representada na forma de 
+seu estatuto social (“Emissora” ou “Securitizadora”); e  
+ 
+OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., 
+sociedade por ações, com filial situada na cidade de São Paulo, Estado de São Paulo, na Rua 
+Joaquim Floriano, nº 1052, sala 132, CEP 04534-004, inscrita no CNPJ sob o nº 36.113.876/0004-
+34, neste ato representada na forma de seu estatuto social, na qualidade de agente fiduciário 
+nomeado nos termos do artigo 26, inciso III, da Lei 14.430 (conforme abaixo definido) e da 
+Resolução CVM 17 (conforme abaixo definido) (“Agente Fiduciário”).  
+ 
+(sendo a Emissora e o Agente Fiduciário denominados, conjuntamente, como “Partes” ou, 
+individualmente, como “Parte”) 
+ 
+RESOLVEM celebrar este “Termo de Securitização dos Certificados de Recebíveis Imobiliários, 
+em 2 (Duas) Séries, da 125ª (Centésima Vigésima Quinta) Emissão da Vert Companhia 
+Securitizadora Lastreados em Créditos Imobiliários devidos pelo Banco Agibank S.A.” (“Termo” 
+ou “Termo de Securitização”), para vincular os Créditos Imobiliários aos Certificados de 
+Recebíveis Imobiliários da 125ª (centésima vigésima quinta) emissão, em duas séries, da Emissora, 
+de acordo com a Lei nº 14.430, a Resolução CVM 160, a Resolução CVM 60 e demais disposições 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+10 
+ 
+ 
+legais aplicáveis e as cláusulas abaixo redigidas. 
+ 
+1 
+DEFINIÇÕES 
+ 
+1.1 
+Para os fins deste Termo, adotam-se as seguintes definições, sem prejuízo daquelas 
+que forem estabelecidas no corpo deste instrumento: 
+ 
+“Agente Fiduciário”: tem o significado atribuído no preâmbulo, na qualidade de agente fiduciário 
+e representantes dos Titulares dos CRI (conforme abaixo definidos), cujos deveres encontram-se 
+descritos na Cláusula 15 e ao longo deste Termo de Securitização, fazendo jus à remuneração 
+prevista na Cláusula 15.4 e seguintes deste Termo; 
+ 
+“ANBIMA”: significa a Associação Brasileira das Entidades dos Mercados Financeiro e de 
+Capitais; 
+ 
+“Anexos”: os anexos ao presente Termo de Securitização, cujos termos são parte integrante e 
+complementar deste Termo de Securitização para todos os fins e efeitos de direito; 
+ 
+“Anúncio de Encerramento”: significa o “Anúncio de Encerramento da Oferta Pública de 
+Distribuição de Certificados de Recebíveis Imobiliários em 2 (Duas) Séries da 125ª (Centésima 
+Vigésima Quinta) Emissão da Vert Companhia Securitizadora, Lastreados em Créditos 
+Imobiliários Devidos pelo Banco Agibank S.A.”, a ser divulgado na página da rede mundial de 
+computadores da Emissora, do Coordenador Líder, dos Participantes Especiais, da CVM e da B3; 
+ 
+“Anúncio de Início”: significa o “Anúncio de Início da Oferta Pública de Distribuição de 
+Certificados de Recebíveis Imobiliários em 2 (Duas) Séries da 125ª (Centésima Vigésima Quinta) 
+Emissão da Vert Companhia Securitizadora, Lastreados em Créditos Imobiliários Devidos pelo 
+Banco Agibank S.A.”, a ser divulgado na página da rede mundial de computadores da Emissora, do 
+Coordenador Líder, dos participantes Especiais da Oferta, da CVM e da B3; 
+ 
+“Aplicações Financeiras Permitidas”: significam os investimentos em aplicações de renda fixa com 
+liquidez diária nos quais os recursos mantidos na Conta Centralizadora poderão ser aplicados, a 
+exclusivo critério da Emissora, de acordo com as opções de investimento que estejam disponíveis, 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+11 
+ 
+ 
+tais como (i) títulos públicos federais, (ii) certificados de depósito bancário emitidos por 
+Instituições Autorizadas; (iii) operações compromissadas com lastro nos ativos indicados nos itens 
+(i) e (ii) acima ou em debêntures, desde que contratadas com Instituições Autorizadas; ou (iv) 
+fundos de investimentos de renda fixa de baixo risco, com liquidez diária, inclusive administrados 
+e/ou geridos por empresas do grupo econômico da Emissora, que tenham seu patrimônio 
+representado por títulos ou ativos financeiros de renda fixa, pré ou pós-fixados, emitidos pelo 
+Tesouro Nacional ou pelo Banco Central do Brasil; 
+ 
+“Assembleia de Titulares dos CRI” ou “Assembleia Especial”: significa a assembleia especial de 
+Titulares dos CRI, realizada na forma prevista neste Termo de Securitização; 
+ 
+“Auditor Independente do Patrimônio Separado”: significa o auditor responsável pela auditoria da 
+Emissora e do Patrimônio Separado, qual seja, a BDO RCS AUDITORES INDEPENDENTES 
+– SOCIEDADE SIMPLES LIMITADA, com sede na cidade de São Paulo, Estado de São Paulo, 
+na Rua Major Quedinho, 90, 3º andar, Centro, CEP. 01.050-030, inscrita no CNPJ sob o nº 
+54.276.936/0001-79 na qualidade de auditor independente registrado na CVM e responsável pela 
+elaboração das demonstrações contábeis individuais do Patrimônio Separado na forma prevista na 
+Resolução CVM 60, ou o prestador que vier a substitui-la;  
+ 
+“Aviso ao Mercado”: significa o “Aviso ao Mercado da Oferta Pública de Distribuição de 
+Certificados de Recebíveis Imobiliários em 2 (Duas) Séries da 125ª (Centésima Vigésima Quinta) 
+Emissão da Vert Companhia Securitizadora, Lastreados em Créditos Imobiliários Devidos pelo 
+Banco Agibank S.A.”, a ser divulgado na página da rede mundial de computadores da Emissora, do 
+Coordenador Líder, dos Participantes da Oferta, da CVM e da B3, informando os termos e condições 
+da Oferta;  
+ 
+“B3”: significa a B3 S.A. – Brasil, Bolsa, Balcão – Balcão B3, entidade administradora de 
+mercados organizados de valores mobiliários, autorizada a funcionar pelo BACEN e pela CVM; 
+ 
+“BACEN”: significa o Banco Central do Brasil; 
+ 
+“Banco Liquidante”: o BANCO BRADESCO S.A., instituição financeira, com sede na cidade de 
+Osasco, Estado de São Paulo, no Núcleo Cidade de Deus, S/N°, Vila Yara, CEP. 06.029-900, 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+12 
+ 
+ 
+inscrita no CNPJ sob o nº 60.746.948/0001-12, instituição responsável pela liquidação financeira 
+dos CRI;  
+ 
+“CCI”: significa as Cédulas de Crédito Imobiliário integrais, sem garantia real imobiliária, emitidas 
+nos termos da Escritura de Emissão de CCI, de acordo com as normas previstas na Lei 10.931, 
+representativas da integralidade dos Créditos Imobiliários; 
+ 
+“CETIP21”: significa o CETIP21 – Títulos e Valores Mobiliários, administrado e operacionalizado 
+pela B3; 
+ 
+“CMN”: significa o Conselho Monetário Nacional; 
+ 
+“CNPJ”: significa o Cadastro Nacional de Pessoas Jurídicas do Ministério da Fazenda; 
+ 
+“COFINS”: significa a Contribuição para Financiamento da Seguridade Social; 
+ 
+“Conta do Patrimônio Separado”: a conta de titularidade da Emissora, inserida no âmbito do 
+Patrimônio Separado dos CRI, mantida junto ao Banco Bradesco S.A. (237), conta corrente n° 
+6506-4, agência 3396, na qual serão depositados os recursos decorrentes da integralização dos CRI 
+e demais recursos relativos aos Créditos Imobiliários;  
+ 
+“Contrato de Custódia”: significa o “Contrato de Prestação de Serviços de Agente Registrador e 
+Custodiante de Cédula de Crédito Imobiliário”, celebrado entre a Emissora e a Instituição 
+Custodiante, em 24 de janeiro de 2024; 
+ 
+“Contrato de Distribuição”: significa o “Contrato de Coordenação, Colocação e Distribuição 
+Pública, sob o Regime de Melhores Esforços de Colocação, de Certificados de Recebíveis 
+Imobiliários em 2 (Duas) Séries da 125ª (Centésima Vigésima Quinta) Emissão da Vert 
+Companhia Securitizadora” celebrado entre o Coordenador Líder, a Emissora e o Devedor, em 24 
+de janeiro de 2024; 
+ 
+“Contrato de Escrituração”: significa o “Contrato de Prestação de Serviços de Escrituração de 
+Valores Mobiliários” celebrado entre a Emissora e o Escriturador dos CRI, em 24 de janeiro de 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+13 
+ 
+ 
+2024; 
+ 
+“Coordenador Líder”: significa a instituição financeira contratada pela Emissora, às expensas do 
+Devedor, para realizar a distribuição pública dos CRI, nos termos do Contrato de Distribuição; 
+ 
+“Créditos do Patrimônio Separado”: significam (i) todos os valores e créditos decorrentes dos 
+Créditos Imobiliários representados pelas CCI; (ii) a Conta do Patrimônio Separado e todos os 
+valores que venham a ser depositados na Conta do Patrimônio Separado; e (iii) bens e/ou direitos 
+decorrentes dos itens (i) e (ii) acima, conforme aplicável, que integram o Patrimônio Separado da 
+presente Emissão; 
+ 
+“Créditos Imobiliários”: significam os direitos creditórios devidos pelo Devedor por força das 
+Letras Financeiras, que deverão ser acrescidos da Remuneração das Letras Financeiras incidente 
+sobre o Valor Nominal Unitário de cada Letra Financeira, a partir da Data de Integralização ou 
+Data de Pagamento da Remuneração das Letras Financeiras imediatamente anterior, conforme o 
+caso, bem como todos e quaisquer encargos moratórios, multas, penalidades, indenizações, 
+despesas, custas, honorários e demais encargos contratuais e legais previstos ou decorrentes dos 
+Instrumentos de Emissão;  
+ 
+“CRI”: significa, quando em conjunto, os CRI 1ª Série e os CRI 2ª Série 
+ 
+“CRI 1ª Série”: significa os certificados de recebíveis imobiliários da primeira série da 125ª 
+(centésima vigésima quinta) emissão da Securitizadora;  
+ 
+“CRI 2ª Série”: significa os certificados de recebíveis imobiliários da segunda série da 125ª 
+(centésima vigésima quinta) emissão da Securitizadora; 
+ 
+“CRI em Circulação”: significa a totalidade dos CRI em circulação no mercado, excluídos (i) 
+aqueles de titularidade da Emissora e/ou do Devedor; (ii) os que sejam de titularidade de empresas 
+ligadas à Emissora e/ou ao Devedor, assim entendidas as empresas que sejam subsidiárias, 
+controladas, direta ou indiretamente, empresas sob controle comum; ou (iii) qualquer de seus 
+diretores, conselheiros, acionistas ou pessoa que esteja em situação de conflito de interesses, para 
+fins de determinação de quórum em Assembleias Especiais; 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+14 
+ 
+ 
+ 
+“CSLL”: significa a Contribuição Social sobre o Lucro Líquido; 
+ 
+“Custos e Despesas Reembolso”: tem o significado previsto na Cláusula 3.2.1.1 abaixo; 
+ 
+“CVM”: significa a Comissão de Valores Mobiliários; 
+ 
+“Data de Emissão das Letras Financeiras”: significa o dia 28 de março de 2024; 
+ 
+“Data de Emissão dos CRI”: significa o dia 28 de março de 2024; 
+ 
+“Data de Integralização”: significa cada data de integralização dos CRI, observado o disposto na 
+Cláusula 3.1.1(x) abaixo;  
+ 
+“Data de Pagamento da Remuneração das Letras Financeiras”: significa cada data de pagamento 
+da Remuneração das Letras Financeiras, conforme definido no respectivo Instrumento de Emissão;  
+ 
+“Datas de Pagamento da Remuneração dos CRI”: tem o significado atribuído no item (xv) da 
+Cláusula 3.1.1 abaixo; 
+ 
+“Data de Vencimento”: tem o significado previsto no item (ix) da Cláusula 3.1.1 abaixo; 
+ 
+“Decreto 6.306”: significa o Decreto nº 6.306, de 14 de dezembro de 2007, conforme alterado;  
+ 
+“Decreto 8.426”: significa o Decreto nº 8.426, de 1º de abril de 2015, conforme alterado; 
+ 
+“Despesas”: significam as Despesas Extraordinárias, as Despesas Iniciais e as Despesas 
+Recorrentes, quando referidas em conjunto; 
+ 
+“Despesas Extraordinárias”: significam as despesas extraordinárias, decorrentes da emissão dos 
+CRI, previstas no presente Termo de Securitização, de forma exemplificativa, uma vez que não são 
+de conhecimento das Partes na Data de Emissão e que serão pagas com os recursos disponíveis no 
+Fundo de Despesas; 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+15 
+ 
+ 
+ 
+“Despesas Iniciais”: significam as despesas flats, decorrentes da emissão dos CRI, previstas no 
+Anexo IX ao presente Termo de Securitização, que serão pagas com os recursos da integralização 
+dos CRI; 
+ 
+“Despesas Recorrentes”: significam as despesas ordinárias e futuras, decorrentes da emissão dos 
+CRI, previstas no Anexo IX ao presente Termo de Securitização e que serão pagas com os recursos 
+disponíveis no Fundo de Despesas; 
+ 
+“Devedor” ou “Agibank”: significa o BANCO AGIBANK S.A., instituição financeira com sede 
+na cidade de Campinas, Estado de São Paulo, na Rua Sérgio Fernandes Borges Soares nº 1000, 
+Prédio 12 E-1, Distrito Industrial, CEP 13054-709, inscrita no CNPJ sob o nº 10.664.513/0001-50; 
+ 
+“Dia Útil”: significa qualquer dia que não seja feriado declarado nacional, sábado ou domingo;  
+ 
+“Distribuição Parcial”: significa a possibilidade de distribuição parcial dos CRI, na forma dos 
+artigos 73 e 74 da Resolução CVM 160, desde que haja a colocação de CRI equivalente ao 
+Montante Mínimo e que o valor total dos CRI alocados nos CRI 1ª Série seja necessariamente um 
+múltiplo de R$50.000,00 (cinquenta mil reais) e o valor total dos CRI 2ª Série alocado seja 
+necessariamente um múltiplo de R$300.000,00 (trezentos mil reais);  
+ 
+“Documentos Comprobatórios”: tem o significado previsto na Cláusula 3.2.7 abaixo; 
+ 
+“Documentos da Operação”: significam, em conjunto, (i) os Instrumentos de Emissão; (ii) o 
+boletim de subscrição das Letras Financeiras; (iii) a Escritura de Emissão de CCI; (iv) o Contrato 
+de Distribuição; (v) este Termo de Securitização, (vi) o Contrato de Escrituração; (vii) o Contrato 
+de Custódia; (viii) o boletim de subscrição dos CRI; (ix) o prospecto definitivo e o prospecto 
+preliminar; (x) a lâmina da Oferta; e (xi) os demais documentos e/ou aditamentos relacionados aos 
+instrumentos referidos acima;  
+ 
+“Emissão”: significa a presente emissão de CRI a qual constitui a 125ª (centésima vigésima quinta) 
+emissão da Emissora, objeto do presente Termo de Securitização; 
+ 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+16 
+ 
+ 
+“Empreendimentos Destinação”: tem o significado previsto na Cláusula 3.2.1 abaixo; 
+ 
+“Empreendimentos Lastro”: tem o significado previsto na Cláusula 3.2.1 abaixo; 
+ 
+“Empreendimentos Reembolso”: tem o significado previsto na Cláusula 3.2.1 abaixo; 
+ 
+“Escritura de Emissão de CCI”: significa o “Instrumento Particular de Escritura de Emissão de 
+Cédula de Crédito Imobiliário Integral, Sem Garantia Real Imobiliária, em 2 (Duas) Séries, sob a 
+Forma Escritural”, celebrada em 24 de janeiro de 2024, entre a Securitizadora e a Instituição 
+Custodiante, conforme aditado de tempos em tempos; 
+ 
+“Escriturador dos CRI”: significa a OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E 
+VALORES MOBILIÁRIOS S.A., conforme acima qualificada, instituição responsável pela 
+escrituração dos CRI, nos termos da Cláusula 9 abaixo, fazendo jus à remuneração descrita na 
+Cláusula 18.2.i abaixo;  
+ 
+“Eventos de Liquidação dos Patrimônio Separado”: tem o significado previsto na Cláusula 16.1 
+abaixo;  
+ 
+“Fundo de Despesas”: significa o fundo de despesas que será constituído na Conta do Patrimônio 
+Separado para fazer frente ao pagamento das Despesas, presentes e futuras, ordinárias e 
+extraordinárias, conforme previsto neste Termo de Securitização; 
+ 
+“Grupo Econômico”: as sociedades controladas do Devedor (direta ou indiretamente), de qualquer 
+controlador (ou grupo de controle) ou sociedade sob controle comum do Devedor; 
+ 
+“Instituição Custodiante”: significa a OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E 
+VALORES MOBILIÁRIOS S.A., conforme acima qualificada, na qualidade de instituição 
+custodiante da Escritura de Emissão de CCI, na qual será custodiado o presente Termo, nos termos 
+da Cláusula 2.1.9 abaixo, fazendo jus à remuneração prevista na Cláusula 18.2.iii abaixo;  
+ 
+“Instituições Autorizadas”: Significa qualquer das seguintes instituições financeiras ou instituição 
+integrante do mesmo grupo econômico, inclusive as administradoras e gestoras de fundos de 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+17 
+ 
+ 
+investimento: (i) Banco Bradesco S.A.; (ii) Banco do Brasil S.A.; (iii) Itaú Unibanco S.A.; ou (iv) 
+a Caixa Econômica Federal. Referidas instituições deverão possuir, a todo momento, classificação 
+de risco igual ou superior a “AA-(bra)”, em escala nacional; 
+ 
+“Instituições Participantes da Oferta”: significa o Coordenador Líder em conjunto com os 
+Participantes Especiais;  
+ 
+“Instrução RFB 1.585”: significa a Instrução Normativa RFB nº 1.585, de 31 de agosto de 2015; 
+ 
+“Instrumento de Emissão”: significa, em conjunto o “Instrumento Particular de Emissão de Letras 
+Financeiras Seniores, em Série Única, para Colocação Privada do Banco Agibank S.A.” e o 
+“Instrumento Particular de Emissão de Letras Financeiras Subordinadas, em Série Única, para 
+Colocação Privada do Banco Agibank S.A.”, ambos celebrados entre o Devedor e a Emissora em 
+24 de janeiro de 2024, conforme posteriormente aditado; 
+ 
+“Investidores”: significam os Investidores Qualificados e os Investidores Profissionais, 
+considerados em conjunto;  
+ 
+“Investidores Profissionais”: significam os investidores profissionais, conforme definido no artigo 
+11 da Resolução CVM 30; 
+ 
+“Investidores Qualificados”: significam os investidores qualificados, conforme definido no artigo 
+12 da Resolução CVM 30; 
+ 
+“IOF”: significa o Imposto sobre Operações Financeiras; 
+ 
+“IOF/Câmbio”: significa o Imposto sobre Operações Financeiras de Câmbio; 
+ 
+“IOF/Títulos”: significa o Imposto sobre Operações Financeiras com Títulos e Valores 
+Mobiliários; 
+ 
+“IRPJ”: significa o Imposto de Renda da Pessoa Jurídica. 
+ 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+18 
+ 
+ 
+“IRRF”: significa o Imposto de Renda Retido na Fonte. 
+ 
+“ISS”: significa o Imposto sobre Serviços de Qualquer Natureza; 
+ 
+“JUCESP”: significa a Junta Comercial do Estado de São Paulo; 
+ 
+“Lâmina”: significa o documento complementar ao Prospecto e consistente com este, que sintetiza 
+o seu conteúdo e as principais características da Oferta, bem com os riscos atrelados à Emissora, 
+ao Devedor e aos CRI, nos termos do artigo 23 da Resolução CVM 160. 
+ 
+“Lei 8.981”: significa a Lei nº 8.981, de 20 de janeiro de 1995, conforme alterada; 
+ 
+“Lei 9.249”: significa a Lei nº 9.249, de 26 de dezembro de 1995, conforme alterada; 
+ 
+“Lei 10.931”: significa a Lei nº 10.931, de 2 de agosto de 2004, conforme alterada; 
+ 
+“Lei 11.033”: significa a Lei nº 11.033, de 21 de dezembro de 2004, conforme alterada; 
+ 
+“Lei 14.430”: significa a Lei nº 14.430, de 3 de agosto de 2022, conforme alterada; 
+ 
+“Lei das Sociedades por Ações”: significa a Lei nº 6.404, de 15 de dezembro de 1976, conforme 
+alterada; 
+ 
+“Legislação Anticorrupção”: significa qualquer dispositivo legal ou regulatório, nacional ou 
+estrangeiro, relativo à prática de corrupção ou de atos lesivos à administração pública, incluindo, 
+sem limitação, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940, conforme alterado, do Decreto 
+nº 11.129, de 11 de julho de 2022, conforme alterado, Lei nº 12.846, de 1º de agosto de 2013, 
+conforme alterada, da Lei nº 6.385, de 7 de dezembro de 1976, conforme alterada e das leis nº 
+7.492, de 16 de junho de 1986, nº 8.137, de 27 de dezembro de 1990, nº 8.429, de 2 de junho de 
+1992, nº 8.666, de 21 de junho de 1993 (ou outras normas de licitações e contratos da administração 
+pública), nº 9.613, de 3 de março de 1998, nº 12.529, de 30 de novembro de 2011, bem como da 
+U.S. Foreign Corrupt Practices Act of 1977, da OECD Convention on Combating Bribery of 
+Foreign Public Officials in International Business Transactions e do UK Bribery Act (UKBA), 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+19 
+ 
+ 
+conforme aplicável, as portarias e instruções normativas expedidas pela Controladoria Geral da 
+União nos termos da lei e decreto acima mencionados, bem como todas as leis, decretos, 
+regulamentos e demais atos normativos expedidos por autoridade governamental com jurisdição 
+sobre o Devedor e a Securitizadora, relacionados a esta matéria;  
+ 
+“Legislação Socioambiental”: significa (i) a legislação ambiental em vigor, incluindo o disposto 
+na Política Nacional do Meio Ambiente, nas Resoluções do CONAMA – Conselho Nacional do 
+Meio Ambiente e nas demais legislações e regulamentações ambientais aplicáveis à operação das 
+atividades do Devedor, adotando as medidas e ações preventivas ou reparatórias, destinadas a evitar 
+e corrigir eventuais danos ambientais, bem como proceder a todas as diligências exigidas por lei 
+para a atividade da espécie, preservando o meio ambiente e atendendo às determinações dos órgãos 
+municipais, estaduais e federais que subsidiariamente venham a legislar ou regulamentar as normas 
+ambientais em vigor, exceto por aquelas que estejam sendo questionadas de boa-fé pelo Devedor 
+nas esferas administrativa e/ou judicial e que tenham sua exigibilidade e/ou efeitos suspensos por 
+decisão judicial ou administrativa; (ii) a legislação e regulamentação trabalhista, especialmente 
+aquelas relativas a saúde e segurança ocupacional, exceto por hipóteses em que o descumprimento 
+esteja sendo questionado de boa-fé nas esferas administrativa e/ou judicial, e desde que sua 
+exigibilidade e/ou efeitos sejam suspensos por decisão judicial ou administrativa; e (c) a legislação 
+aplicável ao combate ao incentivo à prostituição e/ou à mão-de-obra infantil e/ou em condição 
+análoga à de escravo, bem como aos direitos dos silvícolas, sendo certo que não incentivam a 
+prostituição, tampouco utilizam, direta ou indiretamente, ou incentivam mão-de-obra infantil e/ou 
+em condição análoga à de escravo ou de qualquer forma infringem direitos dos silvícolas, em 
+especial, mas não se limitando, ao direito sobre as áreas de ocupação indígena, assim declaradas 
+pela autoridade competente; 
+ 
+“Letras Financeiras”: significa, quando mencionadas em conjunto as Letras Financeiras Seniores 
+e as Letras Financeiras Subordinadas. 
+ 
+“Letras Financeiras Seniores”: significam, no máximo, as 3.004 (três mil e quatro) letras 
+financeiras seniores, conforme alocação dos CRI apurado no Procedimento de Bookbuilding, e 
+observado que a quantidade inicial de Letras Financeiras Seniores a ser emitida poderá ser 
+diminuída em virtude da Distribuição Parcial, desde que observado o Montante Mínimo e o valor 
+alocado seja necessariamente um múltiplo de R$50.000,00 (cinquenta mil reais); 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+20 
+ 
+ 
+ 
+“Letras Financeiras Subordinadas”: significam, no máximo, as 333 (trezentas e trinta e três) letras 
+financeiras subordinadas, conforme alocação dos CRI apurado no Procedimento de Bookbuilding, 
+e observado que a quantidade inicial de Letras Financeiras Subordinadas a ser emitida poderá ser 
+diminuída em virtude da Distribuição Parcial, desde que observado o Montante Mínimo; 
+ 
+“MDA”: significa o MDA – Módulo de Distribuição de Ativos, administrado e operacionalizado 
+pela B3; 
+ 
+“Medida Provisória 2.158-35”: significa a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, 
+conforme alterada; 
+ 
+“Meios de Divulgação”: tem o significado previsto na Cláusula 6.2.1 abaixo; 
+ 
+“Montante Mínimo” significa o montante mínimo de R$100.000.000,00 (cem milhões de reais) e 
+que o valor total dos CRI alocados (i) nos CRI 1ª Série seja de, no mínimo, R$50.200.000,00 
+(cinquenta milhões e duzentos mil reais), equivalente a 50.200 (cinquenta mil e duzentos) CRI 1ª 
+Série, e (ii) nos CRI 2ª Série alocados seja de, no mínimo, R$49.800.000,00 (quarenta e nove 
+milhões e oitocentos mil reais), equivalente a 166 (cento e sessenta e seis) CRI 2ª Série, e com 
+quantidade final alocada entre os CRI 1ª Série e os CRI 2ª Série até o final do Prazo Máximo de 
+Alocação;  
+ 
+“Oferta”: significa a presente distribuição pública de CRI, que será realizada sob rito de registro 
+automático de distribuição, destinada a Investidores Qualificados, nos termos da Resolução CVM 
+160, da Resolução CVM 60 e das demais disposições legais e regulamentares aplicáveis; 
+ 
+“Oferta a Mercado”: tem o significado previsto na Cláusula 6.2 abaixo; 
+ 
+“Ordem de Investimento”: tem o significado previsto na Cláusula 6.6 abaixo; 
+ 
+“Participantes Especiais”: significam as instituições financeiras autorizadas a operar no sistema 
+brasileiro de distribuição de valores mobiliários convidadas e contratadas pelo Coordenador Líder, 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+21 
+ 
+ 
+através da celebração dos respectivos termos de adesão ao Contrato de Distribuição, para participar 
+da Oferta apenas para o recebimento de ordens; 
+ 
+“Patrimônio Separado”: significa o patrimônio único e indivisível em relação aos CRI, constituído 
+pelos Créditos do Patrimônio Separado, em decorrência da instituição do Regime Fiduciário, o qual 
+não se confunde com o patrimônio comum da Emissora e destina-se exclusivamente à liquidação 
+dos CRI aos quais está afetado, bem como ao pagamento dos custos de administração, despesas e 
+obrigações fiscais da Emissão; 
+“Período de Recebimento de Ordens de Investimento”: tem o significado previsto no item 5.1, (a) 
+do Prospecto; 
+ 
+“Pessoas Vinculadas”: significam (i) controladores, pessoa natural e/ou jurídica, ou 
+administradores da Emissora e do Devedor, de suas controladoras e/ou de suas controladas ou 
+outras pessoas vinculadas à emissão e distribuição, bem como seus cônjuges ou companheiros, 
+seus ascendentes, descendentes e colaterais até o 2º (segundo) grau; (ii) controladores, pessoa 
+natural e/ou jurídica, ou administradores das Instituições Participantes da Oferta; (iii) empregados, 
+operadores e demais prepostos da Emissora, do Devedor e/ou das Instituições Participantes da 
+Oferta, que desempenhem atividades de intermediação ou de suporte operacional diretamente 
+envolvidos na Oferta; (iv) agentes autônomos que prestem serviços à Emissora, ao Devedor e/ou 
+às Instituições Participantes da Oferta; (v) demais profissionais que mantenham, com a Emissora, 
+com o Devedor e/ou com as Instituições Participantes da Oferta, contrato de prestação de serviços 
+diretamente relacionados à atividade de intermediação ou de suporte operacional no âmbito da 
+Oferta; (vi) sociedades controladas, direta ou indiretamente, pela Emissora, pelo Devedor e/ou 
+pelas Instituições Participantes da Oferta ou por pessoas a elas vinculadas; (vii) sociedades 
+controladas, direta ou indiretamente, por pessoas vinculadas às Instituições Participantes da Oferta, 
+desde que diretamente envolvidos na Oferta; (viii) cônjuges ou companheiro e filhos menores das 
+pessoas mencionadas nos itens “ii” a “v”; e (ix) clubes e fundos de investimento cuja maioria das 
+cotas pertença a pessoas vinculadas, salvo se geridos discricionariamente por terceiros não 
+vinculados, nos termos do artigo 2º, inciso XII da Resolução CVM 35; 
+ 
+“Preço da Integralização das Letras Financeiras”: significa o valor a ser pago pela Emissora ao 
+Devedor, como contrapartida à subscrição das Letras Financeiras, representativas dos Créditos 
+Imobiliários; 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+22 
+ 
+ 
+ 
+“Preço de Integralização dos CRI”: tem o significado previsto na Cláusula 3.1.1, item (x) abaixo; 
+ 
+“Procedimento de Bookbuilding”: tem o significado previsto no item (xxiii) da Cláusula 3.1.1 
+abaixo;  
+ 
+“Prospecto Definitivo”: significa o “Prospecto Definitivo da Oferta Pública de Distribuição de 
+Certificados de Recebíveis Imobiliários, em 2 (Duas) Séries, da 125ª (Centésima Vigésima Quinta) 
+Emissão, da Vert Companhia Securitizadora Lastreados em Créditos Imobiliários devidos pelo 
+Banco Agibank S.A.”, a ser disponibilizado aos Investidores após a obtenção do registro automático 
+da Oferta na CVM, quando da divulgação do Anúncio de Início; 
+ 
+“Prospecto Preliminar”: significa o “Prospecto Preliminar da Oferta Pública de Distribuição de 
+Certificados de Recebíveis Imobiliários, em 2 (Duas) Séries, da 125ª (Centésima Vigésima Quinta) 
+Emissão, da Vert Companhia Securitizadora, Lastreados em Créditos Imobiliários devidos pelo 
+Banco Agibank S.A.”;  
+ 
+“Prospectos”: significam, em conjunto, o Prospecto Preliminar e o Prospecto Definitivo; 
+ 
+“Aprovação da Emissora”: significa a deliberação consignada na ata de Assembleia Geral 
+Extraordinária da Emissora, realizada no dia 08 de novembro de 2022, que foi registrada perante a 
+JUCESP, em 21 de novembro de 2022, sob o nº 661.336/22-0 e publicada no jornal “Diário 
+Comercial”, na edição de 28 de novembro de 2022, por meio da qual foram outorgados à diretoria 
+da Emissora poderes para autorizar emissões de certificados de recebíveis imobiliários, certificados 
+de recebíveis do agronegócio e/ou de quaisquer outros valores mobiliários que venham a ter a 
+instituição do regime fiduciário com a consequente criação do patrimônio separado, ficando 
+dispensada qualquer aprovação societária específica, sendo suficiente a assinatura dos diretores da 
+Emissora nos documentos da Emissão e da Oferta;  
+ 
+“Regime Fiduciário”: significa o regime fiduciário instituído pela Emissora sobre os Créditos do 
+Patrimônio Separado, na forma dos artigos 25 e seguintes da Lei 14.430, com a consequente 
+constituição do Patrimônio Separado dos CRI; 
+ 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+23 
+ 
+ 
+“Remuneração dos CRI”: tem o significado previsto no item (xiii) da Cláusula 3.1.1 abaixo; 
+ 
+“Resolução CMN 4.373”: significa a Resolução CMN nº 4.373, de 29 de setembro de 2014, 
+conforme alterada; 
+ 
+“Resolução CMN 5.007”: significa a Resolução CMN nº 5.007, de 24 de março de 2022, conforme 
+alterada; 
+ 
+“Resolução CVM 17”: significa a Resolução da CVM nº 17, de 9 de fevereiro de 2021, conforme 
+alterada; 
+ 
+“Resolução CVM 27”: significa a Resolução da CVM nº 27, de 8 de abril de 2021, conforme 
+alterada; 
+ 
+“Resolução CVM 35”: significa a Resolução da CVM nº 35, de 26 de maio de 2021, conforme 
+alterada; 
+ 
+“Resolução CVM 44”: significa a Resolução da CVM nº 44, de 23 de agosto de 2021, conforme 
+alterada; 
+ 
+“Resolução CVM 60”: significa a Resolução da CVM nº 60, de 23 de dezembro de 2021, conforme 
+alterada; 
+ 
+“Resolução CVM 80”: significa a Resolução da CVM nº 80, de 29 de março de 2022, conforme 
+alterada; 
+ 
+“Resolução CVM 81”: significa a Resolução da CVM nº 81, de 29 de março de 2022, conforme 
+alterada; 
+ 
+“Resolução CVM 160”: significa a Resolução da CVM nº 160, de 13 de julho de 2022, conforme 
+alterada; 
+ 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+24 
+ 
+ 
+“Taxa DI”: significa as taxas médias diárias dos DI – Depósitos Interfinanceiros de um dia, “over 
+extra-grupo”, expressas na forma percentual ao ano, base 252 (duzentos e cinquenta e dois) dias 
+úteis, calculadas e divulgadas diariamente pela B3, no informativo diário disponível em sua página 
+na internet (http://www.b3.com.br); 
+ 
+“Taxa Teto”: significa a sobretaxa máxima que poderá incidir sobre os CRI, a ser definida no 
+Procedimento de Bookbuilding, a ser realizado no âmbito da Oferta dos CRI e limitada a até (i) 
+1,50% (um inteiro e cinquenta centésimos por cento) ao ano, base 252 (duzentos e cinquenta e 
+dois) Dias Úteis para os CRI 1ª Série e (ii) 2,85% (dois inteiros e oitenta e cinco centésimos por 
+cento) ao ano, base 252 (duzentos e cinquenta e dois) Dias Úteis para os CRI 2ª Série. 
+ 
+“Titulares dos CRI”: significam os titulares dos CRI; 
+ 
+“Valor Nominal Unitário”: significa o valor nominal unitário dos CRI, correspondente à 
+R$1.000,00 (mil reais) para os CRI 1ª Série, e correspondente à R$100.000,00 (cem mil reais) para 
+os CRI 2ª Série, na Data de Emissão dos CRI;  
+ 
+“Valor Nominal Unitário das Letras Financeiras”: significa o Valor Nominal Unitário das Letras 
+Financeiras Seniores e o Valor Nominal Unitário das Letras Financeiras Subordinados quando 
+mencionados em conjunto; 
+ 
+“Valor Nominal Unitário das Letras Financeiras Seniores”: significa o valor nominal unitário das 
+Letras Financeiras Seniores de R$50.000,00 (cinquenta mil reais) na Data de Emissão das Letras 
+Financeiras Seniores;  
+ 
+“Valor Nominal Unitário das Letras Financeiras Subordinadas”: significa o valor nominal unitário 
+das Letras Financeiras Subordinadas de R$300.000,00 (trezentos mil reais) na Data de Emissão das 
+Letras Financeiras Subordinadas; 
+ 
+“Valor Total da Emissão”: o valor total da emissão será de, inicialmente, R$200.000.000,00 
+(duzentos milhões de reais), na Data de Emissão dos CRI, observado o Montante Mínimo, sendo 
+certo que não haverá hipótese de lote adicional, nos termos do artigo 50 da Resolução CVM 160.  
+ 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+25 
+ 
+ 
+1.2 
+Adicionalmente, (i) os cabeçalhos e títulos deste Termo servem apenas para 
+conveniência de referência e não limitarão ou afetarão o significado dos dispositivos aos quais se 
+aplicam; (ii) os termos “inclusive”, “incluindo”, “particularmente” e outros termos semelhantes 
+serão interpretados como se estivessem acompanhados do termo “exemplificativamente”; (iii) 
+sempre que exigido pelo contexto, as definições contidas nesta Cláusula 1 aplicar-se-ão tanto no 
+singular quanto no plural e o gênero masculino incluirá o feminino e vice-versa; (iv) referências a 
+qualquer documento ou outros instrumentos incluem todas as suas alterações, substituições, 
+consolidações e respectivas complementações, salvo se expressamente disposto de forma diferente; 
+(v) referências a disposições legais serão interpretadas como referências às disposições 
+respectivamente alteradas, estendidas, consolidadas ou reformuladas; (vi) salvo se de outra forma 
+expressamente estabelecido neste Termo, referências a itens ou anexos aplicam-se a itens e anexos 
+deste Termo; (vii) todas as referências a quaisquer Partes incluem seus sucessores, representantes 
+e cessionários devidamente autorizados; e (viii) os termos iniciados em letras maiúsculas, mas não 
+definidos neste Termo terão os mesmos significados a eles atribuídos no respectivo documento a 
+que fizer referência. 
+ 
+2 
+OBJETO E CRÉDITOS IMOBILIÁRIOS 
+ 
+2.1 
+Pelo presente Termo, a Emissora vincula, em caráter irrevogável e irretratável, a 
+totalidade dos Créditos Imobiliários, representados pelas CCI, aos CRI, cujas características são 
+descritas na Cláusula 3 abaixo, sendo os Créditos Imobiliários, representados pelas CCI. 
+ 
+2.1.1 
+Vinculação. A Emissora declara que, por meio deste Termo, são vinculados a esta 
+Emissão os Créditos Imobiliários, decorrentes das Letras Financeiras, sendo que, observado o 
+disposto nos itens (ii), (iii), (iv), (xxii) e (xxiii) na Cláusula 3.1.1 abaixo, a quantidade total dos 
+Créditos Imobiliários, decorrentes das Letras Financeiras, que servirão de lastro para os CRI, será 
+apurada após a verificação, pelo Coordenador Líder, da demanda apurada junto aos investidores 
+para subscrição e integralização dos CRI, observada a possibilidade de Distribuição Parcial, desde 
+que observado o Montante Mínimo. Nos termos da Cláusula 3.1.1, item (iv), abaixo, a quantidade 
+final das Letras Financeiras e, consequentemente, dos CRI, será formalizada por meio de 
+aditamento ao presente Termo, ficando desde já as partes autorizadas e obrigadas a celebrar tal 
+aditamento, sem a necessidade de deliberação societária adicional da Emissora ou aprovação em 
+Assembleia de Titulares dos CRI. 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+26 
+ 
+ 
+ 
+2.1.2 
+Aquisição dos Créditos Imobiliários. A titularidade dos Créditos Imobiliários será 
+adquirida pela Emissora mediante subscrição das Letras Financeiras por meio da assinatura do 
+boletim de subscrição das Letras Financeiras, sendo certo que tal aquisição ocorrerá anteriormente 
+à efetiva emissão dos CRI. 
+ 
+2.1.3 
+Considerando o disposto na Cláusula 2.1.2 acima, a emissão dos CRI será precedida 
+da efetiva transferência à Securitizadora dos Créditos Imobiliários, decorrentes das Letras 
+Financeiras, que lastreiam os CRI. Assim, todas as condições para o aperfeiçoamento da 
+transferência dos Créditos Imobiliários, que lastreiam os CRI, à Securitizadora serão observadas 
+anteriormente à emissão e distribuição dos CRI, bem como ao registro da Oferta dos CRI pela 
+CVM.  
+ 
+2.1.4 
+Sem prejuízo do presente Termo de Securitização vincular as Partes desde a data de 
+sua assinatura, a emissão dos CRI será eficaz a partir da Data de Emissão dos CRI.  
+ 
+2.1.5 
+Para fins do artigo 26 da Lei 14.430, a Emissora declara que são vinculados ao 
+presente Termo os Créditos Imobiliários representados pelas CCI, devidos exclusivamente pelo 
+Devedor, nos termos das CCI e dos Instrumentos de Emissão. 
+ 
+2.1.6 
+Os Créditos Imobiliários representados pelas CCI vinculados ao presente Termo de 
+Securitização, bem como suas características específicas, estão descritos no Anexo I ao presente 
+Termo de Securitização, nos termos do artigo 2º, do Suplemento A da Resolução CVM 60, em 
+adição às características descritas neste Termo de Securitização. 
+ 
+2.1.7 
+Uma via original emitida eletronicamente da Escritura de Emissão de CCI encontra-
+se devidamente custodiada junto à Instituição Custodiante, nos termos do parágrafo 4º do artigo 18 
+da Lei 10.931. Uma vez devidamente custodiado este Termo, a Instituição Custodiante prestará à 
+Emissora declaração elaborada nos moldes do Anexo II a este Termo. 
+ 
+2.1.8 
+O Regime Fiduciário será instituído pela Emissora conforme previsto neste Termo, 
+o qual será custodiado na Instituição Custodiante, e deverá ser registrado na B3 nos termos do 
+artigo 26, parágrafo 1º da Lei 14.430.  
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+27 
+ 
+ 
+ 
+2.1.9 
+A Instituição Custodiante será responsável pela guarda dos documentos 
+comprobatórios da existência dos Créditos Imobiliários vinculados à Emissão, quais sejam: o 
+presente Termo de Securitização, a Escritura de Emissão de CCI e os Instrumentos de Emissão.  
+ 
+2.1.9.1 
+A atuação da Instituição Custodiante limitar-se-á, tão somente, a verificar o 
+preenchimento dos requisitos formais relacionados aos documentos recebidos, nos termos da 
+legislação vigente. A Instituição Custodiante não será responsável por verificar a suficiência, 
+validade, qualidade, veracidade ou completude das informações técnicas e financeiras constantes 
+de qualquer documento que lhe seja enviado, inclusive com o fim de informar, complementar, 
+esclarecer, retificar ou ratificar as informações dos documentos recebidos. 
+ 
+2.1.9.2 
+A Instituição Custodiante não será obrigada a efetuar nenhuma verificação de 
+veracidade nas deliberações societárias e em atos da administração da Emissora ou ainda em 
+qualquer documento ou registro que considere autêntico e que lhe tenha sido encaminhado pela 
+Emissora, para se basear nas suas decisões. Não será, ainda, obrigação da Instituição Custodiante 
+a verificação da regular constituição e formalização dos Créditos Imobiliários, nem, tampouco, 
+qualquer responsabilidade pela sua adimplência. Não será ainda, sob qualquer hipótese, 
+responsável pela elaboração destes documentos, que permanecerão sob obrigação legal e 
+regulamentar da Emissora elaborá-los, nos termos da legislação aplicável. 
+ 
+2.1.9.3 
+Adicionalmente, sempre que houver aditamento ao presente Termo de 
+Securitização, a Emissora obriga-se a enviar à Instituição Custodiante 1 (uma) via original emitida 
+eletronicamente do aditamento para fins de custódia. 
+ 
+2.1.9.4. 
+As CCI serão levadas a registro, pela Instituição Custodiante, na B3, nos termos da 
+Cláusula 3.5 da Escritura de Emissão de CCI. 
+ 
+2.1.10 
+Nos termos do parágrafo 2º do artigo 34 da Resolução CVM 60, a Instituição 
+Custodiante deve contar com regras e procedimentos adequados, previstos por escrito e passíveis 
+de verificação, para assegurar o controle e a adequada movimentação dos documentos 
+comprobatórios dos créditos, bens e direitos vinculados à Emissão. 
+ 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+28 
+ 
+ 
+2.1.11 
+A Securitizadora e a Instituição Custodiante poderão solicitar ao Devedor quaisquer 
+documentos comprobatórios adicionais que julgarem necessários para que possam exercer 
+plenamente as prerrogativas decorrentes da titularidade dos ativos, sendo capaz de comprovar a 
+origem e a existência do direito creditório e da correspondente operação que o lastreia. 
+ 
+2.1.12 
+A Emissora pagará ao Devedor o Preço da Integralização das Letras Financeiras em 
+contrapartida à subscrição e integralização das Letras Financeiras. 
+ 
+2.1.12.1. 
+Condições Precedentes de Integralização das Letras Financeiras. A integralização 
+das Letras Financeiras e a liberação dos recursos será realizada mediante o cumprimento das 
+seguintes condições:  
+ 
+(i) 
+emissão, subscrição e integralização dos CRI; 
+ 
+(ii) 
+efetiva constituição do Patrimônio Separado (conforme abaixo definido), pela 
+Securitizadora, nos termos previstos no artigo 26 da Lei nº 14.430, o qual será composto 
+(a) pelos recursos depositados na Conta Centralizadora (conforme abaixo definido); (b) pelo 
+Fundo de Despesas (conforme abaixo definido); 
+ 
+(iii) 
+constituição do Fundo de Despesas; e 
+ 
+(iv) 
+recebimento, pela Securitizadora, de via digital assinada dos Documentos da Operação. 
+ 
+2.1.13 
+As Partes estabelecem que, cumpridas as condições precedentes previstas no 
+boletim de subscrição das Letras Financeiras, o pagamento do Preço da Integralização das Letras 
+Financeiras será realizado no mesmo dia da efetiva integralização da totalidade dos CRI pelos 
+Investidores, desde que realizada até as 16:00h (horário de Brasília) ou no Dia Útil imediatamente 
+seguinte em relação aos CRI integralizados em horário posterior às 16:00h (horário de Brasília).  
+ 
+3 
+CARACTERÍSTICAS DA EMISSÃO E DOS CRI 
+ 
+3.1. 
+Aprovação Societária da Emissora. A subscrição das Letras Financeiras e a Oferta 
+dos CRI foram devidamente aprovadas na Aprovação da Emissora, por meio da qual foram 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+29 
+ 
+ 
+outorgados à diretoria da Emissora poderes para autorizar emissões de certificados de recebíveis 
+imobiliários, certificados de recebíveis do agronegócio e/ou de quaisquer outros valores 
+mobiliários que venham a ter a instituição do regime fiduciário com a consequente criação do 
+patrimônio separado, ficando dispensada qualquer aprovação societária específica, sendo suficiente 
+a assinatura dos diretores da Emissora nos documentos da Emissão e da Oferta.  
+ 
+3.1.1 
+Aprovação Societária do Devedor. A emissão das Letras Financeiras e a Oferta 
+foram aprovadas com base na Reunião do Conselho de Administração do Devedor, realizada em 
+23 de janeiro de 2024 (“RCA”), na qual ficou aprovada, nos termos do estatuto social do Devedor, 
+(i) a emissão das Letras Financeiras; (ii) realização da Oferta; bem como, (iii) prática, pelo 
+Devedor, de todos os atos necessários à Emissão e à Oferta.  
+ 
+3.1.2 
+Características dos CRI. Os CRI objeto da presente Emissão, cujo lastro será 
+constituído pelos Créditos Imobiliários representados pelas CCI, conforme previsto neste Termo 
+de Securitização, possuem as seguintes características: 
+ 
+(i) 
+Número da Emissão. A presente Emissão de CRI corresponde a 125ª (centésima vigésima 
+quinta) emissão de CRI da Securitizadora.  
+ 
+(ii) 
+Valor Total da Emissão. O Valor Total da Emissão será de, inicialmente, 
+R$200.000.000,00 (duzentos milhões de reais) na Data de Emissão, observado o Sistema 
+de Vasos Comunicantes e que o Valor Total da Emissão poderá ser diminuído, em virtude 
+da Distribuição Parcial, desde que observado o Montante Mínimo e desde que o valor total 
+dos CRI 1ª Série alocado seja necessariamente um múltiplo de R$50.000,00 (cinquenta mil 
+reais) e o valor total dos CRI 2ª Série alocado seja necessariamente um múltiplo de 
+R$300.000,00 (trezentos mil reais), sendo certo que não haverá hipótese de lote adicional, 
+nos termos do artigo 50 da Resolução CVM 160; 
+ 
+(iii) 
+Data de Emissão. Para todos os efeitos legais, a data de emissão dos CRI será 28 de março 
+de 2024; 
+ 
+(iv) 
+Quantidade de CRI. Serão emitidos, no máximo, 150.200 (cento e cinquenta mil e duzentos) 
+CRI 1ª Série e, no máximo, 999 (novecentos e noventa e nove) CRI 2ª Série, observado o 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+30 
+ 
+ 
+Sistema de Vasos Comunicantes, o Valor Total da Oferta, bem como a possibilidade de 
+Distribuição Parcial, desde que respeitado e o Montante Mínimo e que o valor total dos CRI 
+1ª Série alocado seja necessariamente um múltiplo de R$50.000,00 (cinquenta mil) e o valor 
+total dos CRI 2ª Série alocado seja necessariamente um múltiplo de R$300.000,00 
+(trezentos mil reais);  
+ 
+(v) 
+Valor Nominal Unitário: Os CRI 1ª Série terão valor nominal unitário de R$1.000,00 (mil 
+reais) e os CRI 2ª Série terão valor nominal unitário de R$100.000,00 (cem mil reais) na Data 
+de Emissão dos CRI;  
+ 
+(vi) 
+Forma e Comprovação de Titularidade. Os CRI serão emitidos de forma nominativa e 
+escritural e sua titularidade será comprovada por extrato expedido pela B3, quando os CRI 
+estiverem custodiados eletronicamente na B3, e/ou o extrato da conta de depósito dos CRI 
+a ser fornecido pelo Escriturador, com base nas informações prestadas pela B3; 
+ 
+(vii) 
+Garantias. Os CRI não contarão com garantias de qualquer natureza, sendo da espécie 
+quirografária, sem cláusula de subordinação;  
+ 
+(viii) Coobrigação da Emissora. Não há; 
+ 
+(ix) 
+Prazo e Data de Vencimento dos CRI. Os CRI 1ª Série terão prazo de vigência de 1.826 
+(mil oitocentos e vinte e seis) dias contados da Data de Emissão, vencendo-se, portanto, em 
+28 de março de 2029 (“Data de Vencimento CRI 1ª Série”) e os CRI 2ª Série terão prazo 
+de vigência de 3.652 (três mil seiscentos e cinquenta e dois) dias contados da Data de 
+Emissão, vencendo-se, portanto, em 28 de março de 2034 (“Data de Vencimento CRI 2ª 
+Série”, e em conjunto com a Data de Vencimento CRI 1ª Série, “Datas de Vencimento”);  
+ 
+(x) 
+Preço de Integralização. Os CRI serão integralizados em cada um dos atos de subscrição 
+(“Data de Integralização”), à vista, em cada Data de Integralização, em moeda corrente 
+nacional, equivalente ao preço de integralização dos CRI, que será o Valor Nominal 
+Unitário dos CRI, acrescido da Remuneração dos CRI (conforme abaixo definida), 
+calculada na forma da Cláusula 4.3 deste Termo de Securitização, desde a primeira Data de 
+Integralização até a respectiva Data de Integralização (“Preço de Integralização”);  
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+31 
+ 
+ 
+ 
+(xi) 
+Subscrição e Integralização dos CRI. Os CRI serão subscritos no mercado primário 
+durante o Prazo Máximo de Alocação, e integralizados, em cada uma das Datas de 
+Integralização, pelo Preço de Integralização, sendo a integralização dos CRI realizada à 
+vista, em moeda corrente nacional, no ato da subscrição, de acordo com os procedimentos 
+da B3, para prover recursos a serem destinados pela Emissora conforme o disposto neste 
+Termo de Securitização. O preço de integralização dos CRI será o correspondente (a) na 
+primeira Data de Integralização dos CRI, ao seu Valor Nominal Unitário; e (b) nas demais 
+Datas de Integralização, ao montante equivalente ao preço de integralização continuado dos 
+CRI, que será o Valor Nominal Unitário dos CRI, acrescido da Remuneração dos CRI, 
+calculada de forma pro rata temporis, desde a primeira Data de Integralização (inclusive) 
+até a efetiva integralização dos CRI (exclusive). Os CRI poderão ser subscritos com ágio 
+ou deságio, a critério do Coordenador Líder, conforme definido no ato de subscrição dos 
+CRI, desde que seja aplicado de forma igualitária à totalidade dos CRI em cada Data de 
+Integralização;  
+ 
+(xii) 
+Atualização Monetária dos CRI. O Valor Nominal Unitário dos CRI não será atualizado 
+monetariamente; 
+ 
+(xiii) Remuneração dos CRI. Sobre o Valor Nominal Unitário ou o saldo do Valor Nominal Unitário 
+dos CRI, conforme o caso, incidirão juros remuneratórios correspondentes a um determinado 
+percentual, equivalente a 100% (cem por cento) da variação acumulada da Taxa DI, acrescida 
+exponencialmente de uma sobretaxa (spread), a ser definida no Procedimento de Bookbuilding, 
+a ser realizado no âmbito da emissão dos CRI, e, em qualquer caso, limitada a: (a) até 1,50% 
+(um inteiro e cinquenta centésimos por cento) ao ano, base 252 (duzentos e cinquenta e dois) 
+Dias Úteis para os CRI 1ª Série; e (b) até 2,85% (dois inteiros e oitenta e cinco centésimos por 
+cento) ao ano, base 252 (duzentos e cinquenta e dois) Dias Úteis para os CRI 2ª Série 
+(“Remuneração dos CRI”). A Remuneração dos CRI será calculada de acordo com a fórmula 
+constante da Cláusula 4.3 deste Termo de Securitização; 
+ 
+(xiv) Amortização do Valor Nominal Unitário dos CRI. O Valor Nominal Unitário dos CRI 1ª 
+Série ou dos CRI 2ª Série, conforme o caso, será amortizado em uma única parcela na Data 
+de Vencimento dos CRI da respectiva série;  
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+32 
+ 
+ 
+ 
+(xv) 
+Pagamento da Remuneração dos CRI. A Remuneração dos CRI 1ª Série será paga em uma 
+única parcela na Data de Vencimento dos CRI 1ª Serie e a Remuneração dos CRI 2ª Série 
+será paga conforme datas constantes do Anexo III a este Termo de Securitização (“Data de 
+Pagamento da Remuneração dos CRI”); 
+ 
+(xvi) 
+Lastro dos CRI. Trata-se de uma emissão de CRI lastreados nos Créditos Imobiliários, 
+decorrentes das Letras Financeiras emitidas nos termos dos Instrumentos de Emissão e 
+representados integralmente pelas CCI; 
+ 
+(xvii) Destinação dos Recursos. Os valores oriundos da subscrição e integralização dos CRI serão 
+destinados pela Emissora (i) para composição do Fundo de Despesas, conforme disposto 
+neste Termo de Securitização e nos Instrumentos de Emissão; e (ii) ao Devedor, que, por 
+sua vez, empregará tais recursos com base nos termos e condições previstos nos 
+Instrumentos de Emissão e na Cláusula 3.2 abaixo; 
+ 
+(xviii) Encargos Moratórios. Ocorrendo impontualidade no pagamento de qualquer valor devido 
+pela Emissora aos Titulares dos CRI nos termos deste Termo de Securitização, 
+adicionalmente ao pagamento da Remuneração, calculada pro rata temporis, desde a Data 
+de Integralização (inclusive), ou a Data de Pagamento da Remuneração dos CRI 
+imediatamente anterior (conforme o caso), até a data do efetivo pagamento (exclusive), 
+sobre todos e quaisquer valores devidos e em atraso, incidirão, independentemente de aviso, 
+notificação ou interpelação judicial ou extrajudicial, (i) juros de mora de 1% (um por cento) 
+ao mês, calculados pro rata temporis, desde a data de inadimplemento (inclusive) até a data 
+do efetivo pagamento (exclusive); e (iii) multa moratória não compensatória de 2% (dois 
+por cento) incidente sobre o valor inadimplente, salvo se tal inadimplemento decorrer de 
+indisponibilidade, instabilidade, atrasos, falhas e/ou erros de quaisquer terceiros envolvidos 
+em atividades operacionais de liquidação e pagamento dos CRI (“Atrasos de Terceiros”). 
+Fica estabelecido que a Emissora não poderá ser responsabilizada por encargos decorrentes 
+de Atrasos de Terceiros (“Encargos Moratórios”);   
+ 
+(xix) Prorrogações dos Prazos. Considerar-se-ão automaticamente prorrogadas as datas de 
+pagamento de qualquer montante devido, nos termos dos Instrumentos de Emissão e/ou 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+33 
+ 
+ 
+deste Termo de Securitização, pelo Devedor ou pela Emissora, conforme o caso, até o 
+primeiro Dia Útil subsequente, se a data de vencimento da respectiva obrigação não for um 
+Dia Útil; 
+ 
+(xx) 
+Público-Alvo da Oferta. Os CRI serão distribuídos publicamente aos Investidores;  
+ 
+(xxi) 
+Distribuição Parcial. A Oferta dos CRI poderá ser concluída mesmo em caso de distribuição 
+parcial dos CRI, na forma dos artigos 73 e 74 da Resolução CVM 160, desde que haja a 
+colocação de CRI equivalente ao Montante Mínimo. O Investidor poderá, nos termos do artigo 
+74 da Resolução CVM 160, no ato de aceitação, condicionar sua adesão à Oferta desde que 
+haja distribuição: (i) da totalidade dos CRI ofertados; ou (ii) de uma proporção ou quantidade 
+mínima dos CRI originalmente objeto da Oferta, definida a critério do Investidor na respectiva 
+Ordem de Investimento, observado o Montante Mínimo e desde que o valor total dos CRI 1ª 
+Série seja necessariamente um múltiplo de R$50.000,00 (cinquenta mil reais) e o valor total 
+dos CRI 2ª Série alocado seja necessariamente um múltiplo de R$300.000,00 (trezentos mil 
+reais).  
+ 
+ 
+Os potenciais Titulares dos CRI poderão, nos termos do artigo 74 da Resolução CVM 160, 
+no ato de aceitação, condicionar sua adesão à Oferta desde que haja distribuição: (i) da 
+totalidade dos CRI ofertados; ou (ii) de uma proporção ou quantidade mínima dos CRI 
+originalmente objeto da Oferta, definida a critério do potencial Titular do CRI, observado 
+o Montante Mínimo. 
+ 
+ 
+Os Titulares dos CRI que condicionarem sua adesão, nos termos do item (ii) acima terão 
+seus CRI liquidados apenas na última Data de Integralização. 
+ 
+ 
+Caso haja a colocação parcial dos CRI, o saldo dos CRI a ser cancelado deverá ser ratificado 
+por meio de aditamento a este Termo de Emissão a ser celebrado posteriormente a Data de 
+Integralização, sem necessidade de nova deliberação societária do Devedor, aprovação da 
+Securitizadora ou aprovação em Assembleia Especial de Titulares dos CRI. 
+ 
+Na hipótese de, ao final do Prazo Máximo de Alocação, (i) não haver a distribuição da 
+totalidade dos CRI ofertados, (ii) serem subscritos e integralizados CRI em montante 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+34 
+ 
+ 
+inferior à quantidade mínima de CRI indicada pelos Investidores, ou ainda (iii) ocorrer os 
+cancelamentos das intenções de investimento, os respectivos CRI serão cancelados. Caso 
+haja Distribuição Parcial, o saldo remanescente dos CRI e, consequentemente, de Letras 
+Financeiras a ser cancelado deverá ser ratificado por meio de aditamento ao Termo de 
+Securitização, à Escritura de Emissão de CCI e aos Instrumentos de Emissão, 
+respectivamente, a serem celebrados anteriormente à primeira Data de Integralização, sem 
+necessidade de nova deliberação societária do Devedor, aprovação da Securitizadora ou 
+aprovação por Assembleia Especial de Titulares dos CRI;  
+ 
+(xxii) Procedimento de Bookbuilding. Será adotado o procedimento de coleta de intenções de 
+investimento, junto aos Investidores, organizado pelo Coordenador Líder, nos termos do 
+artigo 62 da Resolução CVM 160, com recebimento de ordens de investimento, inexistindo 
+valores mínimos ou máximos, para definição (a) da taxa final da remuneração dos CRI (e, 
+consequentemente, das Letras Financeiras); (b) a demanda da emissão dos CRI (e, 
+consequentemente, das Letras Financeiras), observada a possibilidade de Distribuição 
+Parcial; e (c) a quantidade de CRI a ser alocada em cada série (“Procedimento de 
+Bookbuilding”), observado o sistema de vasos comunicantes, segundo o qual, a quantidade 
+de CRI em uma série deverá ser diminuída da quantidade total de CRI (“Sistema de Vasos 
+Comunicantes”). O resultado do Procedimento de Bookbuilding será ratificado por meio de 
+aditamento aos Instrumentos de Emissão, a Escritura de Emissão de CCI e a este Termo de 
+Securitização, sem a necessidade de nova aprovação societária pelo Devedor ou pela 
+Securitizadora, ou ainda aprovação em Assembleia de Titulares dos CRI;  
+ 
+(xxiii) Classificação ANBIMA dos CRI. De acordo com as Regras e Procedimentos para 
+Classificação de CRI nº 5, de 6 de maio de 2021, da ANBIMA, os CRI são classificados 
+como: (a) Categoria: “Corporativos”, o que pode ser verificado na seção “Destinação de 
+Recursos” do Prospecto Preliminar, nos termos do artigo 4º, inciso I, item “b”, das referidas 
+regras e procedimentos, (b) Concentração: “Concentrado”, uma vez que os Créditos 
+Imobiliários são devidos 100% (cem por cento) pelo Devedor, nos termos do artigo 4º, 
+inciso II, item “b”, das referidas regras e procedimentos, (c) Tipo de Segmento: “Imóvel 
+Comercial e Lajes Corporativas”, considerando que os recursos serão destinados a 
+determinados empreendimentos imobiliários utilizados na atividade do Devedor, o que 
+pode ser verificado na seção “Destinação de Recursos” do Prospecto Preliminar, nos termos 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+35 
+ 
+ 
+do artigo 4º, inciso III, item “e”, das referidas regras e procedimentos e (d) Tipo de Contrato 
+com Lastro: “Valores Mobiliários representativos de Dívida”, uma vez que os Créditos 
+Imobiliários decorrem das Letras Financeiras, objeto dos Instrumentos de Emissão, nos 
+termos do artigo 4º, inciso IV, item “c”, das referidas regras e procedimentos; 
+ 
+(xxiv) Depósito para Distribuição, Negociação, Custódia Eletrônica e Liquidação Financeira: 
+os CRI serão depositados para (a) distribuição no mercado primário, por meio do MDA, 
+administrado e operacionalizado pela B3, sendo a distribuição liquidada financeiramente 
+por meio da B3; e (b) negociação no mercado secundário por meio do CETIP21, 
+administrado de operacionalizado pela B3, sendo as negociações liquidadas 
+financeiramente e a custódia eletrônica dos CRI realizada por meio da B3. Os CRI poderão 
+ser negociados em mercados organizados de valores mobiliários por Investidores 
+Qualificados, sendo certo que os CRI adquiridos no âmbito da Oferta não poderão ser 
+negociados com público investidor em geral, considerando o disposto no parágrafo único, 
+inciso II do artigo 4º do Anexo Normativo I à Resolução CVM 60;  
+ 
+(xxv) Local de Emissão dos CRI: São Paulo – SP; 
+ 
+(xxvi) Locais e Método de Pagamento: os pagamentos dos CRI serão efetuados utilizando-se os 
+procedimentos adotados pela B3. Caso por qualquer razão, a qualquer tempo, os CRI não 
+estejam custodiados na B3, em qualquer Data de Pagamento da Remuneração dos CRI, ou 
+de amortização do Valor Nominal Unitário dos CRI, a Emissora deixará, na Conta do 
+Patrimônio Separado, o respectivo pagamento à disposição do respectivo Titular dos CRI. 
+Nesta hipótese, a partir da respectiva data de pagamento, não haverá qualquer tipo de 
+atualização ou remuneração sobre o valor colocado à disposição do Titular dos CRI na sede 
+da Emissora; 
+ 
+(xxvii) Atraso no Recebimento dos Pagamentos: o não comparecimento do Titular dos CRI para 
+receber o valor correspondente a qualquer das obrigações pecuniárias devidas pela 
+Emissora, nas datas previstas neste Termo ou em comunicado publicado pela Emissora, não 
+lhe dará direito ao recebimento de qualquer acréscimo relativo ao atraso no recebimento, 
+sendo-lhe, todavia, assegurados os direitos adquiridos até a data do respectivo vencimento, 
+desde que os recursos tenham sido disponibilizados pontualmente, observado o disposto no 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+36 
+ 
+ 
+item (xvii) acima; 
+ 
+(xxviii) 
+Pagamentos: os pagamentos dos Créditos Imobiliários serão depositados 
+diretamente na Conta do Patrimônio Separado, observado o disposto na Cláusula 5 abaixo;  
+ 
+(xxix) Ordem de Alocação dos Pagamentos: os valores recebidos em razão do pagamento dos 
+Créditos Imobiliários, incluindo qualquer recurso oriundo de amortizações extraordinárias 
+ou liquidação antecipada, deverão ser aplicados de acordo com a seguinte ordem de 
+prioridade de pagamentos, de forma que cada item somente será pago, caso haja recursos 
+disponíveis após o cumprimento do item anterior: (a) despesas do Patrimônio Separado, 
+caso não haja recurso disponível no Fundo de Despesas, incluindo provisionamento de 
+despesas oriundas de ações judiciais propostas contra a Securitizadora, em função dos 
+Documentos da Operação e, que tenha risco de perda provável, conforme relatório dos 
+advogados, contratados às expensas do Patrimônio Separado; (b) recomposição do Fundo 
+de Despesas, caso o Devedor não o tenha recomposto; (c) eventuais Encargos Moratórios; 
+(d) Remuneração dos CRI em atraso; (e) Remuneração dos CRI no respectivo período; (f) 
+amortização programada dos CRI em atraso; e (g) amortização programada do Valor 
+Nominal Unitário dos CRI do respectivo período;  
+ 
+(xxx) Imóveis vinculados aos Créditos Imobiliários: Os Empreendimentos Lastro listados no 
+Anexo V ao presente Termo de Securitização, no qual consta se os Empreendimentos 
+Lastro têm “habite-se” e se estes estão sob regime de incorporação nos moldes da Lei 4.591;  
+ 
+(xxxi) Possibilidade de os Créditos Imobiliários serem acrescidos, removidos ou substituídos: 
+Nos termos do item 9.1 do Anexo E da Resolução CVM 160, não há a possibilidade de os 
+Créditos Imobiliários serem acrescidos, removidos ou substituídos, de modo que não é 
+aplicável a indicação das condições em que tais eventos podem ocorrer e dos efeitos que 
+podem ter sobre a regularidade dos fluxos de pagamentos a serem distribuídos aos titulares 
+dos valores mobiliários ofertados;  
+ 
+(xxxii) Código ISIN dos CRI 1ª Série: BRVERTCRI7U6; 
+ 
+(xxxiii) 
+Código ISIN dos CRI 2ª Série: BRVERTCRI7V4;  
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+37 
+ 
+ 
+ 
+(xxxiv) Classificação de Risco dos CRI: Não foi contratada Agência de Classificação de Risco para 
+a elaboração do relatório de classificação de risco para os CRI desta Emissão. A 
+classificação de risco do Devedor concedida pela Fitch Ratings Brasil Ltda., inscrita no 
+CNPJ sob o nº 01.813.375/0001-33, em escala local, conforme relatório de 19 de dezembro 
+de 2023, é “A-”. A classificação de risco do Devedor concedida pela Moody’s Local BR 
+Agência de Classificação de Risco Ltda., em escala local, conforme relatório de 23 de junho 
+de 2023, é “A-”.  
+ 
+3.1.3 
+Para fins de atender o que prevê o artigo 2º, inciso IX, da Resolução CVM 60, o 
+Anexo VII ao presente Termo de Securitização contém a declaração da Emissora acerca da 
+instituição do Regime Fiduciário sobre os Créditos Imobiliários.  
+ 
+3.2 
+Destinação dos Recursos: O valor obtido com a integralização dos CRI pelos 
+Investidores será utilizado, em sua integralidade, pela Emissora para pagamento do Preço da 
+Integralização das Letras Financeiras.  
+ 
+3.2.1 
+Os recursos líquidos obtidos e captados pelo Devedor com a integralização das 
+Letras Financeiras serão destinados, pelo Devedor, (i) até a Data de Vencimento dos CRI; ou (ii) 
+até que o Devedor comprove a aplicação da totalidade dos recursos obtidos com a emissão das 
+Letras Financeiras, o que ocorrer primeiro, sendo certo que as obrigações do Devedor e as 
+obrigações do Agente Fiduciário referentes à destinação dos recursos perdurarão até a Data de 
+Vencimento das Letras Financeiras e, consequentemente, até a Data de Vencimento dos CRI, ou 
+até a destinação da totalidade dos recursos ser efetivada, o que ocorrer primeiro, exclusivamente 
+para o (i) pagamento de gastos, custos e despesas ainda não incorridos pelo Devedor, diretamente 
+ou através dos integrantes do Grupo Econômico constituído pelo Devedor, por suas controladores 
+e controladas em que aplicar recursos obtidos com a emissão das Letras Financeiras, diretamente 
+atinentes à aquisição, construção, expansão, desenvolvimento, manutenção e/ou reforma, bem 
+como pagamento de aluguéis, de unidades de determinados imóveis e/ou empreendimentos 
+imobiliários descritos na Tabela 1 do Anexo V ao presente Termo de Securitização 
+(“Empreendimentos Destinação”), e (ii) reembolso de gastos, custos e despesas, de natureza 
+imobiliária e pré determinadas, bem como gastos com pagamento de alugueis, nos termos da 
+Cláusula 3.2.1.3 abaixo, já incorridos pelo Devedor e/ou por seu Grupo Econômico anteriormente 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+38 
+ 
+ 
+à emissão das Letras Financeiras, observado o limite de 24 (vinte e quatro) meses que antecederem 
+a data de encerramento da Oferta dos CRI (“Reembolso”), diretamente atinentes à aquisição, 
+construção, expansão, desenvolvimento, manutenção e/ou reforma, bem como pagamento de 
+aluguéis, de unidades de negócios localizadas nos imóveis descritos na Tabela 2 do Anexo V ao 
+presente Termo de Securitização (“Empreendimentos Reembolso” e, quando em conjunto com os 
+Empreendimentos Destinação, “Empreendimentos Lastro”), observada a forma de utilização e a 
+proporção dos recursos captados a ser destinada para cada um dos Empreendimentos Lastro, 
+conforme previsto no Anexo V ao presente Termo de Securitização, e o Cronograma Indicativo 
+(conforme definido abaixo) da destinação dos recursos previsto na Tabela 4 do Anexo V deste 
+Termo de Securitização (“Destinação dos Recursos”).  
+ 
+3.2.1.1. 
+Os Empreendimentos Reembolso e os gastos, custos e despesas referentes aos 
+Empreendimentos Reembolso (“Custos e Despesas Reembolso”) encontram-se devidamente 
+descritos na Tabela 2 do Anexo V ao presente Termo de Securitização, com (i) identificação dos 
+valores envolvidos; (ii) detalhamento dos Custos e Despesas Reembolso; (iii) especificação 
+individualizada dos Empreendimentos Reembolso, vinculados aos Custos e Despesas Reembolso; 
+e (iv) a indicação do Cartório de Registro de Imóveis em que os Empreendimentos Reembolso 
+estão registrados e suas respectivas matrículas. Adicionalmente, os Custos e Despesas Reembolso 
+foram incorridos em prazo inferior a 24 (vinte e quatro) meses de antecedência com relação à data 
+de encerramento da Oferta. 
+ 
+3.2.1.2. 
+Conforme declarado pelo Devedor no âmbito dos Instrumentos de Emissão, os 
+Custos e Despesas Reembolso não foram objeto de destinação no âmbito de outras emissões de 
+certificados de recebíveis imobiliários lastreados em dívidas do Devedor e/ou de sociedades de seu 
+Grupo Econômico, bem como os gastos, custos e despesas a serem incorridos em relação aos 
+Empreendimentos Destinação com recursos obtidos através da emissão das Letras Financeiras 
+também não foram objeto de destinação no âmbito de outras emissões de certificados de recebíveis 
+imobiliários lastreados em dívidas do Devedor e/ou de sociedades de seu Grupo Econômico. 
+ 
+3.2.1.3. 
+Sem prejuízo do disposto nas Cláusulas acima, parte da Destinação dos Recursos 
+têm como destinação o reembolso ou o pagamento, conforme o caso, de aluguéis devidos pelo 
+Devedor e/ou por sociedades de seu Grupo Econômico no âmbito de determinados Contratos de 
+Locação (conforme definidos abaixo). As locadoras dos imóveis de tais Empreendimentos Lastro, 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+39 
+ 
+ 
+na condição de credoras dos respectivos aluguéis devidos pelo Devedor e/ou por sociedades de seu 
+Grupo Econômico, cederam e poderão ceder no futuro a totalidade ou parte de tais fluxos de 
+aluguéis para utilização como lastro clássico em outras emissões de certificados de recebíveis 
+imobiliários por elas estruturados. 
+ 
+3.2.1.4. 
+Os Custos e Despesas Reembolso foram integralmente utilizados pelo Devedor e/ou 
+por sociedades de seu Grupo Econômico nas porcentagens indicadas na Tabela 2 do Anexo V ao 
+presente Termo de Securitização. 
+ 
+3.2.1.5. 
+O Devedor poderá, a qualquer tempo até a Data de Vencimento das Letras 
+Financeiras e, consequentemente, até a Data de Vencimento dos CRI, alterar os percentuais da 
+proporção dos recursos captados com a Emissão a ser destinada a cada Empreendimento 
+Destinação, indicados na Tabela 1 do Anexo V deste Termo de Securitização, independentemente 
+da anuência prévia da Securitizadora e/ou dos Titulares dos CRI.  
+ 
+3.2.1.6. 
+A alteração dos percentuais indicados no Anexo V deste Termo de Securitização, 
+nos termos da Cláusula 3.2.1.5 acima, deverá ser (i) informada à Securitizadora e ao Agente 
+Fiduciário, por meio do envio de notificação pelo Devedor, substancialmente na forma do Anexo 
+V deste Termo de Securitização; e (ii) refletida por meio de aditamento aos Instrumentos de 
+Emissão, ao presente Termo de Securitização e à Escritura de Emissão de CCI, a ser celebrado no 
+prazo de até 15 (quinze) Dias Úteis contados do recebimento da referida notificação pela 
+Securitizadora e pelo Agente Fiduciário, de forma a prever os novos percentuais para cada 
+Empreendimento Destinação, sendo que a formalização de tal aditamento deverá ser realizada 
+anteriormente à alteração da destinação de recursos em questão, sem a necessidade de deliberação 
+societária adicional do Devedor, da Securitizadora ou aprovação por Assembleia Especial de 
+Titulares dos CRI.  
+ 
+3.2.1.7. 
+Os recursos captados por meio da emissão das Letras Financeiras deverão seguir a 
+destinação prevista nesta Cláusula e nos Instrumentos de Emissão até a Data de Vencimento dos 
+CRI, ou até que o Devedor comprove a aplicação da totalidade dos recursos obtidos, o que ocorrer 
+primeiro, conforme cronograma estabelecido, de forma indicativa e não vinculante, na Tabela 4 
+do Anexo V deste Termo de Securitização (“Cronograma Indicativo”), sendo que, caso necessário, 
+o Devedor e/ou de sociedades de seu Grupo Econômico poderão destinar os recursos provenientes 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+40 
+ 
+ 
+da integralização das Letras Financeiras em datas diversas das previstas no Cronograma Indicativo, 
+observada a obrigação desta de realizar a integral destinação dos recursos até a Data de Vencimento 
+das Letras Financeiras e, consequentemente, a Data de Vencimento dos CRI. Por se tratar de 
+cronograma tentativo e indicativo, se, por qualquer motivo, ocorrer qualquer atraso ou antecipação 
+do Cronograma Indicativo: (i) não será necessário notificar o Agente Fiduciário, bem como 
+tampouco aditar os Instrumentos de Emissão, este Termo de Securitização ou quaisquer outros 
+documentos da Emissão; e (ii) não será configurada qualquer hipótese de vencimento antecipado 
+das Letras Financeiras, resgate antecipado das Letras Financeiras ou ensejará qualquer outra 
+penalidade ou ônus ao Devedor, nos termos dos Instrumentos de Emissão e deste Termo de 
+Securitização, desde que o Devedor e/ou de sociedades de seu Grupo Econômico realizem a 
+integral destinação dos recursos até a Data de Vencimento das Letras Financeiras e, 
+consequentemente, a Data de Vencimento dos CRI.  
+ 
+3.2.1.8. 
+O Devedor poderá, a qualquer tempo até a Data de Vencimento dos CRI, inserir 
+novos imóveis dentre aqueles identificados como Empreendimentos Destinação, para que sejam 
+também objeto de destinação de recursos, além daqueles inicialmente previstos na Tabela 1 do 
+Anexo V deste Termo de Securitização, bem como inserir novos Contratos de Locação na Tabela 
+4 do Anexo V deste Termo de Securitização, independentemente de decisão dos Titulares dos CRI 
+reunidos em Assembleia Especial de Titulares dos CRI, até a data de encerramento da Oferta, ou 
+mediante decisão dos Titulares dos CRI reunidos em Assembleia Especial de Titulares dos CRI 
+após o encerramento da Oferta, observadas as regras de convocação e instalação previstas na 
+Cláusula 18 abaixo. Caso proposta pelo Devedor, tal inserção será aprovada por Titulares dos CRI 
+reunidos em Assembleia Especial, que representem, no mínimo, 2/3 (dois terços) dos CRI em 
+Circulação, desde que representem 50% (cinquenta por cento) mais 1 (um) do patrimônio separado 
+(conforme artigo 30 da Resolução CVM 60), em primeira convocação ou segunda convocação. 
+Caso a referida Assembleia Especial não seja instalada em segunda convocação ou não haja 
+deliberação em segunda convocação por falta de quórum, a proposta do Devedor a para a inserção 
+de novos imóveis dentre aqueles identificados como Empreendimentos Destinação não será 
+considerada aprovada.  
+ 
+3.2.1.9. 
+A inserção de novos Empreendimentos Destinação e/ou novos Contratos de 
+Locação, nos termos da Cláusula 3.2.1.8 acima, (i) deverá ser solicitada à Securitizadora e ao 
+Agente Fiduciário, por meio do envio de comunicação pelo Devedor nesse sentido; (ii) após o 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+41 
+ 
+ 
+recebimento da referida comunicação, a Securitizadora deverá convocar Assembleia Especial de 
+Titulares dos CRI em até 5 (cinco) Dias Úteis, devendo tal assembleia ocorrer no prazo previsto 
+neste Termo de Securitização, se for o caso; e (iii) caso aprovada em Assembleia Especial pelos 
+Titulares dos CRI na forma da Cláusula 3.2.1.8 acima, se for o caso, deverá ser refletida por meio 
+de aditamento aos Instrumentos de Emissão, ao presente Termo de Securitização e à Escritura de 
+Emissão de CCI, a ser celebrado no prazo de até 15 (quinze) Dias Úteis contados após a realização 
+da Assembleia Especial, sendo que a formalização de tal aditamento deverá ser realizada 
+anteriormente à alteração da destinação de recursos em questão.  
+ 
+3.2.1.10. 
+Os contratos de locação (“Contratos de Locação”) referentes às despesas de 
+pagamento de aluguéis que foram ou serão destinadas para os Empreendimentos Lastro, conforme 
+o caso, encontram-se descritos na Tabela 4 do Anexo V deste Termo de Securitização, sendo certo 
+que os montantes securitizados com base nos aluguéis decorrentes de tais Contratos de Locação se 
+limitam ao valor e duração dos Contratos de Locação em vigor não considerando valores referentes 
+a potenciais aditamentos e/ou renovações dos Contratos de Locação ou, ainda, a estimativas de 
+despesas referentes a contratos com outros locadores/imóveis, que possam vir a ser firmados no 
+futuro. 
+ 
+3.2.1.11. 
+Para fins de esclarecimento quanto à destinação referente às despesas de pagamento 
+de aluguéis que foram ou serão destinadas para os Empreendimentos Lastro: 
+ 
+(i) 
+conforme disposto na Cláusula 3.2.1.10 acima, as características dos referidos Contratos de 
+Locação estão especificados na Tabela 4 do Anexo I deste Termo de Securitização, 
+contendo, no mínimo, a identificação dos valores envolvidos, o detalhamento das despesas, 
+a especificação individualizada dos Empreendimentos Lastro vinculados a cada Contrato 
+de Locação (restando clara a vinculação entre os Contratos de Locação e os respectivos 
+Empreendimentos Lastro), e a equiparação entre despesa e lastro; 
+ 
+(ii) 
+as Letras Financeiras representam Créditos Imobiliários devidos pelo Devedor 
+independentemente de qualquer evento futuro, sendo certo que os montantes a serem 
+destinados para pagamento ou reembolso dos aluguéis são limitados ao valor e à duração 
+dos Contratos de Locação em vigor, não constando deles, nos termos da Cláusula 3.2.1.10 
+acima, valores referentes a potenciais aditamentos e/ou renovações destes contratos ou, 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+42 
+ 
+ 
+ainda, a estimativas de despesas referentes a contratos com outros locadores/imóveis que 
+possam vir a ser firmados no futuro; 
+ 
+(iii) 
+os Contratos de Locação, e respectivos pagamentos das locações, referentes aos 
+Empreendimentos Lastro serão objeto de verificação pelo Agente Fiduciário, ao qual 
+deverão ser apresentados comprovantes de pagamentos e demais documentos que 
+comprovem tais despesas; 
+ 
+(iv) 
+estão sendo estritamente observados os subitens “i” a “ix” do item 2.4.1 do Ofício-Circular 
+nº 1/2021-CVM/SRE, de 1º de março de 2021;  
+ 
+(v) 
+todos os Contratos de Locação foram celebrados anteriormente à emissão dos CRI, 
+caracterizando relações previamente constituídas; e 
+ 
+(vi) 
+o Devedor assinará declaração certificando que as partes locadoras dos Contratos de 
+Locação não são do mesmo Grupo Econômico das partes locatárias. 
+ 
+3.2.2. 
+O Devedor declarou, no âmbito dos Instrumentos de Emissão, ter encaminhado ao 
+Agente Fiduciário os Contratos de Locação e os comprovantes de pagamento dos aluguéis, 
+conforme o caso, e outros documentos que comprovam os desembolsos realizados e justificam os 
+reembolsos de gastos e despesas de natureza imobiliária em relação aos Empreendimentos 
+Reembolso, observado o limite de 24 (vinte e quatro) meses que antecederem a data de 
+encerramento da Oferta dos CRI. Com base em referida documentação, o Agente Fiduciário 
+verificou, em data anterior à data de assinatura deste Termo de Securitização, os documentos 
+encaminhados para comprovar os valores da presente Emissão das Letras Financeiras destinados 
+para o Reembolso, comprovando o total de R$62.234.338,70 (sessenta e dois milhões, duzentos e 
+trinta e quatro mil, trezentos e trinta e oito reais e sessenta centavos. 
+ 
+3.2.3. 
+Sem prejuízo do disposto acima, a Securitizadora ou o Agente Fiduciário poderão, 
+a qualquer tempo, solicitar ao Devedor quaisquer documentos (contratos, notas fiscais, faturas, 
+recibos, dentre outros) e informações necessárias relacionadas ao Reembolso, devendo tais 
+documentos serem disponibilizados pelo Devedor em até 10 (dez) Dias Úteis contados da 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+43 
+ 
+ 
+respectiva solicitação da Securitizadora e/ou do Agente Fiduciário, desde que com a devida 
+justificativa, ou em prazo inferior, se assim solicitado pela autoridade competente.  
+ 
+3.2.4. 
+Caso os documentos referidos na Cláusula 3.2.5 acima sejam solicitados por 
+autoridades em prazo inferior ao mencionado acima, o Devedor deverá disponibilizar tais 
+documentos e informações ora referidos em prazo menor do que o solicitado por tal autoridade, de 
+modo a possibilitar o cumprimento tempestivo pela Securitizadora e/ou pelo Agente Fiduciário de 
+quaisquer solicitações efetuadas por autoridades ou órgãos reguladores, regulamentos, leis ou 
+determinações judiciais, administrativas e/ou arbitrais. 
+ 
+3.2.5. 
+Tendo em vista que a presente Emissão faz parte da operação de securitização, o 
+Devedor deverá prestar contas, ao Agente Fiduciário, sobre a destinação dos recursos obtidos com 
+a Emissão aplicados aos Empreendimentos Destinação, conforme descrito nesta Cláusula 3, 
+exclusivamente, por meio da apresentação de relatório de comprovação de aplicação dos recursos 
+captados por meio das Letras Financeiras, nos termos do Anexo IV dos Instrumentos de Emissão 
+(“Relatório de Verificação”), informando o valor total dos recursos oriundos da Emissão 
+efetivamente destinado pelo Devedor para cada um dos Empreendimentos Destinação durante o 
+Período de Verificação (conforme definido abaixo) imediatamente anterior à data do respectivo 
+Relatório de Verificação, acompanhado, conforme o caso, de cópia de notas fiscais, dos 
+comprovantes de pagamento dos aluguéis, conforme o caso, e/ou outros documentos 
+comprobatórios que o Agente Fiduciário julgar necessários para acompanhamento da utilização 
+dos recursos (“Documentos Comprobatórios”), a cada 6 (seis) meses a contar da Data de Emissão 
+(“Período de Verificação”), até a Data de Vencimento das Letras Financeiras e, consequentemente, 
+a Data de Vencimento dos CRI ou até que se comprove a aplicação da totalidade dos recursos 
+obtidos, o que ocorrer primeiro. Em qualquer caso aqui previsto, o Agente Fiduciário e a 
+Securitizadora deverão tratar todas e quaisquer informações recebidas nos termos deste item em 
+caráter sigiloso (sem prejuízo de disponibilizar as informações para os Titulares dos CRI, se 
+solicitado de forma justificada e mediante comunicação prévia à Securitizadora, que, por sua vez, 
+comunicará ao Devedor, e/ou autoridades competentes, se solicitado, e sem prejuízo das 
+informações que devem ser disponibilizadas em função dos normativos aplicáveis), com o fim 
+exclusivo de verificar o cumprimento da destinação de recursos aqui estabelecida.  
+ 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+44 
+ 
+ 
+3.2.6. 
+O Agente Fiduciário, no âmbito da operação de securitização, deverá verificar, 
+semestralmente, no prazo de até 10 (dez) Dias úteis contados do recebimento de cada Relatório de 
+Verificação, observado o disposto na Cláusula 3.2.1 acima, ou até a comprovação da aplicação 
+integral dos recursos oriundos da Emissão, conforme o caso, o efetivo direcionamento de todos os 
+recursos obtidos por meio da presente Emissão na forma acima prevista, a partir, exclusivamente, 
+do Relatório de Verificação, bem como das demais informações e/ou documentos fornecidos nos 
+termos da Cláusula 3.2.7 acima. Adicionalmente, o Agente Fiduciário deverá envidar os seus 
+melhores esforços para obter os Documentos Comprobatórios que julgar necessários a fim de 
+proceder com a verificação da destinação dos recursos da Oferta. 
+ 
+3.2.7. 
+Uma vez atingido o valor da destinação dos recursos das Letras Financeiras, que 
+será verificado pelo Agente Fiduciário, nos termos da Cláusula 3.2.7 e observados os critérios 
+constantes do relatório cujo modelo consta como Anexo IV dos Instrumentos de Emissão, o 
+Devedor e o Agente Fiduciário, no âmbito da operação de securitização, ficarão desobrigados com 
+relação às comprovações de que trata a Cláusula 3.2.7 acima, exceto se em razão de determinação 
+de autoridades ou atendimento a normas for necessária qualquer comprovação adicional. 
+ 
+3.2.8. 
+Mediante o recebimento do Relatório de Verificação e dos Documentos 
+Comprobatórios, o Agente Fiduciário será responsável por verificar, com base, exclusivamente, no 
+Relatório de Verificação, o cumprimento das obrigações de destinação dos recursos assumidas pelo 
+Devedor na forma acima prevista. 
+ 
+3.2.9. 
+O Agente Fiduciário assumirá que as informações, o Relatório de Verificação e os 
+Documentos Comprobatórios encaminhados pelo Devedor ao Agente Fiduciário para fins da 
+comprovação da destinação dos recursos são verídicos e não foram objeto de fraude ou adulteração, 
+não sendo o Agente Fiduciário responsável por verificar a suficiência, validade, qualidade, 
+veracidade ou completude do Relatório de Verificação e dos Documentos Comprobatórios ou, 
+ainda, em qualquer outro documento que lhes seja enviado com o fim de complementar, esclarecer, 
+retificar ou ratificar as informações. 
+ 
+3.2.10. 
+O Devedor se obrigou, nos termos dos Instrumentos de Emissão, a destinar todo o 
+valor relativo aos recursos decorrentes da emissão das Letras Financeiras na forma acima 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+45 
+ 
+ 
+estabelecida, cabendo ao Agente Fiduciário acompanhar a destinação de tais recursos, 
+exclusivamente, conforme estabelecido nesta Cláusula 3. 
+ 
+3.2.11. 
+O Devedor se obrigou, nos termos dos Instrumentos de Emissão, em caráter 
+irrevogável e irretratável, a indenizar a Securitizadora, o Agente Fiduciário e os Titulares dos CRI 
+por todos e quaisquer prejuízos, danos, perdas, custos e/ou despesas (incluindo custas judiciais e 
+honorários advocatícios) que vierem a, comprovadamente, incorrer em decorrência da utilização 
+dos recursos oriundos das Letras Financeiras de forma diversa da estabelecida nesta Cláusula 3 e 
+na Cláusula 4 dos Instrumentos de Emissão. 
+ 
+3.2.2 
+O Devedor será o responsável pela custódia e guarda de todos e quaisquer 
+Documentos Comprobatórios, de forma a comprovar a utilização dos recursos relativos às Letras 
+Financeiras, nos termos desta Cláusula 3. 
+ 
+3.2.3 
+As tabelas descritas nas Cláusulas acima foram inseridas através de link, e serão 
+elaborados aditamentos para sua inclusão textual, previamente à integralização dos CRI, 
+independentemente de aprovação Titulares dos CRI reunidos em Assembleia Especial, aprovação 
+societária da Securitizadora e/ou do Devedor. 
+ 
+3.3 
+Vinculação dos Pagamentos: Os Créditos do Patrimônio Separado e todos e 
+quaisquer recursos a eles relativos serão expressamente vinculados aos CRI por força do Regime 
+Fiduciário constituído pela Emissora, em conformidade com este Termo de Securitização, não 
+estando sujeitos a qualquer tipo de retenção, desconto ou compensação com ou em decorrência de 
+outras obrigações do Devedor e/ou da Emissora até a data de resgate dos CRI, exceto pelos 
+eventuais tributos sobre eles aplicáveis, e pagamento integral dos valores devidos aos Titulares dos 
+CRI. Neste sentido, os Créditos do Patrimônio Separado, conforme aplicável: 
+ 
+(i) 
+constituirão, no âmbito do presente Termo de Securitização, Patrimônio Separado, não se 
+confundindo com o patrimônio comum da Emissora em nenhuma hipótese; 
+ 
+(ii) 
+permanecerão segregados do patrimônio comum da Emissora no Patrimônio Separado até 
+o pagamento integral da totalidade dos CRI; 
+ 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+46 
+ 
+ 
+(iii) 
+destinam-se exclusivamente, em sua integralidade, ao pagamento do Preço da 
+Integralização das Letras Financeiras e dos valores devidos aos Titulares dos CRI, 
+observados os descontos relativos às Despesas;  
+ 
+(iv) 
+estão isentos de qualquer ação ou execução promovida por credores da Emissora, não 
+podendo ser utilizados na prestação de garantias, nem ser excutidos por quaisquer credores 
+da Emissora, por mais privilegiados que sejam, observados os fatores de risco previstos nos 
+Prospectos; e 
+ 
+(v) 
+somente respondem pelas obrigações decorrentes dos CRI a que estão vinculados, conforme 
+previsto neste Termo. 
+ 
+4 
+ATUALIZAÇÃO MONETÁRIA DOS CRI, REMUNERAÇÃO DOS CRI E 
+PAGAMENTO DA REMUNERAÇÃO DOS CRI  
+ 
+4.1 
+Atualização Monetária dos CRI. O Valor Nominal Unitário dos CRI não será atualizado 
+monetariamente. 
+ 
+4.2 
+Remuneração dos CRI: sobre o Valor Nominal Unitário dos CRI incidirão juros 
+remuneratórios correspondentes a um determinado percentual, equivalente a variação acumulada 
+de 100% (cem por cento) das taxas médias diárias dos DI – Depósitos Interfinanceiros de um dia, 
+“over extra-grupo”, expressas na forma percentual ao ano, base 252 (duzentos e cinquenta e dois) 
+Dias Úteis, calculadas e divulgadas diariamente pela B3, no informativo diário disponível em sua 
+página na Internet (http://www.b3.com.br) (“Taxa DI”), acrescida exponencialmente de sobretaxa 
+(spread), a ser definida no Procedimento de Bookbuilding, a ser realizado no âmbito da Oferta dos 
+CRI e, em qualquer caso, limitada a: (i) até 1,50% (um inteiro e cinquenta centésimos por cento) 
+ao ano, base 252 (duzentos e cinquenta e dois) Dias Úteis para os CRI 1ª Série; e (ii) até 2,85% 
+(dois inteiros e oitenta e cinco centésimos por cento) ao ano, base 252 (duzentos e cinquenta e dois) 
+Dias Úteis para os CRI 2ª Série. A Remuneração dos CRI será calculada de forma exponencial e 
+cumulativa pro rata temporis, por Dias Úteis decorridos, com base em um ano de 252 (duzentos e 
+cinquenta e dois) Dias Úteis, desde a primeira Data de Integralização (inclusive) até a data do 
+efetivo pagamento (exclusive). A Remuneração dos CRI será calculada de acordo com a seguinte 
+fórmula, observados os critérios de cálculo definidos no caderno de fórmulas da B3:  
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+47 
+ 
+ 
+ 
+𝐽= 𝑉𝑁𝑒 𝑥 (𝐹𝑎𝑡𝑜𝑟 𝐽𝑢𝑟𝑜𝑠−1) 
+ 
+onde: 
+ 
+J = Valor unitário da Remuneração dos CRI devida ao final de cada Período de Capitalização, 
+calculado com 8 (oito) casas decimais, sem arredondamento;  
+ 
+VNe = o Valor Nominal Unitário dos CRI calculado com 8 (oito) casas decimais, sem 
+arredondamento; e 
+ 
+Fator Juros = Fator de juros calculado com 9 (nove) casas decimais, com arredondamento, apurado 
+da seguinte forma: 
+ 
+FatorJuros = (FatorDI x FatorSpread) 
+ 
+onde: 
+ 
+Fator DI = produtório das Taxas DI, desde a primeira Data de Integralização ou Data de Pagamento 
+da Remuneração dos CRI imediatamente anterior, conforme o caso, até a data de cálculo, exclusive, 
+calculado com 8 (oito) casas decimais, com arredondamento, apurado da seguinte forma:  
+ 
+𝐹𝑎𝑡𝑜𝑟 𝐷𝐼= ∏(1 + 𝑇𝐷𝐼𝑘 ) 
+𝑛
+𝑘=1
+ 
+ 
+onde: 
+ 
+n = número total de Taxas DI, consideradas para cálculo da Remuneração dos CRI; 
+ 
+k = número de ordem das Taxas DI, variando de 1 (um) até n; e 
+ 
+TDIk = Taxa DI de ordem k, expressa ao dia, calculada com 8 (oito) casas decimais, com 
+arredondamento, apurada da seguinte forma: 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+48 
+ 
+ 
+ 
+𝑇𝐷𝐼𝑘= (𝐷𝐼𝑘
+100 + 1)
+1
+252 −1 
+ 
+onde: 
+ 
+Dik = Taxa DI de ordem k, divulgada pela B3. Para aplicação da DIk, será sempre considerada a 
+Taxa DI divulgada no 2º (segundo) Dia Útil que antecede à data de cálculo; 
+ 
+k = número de ordem das Taxa DI, variando de 1 (um) até n. 
+ 
+FatorSpread = sobretaxa de juros fixos calculada com 9 (nove) casas decimais, com 
+arredondamento, conforme fórmula abaixo: 
+ 
+ 
+ 
+ 
+onde: 
+ 
+Spread = a ser definido no Procedimento de Bookbuilding, informado com 4 (quatro) casas 
+decimais e, em qualquer caso, limitado a: (i) 1,5000 para os CRI 1ª Série; e (ii) 2,8500 para os CRI 
+2ª Série 
+ 
+DP = Número de Dias Úteis entre a primeira Data de Integralização ou Data de Pagamento da 
+Remuneração dos CRI imediatamente anterior, conforme o caso, e a data de cálculo, sendo “DP” 
+um número inteiro. 
+ 
+Observações: 
+ 
+(i) 
+efetua-se o produtório dos fatores diários (1 + TDIk), sendo que a cada fator diário 
+acumulado, trunca-se o resultado com 16 (dezesseis) casas decimais, aplicando-se o 
+próximo fator diário, e assim por diante até o último considerado; 
+ 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+49 
+ 
+ 
+(ii) 
+a Taxa DI deverá ser utilizada considerando idêntico número de casas decimais divulgado 
+pela entidade responsável pelo seu cálculo; 
+ 
+(iii) 
+uma a vez os fatores estando acumulados, considera-se o fator resultante “Fator DI” com 8 
+(oito) casas decimais, com arredondamento; e 
+ 
+(iv) 
+para efeito de cálculo da TDIk, será considerada a Taxa DI, divulgada com 2 (dois) Dias 
+Úteis de defasagem da data de cálculo. Para fins de exemplo, para cálculo da Remuneração 
+dos CRI no dia 28 (vinte e oito), será considerada a Taxa DI divulgada no dia 26 (vinte e 
+seis), considerando que os dias decorridos entre o dia 26 (vinte e seis), 27 (vinte e sete) e 
+28 (vinte e oito) são todos Dias Úteis. 
+ 
+4.2.2 
+Define-se “Período de Capitalização” como sendo o intervalo de tempo em Dias 
+Úteis que se inicia: (i) no primeiro Período de Capitalização, a partir da primeira Data de 
+Integralização (inclusive) e termina na primeira Data de Pagamento da Remuneração (exclusive); 
+e (ii) nos demais Períodos de Capitalização, a partir da Data de Pagamento da Remuneração 
+imediatamente anterior e termina na Data de Pagamento da Remuneração em questão (exclusive)ou 
+na última Data de Vencimento (exclusive).  Cada Período de Capitalização sucede o anterior sem 
+solução de continuidade, até a Data de Vencimento. 
+ 
+4.2.3 
+Indisponibilidade da Taxa DI. Se, quando do cálculo de quaisquer obrigações 
+pecuniárias relativas aos CRI previstas neste Termo de Securitização, a Taxa DI não estiver 
+disponível, será utilizado, em sua substituição, o percentual correspondente à última Taxa DI 
+divulgada oficialmente até a data do cálculo, não sendo devidas quaisquer compensações 
+financeiras, multas ou penalidades entre a Emissora, o Devedor e/ou os respectivos Titulares dos 
+CRI, quando da divulgação posterior da Taxa DI. 
+ 
+4.2.4 
+Na hipótese de extinção, limitação e/ou não divulgação da Taxa DI por mais de 10 
+(dez) dias consecutivos após a data esperada para sua apuração e/ou divulgação, ou no caso de 
+impossibilidade de aplicação da Taxa DI às Letras Financeiras ou aos CRI por proibição legal ou 
+judicial, será utilizado o novo parâmetro legalmente estabelecido ou determinado pelo CMN ou 
+pelo BACEN em substituição à Taxa DI. Caso não haja um novo parâmetro legalmente 
+estabelecido ou determinado pelo CMN ou pelo BACEN, deverá ser utilizada a Taxa SELIC 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+50 
+ 
+ 
+aplicável à época de tal verificação, sendo que na hipótese de extinção, limitação e/ou não 
+divulgação da Taxa SELIC por mais de 10 (dez) dias consecutivos após a data esperada para sua 
+apuração e/ou divulgação, ou no caso de impossibilidade de aplicação da Taxa SELIC às Letras 
+Financeiras por proibição legal ou judicial, a Securitizadora, no prazo de até 5 (cinco) dias contados 
+da data de término do prazo de 10 (dez) dias consecutivos ou da data de extinção da Taxa SELIC 
+ou da data da proibição legal ou judicial, conforme o caso, convocar Assembleia Especial para 
+deliberar, em comum acordo com o Devedor e observada a regulamentação aplicável, sobre o novo 
+parâmetro de Remuneração dos CRI a ser aplicado, parâmetro este que deverá preservar o valor 
+real e os mesmos níveis, respectivamente, da Remuneração (“Remuneração Substitutiva”). Até o 
+momento da definição da Remuneração Substitutiva, será utilizada a última Taxa DI divulgada 
+oficialmente, calculada pro rata temporis, não sendo devidas quaisquer compensações entre o 
+Devedor, a Emissora e/ou os Titulares dos CRI quando da deliberação do novo parâmetro de 
+Remuneração dos CRI. Caso a Taxa DI ou a Taxa SELIC, conforme o caso, volte a ser divulgada 
+antes da realização da Assembleia Especial prevista acima, referida assembleia de Titulares dos 
+CRI não será realizada, ressalvada a hipótese de impossibilidade de aplicação da Taxa DI ou da 
+Taxa SELIC, conforme o caso, por proibição legal ou judicial, e a Taxa DI ou a Taxa SELIC, 
+conforme o caso, a partir da data de sua divulgação, passará a ser novamente utilizada para o cálculo 
+de quaisquer obrigações pecuniárias relativas aos CRI previstas neste Termo de Securitização. 
+Caso, na Assembleia Especial prevista acima, não haja acordo sobre a nova remuneração dos CRI 
+e, consequentemente das Letras Financeiras, entre o Devedor e Titulares dos CRI representando, 
+no mínimo, 2/3 (dois terços) dos CRI em Circulação que representem 50% (cinquenta por cento) 
+mais 1 (um) do patrimônio separado (conforme artigo 30 da Resolução CVM 60) ou não haja 
+quórum de instalação, em segunda convocação, ou de deliberação, aplicar-se-á o disposto abaixo: 
+ 
+(i) 
+caso, nos termos das disposições legais e regulamentares aplicáveis, seja permitido ao 
+Devedor pagar antecipadamente a totalidade das Letras Financeiras e, consequentemente, 
+dos CRI, o Devedor obriga-se desde já a pagar antecipadamente a totalidade das Letras 
+Financeiras, consequentemente, dos CRI, no prazo de até 30 (trinta) dias contados da data 
+da realização da Assembleia Especial prevista acima, da data em que deveria ter sido 
+realizada a assembleia de Titulares dos CRI, caso não haja quórum de instalação e/ou 
+deliberação em segunda convocação, ou na Data de Vencimento, o que ocorrer primeiro, 
+pelo Valor Nominal Unitário dos CRI, acrescido, da Remuneração calculadas pro rata 
+temporis, desde a Data de Integralização (inclusive) até a data do efetivo pagamento 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+51 
+ 
+ 
+(exclusive) e Encargos Moratórios (conforme abaixo definido) se for o caso, sem qualquer 
+prêmio ou penalidade, caso em que, quando do cálculo de quaisquer obrigações pecuniárias 
+relativas aos CRI previstas neste Termo, será utilizado o percentual correspondente à última 
+Taxa DI ou Taxa SELIC, conforme aplicável, divulgada oficialmente; ou 
+ 
+(ii) 
+caso, nos termos das disposições legais e regulamentares aplicáveis, não seja permitido ao 
+Devedor pagar antecipadamente a totalidade das Letras Financeiras e, consequentemente, 
+dos CRI, quando do cálculo de quaisquer obrigações pecuniárias relativas aos CRI previstas 
+neste Termo de Securitização, será utilizada a última Taxa DI ou Taxa SELIC, conforme 
+aplicável, divulgada oficialmente até a ocorrência do disposto no item (i) acima. 
+ 
+4.3 
+Pagamento da Remuneração dos CRI 1ª Série: Nos termos previstos neste Termo, 
+a Remuneração dos CRI 1ª Série será paga em uma única data, na Data de Vencimento dos CRI 1ª 
+Série. 
+ 
+4.4 
+Pagamento da Remuneração dos CRI 2ª Série: Nos termos previstos neste Termo, 
+a Remuneração dos CRI 2ª Série será paga nas datas indicadas no Anexo III. 
+ 
+4.5 
+Amortização do Valor Nominal Unitário dos CRI: Nos termos previstos neste 
+Termo, os CRI serão amortizados em uma única data, na Data de Vencimento dos CRI. Os valores 
+devidos a título de amortização do Valor Nominal Unitário serão calculados de acordo com a 
+seguinte fórmula: 
+ 
+𝐴𝑀𝑖=𝑉𝑁e 𝑥 𝑇𝐴𝑖 
+ 
+Onde:  
+ 
+AMi = Valor unitário da i-ésima parcela de amortização. Valor em reais, calculado com 8 (oito) 
+casas decimais, sem arredondamento;  
+ 
+VNe = Conforme acima definido; 
+ 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+52 
+ 
+ 
+TAi = Taxa de Amortização i-ésima, expressa em percentual, com 4 (quatro) casas decimais, de 
+acordo com o Anexo III deste Termo de Securitização. 
+ 
+4.6 
+Resgate Antecipado Facultativo. 
+  
+4.6.1 
+CRI 1ª Série. Os CRI 1ª Série não estão sujeitos a resgate antecipado. 
+ 
+4.6.2 
+CRI 2ª Série. O Devedor poderá, voluntariamente, realizar o resgate antecipado, 
+parcial ou total, das Letras Financeiras Subordinadas, nas datas abaixo indicadas. Em caso de 
+resgate antecipado, pelo Devedor, das Letras Financeiras Subordinadas, a Emissora deverá resgatar 
+os CRI 2ª Série (“Resgate Antecipado 2ª Série”), desde que seja respeitado o prazo de 5 (cinco) 
+anos entre a Data de Emissão e data do Resgate Antecipado 2ª Série, nos termos do artigo 21 da 
+Resolução CMN 4.955.  
+ 
+Número de da Data de Resgate Antecipado 
+Datas de Resgate Antecipado 
+1 
+26/03/2029 
+2 
+26/03/2030 
+3 
+26/03/2031 
+4 
+24/03/2032 
+5 
+24/03/2033 
+ 
+4.6.2.1 
+Valor de Resgate Antecipado Facultativo. O valor a ser pago aos Investidores, a 
+título de Resgate Antecipado 2ª Série será equivalente (i) ao Valor Nominal Unitário dos CRI 2ª 
+Série, conforme o caso, acrescido (ii) da Remuneração dos CRI 2ª Série, calculada pro rata 
+temporis, desde a primeira Data de Integralização ou desde a Data de Pagamento da Remuneração 
+dos CRI 2ª Série imediatamente anterior (inclusive), conforme o caso, até a data do Resgate 
+Antecipado 2ª Série (exclusive); e (iii) dos Encargos Moratórios e de quaisquer obrigações 
+pecuniárias e outros acréscimos referentes aos CRI 2ª Série, devidos e não pagos até a data do 
+Resgate Antecipado 2ª Série, se houver (“Valor de Resgate Antecipado Facultativo”). Para fins de 
+clareza, o Resgate Antecipado 2ª Série ocorrerá na integralidade dos CRI 2ª Série.  
+ 
+4.6.2.2 
+Os CRI resgatados pela Emissora serão obrigatoriamente cancelados. A Emissora 
+comunicará aos Titulares dos CRI sobre o Resgate Antecipado 2ª Série mediante publicação de 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+53 
+ 
+ 
+comunicado no website da Emissora e por meio do sistema de envio de Informações Periódicas e 
+Eventuais da CVM, com antecedência mínima de 3 (três) Dias Úteis do respectivo pagamento, 
+provendo as informações consideradas relevantes pela Emissora para conhecimento dos Titulares 
+dos CRI. Na mesma data acima, a Emissora comunicará ao Agente Fiduciário e à B3 sobre o 
+Resgate Antecipado 2ª Série. 
+ 
+4.7 
+Repactuação Programada: Não haverá repactuação programada.  
+ 
+4.8 
+Amortização Antecipada Facultativa: A Emissora não poderá, voluntariamente, 
+realizar a amortização antecipada de qualquer dos CRI. 
+ 
+4.9 
+Direito ao Recebimento dos Pagamentos: Farão jus ao recebimento de qualquer valor 
+devido aos Titulares dos CRI nos termos deste Termo aqueles que forem Titulares dos CRI no 
+encerramento do Dia Útil imediatamente anterior à respectiva data de pagamento. 
+ 
+5 
+PAGAMENTOS DOS CRÉDITOS IMOBILIÁRIOS 
+ 
+5.1 
+Pagamentos: Os pagamentos dos Créditos Imobiliários serão depositados 
+diretamente na Conta do Patrimônio Separado. Conforme definido neste Termo de Securitização e 
+nos Instrumentos de Emissão, quaisquer recursos relativos aos Créditos Imobiliários, ao 
+cumprimento das obrigações pecuniárias assumidas pelo Devedor, nos termos deste Termo de 
+Securitização e dos Instrumentos de Emissão, serão depositados até no máximo 1 (um) Dia Útil 
+antes da respectiva Data de Pagamento da Remuneração. Caso a Emissora não recepcione os 
+recursos na Conta do Patrimônio Separado até a referida data, esta não será capaz de 
+operacionalizar, via Banco Liquidante e Escriturador, o pagamento dos recursos devidos aos 
+Titulares dos CRI, devidos por força deste Termo de Securitização. Neste caso, a Emissora estará 
+isenta de quaisquer penalidades e descumprimento de obrigações a ela imputadas e o Devedor será 
+responsabilizado pelo não cumprimento destas obrigações pecuniárias.  
+ 
+6 
+FORMA DE DISTRIBUIÇÃO DOS CRI 
+ 
+6.1. 
+Plano de Distribuição. A Oferta será conduzida pelo Coordenador Líder conforme 
+plano de distribuição elaborado nos termos do artigo 49 da Resolução CVM 160 e previsto no 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+54 
+ 
+ 
+Contrato de Distribuição (“Plano de Distribuição”), não havendo qualquer limitação em relação à 
+quantidade de Investidores acessados pelo Coordenador Líder, sendo possível, ainda, a subscrição 
+dos CRI por qualquer número de Investidores.  
+ 
+6.1.1. 
+A Oferta será destinada exclusivamente aos Investidores. 
+ 
+6.1.2. 
+Observadas as disposições da regulamentação aplicável, as Instituições 
+Participantes da Oferta realizarão a distribuição pública dos CRI de forma a assegurar que o 
+tratamento conferido aos Investidores seja equitativo.  
+ 
+6.1.3. 
+As Instituições Participantes da Oferta deverão verificar a adequação do 
+investimento ao perfil de risco de seus respectivos clientes, nos termos da regulamentação da CVM 
+que dispõe sobre o dever de verificação da adequação dos produtos, serviços e operações ao perfil 
+do cliente, e, adicionalmente, deverão diligenciar para verificar se os Investidores por eles 
+acessados podem adquirir os CRI ou se há restrições que impeçam tais Investidores de participar 
+da Oferta.  
+ 
+6.1.4. 
+O Coordenador Líder deve garantir (i) o recebimento prévio, pelos Participantes 
+Especiais, dos Documentos da Operação, inclusive dos Prospectos para leitura obrigatória; e (ii) 
+que eventuais dúvidas possam ser esclarecidas por pessoa designada tempestivamente pelo 
+Coordenador Líder para tal fim. 
+ 
+6.2. 
+Oferta a Mercado. Nos termos do artigo 57 da Resolução CVM 160, o Coordenador 
+Líder da Oferta realizará esforços de venda dos CRI a partir da data de divulgação do Aviso ao 
+Mercado, nos termos da Resolução CVM 160 e do Prospecto Preliminar nos Meios de Divulgação 
+(“Oferta a Mercado”). Simultaneamente à divulgação do Aviso ao Mercado, o Coordenador Líder 
+deverá encaminhar à SRE e às entidades administradoras de mercado organizado no qual os CRI 
+sejam admitidos à negociação, versão eletrônica do Aviso ao Mercado e do Prospecto Preliminar, 
+sem quaisquer restrições para sua cópia e em formato digital que permita a busca de palavras e 
+termos. 
+ 
+6.2.1. 
+As divulgações requeridas pela Resolução CVM 160 devem ser feitas, com destaque 
+e sem restrições de acesso, na página da rede mundial de computadores: (i) da Emissora; (ii) do 
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+55 
+ 
+ 
+Coordenador Líder; (iii) da B3; e (iv) da CVM. Adicionalmente, a critério do Coordenador Líder, a 
+divulgação poderá ser feita em quaisquer outros meios que entender necessários para atender os 
+fins da Oferta, observados os termos da Resolução CVM 160 (“Meios de Divulgação”). 
+ 
+6.3. 
+Publicidade da Oferta. Após o início da Oferta a Mercado, é permitido, à Emissora 
+e às Instituições Participantes da Oferta dar ampla publicidade à Oferta, inclusive por meio da 
+disseminação do Prospecto Preliminar, da Lâmina, de material de caráter explicativo e educacional, 
+de material publicitário, de apresentação a potenciais Investidores e entrevistas na mídia, 
+observados os critérios de consistência, linguagem e qualidade previstos no artigo 12 da Resolução 
+CVM 160. 
+ 
+6.3.1. 
+O Prospecto Preliminar deverá ser disponibilizado nos Meios de Divulgação até o 
+5º (quinto) Dia Útil à data de início do Período de Recebimento de Ordens de Investimento, 
+conforme definido no Prospecto Preliminar. 
+ 
+6.3.2. 
+Os materiais publicitários e/ou documentos de suporte às apresentações para 
+potenciais Investidores eventualmente utilizados no âmbito da Oferta, após o início da Oferta a 
+Mercado, deverão ser encaminhados à CVM em até 1 (um) Dia Útil contado da sua utilização, nos 
+termos do artigo 12, parágrafo 6º, da Resolução CVM 160. 
+ 
+6.4. 
+Coleta de Intenções de Investimento. Será adotado Procedimento de Bookbuilding, 
+pelo Coordenador Líder, com a finalidade de definir (i) taxa final da remuneração dos CRI (e, 
+consequentemente, das Letras Financeiras); (ii) a demanda da emissão dos CRI (e, 
+consequentemente, das Letras Financeiras), observada a possibilidade de Distribuição Parcial; e 
+(iii) a quantidade de CRI a ser alocada em cada série. 
+ 
+6.5. 
+Ao final do Procedimento de Bookbuilding, os Instrumentos de Emissão, a Escritura 
+de Emissão de CCI e este Termo de Securitização serão aditados para ratificação do seu resultado, 
+sem necessidade de nova deliberação societária do Devedor, aprovação da Securitizadora ou 
+aprovação por Assembleia Especial de Titulares dos CRI. 
+  
+6.5.1. 
+O resultado do Procedimento de Bookbuilding será divulgado nos Meios de 
+Divulgação aplicáveis em até 1 (um) Dia Útil.  
+Clicksign 75fb51e5-5fd6-4893-8ce6-3a97494f6516
+
+ 
+ 
+56 
+ 
+ 
+ 
+6.5.2. 
+No Procedimento de Bookbuilding, para a apuração das taxas finais da Remuneração 
+dos CRI, serão atendidos as Ordens de Investimento (conforme definido abaixo) que indicarem as 
+menores taxas de Remuneração dos CRI, adicionando-se as Ordens de Investimento que indicarem 
+taxas imediatamente superiores (observada a Taxa Teto dos CRI), até que seja atingida a taxa final 
+da Remuneração dos CRI, que será a taxa fixada para a Remuneração dos CRI, aplicável a todos 
+os Investidores (“Procedimento de Precificação”). Caso, na data do Procedimento de Bookbuilding, 
+seja verificado que o total de CRI objeto das Ordens de Investimento recebidos pelas Instituições 
+Participantes da Oferta excedeu a quantidade de CRI inicialmente ofertada, haverá rateio a ser 
+operacionalizado pelo Coordenador Líder, obedecendo o Critério de Rateio descrito abaixo. As 
+Ordens de Investimento canceladas, por qualquer motivo, serão desconsiderados no referido 
+Procedimento de Precificação. Para o Procedimento de Precificação, serão aceitas as Ordens de 
+Investimentos enviadas entre a data de Início do Período de Recebimento das Ordens de 
+Investimento e Encerramento do Período de Recebimento de Ordens de Investimento, conforme 
+indicadas no Prospecto Preliminar. 
+ 
+6.5.3. 
+Os critérios objetivos que presidirão a fixação das taxas finais da Remuneração dos 
+CRI de cada uma das séries, no âmbito do Procedimento de Bookbuilding serão os descritos a 
+seguir: (i) foi estabelecida a Taxa Teto para a Remuneração dos CRI para cada uma das séries, a 
+qual será divulgada ao mercado 

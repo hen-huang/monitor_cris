@@ -1,0 +1,3069 @@
+ 
+ 
+ 
+ 
+ 
+ 
+PRIMEIRO ADITAMENTO AO TERMO DE SECURITIZAÇÃO DE CERTIFICADOS 
+DE RECEBÍVEIS DO AGRONEGÓCIO DA 183ª EMISSÃO, EM SÉRIE ÚNICA, DA 
+OPEA SECURITIZADORA S.A., LASTREADOS EM DIREITOS CREDITÓRIOS DO 
+AGRONEGÓCIO DEVIDOS PELA CENTRAL AÇUCAREIRA SANTO ANTÔNIO S.A. 
+ 
+Pelo presente instrumento particular: 
+ 
+OPEA SECURITIZADORA S.A., companhia securitizadora, com sede na Cidade de 
+São Paulo, Estado de São, Paulo, na Rua Girassol, nº 555, Torre C, parte, Vila 
+Madalena, CEP 05433-001, inscrita no Cadastro Nacional da Pessoa Jurídica do 
+Ministério da Fazenda (“CNPJ”) sob o nº 02.773.542/0001-22, neste ato 
+representada na forma do seu Estatuto Social, na qualidade de administradora do 
+patrimônio separado de sua 183ª (centésima octogésima terceira) emissão de 
+certificados de recebíveis do agronegócio (“Emissora”); e 
+ 
+VÓRTX DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA., 
+instituição financeira com sede na Cidade de São Paulo, Estado de São Paulo, na Rua 
+Gilberto Sabino, nº 215, 4º andar, Pinheiros, CEP 05425-020, inscrita no CNPJ sob o 
+nº 22.610.500/0001-88, neste ato devidamente representada na forma do seu 
+Contrato Social, na qualidade de agente fiduciário, nomeado nos termos do artigo 26 
+da Lei 14.430 e da Resolução CVM 17 (“Agente Fiduciário”). 
+ 
+Sendo a Emissora e o Agente Fiduciário doravante denominados, em conjunto, como 
+“Partes” ou, individualmente, como “Parte”. 
+ 
+CONSIDERANDO QUE: 
+ 
+(i) 
+em 31 de julho de 2025, a Emissora e o Agente Fiduciário celebraram o “Termo 
+de Securitização de Certificados de Recebíveis do Agronegócio da 183ª 
+Emissão, em Série Única, da Opea Securitizadora S.A., lastreados em Direitos 
+Creditórios do Agronegócio devidos pela Central Açucareira Santo Antônio 
+S.A.” (“Termo de Securitização”), conforme aditado, para regular os termos e 
+condições dos certificados de recebíveis do agronegócio, da série única, da 
+183ª (centésima octogésima terceira) emissão da Emissora (“CRA” e 
+“Emissão”, 
+respectivamente), 
+lastreados 
+em 
+direitos 
+creditórios 
+do 
+agronegócio oriundos da “Cédula de Produto Rural com Liquidação Financeira 
+nº 001/2025”, emitida em 31 de julho de 2025 pela CENTRAL AÇUCAREIRA 
+SANTO ANTÔNIO S.A., sociedade por ações, com sede na Cidade de São 
+Luis do Quitunde, Estado de Alagoas, na Usina Santo Antônio, S/N, CEP: 
+57.920-000, inscrita no CNPJ sob o n° 12.718.011/0001-90 (“CPR-F” e 
+“Devedora”, respectivamente), conforme aditada e consolidada em 27 de 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+2 
+março de 2026; 
+ 
+(ii) 
+os Titulares de CRA (conforme definido no Termo de Securitização) 
+aprovaram, na Assembleia Especial de Titulares de CRA (conforme definido no 
+Termo de Securitização) realizada em 27 de março de 2026 (“AEI 
+Reestruturação”), dentre outras deliberações, (a) exclusão da possibilidade 
+de liberação (a.1) do imóvel objeto da matrícula nº 4.648, registrada perante 
+o Cartório de Registro de Imóveis da Comarca de São Luiz do Quitunde, 
+alienado fiduciariamente em benefício da Emissora nos termos do “Contrato 
+de Alienação Fiduciária de Bens Imóveis Localizados na Comarca de São Luís 
+do Quitunde/AL e Outras Avenças” celebrado em 31 de julho de 2025 entre a 
+Devedora e a Emissora, conforme aditado e consolidado em 27 de março de 
+2026 (“Alienação Fiduciária de Imóvel – São Luis do Quitunde”); (a.2) dos 
+equipamentos alienados fiduciariamente em benefício da Emissora nos termos 
+do “Contrato de Alienação Fiduciária de Equipamentos e outras Avenças”, 
+celebrado em 31 de julho de 2025 entre a Devedora e a Emissora, conforme 
+aditado e consolidado em 27 de março de 2026 (“Alienação Fiduciária de 
+Equipamentos”), após o pagamento da 2ª (segunda) parcela de amortização 
+do valor nominal da CPR-F, e, consequentemente, a autorização para exclusão 
+da Cláusula 11.2 da Alienação Fiduciária de Imóvel – São Luis do Quitunde e 
+da Cláusula 9.2 da Alienação Fiduciária de Equipamentos, bem como de 
+quaisquer referências cruzadas a essas disposições nos referidos documentos; 
+(b) alteração do índice financeiro “Dívida Líquida/EBITDA Ajustado ≤ 4,2” 
+constante no item “(xxviii)” da Cláusula 6.2 da CPR-F, bem como no item 
+“(xxvii)” da Cláusula 4.28.2 do Termo de Securitização, para que passe a 
+constar como “Dívida Líquida/EBITDA ≤ 4,2”, com a consequente exclusão do 
+termo definido “EBITDA Ajustado”; e (c) retificação de erro relativo à 
+indicação do número da Conta Vinculada nos Documentos da Operação, visto 
+que o número da conta corrente constava como nº 1285-8, verificando-se 
+erro material, consistente na omissão de um dígito (“2”) em sua composição, 
+para que passe a constar a conta corrente nº 12285-8, agência nº 0001 da 
+Opea Sociedade de Crédito Direto S.A. (nº 535), nos termos do “Contrato de 
+Prestação de Serviços de Administração de Conta Escrow e Outras Avenças”, 
+celebrado em 31 de julho de 2025 entre a Devedora, a Emissora e a OPEA 
+SOCIEDADE DE CRÉDITO DIRETO S.A., inscrita no CNPJ sob o nº 
+39.519.944/0001-05; e 
+ 
+(iii) 
+as Partes dispuseram do tempo e condições adequadas para a avaliação e 
+discussão de todas as cláusulas constantes deste instrumento, cuja celebração 
+é pautada pelos princípios da probidade e boa-fé, declarando ter pleno 
+conhecimento acerca dos termos e condições aqui previstas. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+3 
+ 
+RESOLVEM as Partes, pelo presente instrumento e na melhor forma de direito, 
+celebrar o presente “Primeiro Aditamento ao Termo de Securitização de Certificados 
+de Recebíveis do Agronegócio da 183ª Emissão, em Série Única, da Opea 
+Securitizadora S.A., lastreados em Direitos Creditórios do Agronegócio devidos pela 
+Central Açucareira Santo Antônio S.A.” (“Primeiro Aditamento”), que será regido 
+pelas cláusulas e condições a seguir descritas. 
+ 
+1. 
+DEFINIÇÕES 
+ 
+1.1. 
+Todos os termos iniciados em letras maiúsculas neste Primeiro 
+Aditamento e não expressamente nele definidos terão os mesmos significados a eles 
+atribuídos no Termo de Securitização, bem como quando empregados em qualquer 
+certificado, termo aditivo, termo de adesão ou qualquer outro documento elaborado 
+ou entregue em conformidade com o presente Primeiro Aditamento. As definições 
+que designem o singular incluirão o plural e vice-versa e poderão ser empregadas 
+indistintamente no gênero masculino ou feminino, conforme o caso. 
+ 
+2. 
+ALTERAÇÕES 
+ 
+2.1. 
+Pelo presente Primeiro Aditamento, em virtude das aprovações dos 
+Titulares de CRA no âmbito da AEI Reestruturação, as Partes resolvem alterar o item 
+“(xxvii)” da Cláusula 4.28.2 e a definição de “Conta Vinculada” da Cláusula 1.1, de 
+modo que o Termo de Securitização passará a vigorar, a partir da presente data, 
+conforme a versão consolidada constante no Anexo A deste Primeiro Aditamento.  
+ 
+3. 
+DISPOSIÇÕES GERAIS 
+ 
+3.1. 
+O presente Primeiro Aditamento é firmado em caráter irrevogável e 
+irretratável, obrigando a Emissora e o Agente Fiduciário por si e seus sucessores. 
+ 
+3.2. 
+Caso qualquer das disposições ora aprovadas venha a ser julgada 
+ilegal, inválida ou ineficaz, prevalecerão todas as demais disposições não afetadas 
+por tal julgamento, comprometendo-se as Partes, em boa-fé, a substituírem as 
+disposições afetadas por outras que, na medida do possível, produzam o mesmo 
+efeito. 
+ 
+3.3. 
+O presente Primeiro Aditamento será registrado na B3 em até 1 (um) 
+Dia Útil contado da data de assinatura, nos termos do artigo 26, § 1º da Lei nº 
+14.430, de 3 de agosto de 2022, bem como será enviado à Instituição Custodiante 
+(conforme definida no Termo de Securitização) para fins de custódia em até 1 (um) 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+4 
+Dia Útil contado da data de assinatura. 
+ 
+3.4. 
+As Partes assinam este Primeiro Aditamento por meio eletrônico, sendo 
+consideradas válidas apenas as assinaturas eletrônicas realizadas por meio de 
+certificado digital, validado conforme a Infraestrutura de Chaves Públicas Brasileira 
+ICP-Brasil, nos termos da Medida Provisória n.º 2.200-2, de 24 de agosto de 2001. 
+As Partes reconhecem, de forma irrevogável e irretratável, a autenticidade, validade 
+e a plena eficácia da assinatura por certificado digital, para todos os fins de direito. 
+ 
+3.5. 
+Este Primeiro Aditamento produz efeitos para todas as Partes a partir 
+da data nela indicada, ainda que uma ou mais Partes realizem a assinatura eletrônica 
+em data posterior. Ademais, ainda que alguma das Partes venha a assinar 
+eletronicamente este Primeiro Aditamento em local diverso, o local de celebração 
+deste instrumento é, para todos os fins, a Cidade de São Paulo, Estado de São Paulo, 
+conforme abaixo indicado. Para todos os fins e efeitos de direito, as Partes 
+reconhecem e concordam que suas assinaturas no presente Contrato poderão 
+realizadas por meio eletrônico, constituindo meio idôneo e possuindo a mesma 
+validade e exequibilidade que as assinaturas manuscritas apostas em documento 
+físico. Ainda, nos termos do artigo 10, §1º, da Medida Provisória nº 2.200-2/01, as 
+Partes expressamente concordam em utilizar e reconhecem como válida qualquer 
+forma de comprovação de anuência aos termos ora acordados em formato eletrônico, 
+desde que utilizem certificado digital emitido no padrão ICP – Brasil. 
+ 
+4. 
+LEI APLICÁVEL E FORO DE ELEIÇÃO 
+ 
+4.1. 
+Este Primeiro Aditamento é regido pelas leis da República Federativa 
+do Brasil. 
+ 
+4.2. 
+Fica eleito o foro da comarca da Cidade de São Paulo, Estado de São 
+Paulo, para dirimir quaisquer questões oriundas do presente Primeiro Aditamento, 
+com exclusão de qualquer outro, por mais privilegiado que seja. 
+ 
+E assim, por estarem justas e contratadas, as Partes assinam este Primeiro 
+Aditamento por meio eletrônico, sendo dispensada a assinatura por testemunhas na 
+forma do artigo 784, parágrafo 4° do Código de Processo Civil. 
+ 
+São Paulo, 27 de março de 2026. 
+ 
+(As assinaturas seguem nas páginas seguintes.) 
+ 
+(Restante desta página intencionalmente deixado em branco.) 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+5 
+(Página de Assinaturas do “Primeiro Aditamento ao Termo de Securitização de 
+Certificados de Recebíveis do Agronegócio da 183ª Emissão, em Série Única, da Opea 
+Securitizadora S.A., Lastreados em Direitos Creditórios do Agronegócio devidos pela 
+Central Açucareira Santo Antônio S.A.”, celebrado em 27 de março de 2026) 
+ 
+ 
+OPEA SECURITIZADORA S.A.  
+ 
+ 
+ 
+ 
+ 
+______________________________ 
+______________________________ 
+ 
+ 
+ 
+ 
+VÓRTX DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.  
+ 
+ 
+ 
+ 
+ 
+______________________________ 
+______________________________ 
+ 
+ 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+6 
+ANEXO A – CONSOLIDAÇÃO DO TERMO DE SECURITIZAÇÃO 
+ 
+ 
+TERMO DE SECURITIZAÇÃO DE CERTIFICADOS DE RECEBÍVEIS DO 
+AGRONEGÓCIO DA 183ª EMISSÃO, EM SÉRIE ÚNICA, DA  
+ 
+ 
+ 
+ 
+ 
+ 
+OPEA SECURITIZADORA S.A. 
+ 
+ 
+ 
+ 
+LASTREADOS EM DIREITOS CREDITÓRIOS DO AGRONEGÓCIO DEVIDOS 
+PELA 
+ 
+ 
+ 
+ 
+ 
+CENTRAL AÇUCAREIRA SANTO ANTÔNIO S.A. 
+ 
+ 
+ 
+ 
+Consolidado em 27 de março de 2026 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+7 
+TERMO DE SECURITIZAÇÃO DE CERTIFICADOS DE RECEBÍVEIS DO 
+AGRONEGÓCIO 
+DA 
+183ª 
+EMISSÃO, 
+EM 
+SÉRIE 
+ÚNICA, 
+DA 
+OPEA 
+SECURITIZADORA S.A., LASTREADOS EM DIREITOS CREDITÓRIOS DO 
+AGRONEGÓCIO DEVIDOS PELA CENTRAL AÇUCAREIRA SANTO ANTÔNIO S.A. 
+ 
+Pelo presente instrumento particular: 
+ 
+OPEA SECURITIZADORA S.A., companhia securitizadora, com sede na Cidade de 
+São Paulo, Estado de São, Paulo, na Rua Girassol, nº 555, Torre C, parte, Vila 
+Madalena, CEP 05433-001, inscrita no Cadastro Nacional da Pessoa Jurídica do 
+Ministério da Fazenda (“CNPJ”) sob o nº 02.773.542/0001-22, neste ato 
+representada na forma do seu Estatuto Social, na qualidade de administradora do 
+patrimônio separado de sua 183ª (centésima octogésima terceira) emissão de 
+certificados de recebíveis do agronegócio (“Emissora”); e 
+ 
+VÓRTX DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA., 
+instituição financeira com sede na Cidade de São Paulo, Estado de São Paulo, na Rua 
+Gilberto Sabino, nº 215, 4º andar, Pinheiros, CEP 05425-020, inscrita no CNPJ sob o 
+nº 22.610.500/0001-88, neste ato devidamente representada na forma do seu 
+Contrato Social, na qualidade de agente fiduciário, nomeado nos termos do artigo 26 
+da Lei 14.430 e da Resolução CVM 17 (“Agente Fiduciário”). 
+ 
+Celebram o presente “Termo de Securitização de Certificados de Recebíveis do 
+Agronegócio da 183ª Emissão, em Série Única, da Opea Securitizadora S.A., 
+Lastreados em Direitos Creditórios do Agronegócio devidos pela Central Açucareira 
+Santo Antônio S.A.”, que prevê a emissão de certificados de recebíveis do 
+agronegócio pela Emissora, nos termos: (i) da Lei 11.076 (conforme abaixo 
+definido); (ii) da Lei 14.430 (conforme abaixo definido); (iii) da Resolução CVM 60 
+(conforme abaixo definido); e (iv) da Resolução CVM 160 (conforme abaixo 
+definido), aplicável a distribuições públicas de valores mobiliários, o qual será regido 
+pelas cláusulas a seguir:  
+ 
+1. 
+DEFINIÇÕES, PRAZOS E AUTORIZAÇÃO 
+ 
+1.1. 
+Para os fins deste Termo de Securitização, adotam-se as seguintes 
+definições, sem prejuízo daquelas que forem estabelecidas no corpo deste 
+instrumento: 
+ 
+“Afiliada” 
+Significa qualquer controladora, coligada, controlada ou 
+sob controle comum, que tenha relação direta com a 
+atividade fim da Emissora.  
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+8 
+“Agente Fiduciário” 
+Significa a VÓRTX DISTRIBUIDORA DE TÍTULOS E 
+VALORES MOBILIÁRIOS LTDA., conforme qualificada 
+no preâmbulo. 
+“Alienação Fiduciária de 
+Ativos Biológicos” 
+Significa a garantia de alienação fiduciária constituída 
+sobre Ativos Biológicos, nos termos e condições 
+previstos no Contrato de Alienação Fiduciária de Ativos 
+Biológico. 
+“Alienação Fiduciária de 
+Equipamentos 
+Significa a garantia de alienação fiduciária constituída 
+sobre os Equipamentos, nos termos e condições 
+previstos no Contrato de Alienação Fiduciária de 
+Equipamento. 
+“Alienação Fiduciária de 
+Imóveis” 
+Significa a garantia de alienação fiduciária constituída 
+sobre os Imóveis, nos termos e condições previstos nos 
+Contratos de Alienação Fiduciária de Imóveis. 
+“Amortização” 
+Significa o pagamento do Valor Nominal Unitário dos 
+CRA ou saldo do Valor Nominal Unitário dos CRA, 
+conforme o caso. 
+“Amortização 
+Extraordinária dos CRA” 
+Tem seu significado descrito na Cláusula 5.2 deste 
+Termo de Securitização. 
+“Amortização 
+Extraordinária 
+Facultativa da CPR-F” 
+Significa a possibilidade do Devedor, a partir da 
+primeira Data de Liberação dos Recursos da CPR-F, 
+realizar a amortização extraordinária de até 98% 
+(noventa e oito por cento) do Valor Nominal da 
+respectiva CPR-F, observados os termos e condições 
+estabelecidos na Cláusula 7.1 da CPR-F. 
+“ANBIMA” 
+Significa a ANBIMA – Associação Brasileira das 
+Entidades dos Mercados Financeiro e de Capitais. 
+“Anúncio de 
+Encerramento” 
+Significa o anúncio de encerramento de distribuição da 
+Oferta, elaborado nos termos previstos no artigo 76 da 
+Resolução CVM 160. 
+“Anúncio de Início” 
+Significa o anúncio de início da Oferta, divulgado nos 
+termos do parágrafo terceiro do artigo 59 da Resolução 
+CVM 160. 
+“Aplicações Financeiras 
+Permitidas” 
+Significam as aplicações em renda fixa com liquidez 
+diária realizadas com os recursos dos fundos mantidos 
+nas Contas Centralizadoras a exclusivo critério da 
+Emissora, de acordo com as opções disponíveis, tais 
+como 
+títulos 
+públicos 
+federais 
+e/ou 
+operações 
+compromissadas 
+com 
+lastro 
+em 
+títulos 
+públicos 
+federais.  
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+9 
+“Assembleia Especial de 
+Titulares de CRA” 
+Significa a assembleia especial de Titulares de CRA, 
+realizada na forma prevista na Cláusula 14 deste Termo 
+de Securitização. 
+“Ativos Biológicos” 
+Significam 
+toda 
+a 
+cana-de-açúcar 
+de 
+exclusiva 
+propriedade 
+da 
+Devedora 
+plantada 
+nas 
+áreas 
+relacionadas no Contrato de Alienação Fiduciária de 
+Ativos Biológicos, incluindo suas soqueiras, bem como 
+todo o açúcar e/ou etanol ou qualquer outro produto ou 
+subproduto decorrente da cana-de-açúcar. 
+“Auditor Independente” 
+Significa 
+a 
+GRANT 
+THORNTON 
+AUDITORES 
+INDEPENDENTES, estabelecida na cidade de São 
+Paulo, Estado de São Paulo, na Avenida Engenheiro Luiz 
+Carlos Berrini, nº 105, 12º andar, Cidade Monções, 
+inscrita no CNPJ nº 10.830.108/0001-65, na qualidade 
+de auditor independente contratado pela Emissora para 
+auditoria do Patrimônio Separado, ou quem vier a 
+substitui-la 
+“Aval” 
+Significa o aval prestado pelos Avalistas na CPR-F. 
+“Avalistas”  
+Significa, em conjunto, as Avalistas PF e as Avalistas PJ 
+(conforme definidos abaixo). 
+“Avalistas PF” 
+Significam, em conjunto: (i) JOSÉ CARLOS CORREIA 
+MARANHÃO, inscrito no CPF sob o nº 003.681.134-34, 
+residente e domiciliado na Av. Dr. Antonio Gomes de 
+Barros, 35, Apt. 702, Bairro Jatiúca, CEP 57035-180, 
+Município de Maceió, Estado de Alagoas; (ii) LEDA 
+LYRA MARANHÃO, inscrita no CPF sob o nº 
+816.353.384-68, residente e domiciliada na Av. Dr. 
+Antonio Gomes de Barros, 35, Apt. 702, Bairro Jatiúca, 
+CEP: 57035-180, Município de Maceió, Estado de 
+Alagoas; (iii) ERNESTO GOMES MARANHÃO NETO, 
+inscrita no CPF sob o nº 533.701.634-20, residente e 
+domiciliada na Av. Alvaro Otacílio, 3815, Apto. 0402, 
+Bairro Jatiúca, CEP: 57036-850, Município de Maceió, 
+Estado de Alagoas; (iv) DANIELA DE MENDONÇA 
+BRANDÃO MARANHÃO, inscrita no CPF sob o nº 
+777.192.124-87, residente e domiciliada na Av. Alvaro 
+Otacílio, 3815, Apt. 0402, Bairro Jatiúca, CEP: 57036-
+850, Município de Maceió, Estado de Alagoas; (v) 
+CAROLINA MARANHÃO FERNANDES DE ARRUDA, 
+inscrita no CPF sob o nº 866.097.424-72, residente e 
+domiciliada na Resid. San Nicolas, Lote 3, Quadra T, 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+10 
+Bairro Serraria, CEP: 57046-360, Município de Maceió, 
+Estado de Alagoas; (vi) GERALDO PEREIRA DE 
+ARRUDA 
+FILHO, 
+inscrita 
+no 
+CPF 
+sob 
+o 
+nº 
+989.439.524-49, residente e domiciliada na Resid. San 
+Nicolas, Lote 3, Quadra T, Bairro Serraria, CEP: 57046-
+360, Município de Maceió, Estado de Alagoas; (vii) 
+GENI CABRAL MARANHÃO, inscrita no CPF sob o nº 
+024.947.024-10, residente e domiciliada na Avenida 
+Aristeu de Andrade, 40, apto. 502, Bairro Farol, CEP: 
+57051-090, Município de Maceió, Estado de Alagoas; e 
+(viii) CRISTINA REGADAS MARANHÃO, inscrita no 
+CPF sob o nº 564.171.104-78, residente e domiciliada 
+na Av. Álvaro Otacílio, 4285 Ap 201, Ponta Verde, CEP: 
+57036-460, Município de Maceió, Estado de Alagoas. 
+“Avalistas PJ” 
+Significam, em conjunto: (i) COTRASA COMERCIAL 
+EXPORTADORA S.A., sociedade anônima, inscrita no 
+CNPJ sob o nº: 12.719.746/0001-39, com sede na Rua 
+Barão de Jaraguá, 195, Térreo, bairro Jaraguá, CEP: 
+57.022-140, Município de Maceió, Estado de Alagoas; 
+(ii) 
+CENTRAL 
+ENERGÉTICA 
+JITITUBA 
+LTDA., 
+sociedade anônima, inscrita no CNPJ sob o nº: 
+05.045.175/0001-39, com sede na Fazenda Santo 
+Antonio S/N, CEP: 57.920-000, Município de São Luis 
+do Quitunde, Estado de Alagoas; e (iii) SANFÉRTIL 
+SANTO ANTÔNIO FERTILIZANTES LTDA., sociedade 
+empresária limitada, inscrita no CNPJ sob o nº 
+10.805.331/0001-52, com sede na Fazenda Santo 
+Antônio, s/n, Zona Rural do Município de São Luiz do 
+Quitunde, Estado de Alagoas.  
+“B3” 
+Significa a B3 S.A. – BRASIL, BOLSA, BALCÃO - 
+BALCÃO B3, instituição devidamente autorizada pelo 
+Banco Central do Brasil para a prestação de serviços de 
+depositária de ativos escriturais e liquidação financeira, 
+com sede na Cidade de São Paulo, no Estado de São 
+Paulo, na Praça Antônio Prado, nº 48, 6º andar, 
+CEP 01010-901, 
+inscrita 
+no 
+CNPJ 
+sob 
+o 
+nº 09.346.601/0001-25, a qual disponibiliza sistema de 
+depósito, registro e de liquidação financeira de ativos 
+financeiros autorizado a funcionar pelo Banco Central 
+do Brasil e pela CVM. 
+“Boletins de Subscrição” 
+Significam os boletins de subscrição dos CRA (conforme 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+11 
+abaixo definido), por meio do qual os Investidores 
+Profissionais subscreverão os CRA e formalizarão sua 
+adesão aos termos e condições deste Termo de 
+Securitização. 
+“CETIP21” 
+Significa o CETIP21 – Títulos e Valores Mobiliários, 
+ambiente de negociação no mercado secundário de 
+títulos 
+e 
+valores 
+mobiliários, 
+administrado 
+e 
+operacionalizado pela B3. 
+“Cessão Fiduciária” 
+Significa a garantia de cessão fiduciária a ser 
+constituída sobre os Direitos Creditórios e a Conta 
+Vinculada, 
+nos 
+termos 
+do 
+Contrato 
+de 
+Cessão 
+Fiduciária. 
+“CNPJ” 
+Significa o Cadastro Nacional de Pessoas Jurídicas do 
+Ministério da Fazenda. 
+“Código ANBIMA” 
+Significa o “Código de Ofertas Públicas”, atualmente em 
+vigor. 
+“Código Civil” 
+Significa a Lei nº 10.406, 10 de janeiro de 2002, 
+conforme alterada. 
+“COFINS” 
+Significa 
+a 
+Contribuição 
+para 
+Financiamento 
+da 
+Seguridade Social. 
+“Condições 
+Precedentes” 
+Significam, em conjunto, as Condições Precedentes de 
+Integralização 
+e 
+as 
+Condições 
+Precedentes 
+de 
+Desembolso. 
+“Condições Precedentes 
+de Integralização” 
+Significam 
+as 
+condições 
+precedentes 
+para 
+a 
+integralização dos CRA junto aos investidores da Oferta, 
+conforme disposto na Cláusula 4.20.3 abaixo. 
+“Condições Precedentes 
+de Desembolso” 
+Significam as condições precedentes para desembolso 
+do valor da CPR-F, observados descontos e retenções, 
+à Devedora, conforme disposto na Cláusula 3.3 da CPR-
+F. 
+“Condutas Indevidas” 
+Significa 
+a: 
+(i) utilização 
+de 
+recursos 
+para 
+contribuições, doações ou despesas de representação 
+ilegais ou outras despesas ilegais relativas a atividades 
+políticas; (ii) realização de qualquer pagamento ilegal, 
+direto ou indireto, a empregados ou funcionários 
+públicos, agentes públicos, partidos políticos, políticos 
+ou candidatos políticos (incluindo seus familiares), 
+nacionais ou estrangeiros; (iii) realização de quaisquer 
+atos para obter ou manter qualquer negócio, transação 
+ou vantagem comercial indevida; (iv) violação das Leis 
+Anticorrupção; 
+ou 
+(v) realização 
+de 
+qualquer 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+12 
+pagamento de propina, abatimento ilícito, remuneração 
+ilícita, suborno, tráfico de influência, “caixinha” ou outro 
+pagamento ilegal. 
+“Conta Arrecadadora” 
+Significa a conta corrente de nº 7342-9, agência nº 
+0001 da Opea Sociedade de Crédito Direto S.A. (nº 
+535), 
+de 
+titularidade 
+da 
+Securitizadora, 
+aberta 
+exclusivamente para a Emissão. 
+“Contas 
+Centralizadoras” 
+Significa a Conta Centralizadora Operacional 1 e a 
+Conta 
+Centralizadora 
+Operacional 
+2, 
+quando 
+mencionadas em conjunto, ambas submetidas ao 
+Regime Fiduciário e atreladas ao Patrimônio Separado, 
+nas quais serão realizados, conforme instrução e 
+indicação da Emissora na CPR-F, todos os pagamentos 
+referentes à CPR-F devidos à Emissora pela Devedora 
+e/ou das garantias constituídas em garantia das 
+Obrigações Garantidas, até a quitação integral de todas 
+as obrigações relacionadas aos CRA.  
+“Conta Centralizadora 
+Operacional 1” 
+Significa a conta corrente de nº 7332-0, na agência 
+0001 do Opea Sociedade de Crédito Direto S.A. (nº 
+535), 
+de 
+titularidade 
+da 
+Emissora, 
+aberta 
+exclusivamente para a Emissão.  
+“Conta Centralizadora 
+Operacional 2” 
+Significa a conta corrente de nº 99232-0, na agência 
+0910 do Itaú Unibanco S.A. (nº 341), de titularidade da 
+Emissora, aberta exclusivamente para a Emissão.  
+“Conta Liquidação B3” 
+Significa a conta corrente de nº 7331-9, na agência 
+0001 do Opea Sociedade de Crédito Direto S.A. (nº 
+535), 
+de 
+titularidade 
+da 
+Emissora, 
+aberta 
+exclusivamente para liquidações na B3.  
+“Conta para Liberação 
+dos Recursos” 
+Significa a conta corrente de titularidade de filial da 
+Devedora (CNPJ 12.718.011/0003-52), mantida junto 
+ao Itaú Unibanco S.A., sob o nº 14079-3, agência 0369-
+7, na qual serão depositados, em favor da Devedora, os 
+recursos decorrentes do desembolso da CPR-F, pela 
+Emissora. 
+“Conta Vinculada” 
+Significa a conta corrente de nº 12285-8, na agência nº 
+0001 da Opea Sociedade de Crédito Direto S.A. (nº 
+535), de titularidade da Devedora, onde a totalidade 
+dos recursos devidos à Emissora no âmbito do Contrato 
+de Cessão Fiduciária serão depositados. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+13 
+“Contrato de Alienação 
+Fiduciária de Ativos 
+Biológicos” 
+Significa o “Contrato de Alienação Fiduciária de Ativos 
+Biológicos e Outras Avenças” celebrado entre a 
+Devedora e a Emissora com a finalidade de alienar 
+fiduciariamente os Ativos Biológicos em favor da 
+Emissora. 
+“Contrato de Alienação 
+Fiduciária de 
+Equipamentos” 
+Significa o “Contrato de Alienação Fiduciária de 
+Equipamentos e Outras Avenças” celebrado entre a 
+Devedora e a Emissora com a finalidade de alienar 
+fiduciariamente 
+os 
+Equipamentos 
+em 
+favor 
+da 
+Emissora. 
+“Contrato de Cessão 
+Fiduciária” 
+Significa o “Instrumento Particular de Cessão Fiduciária 
+de Direitos Creditórios em Garantia e Outras Avenças” 
+celebrado entre a Devedora, a Emissora e a FEAT com 
+a finalidade de ceder fiduciariamente os Direitos 
+Creditórios e a Conta Vinculada em favor da Emissora. 
+“Contratos de Alienação 
+Fiduciária de Imóveis” 
+Significam, em conjunto, (i) o “Contrato de Alienação 
+Fiduciária de Bens Imóveis Localizados na Comarca de 
+São Luís do Quitunde/AL e Outras Avenças” celebrado 
+em 31 de julho de 2025 entre a Devedora e a 
+Securitizadora; 
+(ii) 
+do 
+“Contrato 
+de 
+Alienação 
+Fiduciária de Bens Imóveis Localizados na Comarca de 
+Matriz de Camaragibe/AL e Outras Avenças” celebrado 
+em 31 de julho de 2025 entre a Devedora e a 
+Securitizadora; (iii) o “Contrato de Alienação Fiduciária 
+de Bens Imóveis Localizados na Comarca de Passo de 
+Camaragibe/AL e Outras Avenças” celebrado em 31 de 
+julho de 2025 entre a Devedora e a Securitizadora; e 
+(iv) “o Contrato de Alienação Fiduciária de Bens 
+Imóveis Localizados na Comarca de Porto de Pedras/AL 
+e Outras Avenças” celebrado em 31 de julho de 2025 
+entre a Devedora e a Securitizadora, todos com a 
+finalidade de alienar fiduciariamente os Imóveis em 
+favor da Emissora. 
+“Contratos de Garantia” 
+Significam, em conjunto, (i) o Contrato de Alienação 
+Fiduciária de Ativos Biológicos; (ii) o Contrato de 
+Alienação 
+Fiduciária 
+de 
+Equipamentos; 
+(iii) 
+os 
+Contratos de Alienação Fiduciária de Imóveis; e (iv) o 
+Contrato de Cessão Fiduciária. 
+“Controlada” 
+Significa qualquer sociedade controlada (conforme 
+definição de Controle) pela Devedora. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+14 
+“Controle” 
+Significa o previsto no artigo 116 da Lei das Sociedades 
+por Ações. 
+“CPF” 
+Significa o Cadastro de Pessoa Física do Ministério da 
+Fazenda. 
+“CPR-F” 
+Significa a “Cédula de Produto Rural com Liquidação 
+Financeira nº 001/2025”, emitida em 31 de julho de 
+2025 pela Devedora em favor da Emissora, com Aval 
+outorgado pelos Avalistas, vinculada aos CRA. 
+“CRA” 
+Significam os CRA da 183ª (centésima octogésima 
+terceira) emissão da Emissora, a serem emitidos com 
+lastro nos Direitos Creditórios do Agronegócio oriundos 
+da CPR-F. 
+“CRA em Circulação” 
+Significa todos os CRA subscritos e integralizados e não 
+resgatados, 
+observada 
+a 
+definição 
+adotada 
+exclusivamente para fins de verificação de quórum de 
+Assembleia Especial de Titulares de CRA, a qual 
+abrangerá todos os CRA subscritos e integralizados e 
+não resgatados, excluídos os CRA de que a Emissora, a 
+Devedora, os Avalistas e/ou os prestadores de serviço 
+da Emissão eventualmente sejam titulares ou possuam 
+em tesouraria, ou que sejam de titularidade direta ou 
+indireta de sociedades empresárias ligadas à Emissora, 
+à Devedora, aos Avalistas e/ou aos prestadores de 
+serviço da Emissão, ou de fundos de investimento 
+administrados por sociedades empresárias ligadas à 
+Emissora, 
+a 
+Devedora, 
+aos 
+Avalistas 
+e/ou 
+aos 
+prestadores de serviço da Emissão, assim entendidas 
+sociedades 
+empresárias 
+que 
+sejam 
+subsidiárias, 
+coligadas, 
+Controladas, 
+direta 
+ou 
+indiretamente, 
+empresas sob Controle comum ou qualquer de seus 
+diretores, conselheiros, cotistas ou acionistas, conforme 
+aplicável, bem como seus cônjuges, companheiros, 
+ascendentes, descendentes e colaterais até o 2º grau. 
+“Créditos do Patrimônio 
+Separado” 
+Significa: (i) os Direitos Creditórios do Agronegócio, 
+representados pela CPR-F e as Garantias; (ii) as Contas 
+Centralizadoras e a Conta Arrecadadora, bem como 
+todos os valores que venham a ser depositados em tais 
+contas; (iii) a Conta Vinculada e todos os valores que 
+venham a ser depositados na Conta Vinculada; (iv) o 
+Fundo de Despesas, inclusive os recursos aplicados nas 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+15 
+Aplicações Financeiras Permitidas e disponíveis no 
+Fundo de Despesas; e (v) garantias, bens e/ou direitos 
+decorrentes dos itens (i) a (iv), acima, conforme 
+aplicável. 
+“CSLL” 
+Significa a Contribuição Social sobre o Lucro Líquido. 
+“CVM” 
+Significa a Comissão de Valores Mobiliários. 
+“Data da Primeira 
+Integralização” 
+Significa a primeira Data de Integralização dos CRA. 
+“Data de Emissão” 
+Significa a data de emissão dos CRA, qual seja, 31 de 
+julho de 2025. 
+“Data de Emissão da 
+CPR-F” 
+Significa a data de emissão da CPR-F, qual seja, 31 de 
+julho de 2025. 
+“Data de Liberação dos 
+Recursos” 
+Tem seu significado descrito na Cláusula 3.1 da CPR-F. 
+“Data de Integralização” 
+Significa cada data em que ocorrer a subscrição e 
+integralização dos CRA, em moeda corrente nacional, 
+pelos Investidores Profissionais. 
+“Data de Pagamento de 
+Amortização dos CRA” 
+Significa cada uma das datas de pagamento da 
+Amortização aos Titulares de CRA, que será realizado 
+nas datas de pagamentos previstas na coluna “Data de 
+Pagamento de Amortização dos CRA” da tabela 
+constante no Anexo II. 
+“Data de Pagamento de 
+Remuneração dos CRA” 
+Significa cada uma das datas de pagamento da 
+Remuneração dos CRA aos titulares de CRA, que será 
+realizado nas datas de pagamentos previstas na coluna 
+“Data de Pagamento de Remuneração dos CRA” da 
+tabela constante no Anexo II. 
+“Data de Vencimento 
+CRA” 
+Significa a data de vencimento dos CRA, 30 de maio de 
+2028, ressalvadas as hipóteses de liquidação do 
+Patrimônio Separado ou Resgate Antecipado previstas 
+neste Termo de Securitização. 
+“Decreto 6.306” 
+Significa o Decreto nº 6.306, de 14 de dezembro de 
+2007, conforme alterado. 
+“Decreto 8.426” 
+Significa o Decreto nº 8.426, de 1º de abril de 2015. 
+“Decreto 11.129” 
+Significa o Decreto nº 11.129, de 11 de julho de 2022. 
+“Despesas” 
+Significa os valores referentes a todas e quaisquer 
+despesas, encargos, custas e emolumentos decorrentes 
+da 
+estruturação 
+e 
+manutenção 
+da 
+emissão 
+e 
+distribuição dos CRA, bem como da emissão da CPR-F, 
+conforme descrição constante da Cláusula 11 abaixo e 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+16 
+do Anexo VI deste Termo de Securitização. 
+“Devedora”  
+Significa 
+a 
+CENTRAL 
+AÇUCAREIRA 
+SANTO 
+ANTÔNIO S.A., sociedade por ações, com sede na 
+Cidade de São Luis do Quitunde, Estado de Alagoas, na 
+Usina Santo Antônio, S/N, CEP: 57.920-000, inscrita no 
+CNPJ sob o n° 12.718.011/0001-90 
+“Dia Útil” 
+Significa qualquer dia que não seja sábado, domingo ou 
+feriado declarado nacional na República Federativa do 
+Brasil. 
+“Direitos Creditórios” 
+Significam todos os direitos creditórios de titularidade 
+da Devedora e da FEAT no âmbito dos Contratos 
+Comerciais (conforme definido no Contrato de Cessão 
+Fiduciária), incluindo (i) os Recebíveis conforme 
+definido no Contrato de Cessão Fiduciária); (ii) todos e 
+quaisquer recursos, rendimentos, direitos e créditos, 
+atuais e futuros, principais e acessórios, da Devedora, 
+emergentes da Conta Vinculada, incluindo a própria 
+Conta Vinculada; e (iii) a totalidade dos direitos 
+creditórios de titularidade da Devedora contra o Banco 
+Depositário (conforme definido no Contrato de Cessão 
+Fiduciária) e/ou contra sociedades do grupo econômico 
+do Banco Depositário decorrentes de Investimentos 
+Permitidos (conforme definido no Contrato de Cessão 
+Fiduciária). 
+“Direitos Creditórios do 
+Agronegócio” 
+Significa 
+todos 
+e 
+quaisquer 
+direitos 
+creditórios, 
+principais e acessórios, devidos pela Devedora por força 
+da CPR-F, caracterizados como direitos creditórios do 
+agronegócio nos termos do § 1º, do artigo 23, da Lei 
+11.076, e do § 4º, inciso III, do artigo 2º do Anexo 
+Normativo II à Resolução CVM 60, que compõem o 
+lastro dos CRA, aos quais estão vinculados em caráter 
+irrevogável e irretratável, por força do Regime 
+Fiduciário. 
+“Documentos 
+Comprobatórios” 
+Significa (a) a via original da CPR-F; e (b) quaisquer 
+outros documentos que comprovem a existência e 
+validade da CPR-F. 
+“Documentos da 
+Operação” 
+Significa, em conjunto: (i) a CPR-F; (ii) o presente 
+Termo de Securitização; (iii) os Contratos de Garantia 
+(iv) os Boletins de Subscrição; (v) os demais 
+instrumentos celebrados com prestadores de serviços 
+contratados no âmbito da Oferta; e (vi) os eventuais 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+17 
+aditamentos aos instrumentos mencionados nos itens 
+(i) a (v) acima.  
+“Efeito Adverso 
+Relevante” 
+Significa qualquer efeito adverso relevante na situação 
+(financeira, reputacional ou de outra natureza), nos 
+negócios, nos bens, nos resultados operacionais e/ou 
+nas perspectivas da Devedora e/ou dos Avalistas, que 
+possam afetar a capacidade da Devedora e/ou dos 
+Avalistas de cumprir qualquer de suas obrigações nos 
+termos da CPR-F e/ou dos demais Documentos da 
+Operação. 
+“Emissão” 
+Significa a 183ª (centésima octogésima terceira) 
+emissão de certificados de recebíveis do agronegócio da 
+Emissora, em série única, objeto do presente Termo de 
+Securitização. 
+“Emissora” ou 
+“Securitizadora” 
+Significa a OPEA SECURITIZADORA S.A., conforme 
+definida no preâmbulo deste Termo de Securitização. 
+“Encargos Moratórios” 
+Significa, 
+sem 
+prejuízo 
+da 
+Remuneração, 
+que 
+continuará a incidir sobre o saldo devedor em atraso, 
+os débitos vencidos e não pagos os seguintes encargos 
+moratórios: (i) os juros de mora de 1% (um por cento) 
+ao mês, calculados pro rata temporis, desde a data de 
+inadimplemento (inclusive) até a data do efetivo 
+pagamento do valor em atraso (exclusive); e (ii) a 
+multa não compensatória de 2% (dois por cento) 
+incidentes sobre o saldo das obrigações em atraso, 
+conforme o caso, nas hipóteses previstas nas CPR-F 
+e/ou neste Termo de Securitização, sendo que, nos 
+encargos aplicáveis à Emissora, caso a mora tenha sido 
+comprovadamente 
+ocasionada 
+por 
+falha 
+ou 
+indisponibilidade de outras partes envolvidas, tais 
+encargos não terão efeito. 
+“Equipamentos” 
+Significa a totalidade dos bens móveis infungíveis de 
+propriedade da Devedora, descritos e caracterizados no 
+Contrato de Alienação Fiduciária de Equipamentos. 
+“Eventos de Liquidação 
+do Patrimônio 
+Separado” 
+Significa os eventos que poderão ensejar a liquidação 
+do Patrimônio Separado em favor dos Titulares de CRA, 
+conforme previstos na Cláusula 15 deste Termo de 
+Securitização. 
+“Eventos de Vencimento 
+Antecipado” 
+Significa, 
+quando 
+em 
+conjunto, 
+os 
+Eventos 
+de 
+Vencimento Antecipado Automático e os Eventos de 
+Vencimento Antecipado Não Automático. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+18 
+“Eventos de Vencimento 
+Antecipado Automático” 
+Significa as hipóteses em que ocorrerá o vencimento 
+antecipado automático da CPR-F, conforme descritas na 
+Cláusula 6.1 da CPR-F. 
+“Eventos de Vencimento 
+Antecipado Não 
+Automático” 
+Significa as hipóteses em que ocorrerá o vencimento 
+antecipado não automático da CPR-F, conforme 
+descritas na Cláusula 6.2 da CPR-F. 
+“FEAT” 
+Significa a FEAT URUGUAY S.A., com sede em Colonia 
+810, Oficina 403, Montevideo, Uruguai, RUT # 
+218770560011. 
+“Fundo de Despesas” 
+Significa o fundo de despesas constituído pela Emissora 
+na Conta Centralizadora Operacional 1 para fazer frente 
+ao pagamento das despesas previstas na CPR-F, neste 
+Termo de Securitização e/ou nos demais Documentos 
+da Operação. 
+“Fundo de Reserva” 
+Significa o fundo de reserva constituído, nos termos da 
+Cláusula 6.3 do Contrato de Cessão Fiduciária, para fins 
+de operacionalizar o pagamento da amortização e 
+Remuneração pela Devedora. 
+“Garantias” 
+Significa, quando mencionado em conjunto, o Aval, a 
+Cessão Fiduciária, a Alienação Fiduciária de Imóveis, a 
+Alienação Fiduciária de Equipamentos e a Alienação 
+Fiduciária de Ativos Biológicos. 
+“Grupo Econômico” 
+Significa o conjunto de empresas composto pela 
+Devedora e os Avalistas PJ, quaisquer empresas 
+controladas, de forma direta ou indireta, pela Devedora 
+e/ou pelos Avalistas, além de suas subsidiárias 
+integrais, filiais e empresas sob controle comum.  
+“Imóveis” 
+Significam 
+a 
+totalidade 
+dos 
+bens 
+imóveis 
+de 
+propriedade da Devedora, descritos e caracterizados 
+nos Contratos de Alienação Fiduciária de Imóveis. 
+“IN RFB 1.585” 
+Significa a Instrução Normativa RFB nº 1.585, de 31 de 
+agosto de 2015. 
+“IN RFB 2.110” 
+Significa a Instrução Normativa RFB nº 2.110, de 17 de 
+outubro de 2022, conforme em vigor. 
+“Instituição 
+Custodiante” ou 
+“Escriturador” 
+Significa a VÓRTX DISTRIBUIDORA DE TÍTULOS E 
+VALORES MOBILIÁRIOS LTDA., conforme qualificada 
+no preâmbulo.  
+“Investidor Profissional” 
+Significa os investidores profissionais, assim definidos 
+nos termos dos artigos 11 e 13 da Resolução CVM 30. 
+“Investidor Qualificado” 
+Significa os investidores qualificados, assim definidos 
+nos termos dos artigos 12 e 13 da Resolução CVM 30. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+19 
+“Investidores” 
+Significa os Investidores Profissionais e/ou Investidores 
+Qualificados que vierem a deter os CRA. 
+“IOF” 
+Significa o Imposto sobre Operações Financeiras. 
+“IOF/Câmbio” 
+Significa o Imposto sobre Operações Financeiras de 
+Câmbio. 
+“IOF/Títulos” 
+Significa o Imposto sobre Operações Financeiras com 
+Títulos e Valores Mobiliários. 
+“IPCA” 
+Significa o Índice Nacional de Preços ao Consumidor 
+Amplo, divulgado pelo Instituto Brasileiro de Geografia 
+e Estatística – IBGE. 
+“IRRF” 
+Significa o Imposto de Renda Retido na Fonte. 
+“IRPJ” 
+Significa Imposto de Renda da Pessoa Jurídica. 
+“ISS” 
+Significa o Imposto Sobre Serviços de qualquer 
+natureza. 
+“JUCESP” 
+Significa a Junta Comercial do Estado de São Paulo. 
+“Lei 7.492” 
+Significa a Lei nº 7.492, de 16 de junho de 1986, 
+conforme alterada. 
+“Lei 8.929” 
+Significa a Lei nº 8.929, de 22 de agosto de 1.994, 
+conforme alterada. 
+“Lei 8.981” 
+Significa a Lei nº 8.981, de 20 de janeiro de 1995, 
+conforme alterada. 
+“Lei 9.065” 
+Significa a Lei nº 9.065, de 20 de junho de 1955, 
+conforme alterada. 
+“Lei 9.514” 
+Significa a Lei nº 9.514, de 20 de novembro de 1997, 
+conforme alterada. 
+“Lei 9.613” 
+Significa a Lei nº 9.613, de 3 de março de 1998, 
+conforme alterada. 
+“Lei 11.033” 
+Significa a Lei nº 11.033, de 21 de dezembro de 2004, 
+conforme alterada. 
+“Lei 11.076” 
+Significa a Lei nº 11.076, de 30 de dezembro de 2004, 
+conforme alterada. 
+“Lei 12.529” 
+Significa a Lei nº 12.529, de 30 de novembro de 2011, 
+conforme alterada. 
+“Lei 12.846” 
+Significa a Lei nº 12.846, de 1º de agosto de 2013, 
+conforme alterada. 
+“Lei 14.430” 
+Significa a Lei nº 14.430, de 3 de agosto de 2022, 
+conforme alterada. 
+“Lei das Sociedades por 
+Ações” 
+Significa a Lei nº 6.404, de 15 de dezembro de 1976, 
+conforme alterada. 
+“Leis Anticorrupção” 
+Significa qualquer dispositivo legal ou regulatório, 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+20 
+nacional ou estrangeiro, relativo à prática de corrupção 
+ou de atos lesivos à administração pública, incluindo, 
+sem limitação, a Lei nº 12.529, de 30 de novembro de 
+2011, conforme alterada, o Decreto nº 11.129, de 11 
+de julho de 2022, conforme alterada, a Lei nº 9.613, de 
+3 de março de 1998, conforme alterada, a Lei nº 
+12.846, de 1º de agosto de 2013, conforme alterada, o 
+US Foreign Corrupt Practices Act (FCPA) e o UK Bribery 
+Act. 
+“Liquidação Antecipada 
+Facultativa da CPR-F” 
+Tem seu significado descrito na Cláusula 7.2 da CPR-F. 
+“Liquidação Antecipada 
+Obrigatória da CPR-F” 
+Tem seu significado descrito na Cláusula 7.3 da CPR-F. 
+“MDA” 
+Significa o MDA - Módulo de Distribuição de Ativos, 
+administrado e operacionalizado pela B3. 
+“Medida Provisória 
+2.158-35” 
+Significa a Medida Provisória nº 2.158-35, de 24 de 
+agosto de 2001, conforme alterada. 
+“Montante Retido” 
+Significa o montante correspondente a 100% (cem por 
+cento) do valor da parcela de amortização, de 
+Remuneração e quaisquer outros valores devidos pela 
+Devedora na data de pagamento imediatamente 
+subsequente à respectiva retenção, para fins de 
+constituição do Fundo de Reserva. 
+“Obrigações Garantidas” 
+Significa toda e qualquer obrigação, principal e/ou 
+acessória, presente e/ou futura da Devedora e/ou dos 
+Avalistas, derivada da CPR-F e/ou dos Contratos de 
+Garantia, bem como eventuais custos e/ou despesas 
+incorridos pela Emissora, pelo Agente Fiduciário, pelos 
+demais prestadores de serviços da emissão em 
+benefício dos Titulares de CRA, inclusive, mas não se 
+limitando, em razão de atos que tenham que praticar 
+por conta de: (i) inadimplemento, total ou parcial, da 
+CPR-F, inclusive com relação a valores de reembolso 
+e/ou para fins de recomposição do Fundo de Despesas, 
+integrantes do Patrimônio Separado da emissão dos 
+CRA; (ii) decretação de vencimento antecipado de todo 
+e qualquer montante de pagamento, incluindo o Valor 
+Nominal ou seu saldo, a remuneração e eventuais 
+encargos ordinários e/ou de mora decorrentes da CPR-
+F; (iii) incidência de tributos e despesas gerais, 
+conforme aplicáveis, inclusive, sem limitação, por força 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+21 
+da excussão das garantias atreladas à 
+CPR-F; 
+(iv) processos, procedimentos e/ou outras medidas 
+judiciais ou extrajudiciais necessários à salvaguarda de 
+direitos e prerrogativas decorrentes da CPR-F, desde 
+que devidamente comprovados; (v) qualquer outro 
+montante devido pela Devedora à Emissora relacionado 
+à 
+CPR-F 
+ou 
+aos 
+Contratos 
+de 
+Garantia; 
+e 
+(vi) inadimplemento no pagamento ou reembolso de 
+qualquer outro montante devido e não pago pela 
+Devedora, relacionado à CPR-F ou aos Contratos de 
+Garantia, desde que respeitadas as regras previstas na 
+CPR-F e nos Contratos de Garantia. 
+“Oferta” 
+Significa a oferta pública dos CRA realizada nos termos 
+da Resolução CVM 160 e da Resolução CVM 60. 
+“Ônus” e o verbo 
+correlato “Onerar” 
+Significa quaisquer ônus, gravames, direitos e opções, 
+compromisso de compra ou de venda, outorga de 
+opção, preferência ou prioridade, direitos reais ou 
+pessoais, e quaisquer feitos ajuizados, fundados em 
+ações reais ou pessoais reipersecutórias, tributos 
+(federais, estaduais ou municipais), de qualquer 
+natureza, inclusive por atos involuntários. 
+“Parte” ou “Partes” 
+Significa a Emissora e o Agente Fiduciário, quando 
+referidos neste Termo de Securitização em conjunto ou 
+individual e indistintamente. 
+“Patrimônio Separado” 
+Significa o patrimônio único e indivisível constituído em 
+favor dos Titulares de CRA após a instituição do Regime 
+Fiduciário declarado pela Emissora, administrado pela 
+Emissora ou pelo Agente Fiduciário, conforme o caso, 
+composto pelos Créditos do Patrimônio Separado. O 
+Patrimônio Separado não se confunde com o patrimônio 
+comum da Emissora e se destina exclusivamente à 
+liquidação dos CRA, bem como ao pagamento dos 
+respectivos custos e obrigações fiscais relacionadas à 
+Emissão, nos termos deste Termo de Securitização e do 
+artigo 27, inciso I, da Lei 14.430. 
+“Período de Ausência da 
+Taxa DI” 
+Significa o período de 5 (cinco) Dias Úteis em caso de 
+ausência de divulgação da Taxa DI. 
+“Período de 
+Capitalização” 
+Significa o intervalo de tempo que se inicia: (i) a partir 
+da Data da Primeira Integralização (inclusive) e termina 
+na primeira Data de Pagamento da Remuneração dos 
+CRA, no caso do primeiro período de capitalização 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+22 
+(exclusive); e (ii) na Data de Pagamento de 
+Remuneração 
+dos 
+CRA 
+imediatamente 
+anterior 
+(inclusive), 
+no 
+caso 
+dos 
+demais 
+períodos 
+de 
+capitalização, e termina na Data de Pagamento de 
+Remuneração dos CRA correspondente ao período em 
+questão (exclusive), tudo conforme as datas na coluna 
+“Datas de Pagamento da Remuneração dos CRA” da 
+tabela constante do Anexo II a este Termo de 
+Securitização. Cada Período de Capitalização sucede o 
+anterior sem solução de continuidade, até a Data de 
+Vencimento 
+ou 
+data 
+de 
+realização 
+de 
+Resgate 
+Antecipado, conforme o caso. 
+“Período de 
+Distribuição” 
+Significa o período da Oferta no qual ocorre a subscrição 
+ou 
+aquisição 
+dos 
+CRA, 
+iniciando-se 
+após, 
+cumulativamente, a obtenção do registro e a divulgação 
+do Anúncio de Início e encerrando-se após (i) a 
+distribuição de todos os CRA; e (ii) a publicação do 
+Anúncio de Encerramento. 
+“PIS” 
+Significa a Contribuição ao Programa de Integração 
+Social. 
+“Preço de 
+Integralização” 
+É o preço de integralização dos CRA, que será o 
+correspondente ao Valor Nominal Unitário dos CRA na 
+Data da Primeira Integralização. Caso os CRA sejam 
+integralizados em mais de uma data, o preço de 
+integralização dos CRA deverá corresponder ao Valor 
+Nominal Unitário dos CRA, acrescido da Remuneração, 
+devida desde a Data da Primeira Integralização até a 
+efetiva Data de Integralização. 
+“Prêmio de Amortização 
+Extraordinária” 
+Significa o prêmio que será devido pela Devedora em 
+favor da Emissora em caso de exercício da Amortização 
+Extraordinária Facultativa da CPR-F, da Liquidação 
+Antecipada Facultativa da CPR-F, ou da Liquidação 
+Antecipada Obrigatória da CPR-F, no valor equivalente 
+a 5,00% (cinco inteiros por cento) da parcela do Valor 
+Nominal ou saldo do Valor Nominal objeto da respectiva 
+Amortização 
+Extraordinária 
+Facultativa, 
+conforme 
+aplicável.  
+“Prêmio de Liquidação 
+Antecipada” 
+Significa o prêmio que será devido pela Devedora em 
+favor da Emissora em caso de exercício da Amortização 
+Extraordinária Facultativa da CPR-F, da Liquidação 
+Antecipada Facultativa da CPR-F, ou da Liquidação 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+23 
+Antecipada Obrigatória da CPR-F, no valor equivalente 
+a 5,00% (cinco inteiros por cento) do saldo devedor da 
+CPR-F.  
+“Regime Fiduciário” 
+Significa o regime fiduciário estabelecido em favor dos 
+Titulares de CRA, a ser instituído sobre os Créditos do 
+Patrimônio Separado, nos termos da Lei 14.430 e do 
+artigo 37 da Resolução CVM 60. 
+“Regras e 
+Procedimentos ANBIMA” 
+Significa as “Regras e Procedimentos de Ofertas 
+Públicas”, atualmente em vigor. 
+“Remuneração dos 
+CRA” 
+Significa a remuneração que será paga aos Titulares de 
+CRA, incidente sobre o Valor Nominal Unitário ou sobre 
+o saldo do Valor Nominal Unitário, conforme o caso, 
+desde a Data da Primeira Integralização, ou desde a 
+Data de Pagamento da Remuneração imediatamente 
+anterior, conforme o caso, até a respectiva data de 
+pagamento, calculada de acordo com a fórmula descrita 
+na Cláusula 4.22.1.2 deste Termo de Securitização. 
+“Resgate Antecipado” 
+Significa o resgate antecipado dos CRA, que poderá 
+ocorrer conforme previsto na Cláusula 5.1 e seguintes 
+abaixo. 
+“Resolução 4.373” 
+Significa a Resolução nº 4.373, de 29 de setembro de 
+2014, do Conselho Monetário Nacional, conforme 
+alterada. 
+“Resolução CVM 17” 
+Significa a Resolução CVM nº 17, de 9 de fevereiro de 
+2021. 
+“Resolução CVM 30” 
+Significa a Resolução CVM nº 30, de 11 de maio de 
+2021. 
+“Resolução CVM 60” 
+Significa a Resolução CVM nº 60, de 23 de dezembro de 
+2021. 
+“Resolução CVM 81” 
+Significa a Resolução CVM nº 81, de 29 de março de 
+2022. 
+“Resolução CVM 160” 
+Significa a Resolução da CVM nº 160, de 13 de julho de 
+2022. 
+“RFB” 
+Significa a Receita Federal do Brasil. 
+“Taxa DI” 
+Significa a taxa média diária do DI- Depósito 
+Interfinanceiro de um dia, “over extra grupo”, expressa 
+na forma percentual ao ano, com base em um ano de 
+252 (duzentos e cinquenta e dois) Dias Úteis, calculada 
+e divulgada pela B3 no informativo diário disponível em 
+sua página na internet (http://www.b3.com.br). 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+24 
+“Taxa Negociada” 
+Tem seu significado descrito na Cláusula 4.23.2 abaixo. 
+“Taxa SELIC” 
+Significa a taxa média ponderada e ajustada das 
+operações de financiamento por um dia, lastreadas em 
+títulos públicos federais, cursadas no Sistema Especial 
+de Liquidação e de Custódia (SELIC), expressa na forma 
+percentual ao ano, base 252 (duzentos e cinquenta e 
+dois) Dias Úteis, calculada e divulgada no Sistema de 
+Informações do Banco Central – SISBACEN, transação 
+PEFI300, opção 3 – Taxas de Juros, opção SELIC – 
+Taxa-dia SELIC. 
+“Taxa de 
+Administração” 
+Significa a taxa de administração a que a Emissora fará 
+jus, pela administração do Patrimônio Separado dos 
+CRA, durante o período de vigência dos CRA, serão 
+devidas parcelas mensais de R$ 4.000,00 (quatro mil 
+reais), acrescido de todos e quaisquer tributos, 
+atualizada 
+mensalmente 
+pela 
+variação 
+positiva 
+acumulada do IPCA. 
+“Termo de 
+Securitização” 
+Significa este “Termo de Securitização de Certificados 
+de Recebíveis do Agronegócio da 183ª Emissão, em 
+Série Única, da Opea Securitizadora S.A., lastreados em 
+Direitos Creditórios do Agronegócio devidos pela 
+Central Açucareira Santo Antônio S.A.”. 
+“Titulares de CRA” 
+Significa os Investidores Profissionais que venham a 
+subscrever e integralizar os CRA da presente Oferta, 
+bem como os Investidores Qualificados que venham a 
+adquirir os CRA no mercado secundário após o 
+encerramento da Oferta, observado o previsto na 
+Resolução CVM 160 e na Resolução CVM 60. 
+“UK Bribery Act” 
+Significa o UK Bribery Act, lei do Reino Unido contra 
+corrupção internacional, de abril de 2010. 
+“US Foreign Corrupt 
+Practices Act (FCPA)” 
+Significa a Foreign Corrupt Practices Act (FCPA), a lei 
+americana anticorrupção no exterior, promulgada pelo 
+congresso dos Estados Unidos da América em 1977. 
+“Valor Inicial do Fundo 
+de Despesas” 
+Significa o valor de R$ 79.400,00 (setenta e nove mil e 
+quatrocentos reais) retidos no primeiro desembolso na 
+Conta Centralizadora Operacional 1 para fins de 
+constituição do Fundo de Despesas.  
+“Valor Mínimo do Fundo 
+de Despesas” 
+Significa o montante mínimo do Fundo de Despesas, 
+equivalente a R$ 39.700,00 (trinta e nove mil e 
+setecentos reais), atualizado anualmente pela variação 
+acumulada do IPCA. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+25 
+“Valor Nominal Unitário” 
+Significa o valor nominal unitário dos CRA, que 
+corresponderá a R$ 1.000,00 (mil reais), na Data de 
+Emissão. 
+“Valor Total da 
+Emissão” 
+Significa o valor da totalidade dos CRA a serem emitidos 
+no âmbito desta Emissão, que corresponderá a 
+R$ 50.000.000,00 (cinquenta milhões de reais). 
+ 
+1.2. 
+Adicionalmente, (i) os cabeçalhos e títulos deste Termo de 
+Securitização servem apenas para conveniência de referência e não limitarão ou 
+afetarão o significado dos dispositivos aos quais se aplicam; (ii) os termos 
+“inclusive”, “incluindo”, “particularmente” e outros termos semelhantes serão 
+interpretados como se estivessem acompanhados do termo “exemplificativamente”; 
+(iii) sempre que exigido pelo contexto, as definições contidas nesta Cláusula 1 
+aplicar-se-ão tanto no singular quanto no plural e o gênero masculino incluirá o 
+feminino e vice-versa; (iv) referências a qualquer documento ou outros instrumentos 
+incluem todas as suas alterações, substituições, consolidações e respectivas 
+complementações, salvo se expressamente disposto de forma diferente; (v) 
+referências a disposições legais serão interpretadas como referências às disposições 
+respectivamente alteradas, estendidas, consolidadas ou reformuladas; (vi) salvo se 
+de outra forma expressamente estabelecido neste Termo de Securitização, 
+referências a itens ou anexos aplicam-se a itens e anexos deste Termo de 
+Securitização; (vii) todas as referências à Emissora e ao Agente Fiduciário incluem 
+seus sucessores, representantes e cessionários devidamente autorizados; e (viii) os 
+termos iniciados em letras maiúsculas, mas não definidos neste Termo de 
+Securitização terão os mesmos significados a eles atribuídos no respectivo 
+documento a que fizer referência. 
+ 
+1.3. 
+Todos os prazos aqui estipulados serão contados em dias corridos, 
+exceto se expressamente indicado de modo diverso. Na hipótese de qualquer data 
+aqui prevista não ser Dia Útil, haverá prorrogação para o primeiro Dia Útil subsequente, 
+sem qualquer penalidade. 
+ 
+1.4. 
+A Emissão e a Oferta dos CRA não dependem de aprovação societária 
+específica da Emissora, nos termos do Artigo 29, Parágrafo Terceiro, do Estatuto 
+Social aprovado pela Assembleia Geral Extraordinária realizada em 7 de agosto de 
+2023, cuja ata foi registrada na JUCESP em sessão realizada em 23 de agosto de 
+2023 sob o nº 340.626/23-9.  
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+26 
+2. 
+REGISTROS E DECLARAÇÕES 
+ 
+2.1. 
+A Instituição Custodiante será responsável pela manutenção, em 
+perfeita ordem, custódia e guarda, conforme aplicável, dos seguintes documentos: 
+(i) 1 (uma) cópia eletrônica (PDF) assinada digitalmente da CPR-F; (ii) 1 (uma) 
+cópia eletrônica (PDF) assinada digitalmente do Termo de Securitização; (iii) 1 
+(uma) cópia eletrônica (PDF) assinada digitalmente dos Contratos de Garantia, 
+quando assinados; e (iv) o(s) eventual(is) aditamento(s) dos documentos 
+mencionados nos itens anteriores, conforme aplicável, até a Data de Vencimento ou 
+até a data de liquidação total do Patrimônio Separado. Os documentos acima serão 
+encaminhados à Instituição Custodiante, pela Emissora, quando da assinatura deste 
+Termo de Securitização. 
+ 
+2.2. 
+A atuação da Instituição Custodiante limitar-se-á, tão somente, a 
+verificar o preenchimento dos requisitos formais relacionados aos documentos 
+recebidos, nos termos da legislação vigente. A Instituição Custodiante não será 
+responsável por verificar a suficiência, validade, qualidade, veracidade ou 
+completude das informações técnicas e financeiras constantes de qualquer 
+documento que lhe seja enviado, inclusive com o fim de informar, complementar, 
+esclarecer, retificar ou ratificar as informações dos documentos recebidos. 
+ 
+2.3. 
+Os CRA serão objeto de oferta pública no mercado brasileiro de capitais 
+com a intermediação da Emissora, nos termos da Resolução CVM 160 e das demais 
+disposições legais e regulamentares pertinentes, pelo rito de registro automático de 
+distribuição previsto nos termos da alínea “a” do inciso “VIII” do artigo 26 da 
+Resolução CVM 160. 
+ 
+2.4. 
+A Oferta será registrada na ANBIMA pela Emissora, no prazo máximo 
+de 7 (sete) dias a contar da data da divulgação do Anúncio de Encerramento 
+(conforme definido abaixo), nos termos dos artigos 15 e 19 das Regras e 
+Procedimentos ANBIMA, e do Código ANBIMA, mediante envio da documentação 
+descrita nos artigos 17 e 18 das Regras e Procedimentos ANBIMA. 
+ 
+2.5. 
+Nos termos do Código ANBIMA e das Regras e Procedimentos ANBIMA, 
+os CRA são classificados conforme a seguir: (i) Concentração: Concentrados, uma 
+vez que mais de 20% (vinte por cento) dos Direitos Creditórios do Agronegócio são 
+devidos pelo Devedor; (ii) Revolvência: Não revolventes; (iii) Atividade do Devedor: 
+Produtor rural; e (iv) Segmento: Usina. 
+ 
+2.6. 
+Em atendimento ao artigo 5º da Resolução CVM 17, do artigo 39 da Lei 
+11.076, são apresentadas, nos Anexos III e IV ao presente Termo de Securitização, 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+27 
+as declarações emitidas pela Instituição Custodiante e pelo Agente Fiduciário, 
+respectivamente. 
+ 
+2.7. 
+Em atendimento ao artigo 24 da Resolução CVM 160, é apresentada, 
+no Anexo VIII do presente Termo de Securitização, a declaração emitida pela 
+Emissora para atestar a suficiência, veracidade, precisão, consistência e atualidade 
+das informações prestadas no presente Termo de Securitização. 
+ 
+2.8. 
+Em atendimento ao artigo 2º, inciso VIII, do Suplemento A à Resolução 
+CVM 60, é apresentada, no Anexo IX do presente Termo de Securitização, a 
+declaração emitida pela Emissora com relação à instituição do Regime Fiduciário. 
+ 
+2.9. 
+Em atendimento ao artigo 11, inciso V, da Resolução CVM 17, é 
+apresentada a declaração de inexistência de conflito de interesses pelo Agente 
+Fiduciário, na forma do Anexo V do presente Termo de Securitização. 
+ 
+2.10. 
+Este Termo de Securitização e eventuais aditamentos serão registrados 
+junto à B3, na qualidade de entidade autorizada pelo Banco Central do Brasil ou pela 
+CVM a exercer a atividade de registro ou depósito centralizado de ativos financeiros 
+e de valores mobiliários, nos termos do artigo 26, §1º da Lei 14.430, adicionalmente 
+serão custodiados pela Instituição Custodiante na forma do artigo 33, inciso I, e 34 
+da Resolução CVM 60. 
+ 
+2.11. 
+Os CRA serão depositados: 
+ 
+(i) 
+para distribuição no mercado primário por meio do MDA, operacionalizado e 
+administrado pela B3, sendo a liquidação financeira da distribuição realizada 
+por meio da B3; e 
+ 
+(ii) 
+para negociação no mercado secundário, por meio do CETIP21, administrado 
+e operacionalizado pela B3, sendo a liquidação financeira das negociações e 
+dos eventos de pagamento, e a custódia eletrônica dos CRA realizada por meio 
+da B3. 
+ 
+3. 
+CARACTERÍSTICAS 
+DOS 
+DIREITOS 
+CREDITÓRIOS 
+DO 
+AGRONEGÓCIO 
+ 
+3.1. 
+Os Direitos Creditórios do Agronegócio vinculados, nos termos do 
+artigo 2º, inciso V, do Suplemento A à Resolução CVM 60, ao presente Termo de 
+Securitização, bem como as suas características específicas, estão descritos no Anexo 
+I, em adição às características gerais descritas nesta Cláusula. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+28 
+ 
+3.2. 
+Os Direitos Creditórios do Agronegócio oriundos da CPR-F, cujas 
+características principais estão listadas no Anexo I a este Termo de Securitização, 
+livres e desembaraçados de quaisquer Ônus, corresponderão ao lastro dos CRA 
+objeto da presente Emissão, e serão segregados do restante do patrimônio da 
+Emissora, mediante a instituição do Regime Fiduciário, na forma prevista pela 
+Cláusula 8 abaixo, nos termos da Lei 11.076, da Lei 14.430 e do artigo 37 da 
+Resolução CVM 60. 
+ 
+3.1.1. 
+Até a quitação integral das Obrigações Garantidas, a Emissora obriga-
+se a manter os Direitos Creditórios do Agronegócio, as Contas Centralizadoras, a 
+Conta Arrecadadora, a Conta Vinculada e o Fundo de Despesas, bem como todos os 
+direitos, bens e pagamentos, a qualquer título, deles decorrentes, agrupados no 
+Patrimônio Separado, constituído especialmente para esta finalidade, na forma 
+descrita no presente Termo de Securitização. 
+ 
+3.3. 
+Os pagamentos decorrentes da CPR-F deverão ser realizados pela 
+Devedora, em favor da Emissora, diretamente nas Contas Centralizadoras, nos 
+termos da CPR-F. 
+ 
+3.4. 
+A CPR-F relativa aos Direitos Creditórios do Agronegócio vinculados à 
+presente Emissão foi elaborada e constituída de forma a atender plenamente os 
+requisitos da Lei 8.929 para a emissão de cédulas de produto rural, em especial no 
+que tange ao artigo 4º-A. 
+ 
+3.5. 
+A Emissora declara que o valor total dos Direitos Creditórios do 
+Agronegócio vinculados a este Termo de Securitização, na Data de Emissão, equivale 
+a R$ 50.000.000,00 (cinquenta milhões de reais). 
+ 
+3.6. 
+Os Documentos Comprobatórios, que evidenciam a existência da CPR-
+F que deu origem aos Direitos Creditórios do Agronegócio e a via original deste Termo 
+de Securitização, bem como de seus eventuais aditamentos, deverão, na forma dos 
+artigos 25 a 32 da Lei 14.430, ser mantidos pela Instituição Custodiante, que será 
+fiel depositária contratada, nos termos de contrato de prestação de serviços de 
+custódia celebrado com a Emissora e da declaração a ser assinada pela Instituição 
+Custodiante na forma prevista no Anexo III deste Termo de Securitização, para 
+exercer as seguintes funções, entre outras: (i) receber os Documentos 
+Comprobatórios para custódia; e (ii) fazer o registro do Termo de Securitização e de 
+seus eventuais aditamentos. 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+29 
+4. 
+CARACTERÍSTICAS DOS CRA E DA OFERTA  
+ 
+4.1. 
+Os CRA da presente Emissão, cujo lastro se constitui pelos Direitos 
+Creditórios do Agronegócio, possuem as seguintes características: 
+ 
+(i) 
+Emissão: Esta é a 183ª (centésima octogésima terceira) emissão da Emissora. 
+ 
+(ii) 
+Série: Os CRA serão emitidos em Série Única. 
+ 
+(iii) 
+Quantidade de CRA: Serão emitidos 50.000 (cinquenta mil) CRA no âmbito da 
+Emissão.  
+ 
+(iv) 
+Valor Total da Emissão: O Valor Total da Emissão será de R$ 50.000.000,00 
+(cinquenta milhões de reais), na Data de Emissão.  
+ 
+(v) 
+Valor Nominal Unitário: Os CRA terão valor nominal unitário de R$ 1.000,00 
+(mil reais), na Data de Emissão. 
+ 
+(vi) 
+Atualização Monetária: O Valor Nominal Unitário ou saldo do Valor Nominal 
+Unitário, conforme o caso, dos CRA não será atualizado monetariamente. 
+ 
+(vii) 
+Data de Emissão dos CRA: A data de emissão dos CRA será 31 de julho de 
+2025. 
+ 
+(viii) Local de Emissão: Cidade de São Paulo, Estado de São Paulo. 
+ 
+(ix) 
+Prazo e Data de Vencimento dos CRA: Os CRA terão prazo de vencimento de 
+1.034 (mil e trinta e quatro) dias contados da Data de Emissão dos CRA, 
+vencendo-se, portanto, em 30 de maio de 2028, ressalvadas as hipóteses de 
+liquidação do Patrimônio Separado ou Resgate Antecipado previstas neste 
+Termo de Securitização.  
+ 
+(x) 
+Remuneração dos CRA: Sobre o Valor Nominal Unitário, ou saldo do Valor 
+Nominal Unitário, incidirão juros remuneratórios equivalentes à variação 
+acumulada de 100% (cem por cento) da Taxa DI, acrescida de uma sobretaxa 
+equivalente a 4,50% (quatro inteiros e cinquenta centésimos por cento) ao 
+ano, base 252 (duzentos e cinquenta e dois) Dias Úteis, calculada conforme 
+disposto Cláusula 2.3 da CPR-F e pagos nas datas indicadas no Anexo II. 
+ 
+(xi) 
+Amortização: O Valor Nominal Unitário ou o saldo do Valor Nominal Unitário 
+dos CRA deverão ser amortizados nas datas de pagamento previstas na tabela 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+30 
+constante do Anexo II, sem prejuízo dos pagamentos em decorrência de 
+Resgate Antecipado dos CRA, ou de vencimento antecipado das obrigações 
+decorrentes da CPR-F, ou de Amortização Extraordinária dos CRA, nos termos 
+previstos neste Termo de Securitização. 
+ 
+(xii) 
+Resgate Antecipado: Os CRA poderão ser resgatados antecipadamente nas 
+hipóteses previstas na Cláusula 5 deste Termo de Securitização. 
+ 
+(xiii) Preço de Integralização: O preço de subscrição e integralização dos CRA será 
+o correspondente (a) ao seu Valor Nominal Unitário para os CRA 
+integralizados na Data da Primeira Integralização; ou (b) o seu Valor Nominal 
+Unitário acrescido da Remuneração calculada a partir da Data da Primeira 
+Integralização até a data da efetiva integralização dos CRA, para os CRA 
+integralizados após a Data da Primeira Integralização. Com o intuito de 
+promover uma maior atratividade para a Oferta e as condições de mercado 
+de momento, haverá possibilidade de realizar ágio ou deságio em relação ao 
+Valor Nominal Unitário, observado que, no caso de deságio, a Emissora não 
+receberá, na Data de Integralização, o mesmo valor que receberia caso a 
+integralização ocorresse pela integralidade do Valor Nominal Unitário.  
+ 
+(xiv) Subscrição e Integralização dos CRA: Os CRA serão subscritos no mercado 
+primário durante o Período de Distribuição e integralizados nas Datas de 
+Integralização pelo seu Preço de Integralização, à vista, em moeda corrente 
+nacional, no ato da subscrição, por meio da B3, desde que observadas as 
+condições previstas neste Termo de Securitização. Os CRA poderão ser 
+subscritos e integralizados durante todo o prazo de colocação previsto no 
+Termo de Securitização, sendo que a subscrição e integralização dos CRA 
+ocorrerão na mesma data. 
+ 
+(xv) 
+Regime Fiduciário: Sim. 
+ 
+(xvi) Coobrigação da Emissora: Não há. 
+ 
+(xvii) Garantia Flutuante: Não há garantia flutuante e não existe qualquer tipo de 
+regresso contra o patrimônio da Emissora. 
+ 
+(xviii) Ambiente de Depósito, Distribuição, Negociação, Custódia Eletrônica e 
+Liquidação Financeira: B3. 
+ 
+(xix) Forma e Comprovação de Titularidade: Os CRA serão emitidos de forma 
+nominativa e escritural e sua titularidade será comprovada por extrato 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+31 
+expedido pela B3, quando os CRA estiverem custodiados eletronicamente na 
+B3, e/ou o extrato da conta de depósito dos CRA a ser fornecido pelo 
+Escriturador aos Titulares de CRA, com base nas informações prestadas pela 
+B3, quando os CRA estiverem custodiados eletronicamente na B3. 
+ 
+(xx) 
+Locais de Pagamento: Os pagamentos dos CRA serão efetuados utilizando-se 
+os procedimentos adotados pela B3. Caso por qualquer razão, a qualquer 
+tempo, os CRA não estejam custodiados na B3, em qualquer Data de 
+Pagamento da Remuneração dos CRA ou de amortização do Valor Nominal 
+Unitário, conforme o caso, a Emissora deixará, nas Contas Centralizadoras, o 
+respectivo pagamento à disposição do respectivo Titular dos CRA. Nesta 
+hipótese, a partir da respectiva data de pagamento, não haverá qualquer tipo 
+de atualização ou remuneração sobre o valor colocado à disposição do Titular 
+dos CRA na sede da Emissora. 
+ 
+(xxi) Atraso no Recebimento dos Pagamentos: Sem prejuízo no disposto no item 
+(xxii) abaixo, o não comparecimento do Titular dos CRA para receber o valor 
+correspondente a qualquer das obrigações pecuniárias devidas pela Emissora, 
+nas datas previstas neste Termo de Securitização ou em comunicado 
+publicado pela Emissora, não lhe dará direito ao recebimento de qualquer 
+acréscimo relativo ao atraso no recebimento, sendo-lhe, todavia, assegurados 
+os direitos adquiridos até a data do respectivo vencimento, desde que os 
+recursos tenham sido disponibilizados pontualmente, observado o disposto na 
+Cláusula 4.1.1 abaixo. 
+ 
+(xxii) Prorrogação dos Prazos: Considerar-se-ão prorrogados os prazos referentes 
+ao pagamento de qualquer obrigação prevista neste Termo de Securitização 
+até o 1º (primeiro) Dia Útil subsequente, se o seu vencimento coincidir com 
+dia que não seja Dia Útil, não sendo devido qualquer acréscimo aos valores a 
+serem pagos. 
+ 
+(xxiii) Pagamentos: Os pagamentos dos Direitos Creditórios do Agronegócio serão 
+depositados diretamente nas Contas Centralizadoras, observado o disposto na 
+Cláusula 4.24 abaixo. 
+ 
+(xxiv) Classificação de Risco: A Emissão não contará com classificação de risco. 
+ 
+(xxv) Contrato de Estabilização de Preços e Formador de Mercado: Não será firmado 
+contrato de estabilização de preços dos CRA no âmbito da Oferta, tampouco 
+haverá contratação de formador de mercado. 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+32 
+4.1.1. 
+Multa e Juros Moratórios. Sem prejuízo da Remuneração, ocorrendo a 
+impontualidade no pagamento de qualquer quantia devida aos Titulares de CRA, seja 
+por falta de pagamento pela Devedora, seja pela falta de pagamento da Emissora 
+caso esta tenha recebido os recursos, os débitos em atraso vencidos e não pagos 
+ficarão, desde a data da inadimplência até a data de seu efetivo pagamento, sujeitos 
+aos Encargos Moratórios, independentemente de aviso, notificação ou interpelação 
+judicial ou extrajudicial, sendo que, caso a mora tenha sido comprovadamente 
+ocasionada por falha ou indisponibilidade de outras partes envolvidas, tais encargos 
+não terão efeito. 
+ 
+Distribuição dos CRA 
+ 
+4.2. 
+Os CRA serão objeto de oferta pública nos termos da Resolução CVM 
+160 e com as demais disposições legais e regulamentares aplicáveis, sob regime de 
+melhores esforços de colocação, pela Emissora, nos termos do artigo 43 da Resolução 
+CVM 60. A Oferta está sujeita ao rito de registro automático de distribuição previstos 
+nos termos da alínea “a” do inciso “VIII” do artigo 26 da Resolução CVM 160.  
+ 
+4.3. 
+A Oferta é, nos termos do artigo 26, inciso VIII, alínea “a” da Resolução 
+CVM 160, destinada exclusivamente a Investidores Profissionais, respeitadas 
+eventuais vedações ao investimento no CRA ofertado previstas na regulamentação 
+em vigor. 
+ 
+4.4. 
+Os CRA serão distribuídos conforme plano de distribuição da própria 
+Emissora, conforme permitido pelo artigo 43 da Resolução CVM 60, assegurando: 
+(i) que o tratamento conferido aos Investidores Profissionais seja justo e equitativo; 
+e (ii) a adequação do investimento ao perfil de risco dos Investidores Profissionais. 
+A Oferta não contará com esforços de colocação dos CRA no exterior. 
+ 
+4.5. 
+Os Investidores Profissionais, ao adquirirem os CRA, deverão declarar 
+que reconhecem que: (i) foi dispensada divulgação de prospecto para a realização 
+da Oferta; (ii) a CVM não realizou análise dos documentos da Oferta nem de seus 
+termos e condições; (iii) existem restrições para a revenda dos CRA, nos termos do 
+Capítulo VII da Resolução CVM 160; (iv) efetuaram sua própria análise com relação 
+à qualidade e riscos dos CRA e capacidade de pagamento da Emissora; (v) optaram 
+por realizar o investimento nos CRA exclusivamente com base em informações 
+públicas referentes aos CRA e à Emissora, conforme o caso e aplicável, incluindo, 
+mas não se limitando, ao Termo de Securitização; (vi) têm pleno conhecimento de 
+que não há incorporação por referência nos Documentos da Oferta do formulário de 
+referência, dos fatos relevantes, das demonstrações financeiras e qualquer 
+informação divulgada ao público pela Emissora. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+33 
+ 
+4.6. 
+Será admitida a distribuição parcial dos CRA. 
+ 
+4.7. 
+A Oferta poderá ser concluída mesmo em caso de distribuição parcial 
+dos CRA, nos termos dos artigos 73 e 74 da Resolução CVM 160, sendo que os CRA 
+que não forem colocados no âmbito da Oferta serão cancelados pela Emissora.  
+ 
+4.7.1. 
+Tendo em vista a possibilidade de distribuição parcial, nos termos do 
+artigo 74 da Resolução CVM 160, os Investidores Profissionais poderão, no ato da 
+aceitação à Oferta, condicionar sua adesão a que haja a distribuição: 
+ 
+(i) 
+da totalidade dos CRA objeto da Oferta, sendo que, se caso tal condição não 
+se implemente, as ordens dos respectivos investidores serão canceladas; ou 
+ 
+(ii) 
+de uma proporção ou quantidade mínima de CRA originalmente objeto da 
+Oferta, definida conforme critério do próprio investidor, podendo o investidor, 
+no momento da aceitação, indicar se, implementando-se a condição prevista, 
+pretenderá receber a totalidade dos CRA subscritos por tal investidor ou 
+quantidade equivalente à proporção entre a quantidade de CRA efetivamente 
+distribuída e a quantidade de CRA originalmente objeto da Oferta, 
+presumindo-se, na falta da manifestação por parte do investidor, o interesse 
+do Investidor em receber a totalidade dos CRA subscritos por tal investidor. 
+ 
+4.8. 
+O preço a ser pago pelos investidores pela subscrição e integralização 
+de cada um dos CRA deverá ser pago em moeda corrente nacional e corresponderá 
+ao Preço de Integralização, sendo admitido ágio ou deságio em razão das condições 
+de mercado vigentes à época da integralização, observado que referido ágio ou 
+deságio será aplicado de forma igualitária para todos os CRA integralizados em uma 
+mesma data.  
+ 
+4.9. 
+A integralização dos CRA será realizada (i) após o cumprimento 
+integral das Condições Precedentes de Integralização; e (ii) observando-se os 
+procedimentos 
+estabelecidos 
+pela 
+B3 
+ou 
+mediante 
+crédito 
+nas 
+Contas 
+Centralizadoras. 
+ 
+4.9.1. 
+Não será firmado contrato de estabilização de preços dos CRA no 
+âmbito da Oferta. 
+ 
+Público-Alvo 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+34 
+4.10. 
+Os 
+CRA 
+serão 
+ofertados 
+exclusivamente 
+para 
+Investidores 
+Profissionais, portanto, com a dispensa de divulgação de prospecto e utilização de 
+documento de aceitação da Oferta previsto nos termos do inciso “iv” do artigo 2º da 
+Resolução CVM 160, nos termos do artigo 9º, inciso I e parágrafo 3º da Resolução 
+CVM 160. 
+ 
+4.11. 
+Os CRA da presente Emissão, ofertados nos termos da Oferta, somente 
+poderão ser negociados nos mercados regulamentados de valores mobiliários entre 
+Investidores Qualificados depois de decorridos 6 (seis) meses contados da data de 
+encerramento da oferta, observado o previsto na Resolução CVM 160 e na Resolução 
+CVM 60, sendo certo que não poderão ser negociados ao público investidor em geral 
+no mercado secundário, dado que a Oferta não contará com o cumprimento dos 
+requisitos elencados no artigo 7 do Anexo Normativo II da Resolução CVM 60 na data 
+de registro da Oferta na CVM. 
+ 
+4.11.1. 
+Fica vedada a negociação dos CRA entre investidores que não sejam 
+considerados Investidores Qualificados, dado que a Oferta não conta com 
+classificação de risco nos termos do artigo 33, parágrafo 10º da Resolução CVM 60. 
+ 
+Período de Distribuição 
+ 
+4.12. 
+A distribuição dos CRA junto aos investidores da Oferta para a efetiva 
+liquidação somente poderá ter início, após cumpridos, cumulativamente, os seguintes 
+requisitos: (i) concessão do registro da Oferta na CVM; e (ii) divulgação do Anúncio 
+de Início, bem como seu encaminhamento à CVM e às entidades administradoras de 
+mercado organizado no qual os CRA sejam admitidos à negociação. 
+ 
+Prazo Máximo de Distribuição 
+ 
+4.13. 
+A subscrição ou aquisição dos CRA objeto da distribuição deve ser 
+realizada no prazo máximo de 180 (cento e oitenta) dias, contado da data de 
+divulgação do Anúncio de Início. 
+ 
+Encerramento da Oferta 
+ 
+4.14. 
+Em conformidade com o artigo 76 da Resolução CVM 160, o 
+encerramento da Oferta deverá ser informado pela Emissora à CVM, devendo o 
+Anúncio de Encerramento ser encaminhado por intermédio da página da CVM na rede 
+mundial de computadores e conter as informações indicadas no Anexo M da 
+Resolução CVM 160. 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+35 
+4.15. 
+No caso de cancelamento, por qualquer motivo, da Oferta e 
+determinado investidor já tenha realizado a integralização dos CRA, a Emissora 
+deverá em até 5 (cinco) Dias Úteis contados da data do cancelamento da Oferta, 
+fazer o rateio entre os subscritores dos recursos financeiros recebidos, líquidos das 
+Despesas e demais custos incorridos pelo Patrimônio Separado, na proporção dos 
+CRA integralizados e, caso aplicável, acrescidos dos rendimentos líquidos auferidos 
+pelas aplicações obtidas com os recursos integralizados, sendo certo que não serão 
+restituídos aos investidores os recursos despendidos com o pagamento de tributos 
+incidentes sobre a aplicação financeira, os quais serão arcados pelos investidores na 
+proporção dos valores subscritos e integralizados.  
+ 
+4.16. 
+Condições para Colocação dos CRA  
+ 
+4.16.1. 
+O cumprimento dos deveres e obrigações da Emissora previstos neste 
+Termo de Securitização, incluindo, mas não se limitando à colocação dos CRA, está 
+condicionado ao atendimento das Condições Precedentes de Integralização 
+(consideradas condições suspensivas nos termos do artigo 125 do Código Civil), 
+verificadas antes da Data da Primeira Integralização. 
+ 
+4.16.2. 
+Em caso de não cumprimento das condições acima previstas, os CRA 
+não serão colocados e a Oferta será cancelada. 
+ 
+4.17. 
+Destinação de Recursos 
+ 
+4.17.1. 
+Os recursos obtidos com a subscrição e integralização dos CRA serão 
+utilizados pela Emissora para pagar à Devedora o valor de desembolso da CPR-F na 
+forma prevista nesta, descontado dos custos e despesas referentes à estruturação, 
+coordenação, distribuição e implementação da Oferta, incluindo a constituição do 
+Fundo de Despesas, bem como quaisquer tributos incidentes e decorrentes da 
+emissão da CPR-F e dos CRA. 
+ 
+4.17.2. 
+A CPR-F é representativa de direitos creditórios do agronegócio 
+oriundos de título de dívida emitido por produtor rural, nos termos do § 4º, inciso III, 
+e do §9º do artigo 2º do Anexo Normativo II à Resolução CVM 60, e do § 1º do artigo 
+23 da Lei 11.076, uma vez que a Devedora caracteriza-se como “produtora rural” de 
+cana-de-açúcar, nos termos (i) do artigo 1º, §2º, inciso III, e do artigo 2º, inciso II, 
+da Lei 8.929, e (ii) do artigo 146, inciso I, alínea “b”, item “2” da IN RFB 2.110, , 
+uma vez que constam como suas atividades, na Classificação Nacional de Atividades 
+Econômicas – CNAE, identificada em seu comprovante de inscrição e situação 
+cadastral no CNPJ: (a) fabricação de açúcar bruto; (b) cultivo de cana-de-açúcar; 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+36 
+(c) fabricação de aguardente de cana-de-açúcar; e (d) fabricação de álcool, dentre 
+outras atividades. 
+ 
+4.17.3. 
+A Devedora emitiu a CPR-F em favor da Securitizadora com a finalidade 
+de, observados os descontos e retenções referentes aos valores previstos na Cláusula 
+3.2 da CPR-F, destinar, nos termos do artigo 2º, parágrafo 9º do Anexo Normativo 
+II da Resolução CVM 60 e do artigo 23 da Lei 11.076, às suas atividades vinculadas 
+ao agronegócio, em sua capacidade de produtora rural, assim entendidas as 
+operações, investimentos e necessidades de financiamento relacionadas com a 
+produção, comercialização, beneficiamento ou industrialização de produtos agrícolas, 
+em especial com relação ao custeio das despesas operacionais e aos custos 
+relacionados às atividades de produção e comercialização de cana-de-açúcar, açúcar 
+e etanol, no curso ordinário de seus negócios, conforme indicado na Cláusula 4.17.2 
+acima. 
+ 
+4.17.4. 
+Considerando o disposto na Cláusula 4.17.3 acima (e sem prejuízo do 
+quanto estabelecido na Cláusula 4.17.2 acima) e que a presente emissão está em 
+linha com o artigo 2º, §9ª do Anexo Normativo II à Resolução CVM 60, e com o artigo 
+23 da Lei 11.076, não haverá a verificação, pelo Agente Fiduciário, da destinação dos 
+recursos que tratam os parágrafos 7º e 8º do artigo 2º do Anexo Normativo II à 
+Resolução CVM 60. 
+ 
+4.17.5. 
+Independentemente do disposto na Cláusula acima, o Agente Fiduciário 
+ou a Emissora, individualmente, poderá solicitar, sempre que necessário em virtude 
+de solicitação da CVM, B3 ou outro órgão regulador, declaração referente à 
+destinação dos recursos, que deverá ser apresentada pela Devedora, por meio 
+eletrônico, no prazo de até 5 (cinco) Dias Úteis contados da data do recebimento pela 
+Devedora da referida solicitação ou em prazo inferior conforme necessário para 
+atendimento de solicitação realizada do órgão regulador e/ou fiscalizador ou da 
+autoridade governamental, sendo certo que a comprovação da destinação dos 
+recursos em prazo inferior ao estabelecido nesta Cláusula não acarretará o 
+vencimento antecipado da CPR-F, sob pena de não cumprimento de obrigação não 
+pecuniária prevista na CPR-F. 
+ 
+4.17.6. 
+A Devedora ratificou, no âmbito da CPR-F, em caráter irrevogável e 
+irretratável, que aplicará os recursos obtidos por meio da presente Emissão, 
+exclusivamente conforme descrito na presente Cláusula. 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+37 
+4.18. 
+Escrituração 
+ 
+4.18.1. 
+Os CRA serão emitidos sob a forma escritural. Serão reconhecidos 
+como comprovante de titularidade do CRA o extrato de posição de custódia expedido 
+pela B3 em nome de cada titular de CRA, quando os CRA estiverem custodiados 
+eletronicamente na B3, adicionalmente ao extrato emitido pelo Escriturador em nome 
+de cada titular de CRA com base nas informações prestadas pela B3, quando os CRA 
+estiverem custodiados eletronicamente na B3, quando os CRA estiverem custodiados 
+eletronicamente na B3. 
+ 
+4.19. 
+Agente de Liquidação 
+ 
+4.19.1. 
+O Agente de Liquidação será contratado pela Emissora, com os 
+recursos do Fundo de Despesas, para operacionalizar o pagamento e a liquidação de 
+quaisquer valores devidos pela Emissora aos Titulares de CRA, executados por meio 
+da B3. 
+ 
+4.20. 
+Subscrição e Integralização dos CRA 
+ 
+4.20.1. 
+Os CRA serão subscritos no mercado primário durante o Período de 
+Distribuição e integralizados nas Datas de Integralização pelo seu Preço de 
+Integralização.  
+ 
+4.20.2. 
+O Preço de Integralização será pago à vista, em moeda corrente 
+nacional, no ato da subscrição, nos termos do Boletim de Subscrição e de acordo com 
+os procedimentos adotados pela B3. 
+ 
+4.20.3. 
+Os CRA somente serão integralizados após a verificação, pela 
+Emissora, das seguintes condições (“Condições Precedentes de Integralização”):  
+ 
+(i) 
+perfeita formalização da CPR-F e dos demais Documentos da Operação, em 
+forma e substância consideradas satisfatórias à Emissora, e a respectiva 
+validação das assinaturas digitais, caso os documentos sejam assinados de 
+forma digital;  
+ 
+(ii) 
+apresentação à Emissora da via original eletrônica da CPR-F e dos demais 
+Documentos da Operação devidamente assinada pela Devedora e pelos 
+Avalistas; 
+ 
+(iii) 
+manutenção de toda estrutura de contratos e demais acordos, os quais dão à 
+Devedora condição fundamental de funcionamento; 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+38 
+ 
+(iv) 
+confirmação pela Devedora e pelos Avalistas de que todas as declarações 
+prestadas pela Devedora e pelos Avalistas no âmbito da CPR-F e dos demais 
+Documentos da Operação são suficientes, verídicas, precisas, consistentes e 
+atuais para a tomada de decisão por parte dos potenciais investidores; 
+ 
+(v) 
+obtenção, pela Devedora e pelos Avalistas, de todas e quaisquer aprovações 
+societárias, governamentais e regulamentares necessárias à realização, 
+liquidação, boa ordem e transparência de todos e quaisquer negócios jurídicos 
+relacionados à presente emissão, incluindo sua perfeita formalização e 
+arquivamento nas competentes juntas comerciais, bem como a publicação dos 
+referidos atos, conforme aplicável;  
+ 
+(vi) 
+recebimento, pela Emissora, do parecer legal (legal opinion) preparado pelos 
+assessores legais contratados no âmbito da Emissão, atestando, em termos 
+satisfatórios à Emissora e a seu exclusivo critério, e sem vedações de 
+utilização, a legalidade, validade, exequibilidade e adequação dos Documentos 
+da Operação em relação às normas aplicáveis a confirmação dos poderes de 
+representação dos signatários dos Documentos da Operação e obtenção de 
+todas as autorizações societárias necessárias para sua celebração e assunção 
+das obrigações neles previstas, e a inexistência de quaisquer ressalvas para a 
+realização da Operação;  
+ 
+(vii) 
+obtenção pela Devedora e pelos Avalistas de eventuais autorizações (waivers) 
+de credores ou sócios, averbações, protocolizações, registros e/ou demais 
+formalidades, que sejam consideradas necessárias à efetivação, formalização, 
+liquidação, regularidade, conclusão, validade e correta divulgação da CPR-F e 
+dos demais Documentos da Operação, bem como da presente Emissão e da 
+outorga das Garantias;  
+ 
+(viii) não ter ocorrido e/ou estar em curso qualquer Evento de Vencimento 
+Antecipado e/ou qualquer evento que, mediante notificação ou decurso de 
+prazo, possa constituir um Evento de Vencimento Antecipado; 
+ 
+(ix) 
+não ocorrência de alteração do controle societário, direto ou indireto, da 
+Devedora e dos Avalistas PJ; 
+ 
+(x) 
+cumprimento, 
+pela 
+Devedora 
+e 
+pelos 
+Avalistas, 
+das 
+leis, 
+normas 
+administrativas, regras de autorregulação e determinações dos órgãos 
+governamentais, autarquias ou tribunais, aplicáveis à condução de seus 
+negócios, em especial dos termos socioambientais e trabalhistas em vigor, 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+39 
+adotando as medidas necessárias para preservar o meio ambiente, atender às 
+determinação dos órgãos municipais, estaduais e federais, evitar e corrigir 
+eventuais danos ao meio ambiente, à sociedade e aos seus trabalhadores 
+decorrentes das atividades descritas em seu objeto social; 
+ 
+(xi) 
+não ocorrência de: (a) liquidação, dissolução ou decretação de falência da 
+Devedora e/ou de qualquer dos Avalistas PJ; (b) pedido de autofalência da 
+Devedora e/ou de qualquer dos Avalistas PJ; (c) pedido de falência formulado 
+por terceiros em face da Devedora e não devidamente elidido no prazo legal; 
+(d) propositura, pela Devedora e/ou por qualquer dos Avalistas PJ, de plano 
+de recuperação extrajudicial a qualquer credor ou classe de credores, 
+independentemente de ter sido requerida ou obtida homologação judicial do 
+referido plano; (e) ingresso pela Devedora e/ou por qualquer dos Avalistas PJ 
+em juízo com requerimento de recuperação judicial, independentemente de 
+deferimento do processamento da recuperação ou de sua concessão pelo juiz 
+competente; ou (f) qualquer evento análogo que caracterize, à critério da 
+Emissora, estado de insolvência da Devedora e/ou dos Avalistas;  
+ 
+(xii) 
+não ocorrência de ausência, morte, incapacidade total ou parcial e/ou pedido 
+de interdição dos Avalistas PF; 
+ 
+(xiii) não ocorrência de alteração material adversa nas condições econômicas, 
+financeiras, reputacionais e operacionais da Devedora e/ou dos Avalistas que 
+possa causar um Efeito Adverso Relevante; 
+ 
+(xiv) inexistência de decisão judicial por violação de qualquer dispositivo legal ou 
+regulatório, nacional ou estrangeiro, relativos à prática de corrupção ou de 
+atos lesivos à administração pública, incluindo, sem limitação, as Leis 
+Anticorrupção e a Legislação Socioambiental, pela Devedora e/ou pelos 
+Avalistas, bem como não constarem no Cadastro Nacional de Empresas 
+Inidôneas e Suspensas – CEIS ou no Cadastro Nacional de Empresas Punidas 
+– CNEP; 
+ 
+(xv) 
+cumprimento pela Devedora e pelos Avalistas de leis, regulamentos, normas 
+administrativas e determinações dos órgãos governamentais, autarquias ou 
+tribunais, aplicáveis à condução de seus negócios; 
+ 
+(xvi) cumprimento pela Devedora e pelos Avalistas da legislação ambiental e 
+trabalhista em vigor, adotando as medidas e ações preventivas ou 
+reparatórias, destinadas a evitar e corrigir eventuais danos ao meio ambiente 
+e a seus trabalhadores decorrentes das atividades descritas em seus 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+40 
+respectivos objetos sociais, conforme aplicável; a Devedora e os Avalistas, 
+por si e pelos demais signatários dos Documentos da Operação, obrigam-se, 
+ainda, a proceder a todas as diligências exigidas por suas atividades 
+econômicas, preservando o meio ambiente e atendendo às determinações dos 
+órgãos municipais, estaduais e federais que, subsidiariamente, venham a 
+legislar ou regulamentar as normas ambientais em vigor; 
+ 
+(xvii) não suspensão ou revogação de atos de qualquer autoridade, incluindo o 
+BACEN, e/ou contestações judiciais, arbitrais ou administrativa, por qualquer 
+interessado, que venham a impedir ou questionar a legalidade e/ou viabilidade 
+do financiamento ora contratado; 
+ 
+(xviii) registro da oferta dos CRA na CVM e registro para colocação e negociação dos 
+CRA junto à B3; e 
+ 
+(xix) registro da CPR-F na B3.  
+ 
+ 
+4.21. 
+Atualização Monetária 
+ 
+4.21.1. 
+Atualização Monetária. O Valor Nominal Unitário dos CRA não será 
+atualizado monetariamente.  
+ 
+4.22. 
+Cálculo da Remuneração e da Amortização dos CRA 
+ 
+4.22.1. 
+Remuneração dos CRA. Os CRA farão jus à remuneração composta pela 
+taxa de Remuneração dos CRA incidente sobre o Valor Nominal Unitário ou o saldo 
+do Valor Nominal Unitário, desde a Data da Primeira Integralização ou a última Data 
+de Pagamento da Remuneração até a Data de Pagamento da Remuneração dos CRA. 
+ 
+4.22.1.1. 
+A Remuneração dos CRA será paga conforme o cronograma de 
+pagamentos constante do Anexo II ao presente Termo de Securitização ou na data 
+em que ocorrer o Resgate Antecipado. 
+ 
+4.22.1.2. 
+A Remuneração dos CRA será calculada conforme fórmula abaixo:  
+ 
+J = VNe x (Fator Juros – 1) 
+ 
+J = valor unitário da Remuneração no final de cada Período de Capitalização, 
+calculado com 8 (oito) casas decimais, sem arredondamento;  
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+41 
+VNe = Valor Nominal Unitário, ou saldo do Valor Nominal Unitário, conforme o caso, 
+na Data de Emissão dos CRA, ou da última Data de Pagamento de Remuneração dos 
+CRA, ou da última amortização ou incorporação de juros, se houver, o que ocorrer 
+por último, calculado com 8 (oito) casas decimais, sem arredondamento; 
+ 
+Fator Juros: Fator de juros composto pelo Fator DI e Fator Spread, calculado com 9 
+(nove) casas decimais, com arredondamento, apurado da seguinte forma: 
+ 
+𝐹𝑎𝑡𝑜𝑟 𝐽𝑢𝑟𝑜𝑠= 𝐹𝑎𝑡𝑜𝑟 𝐷𝐼 𝑥 𝐹𝑎𝑡𝑜𝑟 𝑆𝑝𝑟𝑒𝑎𝑑 
+ 
+ 
+Onde: 
+ 
+Fator DI = Produtório das Taxas DI over a partir da Data da Primeira Integralização 
+dos CRA ou da última Data de Pagamento de Remuneração dos CRA, ou da última 
+amortização ou incorporação de juros, se houver, conforme o caso, até a Data de 
+Pagamento de Remuneração dos CRA, calculado com 8 (oito) casas decimais, com 
+arrendamento, apurado da seguinte forma: 
+ 
+Onde: 
+ 
+𝐹𝑎𝑡𝑜𝑟 𝐷𝐼= ∏(1 + 𝑇𝐷𝐼𝑘)
+𝑛
+𝑘=1
+ 
+ 
+ 
+k = número de ordem dos fatores das Taxas DI, variando de 1 até “n”; 
+ 
+n = número total de Taxas DI consideradas na apuração do produtório em cada 
+Período de Capitalização, sendo “n” um número inteiro; 
+ 
+TDIk = Taxa DI-Over, de ordem k, expressa ao dia, calculada com 8 (oito) casas 
+decimais com arredondamento, apurada da seguinte forma: 
+ 
+ 
+ 
+ 
+Onde: 
+ 
+“DIk” = Taxa DI, de ordem k, divulgada pela B3, válida por 1 (um) Dia Útil 
+(overnight), utilizada com 2 (duas) casas decimais; 
+ 
+1
+1
+100
+DI
+TDI
+252
+1
+k
+k
+−
+
+
+
+
+
+
++
+=
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+42 
+Fator Spread = sobretaxa (spread) de juros fixos calculada com 9 (nove) casas 
+decimais, com arredondamento, conforme fórmula abaixo:  
+ 
+𝐹𝑎𝑡𝑜𝑟 𝑆𝑝𝑟𝑒𝑎𝑑 = (𝑆𝑝𝑟𝑒𝑎𝑑
+100
++ 1)
+𝐷𝑃
+252
+ 
+ 
+Onde: 
+ 
+Spread: 4,5000 (quatro inteiros e cinco mil décimos de milésimos); e  
+ 
+DP = corresponde ao número de Dias Úteis entre a Data da Primeira Integralização, 
+ou a Data de Pagamento da Remuneração dos CRA imediatamente anterior 
+(inclusive), conforme o caso, e a data de cálculo (exclusive), sendo “DP” um número 
+inteiro. 
+ 
+Observações: 
+ 
+Efetua-se o produtório dos fatores diários (1 + TDIk), sendo que a cada fator diário 
+acumulado, trunca-se o resultado com 16 (dezesseis) casas decimais, aplicando-se 
+o próximo fator diário, e assim por diante até o último considerado. 
+ 
+Se os fatores diários estiverem acumulados, considerar-se-á o fator resultante “Fator 
+DI” com 8 (oito) casas decimais, com arredondamento. 
+ 
+O fator resultante da expressão (Fator DI x Fator Spread) é considerado com 9 (nove) 
+casas decimais, com arredondamento. 
+ 
+A Taxa DI deverá ser utilizada considerando idêntico número de casas decimais 
+divulgado pela entidade responsável pelo seu cálculo. 
+ 
+Para efeito do cálculo de dik será sempre considerado a Taxa DI, divulgada com 3 
+(três) Dias Úteis de defasagem em relação à data de cálculo. 
+ 
+Considera-se como Data de Pagamento dos CRA as datas constantes no Anexo II. 
+ 
+4.23. 
+Aplicação da Taxa Substitutiva 
+ 
+4.23.1. 
+No caso de indisponibilidade temporária da Taxa DI quando do 
+pagamento da Remuneração, será utilizada, em sua substituição, a última Taxa DI 
+divulgada até a data do cálculo da Remuneração, não sendo devidas quaisquer 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+43 
+compensações financeiras, tanto por parte da Devedora quanto pela Emissora, 
+quando da divulgação posterior da Taxa DI respectiva.  
+ 
+4.23.2. 
+Na falta de divulgação da Taxa DI pelo Período de Ausência da Taxa DI 
+ou da data da determinação legal ou judicial que proibir a aplicação da Taxa DI, 
+deverá ser aplicada, em sua substituição, o substituto determinado legalmente para 
+tanto (“Taxa Substitutiva DI”) ou, na ausência de Taxa Substitutiva DI, a Taxa SELIC, 
+observado que a Taxa SELIC somente passará a ser aplicada no Período de 
+Capitalização subsequente, de modo que o Período de Capitalização vigente utilizará 
+a última Taxa DI divulgada até a data do cálculo da Remuneração, nos termos da 
+Cláusula 4.23.1 acima. Exclusivamente na ausência da Taxa DI, da Taxa Substitutiva 
+DI e da Taxa SELIC, a Emissora, enquanto credora da CPR-F, deverá, em até 7 (sete) 
+Dias Úteis da data em que tomar conhecimento de qualquer dos eventos descritos 
+acima, convocar Assembleia Especial de Titulares de CRA, nos termos previstos neste 
+Termo de Securitização, que terá como objeto a deliberação pelos Titulares de CRA, 
+em comum acordo com a Emissora e com a Devedora, do novo parâmetro para 
+cálculo da Remuneração, parâmetro este que deverá preservar o valor real e os 
+mesmos níveis de Remuneração (“Taxa Negociada”). Tal assembleia deverá ser 
+realizada dentro do prazo de 30 (trinta) dias contados da publicação do edital de 
+convocação ou, caso não se verifique quórum para realização da Assembleia Especial 
+de Titulares de CRA em primeira convocação, no prazo de 8 (oito) dias contados da 
+nova publicação do edital de convocação. 
+ 
+4.23.3. 
+Caso não haja acordo sobre a Taxa Negociada ou caso a Assembleia 
+Especial de Titulares de CRA não seja realizada no prazo indicado na Cláusula 4.23.2 
+acima, ocorrerá o resgate antecipado obrigatório dos CRA e, consequentemente da 
+CPR-F, sendo que a Devedora deverá realizar a liquidação antecipada da CPR-F, no 
+prazo máximo de 30 (trinta) dias corridos contados da data: (i) de encerramento da 
+respectiva Assembleia Especial de Titulares de CRA ou em prazo superior que venha 
+a ser definido em comum acordo em referida assembleia; ou (ii) em que tal 
+assembleia deveria ter ocorrido na forma da Cláusula 4.23.2 acima. A Taxa DI a ser 
+utilizado para cálculo da Remuneração nesta situação será a última Taxa DI 
+conhecida até a data do cálculo, respeitadas as condições estabelecidas acima. 
+ 
+4.23.4. 
+Caso a Taxa DI, a Taxa Substitutiva DI ou a Taxa SELIC, conforme o 
+caso, volte a ser divulgada antes da realização da Assembleia Especial de Titulares 
+de CRA, a referida assembleia não será mais realizada, e a Taxa DI, a Taxa 
+Substitutiva DI ou a Taxa SELIC, conforme o caso, a partir da sua validade, voltará 
+a ser utilizada para o cálculo da Remuneração, permanecendo a última Taxa DI, a 
+Taxa Substitutiva DI ou Taxa SELIC, conforme o caso, conhecida a ser utilizada até 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+44 
+data da divulgação da nova Taxa DI, a Taxa Substitutiva DI ou Taxa SELIC, conforme 
+o caso. 
+ 
+4.24. 
+Amortização 
+ 
+4.24.1. 
+A amortização do saldo do Valor Nominal Unitário dos CRA devida a 
+cada respectivo titular de CRA será realizada em parcelas, conforme cronograma de 
+pagamentos previsto no Anexo II. 
+ 
+4.24.2. 
+O pagamento de amortização em cada uma das datas de pagamento 
+indicadas no Anexo II será calculado conforme fórmula abaixo: 
+ 
+AMi = VNe ×Tai 
+ 
+Em que: 
+ 
+AMi = Valor da i-ésima parcela de amortização, calculada com 8 (oito) casas 
+decimais, sem arredondamento; 
+ 
+VNe = conforme definido acima; 
+ 
+Tai = i-ésima taxa de amortização, expressa em percentual, informada com 4 
+(quatro) casas decimais, conforme Anexo II. 
+ 
+ 
+4.24.3. 
+Na hipótese de atraso no pagamento de qualquer quantia devida aos 
+Titulares de CRA exclusivamente imputado à Emissora, serão devidos pela Emissora 
+aos Titulares de CRA, considerando seu patrimônio próprio, a partir do vencimento 
+até a data de seu efetivo pagamento, os Encargos Moratórios, sendo que, caso a 
+mora tenha sido comprovadamente ocasionada por falha ou indisponibilidade de 
+outras partes envolvidas, tais encargos não terão efeito. 
+ 
+4.24.4. 
+Deverá haver um intervalo de, no mínimo, de 2 (dois) Dias Úteis entre 
+o recebimento pela Emissora nas Contas Centralizadoras dos direitos creditórios 
+representados pela CPR-F e o pagamento das obrigações da Emissora referentes aos 
+CRA, sem que haja qualquer acréscimo aos valores a serem pagos, com exceção do 
+pagamento que ocorrerá na Data de Vencimento dos CRA que não poderá ser 
+prorrogado. 
+ 
+4.24.5. 
+Qualquer atraso, pela Devedora, no pagamento dos valores devidos no 
+âmbito da CPR-F que implique atraso no pagamento, pela Emissora, dos pagamentos 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+45 
+devidos aos Titulares de CRA, resultará em pagamento adicional aos Titulares de 
+CRA, nos termos da Cláusula 4.24.3 acima, cujos valores deverão ser arcados pela 
+Devedora, que deverá pagar à Emissora os valores devidos a título de Encargos 
+Moratórios para que ela efetue os repasses aos Titulares de CRA. Qualquer eventual 
+sobra relativa ao resultado positivo da diferença entre o pagamento da Remuneração 
+e do Valor Nominal Unitário aos Titulares de CRA e o pagamento recebido pela 
+Emissora no âmbito da CPR-F será devolvido a Devedora em até 2 (dois) Dias Úteis 
+da referida data de verificação desse resultado, a qual deverá ser realizada fora do 
+âmbito da B3 e observando a ordem de prioridade acima.  
+ 
+4.24.6. 
+Após a Data da Primeira Integralização, os CRA terão seus preços 
+unitários calculados pela Emissora em conjunto com o Agente Fiduciário, 
+considerando a Remuneração e a Amortização. 
+ 
+4.25. 
+Prorrogação dos Prazos 
+ 
+4.25.1. 
+Considerar-se-ão prorrogados os prazos referentes ao pagamento de 
+qualquer obrigação por quaisquer das Partes, até o 1º (primeiro) Dia Útil 
+subsequente, se o vencimento coincidir com dia que não seja um Dia Útil, sem 
+nenhum acréscimo aos valores a serem pagos. 
+ 
+4.26. 
+Tributos 
+ 
+4.26.1. 
+Todos os tributos, emolumentos, encargos e/ou tarifas incidentes 
+sobre os rendimentos pagos no âmbito da CPR-F, deverão ser integralmente 
+suportados pela Devedora. Nesse sentido, os referidos pagamentos deverão ser 
+acrescidos dos valores correspondentes aos tributos atuais e futuros, emolumentos, 
+encargos e/ou tarifas que sobre eles incidam, venham a incidir ou sejam entendidos 
+como devidos sobre tais rendimentos da CPR-F, em virtude de alteração legislativa 
+ou alteração de interpretação da legislação tributária pela RFB. Da mesma forma, 
+caso, por força de lei ou norma regulamentar ou mudança de entendimento da RFB, 
+quaisquer tributos, emolumentos, encargos e/ou tarifas tenham que ser retidos ou 
+deduzidos dos pagamentos feitos no âmbito da CPR-F, a Devedora deverá acrescer 
+a tais pagamentos valores adicionais de modo que a Emissora ou os Titulares de CRA 
+referente a tais rendimentos, conforme o caso, recebam os mesmos valores que 
+seriam por eles recebidos caso nenhuma retenção, ou, dedução fosse realizada. 
+ 
+4.26.2. 
+O pagamento de eventual valor adicional devido nos termos da 
+Cláusula 4.26.1 acima, não deverá ser tratado como remuneração e será realizado 
+pela Devedora à Emissora, que repassará aos Titulares de CRA em ambiente de 
+liquidação fora do âmbito da B3 a ser definido pela Emissora. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+46 
+ 
+4.27. 
+Vinculação dos Pagamentos 
+ 
+4.27.1. 
+Os Créditos do Patrimônio Separado e todos e quaisquer recursos a 
+eles relativos serão expressamente vinculados aos CRA por força do Regime 
+Fiduciário constituído pela Emissora, em conformidade com este Termo de 
+Securitização, não estando sujeitos a qualquer tipo de retenção, desconto ou 
+compensação com ou em decorrência de outras obrigações da Devedora e/ou da 
+Emissora até a data de resgate dos CRA, exceto pelos eventuais tributos sobre eles 
+aplicáveis, e pagamento integral dos valores devidos aos Titulares de CRA. Neste 
+sentido, os Créditos do Patrimônio Separado: 
+ 
+(i) 
+constituirão, no âmbito do presente Termo de Securitização, Patrimônio 
+Separado, não se confundindo com o patrimônio comum da Emissora em 
+nenhuma hipótese; 
+ 
+(ii) 
+permanecerão segregados do patrimônio comum da Emissora no Patrimônio 
+Separado até o pagamento integral da totalidade dos CRA; 
+ 
+(iii) 
+destinam-se exclusivamente, em sua integralidade, ao pagamento do valor de 
+desembolso da CPR-F e dos valores devidos aos Titulares de CRA; 
+ 
+(iv) 
+estão isentos de qualquer ação ou execução promovida por credores da 
+Emissora, não podendo ser utilizados na prestação de garantias, nem ser 
+excutidos por quaisquer credores da Emissora, por mais privilegiados que 
+sejam observados os fatores de risco descritos na Cláusula 18 abaixo; e 
+ 
+(v) 
+somente respondem pelas obrigações decorrentes dos CRA a que estão 
+vinculados, conforme previsto neste Termo de Securitização. 
+ 
+4.28. 
+Eventos de Vencimento Antecipado da CPR-F 
+ 
+4.28.1. 
+A 
+Emissora 
+deverá 
+declarar 
+antecipadamente 
+vencidas 
+e 
+imediatamente 
+exigíveis, 
+observados 
+os 
+respectivos 
+prazos 
+de 
+cura, 
+independentemente de aviso, notificação ou interpelação judicial ou extrajudicial ou 
+deliberação dos Titulares de CRA reunidos em Assembleia Especial de Titulares de 
+CRA, todas as obrigações da Devedora devidas no âmbito da CPR-F e, 
+consequentemente, dos CRA, e exigir da Devedora e/ou dos Avalistas o imediato 
+pagamento do Valor Nominal da CPR-F, acrescido da Remuneração e dos Encargos 
+Moratórios, e de quaisquer outros valores eventualmente devidos pela Devedora nos 
+termos da CPR-F, na ocorrência de qualquer uma das hipóteses descritas na Cláusula 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+47 
+6.1 da CPR-F, a seguir dispostas:  
+ 
+(i) 
+inadimplemento, pela Devedora e/ou pelos Avalistas, de qualquer obrigação 
+pecuniária, principal ou acessória, prevista na CPR-F e/ou nos Contratos de 
+Garantia, não sanado no prazo de 02 (dois) Dias Úteis contados da data do 
+respectivo inadimplemento, sem prejuízo da incidência dos Encargos 
+Moratórios e da Remuneração previstos na CPR-F caso o respectivo 
+pagamento seja realizado nos respectivos períodos de cura;  
+ 
+(ii) 
+(a) requerimento de autofalência, pedido ou deferimento de recuperação 
+judicial ou extrajudicial, ou qualquer procedimento análogo, da Devedora e/ou 
+de qualquer dos Avalistas PJ e/ou de qualquer empresa do Grupo Econômico; 
+(b) declaração de insolvência de qualquer dos Avalistas PF ou decretação de 
+falência (não elidida dentro do prazo legal), liquidação ou dissolução, ou 
+qualquer procedimento análogo, da Devedora e/ou de qualquer dos Avalistas 
+PJ e/ou de qualquer empresa do Grupo Econômico; (c) pedido de falência ou 
+procedimento análogo formulado por terceiros face à Devedora e/ou de 
+qualquer dos Avalistas PJ e/ou de qualquer empresa do Grupo Econômico, não 
+elidido ou cancelado no prazo legal; (d) pedido de interdição, temporária ou 
+permanente, ou procedimento análogo formulado por terceiros face a 
+qualquer dos Avalistas PF; ou (e) propositura de mediação ou conciliação (ou 
+procedimento 
+análogo) 
+a 
+qualquer 
+credor 
+ou 
+classe 
+de 
+credores, 
+independentemente de ter sido requerida ou obtida homologação judicial, ou 
+pedido de suspensão de execução de dívidas ou qualquer outra medida 
+antecipatória de pedido de recuperação judicial da Devedora, de qualquer dos 
+Avalistas e/ou de qualquer empresa do Grupo Econômico, independentemente 
+do deferimento do respectivo pedido; 
+ 
+(iii) 
+na hipótese de a Devedora, os Avalistas e/ou qualquer empresa do Grupo 
+Econômico tentar ou praticar qualquer ato ou medida, judicial ou extrajudicial, 
+visando a anular, questionar, revisar, cancelar, suspender, rescindir ou repudiar 
+quaisquer termos e condições da CPR-F ou de quaisquer Documentos da 
+Operação;  
+ 
+(iv) 
+alteração ou modificação do objeto social da Devedora e/ou dos Avalistas PJ, 
+de forma a alterar as atuais atividades principais da Devedora e/ou dos 
+Avalistas PJ ou a agregar a essas atividades novos negócios que tenham 
+prevalência ou possam representar desvios em relação às atividades 
+atualmente desenvolvidas pela Devedora e/ou pelos Avalistas PJ, ou que 
+impeça a Devedora de emitir a CPR-F, exceto se a alteração ou modificação 
+tiver sido previamente aprovada pela Securitizadora ou que tenha como 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+48 
+objetivo ampliar as atividades atualmente praticadas pela Devedora e/ou 
+pelos Avalistas PJ vinculadas às suas atividades principais;  
+ 
+(v) 
+se a Devedora e/ou os Avalistas PJ interromperem ou cessarem 
+definitivamente suas atividades; 
+ 
+(vi) 
+decretação de nulidade, invalidade, ineficácia e/ou inexigibilidade da CPR-F, 
+das Garantias e/ou deste Termo de Securitização;  
+ 
+(vii) 
+se, durante a vigência da CPR-F, a Devedora e/ou os Avalistas, conforme o 
+caso, dispuserem, transferirem, cederem ou alienarem (ainda que em caráter 
+fiduciário ou sob condição suspensiva), empenharem ou for constituído 
+qualquer Ônus de qualquer natureza sobre os Imóveis, Ativos Biológicos, 
+Equipamentos, Direitos Creditórios e/ou quaisquer outros bens e direitos 
+objeto das Garantias, salvo se houver anuência prévia e expressa por parte 
+da Securitizadora; e 
+ 
+(viii) vencimento antecipado de qualquer obrigação pecuniária e/ou dívida 
+financeira da Devedora, dos Avalistas e/ou de empresa do Grupo Econômico 
+junto a terceiros, em valor, individual ou agregado, igual ou superior a 
+R$ 5.000.000,00(cinco milhões de reais) ou equivalente em outras moedas. 
+ 
+4.28.2. 
+A 
+Emissora 
+poderá 
+declarar 
+antecipadamente 
+vencidas 
+e 
+imediatamente exigíveis, observados os respectivos prazos de cura, todas as 
+obrigações da Devedora devidas no âmbito da CPR-F e exigir da Devedora e/ou dos 
+Avalistas o imediato pagamento do Valor Nominal da CPR-F ou saldo do Valor 
+Nominal, conforme aplicável, acrescido da Remuneração e dos Encargos Moratórios, 
+e de quaisquer outros valores eventualmente devidos pela Devedora nos termos da 
+CPR-F, na ocorrência de qualquer das seguintes hipóteses descritas na Cláusula 6.2 
+da CPR-F, a seguir dispostas:  
+ 
+(i) 
+inadimplemento de qualquer obrigação não pecuniária prevista nesta CPR-F 
+e/ou nos Contratos de Garantia, incluindo, mas não se limitando a, seus 
+Anexos, cumprimento de índices e valores mínimos de cobertura, não sanado 
+no prazo de 3 (três) Dias Úteis ou em prazo específico conforme estipulado 
+nesta CPR-F e/ou nos Contratos de Garantia, contado do respectivo 
+inadimplemento;  
+ 
+(ii) 
+caso o Fundo de Despesas não seja recomposto na forma prevista nesta CPR-
+F; 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+49 
+(iii) 
+se (a) houver mudanças ou transferência do controle direto ou indireto do 
+capital votante e/ou qualquer alteração relacionada ao capital votante da 
+Devedora e/ou de qualquer dos Avalistas PJ e/ou de empresa do Grupo 
+Econômico, exceto com relação a alterações entre os atuais acionistas, 
+eventual transferência de ações para empresas de participação que tenham 
+como sócios exclusivamente os atuais acionistas da Devedora e/ou de 
+qualquer dos Avalistas PJ e/ou empresas do Grupo Econômico; (b) houver 
+incorporação (inclusive de ações), fusão ou cisão da Devedora e/ou de 
+qualquer dos Avalistas PJ e/ou de empresa do Grupo Econômico, exceto se 
+previamente autorizado pela Securitizadora ou se (1) contemplado na 
+exceção prevista na alínea “(a)” acima; e (2) desde que, caso haja 
+transferência de ativos da Devedora e/ou de qualquer dos Avalistas PJ e/ou 
+de empresa do Grupo Econômico, a entidade para a qual tais ativos sejam 
+transferidos passe a figurar como avalista da presente CPR-F; (c) ocorrer 
+substancial alteração da situação econômico-creditícia da Devedora e/ou dos 
+Avalistas que resulte na sua incapacidade de cumprir com as obrigações 
+previstas nesta CPR-F, conforme determinado pela Securitizadora; e/ou 
+(d) houver redução do capital social da Devedora em valor igual ou superior 
+a R$ 5.000.000,00(cinco milhões de reais) ou equivalente em outras moedas 
+, exceto se previamente autorizado pela Securitizadora durante a vigência das 
+Obrigações Garantidas;  
+ 
+(iv) 
+se for comprovada, na hipótese de operação com empresa sob controle de 
+capital nacional, a inclusão, em acordo societário, estatuto ou contrato social 
+da Devedora, a inclusão de dispositivo que importe em: (a) restrições à 
+capacidade de crescimento da Devedora ou ao seu desenvolvimento 
+tecnológico; (b) restrições de acesso da Devedora a novos mercados; ou 
+(c) restrições ou prejuízos à capacidade de pagamento das obrigações 
+financeiras decorrentes da operação, ou ainda, na hipótese de operação com 
+empresa sob controle de capital estrangeiro, se for comprovada a inclusão em 
+acordo societário, estatuto social da Devedora, de dispositivo que importe em 
+restrições ou prejuízo à capacidade de pagamento das obrigações financeiras 
+decorrentes desta operação; 
+ 
+(v) 
+morte, invalidez, interdição ou curatela de qualquer dos Avalistas PF, neste 
+último caso, desde que não observado o prazo de substituição da Cláusula 
+5.1.9 da CPR-F;  
+ 
+(vi) 
+inadimplemento de qualquer obrigação pecuniária e/ou dívida financeira da 
+Devedora, dos Avalistas e/ou de empresa do Grupo Econômico junto a 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+50 
+terceiros, 
+em 
+valor, 
+individual 
+ou 
+agregado, 
+igual 
+ou 
+superior 
+a 
+R$ 5.000.000,00 (cinco milhões de reais) ou equivalente em outras moedas;  
+ 
+(vii) 
+inadimplemento e/ou vencimento antecipado de qualquer obrigação financeira 
+da Devedora, dos Avalistas e/ou de empresa do Grupo Econômico na CPR-F;  
+ 
+(viii) pagamentos de dividendos, juros sobre capital ou qualquer outra forma de 
+distribuição de recursos, pela Devedora e/ou Avalistas pessoas jurídicas, aos 
+seus sócios ou acionistas, conforme o caso, ou ainda realização de 
+empréstimos, mútuos ou doações entre a Devedora e/ou Avalistas pessoas 
+jurídicas e seus sócios ou acionistas, com exceção (a) dos dividendos mínimos 
+obrigatórios, na forma prevista na Lei nº 6.404, de 15 de dezembro de 1976, 
+conforme aplicável; e (b) dos valores pagos a título de pró-labore, observado 
+que, neste último caso, fica vedado o pagamento de pró-labore em valor 
+superior ao constante nas demonstrações financeiras consolidadas da 
+Devedora e dos Avalistas pessoas jurídicas referente ao exercício social 
+encerrado em 31 de dezembro de 2024; 
+ 
+(ix) 
+protestos de títulos contra a Devedora, os Avalistas e/ou empresa do Grupo 
+Econômico, sejam tais títulos devidos ou garantidos pela Devedora, pelos 
+Avalistas ou empresa do Grupo Econômico, em valor, individual ou agregado, 
+igual ou superior a R$ 5.000.000,00 (cinco milhões de reais) ou equivalente 
+em outras moedas, salvo se, de maneira comprovada, a Devedora e/ou os 
+Avalistas tomem as medidas cabíveis para suspensão ou cancelamento do 
+protesto, devendo o protesto ser sustado ou cancelado no prazo de até 5 
+(cinco) dias corridos do referido protesto ou garantido por garantia aceita em 
+juízo;  
+ 
+(x) 
+se for proposta ou iniciada contra a Devedora, os Avalistas e/ou contra 
+empresa do Grupo Econômico, procedimentos de execução de títulos judiciais 
+e/ou extrajudiciais, inclusive execuções fiscais, não elidido no prazo legal, em 
+valor, individual ou agregado, igual ou superior a R$ 5.000.000,00 (cinco 
+milhões de reais) ou equivalente em outras moedas;  
+ 
+(xi) 
+caso haja cassação ou não renovação de qualquer documento, licença, 
+autorização ou outorga ambiental, a qual comprometa o regular exercício das 
+principais atividades da Devedora e/ou dos Avalistas, bem como a capacidade 
+da Devedora e/ou dos Avalistas de cumprirem com obrigações assumidas nos 
+Documentos da Operação;  
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/QEHDB-TDVEM-4BR7F-YVTWY.
+
+ 
+ 
+ 
+ 
+51 
+(xii) 
+descumprimento, violação ou qualquer decisão contra a Devedora, os 
+Avalistas e/ou empresa do Grupo Econômico e/ou seus administradores, em 
+qualquer procedimento investigativo, administrativo, judicial ou extrajudicial, 
+de qualquer dispositivo legal ou regulatório, nacional ou estrangeiro, relativo 
+à prática de atos lesivos à administração pública, ao sistema financeiro 
+nacional, crimes contra a ordem tributária, lavagem de dinheiro, corrupção, 
+trabalho infantil, trabalho análogo ao escravo, prostituição, nos termos da 
+legislação aplicável, incluindo as Leis Anticorrupção;  
+ 
+(xiii) se for verificada a existência de procedimento movido em face da Devedora 
+e/ou dos Avalistas e de ordem litigiosa, judicial ou extrajudicial, inclusive 
+perante autoridades administrativas, que envolva a inobservância da 
+Legislação Socioambiental, que possa causar um Efeito Adverso Relevante; 
+ 
+(xiv) inscrição da Devedora, dos Avalistas e/ou de empresa do Grupo Econômico 
+no cadastro de empregadores que tenham mantido trabalhadores em 
+condições análogas à de escravo, regulado pela Portaria Interministerial nº 4, 
+de 11 de maio de 2016, do Ministério do Trabalho e Emprego – MTE e do 
+Ministério de Direitos Humanos – MDH, ou outro cadastro oficial que venha a 
+substituí-lo; 
+ 
+(xv) 
+caso a Devedora e/ou os Avalistas deixem de realizar o pagamento de 
+qualquer tributo e/ou contribuição de sua responsabilidade e que onere 
+diretamente a operação objeto desta CPR-F e/ou que possa causar um Efeito 
+Adverso Relevante; 
+ 
+(xvi) em caso qualquer das declarações, informações ou garantias prestadas pela 
+Devedora e/ou pelos Avalistas nesta CPR-F, nos Contratos de Garantias e/ou 
+nos demais Documentos da Operação serem falsas, enganosas, imprecisas, 
+insuficientes ou incorretas, nas datas em que foram prestadas, em qualquer 
+aspecto; 
+ 
+(xvii) cessão, promessa de cessão ou qualquer forma de transferência ou promessa 
+de transferência a terceiros, no todo ou em parte, pela Devedora e/ou pelos 
+Avalistas, de qualquer de suas obrigações assumidas nos termos desta CPR-F 
+e/ou dos demais Documentos da Operação, conforme o caso, exceto se prévia 
+e expressamente autorizado pela Securitizadora; 
+ 
+(xviii) caso as obrigações de pagar da Devedora e/ou dos Avalistas previstas nesta 
+CPR-F deixarem de con

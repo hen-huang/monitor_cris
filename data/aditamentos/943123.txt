@@ -1,0 +1,3550 @@
+ 
+ 
+ 
+ 
+SEGUNDO ADITAMENTO AO TERMO DE SECURITIZAÇÃO DE CRÉDITOS 
+IMOBILIÁRIOS PARA EMISSÃO DE CERTIFICADOS DE RECEBÍVEIS 
+IMOBILIÁRIOS, EM 2 (DUAS) CLASSES, COM 5 (CINCO) SÉRIES DA CLASSE 
+SÊNIOR E 1 (UMA) SÉRIE DA CLASSE SUBORDINADA, DA 434ª EMISSÃO DA 
+OPEA SECURITIZADORA S.A., COM LASTRO DIVERSIFICADO  
+ 
+Pelo presente instrumento particular: 
+ 
+OPEA SECURITIZADORA S.A., sociedade por ações, com sede na Rua Hungria, nº 
+1.240, 1º andar, conjunto 12, Jardim Europa, na cidade de São Paulo, estado de São Paulo, 
+CEP 01455-000, inscrita no Cadastro Nacional de Pessoas Jurídicas do Ministério da 
+Economia (“CNPJ”) sob o nº 02.773.542/0001-22, neste ato representada na forma de seu 
+estatuto social (“Emissora”); e 
+ 
+VÓRTX DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA., 
+instituição financeira, com sede na Cidade de São Paulo, Estado de São Paulo, na Rua 
+Gilberto Sabino 215, 4º andar, CEP 05425-020, inscrita no CNPJ sob o n.º 22.610.500/0001- 
+88, na qualidade de representante da comunhão dos titulares de CRI, neste ato representada 
+na forma de seu estatuto social (“Agente Fiduciário”). 
+ 
+Cada uma das partes também denominada individualmente “Parte” e, conjuntamente, 
+“Partes”; 
+ 
+CONSIDERANDO QUE: 
+ 
+(i) 
+em 17 de abril de 2025, as Partes celebraram o “Termo de Securitização de Créditos 
+Imobiliários para Emissão de Certificados de Recebíveis Imobiliários, em 2 
+Classes, com 5 (Cinco) Séries da Classe Sênior e 1 (Uma) Série da Classe 
+Subordinada, da 434ª Emissão da Opea Securitizadora S.A., com Lastro 
+Diversificado”, posteriormente aditado em 2 de maio de 2025 (“Termo de 
+Securitização”), por meio do qual a Securitizadora emitiu os CRI (conforme 
+definido no Termo de Securitização); 
+ 
+(ii) 
+as Partes desejam celebrar o presente Segundo Aditamento (conforme abaixo 
+definido) para alterar determinados termos e condições da Emissão (conforme 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+2 
+ 
+ 
+definido no Termo de Securitização), incluindo (a) a alteração da quantidade de 
+séries de CRI Seniores, passando de 5 (cinco) séries para 3 (três) séries; (b) a 
+modificação do Valor Total da Emissão, que passará a ser de R$84.010.000,00 
+(oitenta e quatro milhões e dez mil reais); (c) a atualização do valor teto do Fundo 
+de Despesas para R$200.000,00 (duzentos mil reais); e (d) as regras de 
+recomposição do Fundo de Reserva, incluindo a hipótese de substituição do Agente 
+de Cobranças; e 
+ 
+(iii) 
+os CRI ainda não foram subscritos e integralizados, de modo que não se faz 
+necessária a realização de Assembleia de Titulares de CRI (conforme definido no 
+Termo de Securitização) ou deliberação societária adicional da Emissora para 
+aprovar as matérias objeto deste Segundo Aditamento. 
+ 
+RESOLVEM, de comum acordo e sem quaisquer restrições, celebrar o presente “Segundo 
+Aditamento ao Termo de Securitização de Créditos Imobiliários para Emissão de 
+Certificados de Recebíveis Imobiliários, em 2 Classes, com 5 (Cinco) Séries da Classe Sênior 
+e 1 (Uma) Série da Classe Subordinada, da 434ª Emissão da Opea Securitizadora S.A., com 
+Lastro Diversificado” (“Segundo Aditamento”), de acordo com os termos e condições a 
+seguir estabelecidos, que se obrigam a cumpri-los e fazer com que sejam cumpridos. 
+ 
+Exceto se expressamente indicado, palavras e expressões em maiúsculas, não definidas neste 
+instrumento, terão o significado previsto no Termo de Securitização. 
+ 
+1. 
+ALTERAÇÕES 
+ 
+1.1 
+As Partes resolvem alterar: (i) os termos definidos “Agente de Cobrança”, 
+“CRI Seniores”, “CRI Seniores 1ª Série”, “CRI Seniores 2ª Série”, “CRI Seniores 3ª Série”, 
+“Fundo de Despesas”, “Limite de Inadimplência da Carteira” e “Valor Total da Emissão” da 
+Cláusula 1.1; (ii) a Cláusula 3.1, itens 2, 3, 4 e 6; (iii) a Cláusula 3.9; e (iv) a Cláusula 8.3.3, 
+bem como acrescentar as novas Cláusulas 8.3.5, 8.3.5.1 e 8.3.5.2, que passarão a vigorar na 
+forma prevista abaixo e na versão consolidada do Termo de Securitização estabelecida no 
+Anexo A: 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+3 
+ 
+ 
+“1.1 
+Exceto se expressamente indicado: (i) palavras e expressões em 
+maiúsculas, não definidas neste Termo de Securitização, terão o significado 
+previsto abaixo ou nos Documentos da Operação; e (ii) o masculino incluirá 
+o feminino e o singular incluirá o plural. Todas as referências contidas neste 
+Termo de Securitização a quaisquer outros contratos ou documentos 
+significam uma referência a tais contratos ou documentos da maneira que se 
+encontrem em vigor, conforme aditados e/ou, de qualquer forma, 
+modificados. 
+ 
+[...] 
+ 
+“CRI Sênior” ou 
+“CRI Seniores” 
+Os CRI Seniores 1ª Série, os CRI 
+Seniores 2ª Série e os CRI Seniores 3ª 
+Série, quando referidos em conjunto.  
+ 
+“CRI Seniores 1ª 
+Série” 
+Os 
+certificados 
+de 
+recebíveis 
+imobiliários da 1ª (primeira) série da 
+classe 
+sênior 
+da 
+434ª 
+(quatrocentésima trigésima quarta) 
+emissão da Emissora, os quais não se 
+subordinarão aos CRI Subordinados 
+para fins de amortização e resgate, e 
+que conferirão aos seus titulares os 
+mesmos 
+direitos 
+e 
+obrigações 
+conferidos aos titulares dos CRI 
+Seniores 2ª Série e dos CRI Seniores 3ª 
+Série. 
+ 
+“CRI Seniores 2ª 
+Série” 
+Os 
+certificados 
+de 
+recebíveis 
+imobiliários da 2ª (segunda) série da 
+classe 
+sênior 
+da 
+434ª 
+(quatrocentésima trigésima quarta) 
+emissão da Emissora, os quais não se 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+4 
+ 
+ 
+subordinarão aos CRI Subordinados 
+para fins de amortização e resgate, e 
+que conferirão aos seus titulares os 
+mesmos 
+direitos 
+e 
+obrigações 
+conferidos aos titulares dos CRI 
+Seniores 1ª Série e dos CRI Seniores 3ª 
+Série. 
+ 
+“CRI Seniores 3ª 
+Série” 
+Os 
+certificados 
+de 
+recebíveis 
+imobiliários da 3ª (terceira) série da 
+classe 
+sênior 
+da 
+434ª 
+(quatrocentésima trigésima quarta) 
+emissão da Emissora, os quais não se 
+subordinarão aos CRI Subordinados 
+para fins de amortização e resgate, e 
+que conferirão aos seus titulares os 
+mesmos 
+direitos 
+e 
+obrigações 
+conferidos aos titulares dos CRI 
+Seniores 1ª Série e dos CRI Seniores 2ª 
+Série. 
+ 
+ 
+[...] 
+ 
+“Datas de 
+Vencimento dos 
+CRI Seniores” 
+A Data de Vencimento dos CRI 
+Seniores 
+1ª 
+Série, 
+a 
+Data 
+de 
+Vencimento dos CRI Seniores 2ª Série 
+e a Data de Vencimento dos CRI 
+Seniores 3ª Série, quando referidas em 
+conjunto. 
+ 
+ 
+[...] 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+5 
+ 
+ 
+ 
+“Fundo de 
+Despesas” 
+O fundo de despesas de valor 
+equivalente a 0,176% (cento e setenta 
+e seis milésimos por cento) do valor 
+total dos Créditos Imobiliários, com 
+valor teto de R$200.000,00 (duzentos 
+mil reais), para fazer frente às 
+Despesas, a ser constituído na Conta 
+Centralizadora. 
+Este 
+fundo 
+será 
+formado 
+em 
+cada 
+Data 
+de 
+Integralização, proporcionalmente ao 
+valor de cada integralização, por meio 
+de 
+desconto 
+do 
+valor 
+a 
+ser 
+desembolsado 
+à 
+Endossante, 
+observadas as regras da Cláusula 8.5 
+deste Termo de Securitização. 
+[...] 
+ 
+ 
+ 
+“Limite de 
+Inadimplência da 
+Carteira” 
+ 
+O Fundo de Reserva somente poderá 
+ser utilizado para cobertura dos 
+pagamentos mensais inadimplentes 
+dos 
+Devedores 
+quando 
+a 
+inadimplência das CCB – entendida 
+como o valor mensal devido e não 
+pago dos Créditos Imobiliários sobre 
+o valor mensal esperado dos Créditos 
+Imobiliários – for superior a 20,5% 
+(vinte inteiros e cinco décimos por 
+cento) do valor bruto das CCB no 
+respectivo mês, conforme apurado 
+pela Emissora. 
+ 
+[...] 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+6 
+ 
+ 
+“Valor Total da 
+Emissão” 
+ 
+Significa o valor total dos CRI 
+emitidos, qual seja, R$84.010.000,00 
+(oitenta e quatro milhões e dez mil 
+reais). 
+ 
+[...] 
+ 
+3.1 
+Identificação dos CRI: Os CRI da presente Emissão, cujo lastro se 
+constitui pelos Créditos Imobiliários, possuem as seguintes características: 
+ 
+[...] 
+ 
+2 
+Classes: 2 (duas), sendo 1 (uma) classe sênior e 1 (uma) classe 
+subordinada. Os CRI Seniores serão subdivididos em 3 (três) séries; 
+ 
+3. 
+Quantidade de CRI: serão emitidos 84.010 (oitenta e quatro mil e dez) 
+CRI, sendo (i) 22.171 (vinte e dois mil, cento e setenta e um) CRI Seniores 1ª 
+Série; (ii) 29.561 (vinte e nove mil, quinhentos e sessenta e um) CRI Seniores 
+2ª Série; (iii) 32.268 (trinta e dois mil, duzentos e sessenta e oito) CRI Seniores 
+3ª Série; e (iv) 10 (dez) CRI Subordinados;  
+ 
+4. 
+Valor Total da Emissão: O valor total da Emissão será de 
+R$84.010.000,00 (oitenta e quatro milhões e dez mil reais), na Data de 
+Emissão (“Valor Total da Emissão”), sendo (i) R$22. 171.000,00 (vinte e dois 
+milhões, cento e setenta e um mil reais) correspondentes aos CRI Seniores 1ª 
+Série; (ii) R$29. 561.000,00 (vinte e nove milhões, quinhentos e sessenta e um 
+mil reais) correspondentes aos CRI Seniores 2ª Série; (iii) R$32.268.000,00 
+(trinta e dois milhões, duzentos e sessenta e oito mil reais) correspondentes 
+aos CRI Seniores 3ª Série; e (iv) R$10.000,00 (dez mil reais) correspondentes 
+aos CRI Subordinados; 
+ 
+[...] 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+7 
+ 
+ 
+6. 
+Prazo da Emissão: (i) com relação aos CRI Seniores 1ª Série, 2.007 
+(dois mil e sete) dias corridos, vencendo-se, portanto, na Data de Vencimento 
+CRI Seniores 1ª Série; (ii) (i) com relação aos CRI Seniores 2ª Série, 2.068 
+(dois mil e sessenta e oito) dias corridos, vencendo-se, portanto, na Data de 
+Vencimento CRI Seniores 2ª Série; (iii) com relação aos CRI Seniores 3ª 
+Série, 2.130 (dois mil cento e trinta) dias corridos, vencendo-se, portanto, na 
+Data de Vencimento CRI Seniores 3ª Série; e (iv) com relação aos CRI 
+Subordinados, 2.250 (dois mil duzentos e cinquenta) dias, vencendo-se, 
+portanto, na Data de Vencimento CRI Subordinados;  
+ 
+[...] 
+ 
+8.3.3 Recomposição do Fundo de Reserva de Inadimplência. Nos termos 
+do Contrato de Parceria, caso, a qualquer momento, após a integralização 
+da totalidade dos CRI, o Fundo de Reserva seja utilizado, de modo que a 
+Conta do Fundo de Reserva possua um saldo inferior a R$3.000.000,00 (três 
+milhões reais), a MRV compromete-se, de maneira irrevogável e irretratável, 
+a, mediante notificação da Securitizadora, depositar na Conta do Fundo de 
+Reserva, em até 5 (cinco) Dias Úteis contados da respectiva notificação, o 
+valor necessário para que o Fundo de Reserva possua o saldo equivalente a 
+5,034% (cinco inteiros e trinta e quatro milésimos por cento) sobre o valor 
+bruto das CCB endossadas, líquido da Tarifa de Abertura de Conta e 
+Utilização da Plataforma (“Recomposições”). As Recomposições estão 
+limitadas ao percentual de 28,00% (vinte e oito inteiros por cento) sobre o 
+valor bruto das CCB endossadas, líquido da Tarifa de Abertura de Conta e 
+Utilização da Plataforma, no momento da respectiva cessão, que 
+corresponde a 36,88% (trinta e seis inteiros e oitenta e oito centésimos por 
+cento) sobre o Valor Total da Emissão do CRI (“Limite de Recomposições”). 
+Uma vez atingido o Limite de Recomposições, não haverá recomposições 
+adicionais. 
+ 
+[...] 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+8 
+ 
+ 
+8.3.5 Caso, a qualquer momento, sejam consumidos mais de 50% 
+(cinquenta por cento) do montante total de recursos correspondentes ao 
+Fundo de Reservas, considerando, nesse caso, tanto os valores 
+correspondentes às retenções iniciais para composição do Fundo de 
+Reservas quanto os valores que a MRV se comprometeu a depositar na Conta 
+do Fundo de Reserva para fins das Recomposições, nos termos da Cláusula 
+8..3.4 acima, a Securitizadora deverá, em até 3 (três) Dias Úteis contados 
+da data em que referidos recursos foram utilizados, convocar Assembleia de 
+Titulares de CRI para que os Titulares de CRI deliberem sobre a substituição 
+da Endossante na qualidade de Agente de Cobrança.  
+ 
+8.3.5.1 Concomitantemente à convocação da Assembleia de Titulares de CRI 
+de que trata a Cláusula 8.3.5 acima, a Endossante deverá ser formalmente 
+notificada pela Securitizadora para que possa comparecer à referida 
+Assembleia de Titulares de CRI.  
+ 
+8.3.5.2  
+Caso os Titulares de CRI deliberem pela substituição do 
+Agente de Cobrança, observados os quóruns descritos na Cláusula 12.11 
+abaixo, a Securitizadora deverá celebrar aditamento ao Contrato de 
+Cobrança, a fim de fazer constar o novo agente de cobrança, sendo certo que 
+a substituição de que trata a presente Cláusula se dará exclusivamente em 
+relação ao papel da Endossante na qualidade de Agente de Cobrança, 
+permanecendo a Endossante sujeita a todos os direitos e obrigações dispostos 
+no Contrato de Endosso.” 
+ 
+4 
+DISPOSIÇÕES GERAIS 
+ 
+2.1 
+Todos os termos e condições do Termo de Securitização que não tenham sido 
+expressamente alterados pelo presente Segundo Aditamento são neste ato ratificados e 
+permanecem em pleno vigor e efeito. 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+9 
+ 
+ 
+2.2 
+Este Segundo Aditamento será registrado na B3 pela Emissora, nos termos do 
+§1º do artigo 26 da Lei 14.430, e custodiado junto ao Custodiante, devendo a Emissora, 
+portanto, entregar ao Custodiante 1 (uma) via digital deste Segundo Aditamento. 
+ 
+2.3 
+Os direitos de cada Parte previstos neste Segundo Aditamento são 
+cumulativos com outros direitos previstos em lei, a menos que expressamente os excluam e 
+só admitem renúncia por escrito e específica. O não exercício, total ou parcial, de qualquer 
+direito decorrente do presente Segundo Aditamento não implicará novação da obrigação ou 
+renúncia ao respectivo direito por seu titular nem qualquer alteração aos termos deste 
+Segundo Aditamento. 
+ 
+2.4 
+Este Segundo Aditamento é celebrado em caráter irrevogável e irretratável, 
+obrigando as Partes e seus sucessores ou cessionários. 
+ 
+2.5 
+As Partes reconhecem que as declarações de vontade das partes contratantes 
+mediante assinatura digital presumem-se verdadeiras em relação aos signatários quando é 
+utilizado o processo de certificação disponibilizado pela Infraestrutura de Chaves Públicas 
+Brasileira – ICP-Brasil, reconhecendo essa forma de contratação em meio eletrônico, digital 
+e informático como válida e plenamente eficaz, constituindo título executivo extrajudicial 
+para todos os fins de direito. Na forma acima prevista, o presente Segundo Aditamento, bem 
+como seus anexos, pode ser assinado digitalmente por meio eletrônico conforme disposto 
+nesta Cláusula.  
+ 
+2.6 
+O presente Segundo Aditamento produz efeitos para todas as Partes a partir 
+da data nele indicada, ainda que uma ou mais Partes realizem a assinatura eletrônica em data 
+posterior. Ademais, ainda que alguma das partes venha a assinar eletronicamente este 
+instrumento em local diverso, o local de celebração deste instrumento é, para todos os fins, a 
+Cidade de São Paulo, Estado de São Paulo, conforme abaixo indicado. 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+10 
+ 
+ 
+3. 
+LEI E FORO 
+ 
+3.1 
+A Emissora e o Agente Fiduciário comprometem-se a empregar seus melhores 
+esforços para resolver por meio de negociação amigável qualquer controvérsia relacionada a 
+este Segundo Aditamento, bem como aos demais Documentos da Operação. 
+ 
+3.2 
+A constituição, a validade e interpretação deste Segundo Aditamento, 
+incluindo da presente cláusula de resolução de conflitos, serão regidos de acordo com as leis 
+substantivas e processuais da República Federativa do Brasil vigentes na data de assinatura 
+deste instrumento. Fica expressamente proibida e renunciada tanto pela Emissora quanto pelo 
+Agente Fiduciário a aplicação de equidade e/ou de quaisquer princípios e regras não previstas 
+pelas leis substantivas acima mencionadas. 
+ 
+3.3 
+A Emissora e o Agente Fiduciário elegem o Foro da Comarca da cidade de 
+São Paulo, Estado de São Paulo, como o único competente para dirimir quaisquer questões 
+ou litígios originários deste Segundo Aditamento, renunciando expressamente a qualquer 
+outro, por mais privilegiado que seja ou venha a ser. 
+ 
+E, por estarem assim justas e contratadas, a Emissora e o Agente Fiduciário assinam o 
+presente instrumento na forma da Cláusula 2.5 acima. 
+ 
+São Paulo, 9 de julho de 2025. 
+ 
+(assinaturas nas páginas seguintes) 
+ 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+11 
+ 
+ 
+(Página de Assinatura do Segundo Aditamento ao Termo de Securitização de Créditos 
+Imobiliários para Emissão de Certificados de Recebíveis Imobiliários, em 2 Classes, com 5 
+(Cinco) Séries da Classe Sênior e 1 (Uma) Série da Classe Subordinada, da 434ª Emissão 
+da Opea Securitizadora S.A., com Lastro Diversificado) 
+ 
+ 
+ 
+OPEA SECURITIZADORA S.A. 
+Emissora 
+ 
+ 
+__________________________________
+____________________________________
+ 
+ 
+ 
+ 
+ 
+VÓRTX DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA. 
+Agente Fiduciário 
+ 
+ 
+__________________________________
+____________________________________
+ 
+ 
+ 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+12 
+ 
+ 
+TERMO DE SECURITIZAÇÃO DE CRÉDITOS IMOBILIÁRIOS PARA EMISSÃO 
+DE CERTIFICADOS DE RECEBÍVEIS IMOBILIÁRIOS, EM 2 (DUAS) CLASSES, 
+COM 3 (TRÊS) SÉRIES DA CLASSE SÊNIOR E 1 (UMA) SÉRIE DA CLASSE 
+SUBORDINADA, DA 434ª EMISSÃO DA OPEA SECURITIZADORA S.A., COM 
+LASTRO DIVERSIFICADO  
+ 
+Pelo presente instrumento particular: 
+ 
+OPEA SECURITIZADORA S.A., sociedade por ações, com sede na Rua Hungria, nº 
+1.240, 1º andar, conjunto 12, Jardim Europa, na cidade de São Paulo, estado de São Paulo, 
+CEP 01455-000, inscrita no Cadastro Nacional de Pessoas Jurídicas do Ministério da 
+Economia (“CNPJ”) sob o nº 02.773.542/0001-22, neste ato representada na forma de seu 
+estatuto social (“Emissora”); e 
+ 
+VÓRTX DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA., 
+instituição financeira, com sede na Cidade de São Paulo, Estado de São Paulo, na Rua 
+Gilberto Sabino 215, 4º andar, CEP 05425-020, inscrita no CNPJ sob o n.º 22.610.500/0001- 
+88, na qualidade de representante da comunhão dos titulares de CRI, neste ato representada 
+na forma de seu estatuto social (“Agente Fiduciário”). 
+ 
+As Partes celebram o presente Termo de Securitização, para vincular os Créditos 
+Imobiliários, aos certificados de recebíveis imobiliários da 434ª (quatrocentésima trigésima 
+quarta) emissão da Emissora, nos termos do artigo 20 da Lei 14.430, da Resolução CVM 160 
+e das demais disposições legais aplicáveis e cláusulas abaixo redigidas. 
+ 
+1. 
+DEFINIÇÕES, DOS PRAZOS E DA AUTORIZAÇÃO 
+ 
+1.1. 
+Exceto se expressamente indicado: (i) palavras e expressões em maiúsculas, 
+não definidas neste Termo de Securitização, terão o significado previsto abaixo ou nos 
+Documentos da Operação; e (ii) o masculino incluirá o feminino e o singular incluirá o plural. 
+Todas as referências contidas neste Termo de Securitização a quaisquer outros contratos ou 
+documentos significam uma referência a tais contratos ou documentos da maneira que se 
+encontrem em vigor, conforme aditados e/ou, de qualquer forma, modificados. 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+13 
+ 
+ 
+ 
+“Afiliadas” 
+Significa qualquer sociedade controlada pela 
+Endossante, coligada da Endossante ou sob controle 
+comum com a Endossante.  
+ 
+“Agente de Cobrança” 
+Significa o Endossante ou terceiro que vier a 
+substituí-lo, 
+nos 
+termos 
+deste 
+Termo 
+de 
+Securitização. 
+ 
+“Agente Fiduciário dos CRI” 
+A VÓRTX DISTRIBUIDORA DE TÍTULOS E 
+VALORES MOBILIÁRIOS LTDA., qualificada 
+no preâmbulo acima.  
+ 
+“Agente de Liquidação” 
+OPEA SOCIEDADE DE CRÉDITO DIRETO 
+S.A., sociedade com sede na Rua Hungria, n.º 1.240, 
+1º andar, conjunto 14, Jardim Europa, CEP 01.455-
+000, São Paulo, SP, inscrita no CNPJ sob o n.º 
+39.519.944/0001-05. 
+ 
+“Amortização dos CRI” 
+A amortização incidente sobre o Valor Nominal 
+Unitário 
+Atualizado, 
+a 
+ser 
+paga 
+conforme 
+estabelecido na Cláusula 5.3 abaixo. 
+ 
+“Amortização Extraordinária” 
+A amortização extraordinária parcial dos CRI, nos 
+termos das Cláusulas 6.2 e seguintes deste Termo de 
+Securitização. 
+ 
+“Anúncio de Encerramento” 
+O anúncio de encerramento da Oferta a ser 
+disponibilizado no website da Emissora, da CVM e 
+da B3, na forma do §3º do artigo 59 da Resolução 
+CVM 160. 
+ 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+14 
+ 
+ 
+“Anúncio de Início” 
+O anúncio de início da Oferta a ser disponibilizado 
+no website da Emissora, da CVM e da B3, na forma 
+do §3º do artigo 59 da Resolução CVM 160. 
+ 
+ 
+“ANBIMA” 
+A Associação Brasileira das Entidades dos Mercados 
+Financeiro e de Capitais – ANBIMA.  
+ 
+“Aplicações dos Fundos” 
+significam as aplicações em renda fixa com liquidez 
+diária realizadas com os recursos do Fundo de 
+Liquidez e do Fundo de Reserva que são mantidos na 
+Conta Centralizadora a exclusivo critério da 
+Emissora, de acordo com as opções disponíveis, tais 
+como títulos públicos federais e/ou operações 
+compromissadas com lastro em títulos públicos 
+federais. 
+ 
+“Assembleia Especial de 
+Investidores” ou “Assembleia de 
+Titulares de CRI” 
+A assembleia geral de Titulares de CRI, realizada na 
+forma da Cláusula 12 deste Termo de Securitização.
+ 
+ 
+ 
+“Atualização Monetária” 
+Tem o significado previsto nas Cláusulas 5.1 e 
+seguintes deste Termo de Securitização. 
+ 
+“B3” 
+A B3 S.A. - BRASIL, BOLSA, BALCÃO – 
+BALCÃO B3, sociedade por ações de capital aberto, 
+com sede na Cidade de São Paulo, Estado de São 
+Paulo, na Praça Antônio Prado, nº 48, 7º andar, 
+inscrita no CNPJ nº 09.346.601/0001-25. 
+ 
+“Boletim de Subscrição” 
+Os boletins a serem assinados pelos investidores para 
+formalizar a subscrição dos CRI. 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+15 
+ 
+ 
+“CCB” 
+As cédulas de crédito bancário emitidas pelos 
+Devedores, nos termos da Lei n° 10.931, para 
+financiamento de parcelas em aberto devidas junto à 
+MRV em virtude da aquisição de imóveis vendidos 
+pela MRV, nos termos dos respectivos Contratos de 
+Compra e Venda, das quais decorrem os Créditos 
+Imobiliários. 
+ 
+“CCI” 
+As cédulas de crédito imobiliário integrais emitidas 
+pela Emissora sob a forma escritural, sem garantia 
+real imobiliária, nos termos da Escritura de Emissão 
+de CCI, de acordo com as normas previstas na Lei 
+n° 10.931, sendo que as CCI deverão representar a 
+integralidade dos Créditos Imobiliários. 
+ 
+“CETIP21” 
+CETIP21 
+– 
+Títulos 
+e 
+Valores 
+Mobiliários, 
+administrado e operacionalizado pela B3. 
+ 
+“CMN” 
+O Conselho Monetário Nacional. 
+ 
+“CNPJ” 
+O Cadastro Nacional da Pessoa Jurídica do 
+Ministério da Fazenda. 
+ 
+“Código Civil” 
+A Lei nº 10.406, de 10 de janeiro de 2002, conforme 
+em vigor. 
+ 
+“Código de Processo Civil” 
+A Lei nº 13.105, de 16 de março de 2015, conforme 
+alterada. 
+ 
+“COFINS” 
+A Contribuição para o Financiamento da Seguridade 
+Social. 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+16 
+ 
+ 
+“Colocação Privada” 
+Significa a colocação privada dos CRI Subordinados 
+para sociedade integrante do grupo econômico da 
+Securitizadora e para a EMCASH TECNOLOGIA 
+LTDA., sociedade de responsabilidade limitada, 
+com sede na cidade de Belo Horizonte, Estado de 
+Minas Gerais, na Rua Rio de Janeiro, nº 1.214, Sala 
+1, Centro, CEP 30160-043, inscrita no CNPJ sob o nº 
+34.929.874/0001-40. 
+ 
+“Condições Precedentes de 
+Integralização dos CRI” 
+significa que os CRI somente serão integralizados 
+após a verificação, pela Securitizadora, das seguintes 
+condições: 
+ 
+(i) 
+constituição dos Créditos Imobiliários que 
+servirão de lastro aos CRI, por meio da 
+assinatura do Contrato de Endosso; 
+ 
+(ii) 
+recebimento, 
+pela 
+Securitizadora, 
+da 
+conclusão da diligência jurídica da Emissão 
+e da Oferta realizada pelos assessores legais 
+contratados no âmbito da Emissão e da 
+Oferta, em padrão de mercado, atestando, 
+em termos satisfatórios à Securitizadora e a 
+seu exclusivo critério, a inexistência de 
+contingências de qualquer natureza que 
+impeçam ou tornem desaconselhável a 
+realização da Emissão e da Oferta, incluindo 
+o recebimento da lista de auditoria final, 
+realizada 
+pelos 
+assessores 
+legais 
+da 
+operação; e 
+ 
+(iii) 
+recebimento, pela Securitizadora, do parecer 
+legal (legal opinion) preparado pelos 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+17 
+ 
+ 
+assessores legais contratados no âmbito da 
+Emissão, atestando, em termos satisfatórios 
+à Securitizadora, a seu exclusivo critério e 
+sem vedações de utilização, a legalidade, 
+validade, exequibilidade e adequação dos 
+Documentos da Operação em relação às 
+normas aplicáveis, a confirmação dos 
+poderes de representação dos signatários dos 
+Documentos da Operação e obtenção de 
+todas as autorizações societárias necessárias 
+para sua celebração e assunção das 
+obrigações neles previstas, e a inexistência 
+de quaisquer ressalvas para a realização da 
+Operação. 
+ 
+“Conta Arrecadadora” 
+A conta corrente de titularidade da Emissora de 
+nº 7326-6, agência nº 0001, mantida junto à Opea 
+Sociedade de Crédito Direto S.A (nº 535). Após a 
+conciliação dos pagamentos recebidos na Conta 
+Arrecadadora, nos termos do Contrato de Cobrança, 
+a Securitizadora realizará a transferência dos 
+referidos recursos da Conta Arrecadadora para a 
+Conta Centralizadora. 
+ 
+“Conta Centralizadora” 
+Significa a Conta Centralizadora Operacional 1 e a 
+Conta Centralizadora Operacional 2, quando 
+mencionadas em conjunto, ambas submetidas ao 
+Regime Fiduciário e atreladas ao Patrimônio 
+Separado, nas quais serão realizados todos os 
+pagamentos referentes aos Créditos Imobiliários, até 
+a quitação integral de todas as obrigações 
+relacionadas aos CRI.  
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+18 
+ 
+ 
+“Conta Centralizadora 
+Operacional 1” 
+Significa a conta corrente de nº 7326-5, na agência 
+0001 do Opea Sociedade de Crédito Direto S.A. (nº 
+535), 
+de 
+titularidade 
+da 
+Emissora, 
+aberta 
+exclusivamente para a Emissão. 
+ 
+“Conta Centralizadora 
+Operacional 2” 
+Significa a conta corrente de nº 99210-6, na agência 
+0910 do Itaú Unibanco S.A. (nº 341), de titularidade 
+da Emissora, aberta exclusivamente para a Emissão.
+ 
+“Conta da Securitizadora na 
+EmCash” 
+A conta corrente de titularidade da Securitizadora na 
+Endossante a ser indicada no momento do endosso 
+das CCB, na qual todos os pagamentos devidos pelos 
+Devedores deverão ser realizados, nos termos do 
+Contrato de Endosso.  
+ 
+“Conta do Fundo de Reserva” 
+A conta corrente de titularidade da Emissora de 
+nº 7326-7, agência nº 0001, mantida junto à Opea 
+Sociedade de Crédito Direto S.A. (nº 535).  
+ 
+“Contrato de Cobrança” 
+O “Contrato de Prestação de Serviços de Cobrança 
+de Direitos Creditórios e Outras Avenças” celebrado 
+em 17 de abril de 2025 entre a Securitizadora e a 
+Endossante.  
+ 
+“Contrato de Endosso” 
+O “Contrato de Promessa de Transferência por 
+Endosso, 
+Sem 
+Coobrigação, 
+de 
+Créditos 
+Imobiliários e Outras Avenças”, celebrado entre a 
+Endossante e a Emissora, em 17 de abril de 2025. 
+ 
+“Contrato de Parceria” 
+Tem o significado que lhe é atribuído na Cláusula 
+6.4.1 deste Termo de Securitização. 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+19 
+ 
+ 
+“Contratos de Compra e Venda” 
+Os contratos de aquisição de imóveis celebrados 
+entre os Devedores e a MRV para aquisição de 
+imóveis vendidos pela MRV.  
+ 
+“Coordenador Líder” 
+Significa a sociedade integrante do sistema de 
+distribuição de valores mobiliários responsável pela 
+coordenação da Oferta dos CRI Seniores. 
+ 
+“Créditos Imobiliários” 
+São todos os créditos imobiliários decorrentes das 
+CCB e representados pelas CCI, correspondentes à 
+obrigação dos Devedores de pagar a totalidade dos 
+créditos oriundos das CCB, no valor, forma de 
+pagamento e demais condições previstas nas CCB e 
+nos Contratos de Compra e Venda, bem como 
+quaisquer outros direitos creditórios devidos pelos 
+Devedores, ou titulados pela Emissora, por força da 
+operação instrumentalizada por meio do Contrato de 
+Endosso, incluindo a totalidade dos respectivos 
+acessórios, 
+tais 
+como 
+multas, 
+penalidades, 
+indenizações, seguros, despesas, custas, honorários, 
+garantias e demais obrigações contratuais e legais 
+previstas nas CCB.  
+ 
+“CRI em Circulação” 
+Para os fins de cálculo dos quóruns de instalação e 
+de deliberação em assembleia previstos neste Termo 
+de Securitização, significa a totalidade dos CRI em 
+circulação no mercado, excluídos aqueles que a 
+Emissora, os Devedores e/ou a Endossante 
+possuírem em tesouraria, ou que sejam de 
+propriedade de seus controladores, ou de qualquer de 
+suas controladas ou coligadas, bem como dos 
+respectivos diretores ou conselheiros e respectivos 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+20 
+ 
+ 
+cônjuges ou pessoa que esteja em situação de conflito 
+de interesses. 
+ 
+“CRI” 
+Os CRI Seniores e os CRI Subordinados, quando 
+referidos em conjunto. 
+ 
+“CRI Sênior” ou “CRI Seniores” Os CRI Seniores 1ª Série, os CRI Seniores 2ª Série e 
+os CRI Seniores 3ª Série, quando referidos em 
+conjunto.  
+ 
+“CRI Seniores 1ª Série” 
+Os certificados de recebíveis imobiliários da 1ª 
+(primeira) 
+série 
+da 
+classe 
+sênior 
+da 
+434ª 
+(quatrocentésima trigésima quarta) emissão da 
+Emissora, os quais não se subordinarão aos CRI 
+Subordinados para fins de amortização e resgate, e 
+que conferirão aos seus titulares os mesmos direitos 
+e obrigações conferidos aos titulares dos CRI 
+Seniores 2ª Série e dos CRI Seniores 3ª Série. 
+ 
+“CRI Seniores 2ª Série” 
+Os certificados de recebíveis imobiliários da 2ª 
+(segunda) 
+série 
+da 
+classe 
+sênior 
+da 
+434ª 
+(quatrocentésima trigésima quarta) emissão da 
+Emissora, os quais não se subordinarão aos CRI 
+Subordinados para fins de amortização e resgate, e 
+que conferirão aos seus titulares os mesmos direitos 
+e obrigações conferidos aos titulares dos CRI 
+Seniores 1ª Série e dos CRI Seniores 3ª Série. 
+ 
+“CRI Seniores 3ª Série” 
+Os certificados de recebíveis imobiliários da 3ª 
+(terceira) 
+série 
+da 
+classe 
+sênior 
+da 
+434ª 
+(quatrocentésima trigésima quarta) emissão da 
+Emissora, os quais não se subordinarão aos CRI 
+Subordinados para fins de amortização e resgate, e 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+21 
+ 
+ 
+que conferirão aos seus titulares os mesmos direitos 
+e obrigações conferidos aos titulares dos CRI 
+Seniores 1ª Série e dos CRI Seniores 2ª Série. 
+ 
+“CRI Subordinados” 
+Os certificados de recebíveis imobiliários da classe 
+subordinada da 434ª (quatrocentésima trigésima 
+quarta) emissão da Emissora emissão da Emissora, 
+os quais se subordinarão aos CRI Seniores para fins 
+de amortização e resgate. 
+ 
+“Critérios de Elegibilidade” 
+Os critérios de elegibilidade que deverão ser 
+observados 
+para 
+a 
+aquisição 
+dos 
+Créditos 
+Imobiliários pela Emissora, nos termos da Cláusula 
+2.6.3 do presente Termo de Securitização.  
+ 
+“CSLL” 
+Contribuição Social sobre o Lucro Líquido. 
+ 
+“CVM”  
+Comissão de Valores Mobiliários. 
+ 
+“Data da Integralização” 
+A data em que houver a integralização dos CRI por 
+investidor(es), observado o disposto na Cláusula 4.1 
+deste Termo de Securitização. 
+ 
+“Data de Aquisição” 
+ 
+A data em que endosso dos Créditos Imobiliários for 
+considerado formalizado a partir (i) da verificação do 
+cumprimento dos Critérios de Elegibilidade; (ii) da 
+assinatura do Termo de Endosso; e (iii) do 
+pagamento do Preço do Endosso, observados os 
+procedimentos previstos no Contrato de Endosso. 
+ 
+“Data de Emissão” 
+A data de emissão dos CRI, qual seja, 17 de abril de 
+2025. 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+22 
+ 
+ 
+“Data de Integralização” 
+Significa cada data em que for realizada uma 
+integralização de CRI. 
+ 
+“Data de Vencimento dos CRI 
+Seniores 1ª Série” 
+A data de vencimento dos CRI Seniores 1ª Série, qual 
+seja, 15 de outubro de 2030.  
+ 
+“Data de Vencimento dos CRI 
+Seniores 2ª Série” 
+A data de vencimento dos CRI Seniores 2ª Série, qual 
+seja, 15 de dezembro de 2030.  
+ 
+“Data de Vencimento dos CRI 
+Seniores 3ª Série” 
+A data de vencimento dos CRI Seniores 3ª Série, qual 
+seja, 15 de fevereiro de 2031.  
+ 
+“Data de Vencimento dos CRI 
+Subordinados” 
+A data de vencimento dos CRI Subordinados, qual 
+seja, 15 de junho de 2031. 
+ 
+“Datas de Vencimento dos CRI” 
+ 
+A Data de Vencimento dos CRI Seniores e a Data de 
+Vencimento 
+dos 
+CRI 
+Subordinados, 
+quando 
+referidas em conjunto. 
+ 
+“Datas de Vencimento dos CRI 
+Seniores” 
+A Data de Vencimento dos CRI Seniores 1ª Série, a 
+Data de Vencimento dos CRI Seniores 2ª Série e a 
+Data de Vencimento dos CRI Seniores 3ª Série, 
+quando referidas em conjunto. 
+ 
+“Devedores” 
+Os devedores pessoas físicas que tenham emitido 
+CCB para financiamento de parcela(s) de entrada 
+(pro soluto) em aberto devida(s) junto à MRV em 
+virtude da aquisição de imóveis vendidos pela MRV, 
+nos termos dos respectivos Contratos de Compra e 
+Venda.  
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+23 
+ 
+ 
+“Dia Útil” 
+Qualquer dia que não seja sábado, domingo ou 
+feriado declarado nacional na República Federativa 
+do Brasil. 
+ 
+“Documentos da Operação” 
+Os documentos envolvidos na Operação de 
+Securitização, quais sejam: (i) o Contrato de 
+Endosso; (ii) o Termo de Securitização; (iii) a 
+Escritura de Emissão de CCI; (iv) o modelo do 
+Boletim de Subscrição; (v) os Termos de Endosso; 
+(vi) quaisquer outros documentos relacionados à 
+Operação de Securitização; e (vii) quaisquer 
+aditamentos aos documentos aqui mencionados. 
+ 
+“Emissão” 
+A emissão dos CRI, de acordo com o presente Termo 
+de Securitização. 
+ 
+“Emissora” ou “Securitizadora” 
+A OPEA SECURITIZADORA S.A., conforme 
+qualificada no preâmbulo acima. 
+ 
+“Encargos Moratórios” 
+ 
+Significa, em caso de atraso no pagamento de 
+qualquer valor decorrente da Emissão e/ou dos 
+Documentos da Operação, a multa moratória à taxa 
+efetiva de 2% (dois por cento) incidente sobre o valor 
+em atraso, bem como os juros moratórios à taxa 
+efetiva de 1% (um por cento) ao mês, incidentes 
+sobre o valor em atraso, calculados pro rata die. 
+ 
+“Endossante” 
+A 
+EMCASH 
+SERVIÇOS 
+FINANCEIROS 
+SOCIEDADE 
+DE 
+EMPRÉSTIMO 
+ENTRE 
+PESSOAS S.A., instituição financeira com sede na 
+Rua Rio de Janeiro, nº 1.214, Lourdes, CEP 30160-
+041, na cidade de Belo Horizonte, Estado de Minas 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+24 
+ 
+ 
+Gerais, inscrito no CNPJ sob o nº 34.139.916/0001-
+49.  
+ 
+“Escritura de Emissão de CCI” 
+O “Instrumento Particular de Emissão de Cédulas de 
+Crédito Imobiliário sem Garantia Real Imobiliária 
+sob a Forma Escritural”, celebrado pela Emissora, 
+na qualidade de emissora das CCI e pela Instituição 
+Custodiante, na qualidade de Instituição Custodiante, 
+conforme aditada de tempos em tempos em virtude 
+da aquisição de novos Créditos Imobiliários. 
+ 
+“Escriturador” 
+O BTG PACTUAL SERVICOS FINANCEIROS 
+S.A. DTVM., instituição financeira com sede na 
+Praia de Botafogo, n.º 501, 5º andar (parte), 
+Botafogo, CEP 22.250-040, Rio de Janeiro, RJ, 
+inscrita no CNPJ sob o n.º 59.281.253/0001-23. 
+ 
+“Fundo de Despesas” 
+O fundo de despesas de valor equivalente a 0,176% 
+(cento e setenta e seis milésimos por cento) do valor 
+total dos Créditos Imobiliários, com valor teto de 
+R$200.000,00 (duzentos mil reais), para fazer frente 
+às 
+Despesas, 
+a 
+ser 
+constituído 
+na 
+Conta 
+Centralizadora. Este fundo será formado em cada 
+Data de Integralização, proporcionalmente ao valor 
+de cada integralização, por meio de desconto do 
+valor a ser desembolsado à Endossante, observadas 
+as regras da Cláusula 8.5 deste Termo de 
+Securitização.  
+ 
+ 
+“Fundo de Reserva” 
+O fundo de reserva a ser constituído na Conta Fundo 
+de Reserva ao longo do prazo da Emissão, nos termos 
+da Cláusula 8.3 deste Termo de Securitização, e que 
+será destinado à garantia da cobertura: (i) dos 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+25 
+ 
+ 
+pagamentos mensais inadimplentes dos Devedores 
+quando a inadimplência das CCB for superior ao 
+Limite de Inadimplência da Carteira; e (ii) do 
+eventual descumprimento, pela MRV, da obrigação 
+de realizar o Pagamento da CCB-I Por Conta e 
+Ordem do Cliente (conforme definido no Contrato de 
+Parceria) em virtude de distrato do respectivo 
+Contrato de Promessa de Compra e Venda, nos 
+termos do Contrato de Parceria.  
+ 
+“Instituição Custodiante” 
+ 
+Significa a VÓRTX DISTRIBUIDORA DE 
+TÍTULOS E VALORES MOBILIÁRIOS LTDA. 
+instituição financeira com sede na Cidade de São 
+Paulo, Estado de São Paulo, na Rua Gilberto Sabino, 
+nº 215, 4º andar, Pinheiros, CEP 05425-020, inscrita 
+no CNPJ nº 22.610.500/0001-88.  
+ 
+“Investidores Profissionais” 
+São os investidores que atendam às características de 
+investidor profissional, assim definidos nos termos 
+do artigo 11 da Resolução CVM 30. 
+ 
+“Investidores Qualificados” 
+São os investidores que atendam às características de 
+investidor qualificado, assim definidos nos termos do 
+artigo 12 da Resolução CVM 30. 
+ 
+“IPCA” 
+ 
+O Índice de Preços ao Consumidor Amplo, apurado 
+e divulgado pelo Instituto Brasileiro de Geografia e 
+Estatísticas. 
+ 
+“IOF/Câmbio” 
+O Imposto sobre Operações de Câmbio. 
+ 
+“IOF/Títulos” 
+O Imposto sobre Operações com Títulos e Valores 
+Mobiliários. 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+26 
+ 
+ 
+ 
+“IRPJ” 
+O Imposto de Renda da Pessoa Jurídica. 
+ 
+“IRRF” 
+O Imposto de Renda Retido na Fonte. 
+ 
+“JUCESP” 
+A Junta Comercial do Estado de São Paulo. 
+ 
+“JTF” 
+ 
+Significa Jurisdição de Tributação Favorecida. 
+“Legislação Socioambiental” 
+A legislação e regulamentação ambiental aplicáveis 
+à condução dos negócios e à execução das atividades 
+da Endossante, incluindo, mas não se limitando à 
+legislação em vigor pertinente à Política Nacional do 
+Meio Ambiente, às Resoluções do Conselho 
+Nacional do Meio Ambiente – CONAMA, e às 
+demais legislações e regulamentações ambientais 
+supletivas. 
+ 
+“Lei das Sociedades por Ações” 
+A Lei nº 6.404, de 15 de dezembro de 1976, 
+conforme em vigor. 
+ 
+“Lei nº 9.514” 
+Significa a Lei nº 9.514, de 20 de novembro de 1997, 
+conforme em vigor. 
+ 
+“Lei nº 10.931” 
+A Lei nº 10.931, de 2 de agosto de 2004, conforme 
+em vigor. 
+ 
+“Lei nº 11.033” 
+A Lei nº 11.033, de 21 de dezembro de 2004, 
+conforme em vigor. 
+ 
+“Lei nº 14.430” 
+A Lei nº 14.430 de 03 de agosto de 2022, conforme 
+em vigor. 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+27 
+ 
+ 
+“Leis Anticorrupção” 
+São, quando mencionadas em conjunto: a Lei nº 
+12.846, de 1º de agosto de 2013, conforme em vigor, 
+o Decreto-Lei nº 2.848, de 7 de dezembro de 1940, 
+conforme em vigor (Código Penal), o Decreto nº 
+11.129, de 11 de julho de 2022, conforme em vigor, 
+o U.S. Foreign Corrupt Practices Act of 1977, o 
+OECD Anti-Bribery Convention e o UK Bribery Act 
+de 2010, a Lei nº 9.613, de 03 de março de 1998 e 
+quaisquer outras normas anticorrupção. 
+ 
+“Limite de Inadimplência da 
+Carteira” 
+ 
+O Fundo de Reserva somente poderá ser utilizado 
+para 
+cobertura 
+dos 
+pagamentos 
+mensais 
+inadimplentes 
+dos 
+Devedores 
+quando 
+a 
+inadimplência das CCB – entendida como o valor 
+mensal devido e não pago dos Créditos Imobiliários 
+sobre o valor mensal esperado dos Créditos 
+Imobiliários – for superior a 20,5% (vinte inteiros e 
+cinco décimos por cento) do valor bruto das CCB no 
+respectivo mês, conforme apurado pela Emissora. 
+ 
+“MDA” 
+Significa o MDA - Módulo de Distribuição de 
+Ativos, administrado e operacionalizado pela B3. 
+ 
+“MRV” 
+A MRV ENGENHARIA E PARTICIPAÇÕES 
+S.A., sociedade por ações, com sede na Avenida 
+Mário Werneck, nº 621, Bairro Estoril, na cidade de 
+Belo Horizonte, Estado de Minas Gerais, CEP 
+30.455-610, 
+inscrita 
+no 
+CNPJ 
+sob 
+o 
+n° 
+08.343.492/0001-20. 
+ 
+“Oferta” 
+A oferta pública de distribuição dos CRI Seniores, 
+objeto de registro pela CVM por meio do rito 
+automático de registro, nos termos do artigo 26 da 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+28 
+ 
+ 
+Resolução CVM 160, a qual (i) será destinada a 
+Investidores Profissionais; (ii) será intermediada pela 
+Emissora; e (iii) não terá seu registro sujeito à análise 
+prévia pela CVM. 
+ 
+“Operação de Securitização” 
+A presente operação financeira estruturada, que 
+envolve a emissão dos CRI e a captação de recursos 
+de terceiros no mercado de capitais brasileiro, bem 
+como 
+todas 
+as 
+condições 
+constantes 
+deste 
+instrumento e dos demais Documentos da Operação.
+ 
+“Ordem de Prioridade de 
+Pagamentos” 
+Ordem de aplicação dos valores integrantes do 
+Patrimônio Separado, inclusive, sem limitação, 
+aqueles recebidos em razão do pagamento dos 
+Créditos Imobiliários, conforme descrita na Cláusula 
+10.12 deste Termo de Securitização. 
+ 
+“Patrimônio Separado” 
+É o patrimônio constituído após a instituição do 
+Regime Fiduciário, composto pelos Créditos 
+Imobiliários, representados integralmente pelas CCI, 
+pelo Fundo de Despesas, pelo Fundo de Reserva, 
+pela Conta Centralizadora e pelos recursos 
+decorrentes dos Investimentos Permitidos, que não 
+se confunde com o patrimônio comum da Emissora 
+e se destina exclusivamente à liquidação dos CRI a 
+que está afetado, bem como ao pagamento dos 
+respectivos custos de administração e obrigações 
+fiscais.  
+ 
+“PIS” 
+O Programa de Integração Social. 
+ 
+“Preço de Endosso” 
+O valor a ser desembolsado pela Emissora à 
+Endossante em contraprestação ao endosso dos 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+29 
+ 
+ 
+Créditos Imobiliários, a ser calculado de acordo com 
+a fórmula prevista no Contrato de Endosso. 
+ 
+“Preço de Integralização” 
+Significa o valor pelo qual os CRI serão 
+integralizados, na primeira Data da Integralização, 
+correspondente a seu Valor Nominal Unitário e nas 
+demais Datas de Integralização pelo Valor Nominal 
+Unitário Atualizado acrescido da Remuneração.  
+ 
+“Prêmio de Subordinação” 
+Tem o significado que lhe é atribuído na Cláusula 8.8 
+abaixo. 
+ 
+“Regime Fiduciário” 
+Regime fiduciário instituído pela Emissora, na forma 
+do artigo 25 da Lei 14.430, sobre os Créditos 
+Imobiliários, representados integralmente pelas CCI, 
+a Conta Arrecadadora, a Conta Centralizadora, a 
+Conta do Fundo de Reserva, com a consequente 
+constituição do respectivo Patrimônio Separado.  
+ 
+“Remuneração” 
+ 
+Significa, 
+quando 
+referidas 
+em 
+conjunto, 
+a 
+Remuneração dos CRI Seniores e a Remuneração 
+dos CRI Subordinados. 
+ 
+“Remuneração dos CRI 
+Seniores” 
+Significa, a remuneração dos CRI Seniores, 
+conforme descrita na Cláusula 5.2.1 abaixo. 
+ 
+“Remuneração dos CRI 
+Subordinados” 
+Significa, a remuneração dos CRI Subordinados, 
+conforme descrita na Cláusula 5.2.2 abaixo.  
+ 
+“Resgate Antecipado dos CRI” 
+O resgate antecipado dos CRI, que será realizado na 
+hipótese prevista nos termos da Cláusula 6.1 deste 
+Termo de Securitização. 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+30 
+ 
+ 
+“Resolução CVM 17” 
+ 
+A Resolução da CVM nº 17, de 9 de fevereiro de 
+2021, conforme em vigor. 
+ 
+“Resolução CVM 30” 
+A Resolução da CVM nº 30, de 11 de maio de 2021, 
+conforme em vigor. 
+ 
+“Resolução CVM 60” 
+A Resolução da CVM nº 60, de 23 de dezembro de 
+2021, conforme em vigor. 
+ 
+“Resolução CVM 80” 
+A Resolução da CVM nº 80, de 29 de março de 2022, 
+conforme em vigor. 
+ 
+“Resolução CVM 81” 
+A Resolução da CVM nº 81, de 29 de março de 2022, 
+conforme em vigor. 
+ 
+“Resolução CVM 160” 
+A Resolução da CVM nº 160, de 13 de julho de 2022, 
+conforme em vigor. 
+ 
+“Termo de Endosso” 
+Cada termo de endosso a ser celebrado entre a 
+Endossante e a Emissora, por meio dos quais serão 
+formalizados os endossos em preto das CCB à 
+Emissora, a ser realizado eletronicamente, conforme 
+modelo constante do Anexo I ao Contrato de 
+Endosso. 
+ 
+“Termo de Securitização”  
+O presente “Termo de Securitização de Créditos 
+Imobiliários para Emissão de Certificados de 
+Recebíveis Imobiliários, em 2 Classes, com 3 (Três) 
+Séries da Classe Sênior e 1 (Uma) Série da Classe 
+Subordinada, 
+da 
+434ª 
+Emissão 
+da 
+Opea 
+Securitizadora S.A., com Lastro Diversificado”. 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+31 
+ 
+ 
+“Titulares de CRI” ou 
+“Investidores” 
+ 
+São os detentores de CRI, a qualquer tempo. 
+ 
+“Valor Nominal Unitário” 
+O valor nominal unitário dos CRI, na Data de 
+Emissão, qual seja R$1.000,00 (mil reais), na Data 
+de Emissão. 
+ 
+“Valor Nominal Unitário 
+Atualizado” 
+O Valor Nominal Unitário ou o saldo do Valor 
+Nominal 
+Unitário 
+acrescido 
+da 
+Atualização 
+Monetária. 
+ 
+“Valor Total da Emissão” 
+ 
+Significa o valor total dos CRI emitidos, qual seja, 
+R$84.010.000,00 (oitenta e quatro milhões e dez mil 
+reais). 
+ 
+“VX Informa” 
+Para os fins deste Termo de Securitização, entende-
+se por “VX Informa” a plataforma digital 
+disponibilizada pelo Agente Fiduciário, em seu 
+website (https://vortx.com.br). Para a realização do 
+cadastro 
+é 
+necessário 
+acessar 
+https://portal.vortx.com.br/register e solicitar acesso 
+ao sistema. 
+ 
+1.2. 
+Todos os prazos aqui estipulados serão contados em dias corridos, exceto se 
+expressamente indicado de modo diverso. Na hipótese de qualquer data aqui prevista não ser 
+Dia Útil, haverá prorrogação para o primeiro Dia Útil subsequente, sem qualquer penalidade.  
+ 
+1.3. 
+A Emissão e a Oferta não dependem de aprovação societária específica da 
+Emissora, nos termos do Artigo 29, Parágrafo Terceiro, do Estatuto Social aprovado pela 
+Assembleia Geral Extraordinária realizada em 7 de agosto de 2023, cuja ata foi registrada na 
+JUCESP em sessão realizada em 23 de agosto de 2023 sob o nº 340.626/23-9.  
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+32 
+ 
+ 
+2. 
+OBJETO E CRÉDITOS IMOBILIÁRIOS 
+ 
+2.1. 
+Origem dos Créditos Imobiliários: As CCI, representativas dos Créditos 
+Imobiliários, foram emitidas pela Emissora, sob a forma escritural, nos termos da Lei 10.931 
+e da Escritura de Emissão de CCI. 
+ 
+2.2. 
+A Emissora realiza, neste ato, em caráter irrevogável e irretratável, a 
+vinculação da totalidade dos Créditos Imobiliários, representados pelas CCI, aos CRI de sua 
+434ª (quadragésima trigésima quarta) emissão conforme as características descritas na 
+Cláusula 3 abaixo.  
+ 
+2.3. 
+O Anexo I deverá ser atualizado a cada Data de Integralização para inclusão 
+da descrição dos Créditos Imobiliários.  
+ 
+2.4. 
+Vinculação dos Créditos Imobiliários aos CRI: Os pagamentos recebidos pela 
+Emissora em virtude dos Créditos Imobiliários, representados pelas CCI, serão computados 
+e integrarão o lastro dos CRI até sua integral liquidação. Todos e quaisquer recursos relativos 
+aos pagamentos dos Créditos Imobiliários estão expressamente vinculados aos CRI por força 
+do Regime Fiduciário, constituído pela Emissora em conformidade com o presente Termo de 
+Securitização, não estando sujeitos a qualquer tipo de retenção, desconto ou compensação 
+com ou em decorrência de outras obrigações da Emissora. Neste sentido, os Créditos 
+Imobiliários: 
+ 
+(i) 
+constituem Patrimônio Separado, não se confundindo com o patrimônio comum da 
+Emissora em nenhuma hipótese; 
+ 
+(ii) 
+permanecerão segregados do patrimônio comum da Emissora até o pagamento 
+integral da totalidade dos CRI; 
+ 
+(iii) 
+destinam-se exclusivamente ao pagamento dos CRI e dos custos da administração do 
+Patrimônio Separado, conforme disposto neste Termo de Securitização, bem como ao 
+pagamento dos custos relacionados à Emissão, incluindo mas sem se limitar a 
+(a) emolumentos da B3 relativos tanto às CCI quanto aos CRI; (b) remuneração da 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+33 
+ 
+ 
+Emissora pela emissão dos CRI; (c) remuneração a ser paga à Instituição Custodiante; 
+(d) remuneração devida ao Agente Fiduciário; (e) remuneração a ser paga ao auditor 
+independente do Patrimônio Separado; (f) despesas relativas ao registro de ativos nos 
+sistemas da B3; (g) averbações dos Documentos da Operação em cartórios de registro 
+de Imóvel e títulos e documentos, quando for o caso; e (h) despesas referentes a 
+prestadores de serviço contratados no âmbito da Emissão;  
+ 
+(iv) 
+estão isentos e imunes de qualquer ação ou execução promovida por credores da 
+Emissora; 
+ 
+(v) 
+não podem ser utilizados na prestação de garantias e não podem ser excutidos por 
+quaisquer credores da Emissora, por mais privilegiados que sejam; e 
+ 
+(vi) 
+somente respondem pelas obrigações decorrentes dos CRI a que estão vinculados. 
+ 
+2.5. 
+A titularidade dos Créditos Imobiliários é da Emissora, tendo em vista o 
+pagamento do Preço de Endosso pela Emissora em contraprestação ao endosso dos Créditos 
+Imobiliários, sendo que todos e quaisquer recursos decorrentes dos Créditos Imobiliários 
+serão pagos diretamente à Conta Centralizadora, mediante transferência eletrônica disponível 
+(TED) ou por outra forma permitida ou não vedada pelas normas então vigentes. 
+ 
+2.6. 
+Nos termos do artigo 20, §2º, da Lei nº 14.430, a Emissora poderá adquirir 
+novos direitos creditórios para lastrear a presente Emissão, que serão previamente 
+identificados, atenderão aos Critérios de Elegibilidade e deverão ser adquiridos até a 
+respectiva Data de Integralização. A Emissora poderá, ainda, utilizar-se da faculdade disposta 
+no artigo 22, §6º, da Lei nº 14.430. Em quaisquer dos casos descritos na presente Cláusula, 
+a aquisição dos novos direitos creditórios será formalizada por meio de aditamento ao 
+presente Termo de Securitização, conforme modelo constante do Anexo XI, a ser celebrado 
+concomitantemente à celebração do aditamento à Escritura de CCI, sendo dispensada a 
+realização de Assembleia de Titulares de CRI para a formalização dos referidos aditamentos, 
+sendo certo que os Créditos Imobiliários deverão ser adquiridos até a respectiva Data de 
+Integralização. 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+34 
+ 
+ 
+2.6.1  
+Após a vinculação dos novos direitos creditórios à Emissão, estes passarão a 
+integrar automaticamente o conceito de “Créditos Imobiliários”, se submetendo, deste modo, 
+a todos os termos e condições previstos no presente Termo de Securitização. 
+ 
+2.6.2  
+A cada vinculação de novos direitos creditórios à presente Emissão, os novos 
+Créditos Imobiliários passarão a ter o valor nominal informado nos respectivos aditamentos, 
+sendo certo que em nenhuma hipótese o valor total dos Créditos Imobiliários poderá ser 
+inferior ao valor do saldo devedor dos CRI. 
+ 
+2.6.3  
+Para fins do presente Termo de Securitização, são considerados “Critérios de 
+Elegibilidade”: 
+ 
+(i) 
+as CCB deverão ter prazo de vencimento inferior ao prazo de vencimento dos CRI;  
+ 
+(ii) 
+os Créditos Imobiliários deverão ser representados por CCB; 
+ 
+(iii) 
+as CCB deverão ser atualizadas monetariamente pelo IPCA, e acrescidas de juros 
+remuneratórios de, pelo menos, 12,55% (doze inteiros e cinquenta e cinco centésimos 
+por cento) ao ano;  
+ 
+(iv) 
+as CCB deverão ter sido celebradas por pessoas físicas junto à Promitente Endossante, 
+para pagamento de parcelas referentes à compra de Imóvel pertencente a 
+Empreendimento desenvolvido e vendido pela MRV e/ou pelas SPEs; e 
+ 
+(v) 
+consideradas pro forma as aquisições das CCB, os Créditos Imobiliários deverão 
+obedecer às seguintes concentrações máximas, de acordo com nota de crédito 
+atribuída pela MRV, conforme a metodologia escrita no Anexo II ao presente 
+Contrato: (a) classificação de risco “A”, “B” ou “C”: até 100% (cem por cento) do 
+valor total dos Créditos Imobiliários endossados e vincendos e/ou vencidos e não 
+pagos (“Carteira de Créditos Imobiliários”); (b) classificação de risco “D”: até 50% 
+(cinquenta por cento) da Carteira de Créditos Imobiliários; (c) classificação de risco 
+“E”: até 14% (catorze por cento) da Carteira de Créditos Imobiliários; e (d) 
+classificação de risco “F”, “G” e “H”: somados, até 8% (oito por cento) da Carteira 
+de Créditos Imobiliários. 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+35 
+ 
+ 
+ 
+2.7. 
+Observado o quanto disposto no Contrato de Endosso, os Créditos 
+Imobiliários não estão sujeitos a quaisquer hipóteses de aquisição e/ou recompra facultativa 
+pela MRV e/ou pela Endossante. 
+ 
+3. 
+IDENTIFICAÇÃO DOS CRI E DA FORMA DE DISTRIBUIÇÃO 
+ 
+3.1. 
+Identificação dos CRI: Os CRI da presente Emissão, cujo lastro se constitui 
+pelos Créditos Imobiliários, possuem as seguintes características:  
+ 
+CRI  
+1. 
+Emissão: 434ª (quatrocentésima trigésima quarta);  
+ 
+2. 
+Classes: 2 (duas), sendo 1 (uma) classe sênior e 1 (uma) classe subordinada. Os 
+CRI Seniores serão subdivididos em 3 (três) séries; 
+ 
+3. 
+Quantidade de CRI: serão emitidos 84.010 (oitenta e quatro mil e dez) CRI, sendo 
+(i) 22.171 (vinte e dois mil, cento e setenta e um) CRI Seniores 1ª Série; (ii) 29.561 (vinte 
+e nove mil, quinhentos e sessenta e um) CRI Seniores 2ª Série; (iii) 32.268 (trinta e dois 
+mil, duzentos e sessenta e oito) CRI Seniores 3ª Série; e (iv) 10 (dez) CRI Subordinados; 
+ 
+4. 
+Valor Total da Emissão: O valor total da Emissão será de R$84.010.000,00 (oitenta 
+e quatro milhões e dez mil reais), na Data de Emissão (“Valor Total da Emissão”), sendo 
+(i) R$22. 171.000,00 (vinte e dois milhões, cento e setenta e um mil reais) correspondentes 
+aos CRI Seniores 1ª Série; (ii) R$29. 561.000,00 (vinte e nove milhões, quinhentos e 
+sessenta e um mil reais) correspondentes aos CRI Seniores 2ª Série; (iii) R$32.268.000,00 
+(trinta e dois milhões, duzentos e sessenta e oito mil reais) correspondentes aos CRI 
+Seniores 3ª Série; e (iv) R$10.000,00 (dez mil reais) correspondentes aos CRI 
+Subordinados;  
+ 
+5. 
+Valor Nominal Unitário: R$1.000,00 (mil reais), na Data de Emissão; 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+36 
+ 
+ 
+6. 
+Prazo da Emissão: (i) com relação aos CRI Seniores 1ª Série, 2.007 (dois mil e sete) 
+dias corridos, vencendo-se, portanto, na Data de Vencimento CRI Seniores 1ª Série; 
+(ii) (i) com relação aos CRI Seniores 2ª Série, 2.068 (dois mil e sessenta e oito) dias 
+corridos, vencendo-se, portanto, na Data de Vencimento CRI Seniores 2ª Série; (iii) com 
+relação aos CRI Seniores 3ª Série, 2.130 (dois mil cento e trinta) dias corridos, vencendo-
+se, portanto, na Data de Vencimento CRI Seniores 3ª Série; e (iv) com relação aos CRI 
+Subordinados, 2.250 (dois mil duzentos e cinquenta) dias, vencendo-se, portanto, na Data 
+de Vencimento CRI Subordinados;  
+ 
+7. 
+Atualização Monetária: O Valor Nominal Unitário dos CRI ou o saldo do Valor 
+Nominal Unitário dos CRI, conforme o caso, será objeto de Atualização Monetária nos 
+termos das Cláusulas 5.1 e seguintes abaixo;  
+ 
+8. 
+Remuneração dos CRI Seniores: Juros remuneratórios equivalentes a 12,00% (doze 
+inteiros por cento) ao ano, base 252 (duzentos e cinquenta e dois) Dias Úteis, incidente 
+sobre o Valor Nominal Unitário Atualizado ou sobre o saldo do Valor Nominal Unitário 
+Atualizado, conforme o caso, e paga ao final de cada Período de Capitalização (conforme 
+abaixo definido), calculados de acordo com a fórmula constante abaixo, a ser calculado 
+conforme Cláusula 5.2.1 abaixo;  
+ 
+9. 
+Remuneração dos CRI Subordinados: Juros remuneratórios correspondentes a 
+0,001% (um milésimo por cento) ao ano, base 252 (duzentos e cinquenta e dois) Dias 
+Úteis, incidente sobre o Valor Nominal Unitário Atualizado ou sobre o saldo do Valor 
+Nominal Unitário Atualizado, conforme o caso, e paga ao final de cada Período de 
+Capitalização (conforme abaixo definido), calculados de forma exponencial e cumulativa, 
+pro rata temporis por dias corridos decorridos, de acordo com a fórmula constante abaixo, 
+a ser calculado conforme Cláusula 5.2.2 abaixo;  
+ 
+10. 
+Periodicidade de Pagamento da Remuneração: a Remuneração será paga conforme 
+cronograma constante do Anexo II deste Termo de Securitização; 
+ 
+11. 
+Periodicidade de Pagamento da Amortização: Sem prejuízo das hipóteses de 
+Amortização Extraordinária e de Resgate Antecipado dos CRI, o Valor Nominal Unitário 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+37 
+ 
+ 
+Atualizado ou Saldo do Valor Nominal Unitário Atualizado dos CRI Seniores e dos CRI 
+Subordinados, conforme aplicável, será amortizado conforme cronograma do Anexo II 
+deste Termo de Securitização; 
+ 
+12. 
+Ambiente de Depósito, Distribuição, Negociação, Custódia Eletrônica e 
+Liquidação Financeira: B3; 
+ 
+13. 
+Data de Emissão: 17 de abril de 2025; 
+ 
+14. 
+Local de Emissão: São Paulo – SP; 
+ 
+15. 
+Vencimento Antecipado: Não haverá vencimento antecipado dos CRI, mas tão 
+somente eventual Amortização Extraordinária ou Resgate Antecipado dos CRI, conforme 
+disposto no Capítulo 6 do presente Termo de Securitização; 
+ 
+16. 
+Garantias: não serão constituídas garantias específicas, reais ou pessoais, sobre os 
+CRI; 
+ 
+17. 
+Coobrigação da Emissora: não haverá coobrigação da Emissora para o pagamento 
+dos CRI; 
+ 
+18. 
+Duration dos CRI Seniores: aproximadamente 2,57 (dois inteiros e cinquenta e 
+sete) anos, calculada na Data de Emissão;  
+ 
+19. 
+Duration dos CRI Subordinados: aproximadamente 5 (cinco) anos, calculada na 
+Data de Emissão; 
+ 
+20. 
+Forma e titularidade: Os CRI Seniores serão emitidos na forma nominativa e 
+escritural e sua titularidade será comprovada por extrato emitido pela B3 enquanto 
+estiverem eletronicamente custodiados na B3. Adicionalmente, será reconhecido como 
+comprovante de titularidade dos CRI Seniores o extrato em nome dos Titulares de CRI 
+Seniores emitido pelo Escriturador, com base nas informações prestadas pela B3, enquanto 
+estiverem eletronicamente custodiados na B3. Os CRI Subordinados serão registrados na 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+38 
+ 
+ 
+B3 para fins de liquidação financeira de eventos de pagamento apenas, sem negociação em 
+mercados regulamentados. Os CRI Subordinados terão sua titularidade comprovada pelo 
+extrato emitido pelo Escriturador. 
+ 
+21. 
+Fatores de Risco: Conforme Anexo VIII deste Termo de Securitização; e 
+ 
+22. 
+Classificação ANBIMA de CRI:  
+ 
+Categoria: residencial; 
+Concentração: pulverizado;  
+Tipo de segmento (lastro): apartamentos ou casas; 
+Tipo de contrato (lastro): cédulas de crédito bancário; 
+ 
+23. 
+Revolvência: Não há. 
+ 
+24. 
+Índice de Subordinação: Não haverá um índice de subordinação a ser monitorado. 
+ 
+ 
+3.2. 
+Ambiente de Depósito, Distribuição, Negociação, Custódia Eletrônica e 
+Liquidação Financeira dos CRI Seniores:  
+ 
+3.2.1. 
+Os CRI Seniores serão depositados para: (i) distribuição pública no mercado 
+primário por meio do MDA, administrado e operacionalizado pela B3, sendo a liquidação 
+financeira da distribuição realizada por meio da B3; e (ii) negociação no mercado secundário, 
+por meio do CETIP21, administrado e operacionalizado pela B3, sendo a liquidação 
+financeira da negociação e dos eventos de pagamento e a custódia eletrônica dos CRI 
+Seniores realizada por meio da B3. Os CRI Seniores somente poderão ser negociados entre 
+Investidores Qualificados nos mercados regulamentados de valores mobiliários após 
+decorridos 6 (seis) meses da data de encerramento da Oferta, sendo que, não obstante o 
+disposto no artigo 86, inciso II, alíneas “a” e “b” da Resolução CVM 160, os CRI Seniores 
+não poderão ser negociados junto ao público investidor em geral, inclusive após decorrido 1 
+(um) ano da data de encerramento da Oferta, em virtude do disposto no §10 do artigo 33 da 
+Resolução CVM 160. Os CRI Subordinados serão adquiridos por sociedade integrante do 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+39 
+ 
+ 
+grupo econômico da Securitizadora e pela EMCASH TECNOLOGIA LTDA., acima 
+qualificada, e serão registrados na B3 para fins de liquidação financeira dos eventos 
+pagamento sem negociação em mercados regulamentados.  
+ 
+3.3. 
+Colocação e Procedimento de Distribuição: 
+ 
+3.3.1. 
+Os CRI Seniores serão objeto de oferta pública de distribuição, sendo certo 
+que a Oferta será registrada na CVM sob o rito de registro automático, nos termos do artigo 
+26, inciso VIII, alínea “a”, e artigo 27, inciso I, da Resolução CVM 160 e do artigo 19 da Lei 
+6.385 e das demais disposições legais, regulamentares e autorregulatórias aplicáveis, sob o 
+regime de melhores esforços de colocação para totalidade dos CRI Seniores, com a 
+intermediação do Coordenador Líder. Tendo em vista o rito e o público-alvo adotado, a CVM 
+não realizou ou realizará a análise dos documentos da Oferta nem de seus termos e condições. 
+A Oferta deverá ser objeto de registro na ANBIMA, nos termos do artigo 15 e do artigo 19 
+das “Regras e Procedimentos de Ofertas Públicas” da ANBIMA, conforme em vigor, em até 
+7 (sete) dias contados da divulgação do Anúncio de Encerramento, a ser realizada nos termos 
+do artigo 76 da Resolução CVM 160. Os CRI Subordinados objeto da Colocação Privada.  
+ 
+3.4. 
+Público-Alvo da Oferta: 
+ 
+3.4.1. 
+A Oferta dos CRI Seniores (i) será destinada a Investidores Profissionais; (ii) 
+será intermediada pelo Coordenador Líder; e (iii) não terá seu registro sujeito à análise prévia 
+pela CVM.  
+ 
+3.5. 
+Plano de Distribuição:  
+ 
+3.5.1. 
+A Oferta será conduzida pelo Coordenador Líder conforme plano de 
+distribuição elaborado nos termos do artigo 49 da Resolução CVM 160 e neste Termo de 
+Securitização (“Plano de Distribuição”), não havendo qualquer limitação em relação à 
+quantidade de Investidores acessados pelo Coordenador Líder, sendo possível, ainda, a 
+subscrição dos CRI Seniores por qualquer número de Investidores. 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+40 
+ 
+ 
+(i) 
+observadas as disposições da regulamentação aplicável, o Coordenador Líder 
+realizará a distribuição pública dos CRI Seniores de forma a assegurar que o 
+tratamento conferido aos Investidores seja equitativo;  
+ 
+(ii) 
+o Coordenador Líder deverá verificar a adequação do investimento ao perfil de risco 
+de seus respectivos clientes, nos termos da regulamentação da CVM que dispõe sobre 
+o dever de verificação da adequação dos produtos, serviços e operações ao perfil do 
+cliente, e, adicionalmente, deverá diligenciar para verificar se os Investidores por eles 
+acessados podem adquirir os CRI Seniores ou se há restrições que impeçam tais 
+Investidores de participar da Oferta; e  
+ 
+(iii) 
+o Coordenador Líder deve garantir que eventuais dúvidas possam ser esclarecidas por 
+pessoa designada tempestivamente pela Emissora para tal fim. 
+ 
+3.6. 
+Período de Distribuição: 
+ 
+3.6.1. 
+Nos termos do artigo 59 da Resolução CVM 160, a distribuição dos CRI 
+Seniores junto aos Investidores para a efetiva liquidação somente poderá ter início, após 
+cumpridos, cumulativamente, os seguintes requisitos: (i) a concessão do registro automático 
+da Oferta pela CVM; e (ii) a divulgação do Anúncio de Início, nos termos do artigo 59, 
+parágrafo 3º, da Resolução CVM 160, nos Meios de Divulgação. Simultaneamente à 
+divulgação do Anúncio de Início, a Emissora deverá encaminhar à CVM e à entidade 
+administradora de mercado organizado na qual os CRI Seniores sejam admitidos à 
+negociação versão eletrônica do Anúncio de Início. 
+ 
+3.7. 
+Prazo Máximo de Distribuição: 
+ 
+3.7.1. 
+Nos termos do artigo 48 da Resolução CVM 160, a subscrição ou aquisição 
+dos CRI Seniores objeto da distribuição deve ser realizada no prazo máximo de 180 (cento e 
+oitenta) dias contado da data de divulgação do Anúncio de Início ou até a data de divulgação 
+do Anúncio de Encerramento, o que ocorrer primeiro (“Prazo Máximo de Colocação”). 
+ 
+3.8. 
+Distribuição Parcial 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+41 
+ 
+ 
+ 
+3.9. 
+Será admitida a distribuição parcial dos CRI Seniores, nos termos dos artigos 
+73 e 74 da Resolução CVM 160, sendo que a manutenção da Oferta está condicionada à 
+subscrição de, no mínimo, 60.000 (sessenta mil) CRI Seniores, consideradas quaisquer das 
+séries de CRI Seniores, correspondentes a R$60.000.000,00 (sessenta milhões de reais) 
+(“Montante Mínimo da Oferta”). Observada a colocação do Montante Mínimo da Oferta, os 
+CRI que não forem efetivamente subscritos até o prazo máximo de colocação previsto na 
+Resolução CVM 160, equivalente a 180 (cento e oitenta) dias contados do início da Oferta, 
+e o consequente encerramento da Oferta, deverão ser cancelados pela Emissora. Caso não 
+seja atingido o Montante Mínimo da Oferta, a Oferta será cancelada.  
+ 
+3.10. 
+Encerramento da Oferta: 
+ 
+3.10.1. 
+Após encerramento do prazo estipulado para a Oferta ou a distribuição da 
+totalidade dos CRI Seniores, o que ocorrer primeiro, será divulgado o resultado da Oferta por 
+meio do Anúncio de Encerramento, nos Meios de Divulgação 
+ 
+3.11. 
+Classificação de Risco: 
+ 
+3.11.1. 
+Os CRI não serão objeto de classificação de risco.  
+ 
+3.12. 
+Destinação de Recursos: 
+ 
+3.12.1. 
+Os recursos líquidos obtidos com a subscrição e integralização dos CRI serão 
+utilizados pela Emissora para pagamento do Preço de Endosso, sendo certo que parte do 
+Preço de Endosso será retida para: (i) pagamento dos custos da Emissão; (ii) constituição de 
+Fundo de Despesas, sendo a primeira constituição realizada na primeira Data de Aquisição, 
+nos termos da Cláusula 8.5 deste Termo de Securitização; (iii) constituição do Fundo de 
+Reserva, nos termos da Cláusula 8.3 deste Termo de Securitização; e (iv) pagamento da TAC 
+(conforme definido no Contrato de Endosso). 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+42 
+ 
+ 
+4. 
+SUBSCRIÇÃO E INTEGRALIZAÇÃO DOS CRI 
+ 
+4.1. 
+Observada a Cláusula 2.5 acima, os CRI serão integralizados pelo seu Preço 
+de Integralização. O Preço de Integralização será pago conforme disposto nos respectivos 
+Boletim de Subscrição, em moeda corrente nacional.  
+ 
+4.1.1. 
+Os CRI poderão ser colocados com ágio ou deságio, a ser definido pela 
+Emissora, se for o caso, no ato de subscrição e integralização dos CRI, o qual será aplicado 
+à totalidade dos CRI da respectiva série que sejam subscritas e integralizadas em uma mesma 
+data.  
+ 
+4.1.2. 
+A integralização dos CRI será realizada em cada Data de Integralização, por 
+intermédio dos procedimentos estabelecidos pela B3, sendo permitido ágio ou deságio na 
+integralização dos CRI desde que aplicado de forma igualitária à totalidade dos CRI.  
+ 
+5. 
+ATUALIZAÇÃO MONETÁRIA, REMUNERAÇÃO E AMORTIZAÇÃO 
+DOS CRI  
+ 
+5.1. 
+Atualização Monetária 
+ 
+5.1.1. 
+O Valor Nominal Unitário (ou o saldo do Valor Nominal Unitário, conforme 
+aplicável) dos CRI será atualizado monetariamente pela variação do IPCA, desde a primeira 
+Data de Integralização até a data de seu efetivo pagamento, sendo o produto da Atualização 
+Monetária incorporado ao Valor Nominal Unitário (ou ao saldo do Valor Nominal Unitário, 
+conforme aplicável) (“Valor Nominal Unitário Atualizado”). A Atualização Monetária será 
+calculada conforme a fórmula abaixo:  
+ 
+Vna = Vne x C 
+onde: 
+ 
+Vna = Valor Nominal Unitário Atualizado calculado com 8 (oito casas decimais, sem 
+arredondamento. 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+43 
+ 
+ 
+Vne = Valor Nominal Unitário (ou Saldo do Valor Nominal Unitário, conforme o caso) 
+calculado com 8 (oito) casas decimais, sem arredondamento. 
+ 
+C = fator acumulado das variações mensais do IPCA, calculado com 8 (oito) casas decimais, 
+sem 
+arredondamento, 
+apurado 
+da 
+seguinte 
+forma: 
+ 
+𝐶=         𝑁𝐼  𝑁𝐼                               
+ 
+ 
+onde: 
+ 
+k = número de ordem de NIk, variando de 1 até n; 
+ 
+n = número total de índices considerados na atualização monetária, sendo “n” um número 
+inteiro. 
+ 
+NIK = número-índice do IPCA divulgado no mês da Data de Aniversário dos CRI referente 
+ao mês anterior Data de Aniversário dos CRI, caso a atualização seja em data anterior ou na 
+própria Data de Aniversário dos CRI. Após a Data de Aniversário dos CRI, valor do número-
+índice do IPCA do mês de referência; 
+ 
+NIK-1 = valor do número-índice do IPCA do mês imediatamente anterior ao mês “k”. 
+ 
+dup = número de Dias Úteis entre a primeira Data de Integralização ou a última Data de 
+Aniversário, o que ocorrer por último, e a data de cálculo, sendo “dup” um número inteiro; e 
+ 
+dut = número de Dias Úteis entre a última e a próxima Data de Aniversário, sendo “dut” um 
+número inteiro. Exclusivamente para a primeira Data de Aniversário, “dct” será igual a 21 
+(vinte e um) dias.  
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+44 
+ 
+ 
+ 
+A aplicação do IPCA incidirá no menor período permitido pela legislação em vigor, sem 
+necessidade de ajuste a este Termo de Securitização ou qualquer outra formalidade. 
+ 
+(i) 
+O IPCA deverá ser utilizado considerando idêntico número de casas decimais 
+divulgado pelo IBGE; 
+ 
+(ii) 
+Considera-se “Data de Aniversário” as datas mencionadas no Anexo II ao presente 
+Termo de Securitização; 
+ 
+(iii) 
+Considera-se como mês de atualização, o período mensal compreendido entre duas 
+Datas de Aniversários consecutivas; 
+ 
+(iv) 
+O fator resultante da expressão                                  é considerado com 8 (oito) casas decimais, 
+sem arredondamento; e 
+ 
+(v) 
+O produto é executado a partir do fator mais recente, acrescentando-se, em seguida, 
+os mais remotos. Os resultados intermediários são calculados com 16 (dezesseis) 
+casas decimais, sem arredondamento. 
+ 
+5.1.2. 
+Indisponibilidade, Impossibilidade de Aplicação ou Extinção do IPCA. 
+ 
+5.1.2.1. 
+No caso de indisponibilidade temporária do IPCA quando do pagamento de 
+qualquer obrigação pecuniária prevista neste Termo de Securitização, será utilizada, em sua 
+substituição, para a apuração do IPCA, a projeção do IPCA calculada com base na média 
+coletada com o Comitê de Acompanhamento Macroeconômico da ANBIMA, informada e 
+coletada a cada projeção do IPCA-I5 e IPCA Final, não sendo devidas quaisquer 
+compensações financeiras, tanto pela Securitizadora quanto pela Endossante ou pelos 
+Devedores, quando da divulgação posterior do IPCA. 
+ 
+5.1.2.2. 
+Na ausência de apuração e/ou divulgação do IPCA por prazo superior a 30 
+(trinta) dias (inclusive), contados da data esperada para a sua apuração e/ou divulgação 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+45 
+ 
+ 
+(“Período de Ausência do IPCA”), ou, ainda, na hipótese de extinção ou por disposição legal 
+ou determinação judicial, o IPCA deverá ser substituído pelo seu substituto legal ou, no caso 
+de inexistir substituto legal para o IPCA, o Agente Fiduciário deverá, no prazo máximo de 
+até 5 (cinco) Dias Úteis a contar do final do prazo de 30 (trinta) dias acima mencionado ou 
+do evento de extinção ou inaplicabilidade, conforme o caso convocar, na forma e nos prazos 
+estipulados no artigo 124 da Lei das Sociedades por Ações e neste Termo de Securitização, 
+conforme definidos no Capítulo 12 abaixo, Assembleia de Titulares de CRI para que a 
+Securitizadora defina, representando o interesse dos Titulares de CRI, de comum acordo com 
+a Endossante, observada a regulamentação aplicável, o novo parâmetro a ser aplicado, o qual 
+deverá refletir parâmetros utilizados em operações similares existentes à época (“Taxa 
+Substitutiva do IPCA”). Até a deliberação desse parâmetro serão utilizadas, para o cálculo 
+do valor de quaisquer obrigações previstas neste Termo de Securitização, as projeções 
+ANBIMA para o IPCA, coletadas com o Comitê de Acompanhamento Macroeconômico da 
+ANBIMA, não sendo devidas quaisquer compensações financeiras, multas ou penalidades, 
+tanto pela Securitizadora quanto pela Endossante ou pelos Devedores, quando da divulgação 
+posterior do IPCA.  
+ 
+5.1.2.3. 
+Caso o IPCA venha a ser divulgado antes da realização da Assembleia de 
+Titulares de CRI, a referida Assembleia de Titulares de CRI não será mais realizada, e o 
+IPCA, a partir de sua divulgação, voltará a ser utilizado para o cálculo do Valor Nominal 
+Unitário Atualizado desde o dia de sua indisponibilidade. 
+ 
+5.1.2.4. 
+Caso não seja atingido o quórum de deliberação ou caso não haja acordo sobre 
+a Taxa Substitutiva do IPCA entre a Endossante, a Emissora e os Titulares de CRI, a 
+Emissora resgatará antecipadamente a totalidade dos CRI em Circulação, sem multa ou 
+prêmio de qualquer natureza, no prazo de 30 (trinta) dias contados da data da realização da 
+respectiva Assembleia de Titulares de CRI, pelo seu Valor Nominal Unitário Atualizado, 
+acrescido da Remuneração calculada pro rata temporis desde a primeira Data de 
+Integralização ou a data de pagamento da Remuneração dos CRI imediatamente anterior, 
+conforme o caso, até a data do efetivo pagamento. Para cálculo da Remuneração aplicável 
+aos CRI a serem resgatados e, consequentemente, cancelados, para cada dia do Período de 
+Ausência do IPCA, serão utilizadas as projeções ANBIMA para o IPCA, coletadas com o 
+Comitê de Acompanhamento Macroeconômico da ANBIMA.  
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+46 
+ 
+ 
+ 
+5.2. 
+Remunerações 
+ 
+5.2.1. 
+Remuneração dos CRI Seniores 
+ 
+5.2.1.1. 
+Sobre o Valor Nominal Atualizado dos CRI Seniores, incidirão juros 
+remuneratórios correspondentes a 12,00% (doze inteiros por cento) ao ano, base 252 
+(duzentos e cinquenta e dois) Dias Úteis (“Remuneração dos CRI Seniores”).  
+ 
+5.2.1.2. 
+A Remuneração dos CRI Seniores será calculada de forma exponencial e 
+cumulativa, utilizando-se o critério pro rata temporis, por dias corridos, sobre o Valor 
+Nominal Atualizado dos CRI Seniores desde a primeira Data de Integralização dos CRI 
+Seniores ou da Data de Pagamento da Remuneração dos CRI Seniores imediatamente 
+anterior, conforme o caso, até a data do seu efetivo pagamento, que deve ocorrer ao final de 
+cada Período de Capitalização Sênior. 
+ 
+5.2.1.3. 
+A Remuneração dos CRI Seniores deverá ser calculada de acordo com a 
+seguinte fórmula:  
+ 
+J = Vna x (FatorJuros – 1) 
+ 
+onde: 
+ 
+J = valor unitário da Remuneração unitária devida no final de cada Período de Capitalização 
+Sênior (conforme definido abaixo), calculado com 8 (oito) casas decimais sem 
+arredondamento; 
+ 
+Vna = Valor Nominal Unitário Atualizado ou saldo do Valor Nominal Unitário Atualizado 
+dos CRI Seniores, informado/calculado com 8 (oito) casas decimais, sem arredondamento; 
+ 
+Fator Spread = Fator de juros fixos, calculado com 9 (nove) casas decimais, com 
+arredondamento, apurado da seguinte forma: 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+47 
+ 
+ 
+𝐹𝑎𝑡𝑜𝑟 𝑆𝑝𝑟𝑒𝑎𝑑=     𝑆𝑝𝑟𝑒𝑎𝑑
+100
++ 1                           
+ 
+onde: 
+ 
+“Spread”: 12,0000; 
+ 
+dup = número de Dias Úteis entre a primeira Data de Integralização ou a última Data de 
+Aniversário, o que ocorrer por último, e a data de cálculo, sendo “dup” um número inteiro; e 
+ 
+dut = número de Dias Úteis entre a última e a próxima Data de Aniversário, sendo “dut” um 
+número inteiro. Exclusivamente para a primeira Data de Aniversário, “dut” será igual a 21 
+(vinte e um) dias.  
+ 
+5.2.1.4. 
+Define-se “Período de Capitalização Sênior” como o intervalo de tempo que 
+se inicia na primeira Data de Integralização dos CRI Seniores (inclusive), no caso do primeiro 
+Período de Capitalização Sênior, ou na Data de Pagamento da Remuneração dos CRI 
+Seniores imediatamente anterior (inclusive), no caso dos demais Períodos de Capitalização, 
+e termina na data prevista para o pagamento da Remuneração, a ser realizado na forma da 
+Cláusula 5.2.4 abaixo, correspondente ao período em questão (exclusive). Cada Período de 
+Capitalização Sênior sucede o anterior sem solução de continuidade, até a Data de 
+Vencimento dos CRI Seniores. 
+ 
+5.2.2. 
+Remuneração dos CRI Subordinados  
+ 
+5.2.2.1. 
+A partir da primeira Data de Integralização, os CRI Subordinados farão jus a 
+uma remuneração correspondente a 0,001% (um milésimo por cento) ao ano, base 252 
+(duzentos e cinquenta e dois) Dias Úteis, desde a primeira Data de Integralização dos CRI 
+Subordinados, ou desde a Data de Pagamento da Remuneração dos CRI Subordinados 
+imediatamente anterior, o que ocorrer por último, inclusive, até a próxima Data de Pagamento 
+da Remuneração dos CRI Subordinados (“Remuneração dos CRI Subordinados”).  
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+48 
+ 
+ 
+5.2.2.2. 
+A Remuneração dos CRI Subordinados será calculada de forma exponencial 
+e cumulativa, utilizando-se o critério pro rata temporis, por dias corridos, desde a primeira 
+Data de Integralização dos CRI Subordinados ou da Data de Pagamento da Remuneração dos 
+CRI Subordinados imediatamente anterior, conforme o caso, até a data do seu efetivo 
+pagamento, que deve ocorrer ao final de cada Período de Capitalização Subordinado. 
+ 
+5.2.2.3. 
+A Remuneração dos CRI Subordinados deverá ser calculada de acordo com a 
+seguinte fórmula:  
+ 
+J = Vna x (FatorJuros – 1) 
+ 
+onde: 
+ 
+J = valor unitário da Remuneração unitária devida no final de cada Período de Capitalização 
+Subordinado (conforme definido abaixo), calculado com 8 (oito) casas decimais sem 
+arredondamento; 
+ 
+Vna = Valor Nominal Unitário Atualizado ou saldo do Valor Nominal Unitário Atualizado 
+dos CRI Subordinados, informado/calculado com 8 (oito) casas decimais, sem 
+arredondamento; 
+ 
+Fator Spread = Fator de juros fixos, calculado com 9 (nove) casas decimais, com 
+arredondamento, apurado da seguinte forma: 
+ 
+𝐹𝑎𝑡𝑜𝑟 𝑆𝑝𝑟𝑒𝑎𝑑=     𝑆𝑝𝑟𝑒𝑎𝑑
+100
++ 1                           
+onde: 
+ 
+“Spread”: 0,0010;  
+ 
+“dup”: número de Dias Úteis entre a primeira Data de Integralização ou a última Data de 
+Aniversário, o que ocorrer por último, e a data de cálculo, sendo “dup” um número inteiro; e 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+49 
+ 
+ 
+ 
+“dut” número de Dias Úteis entre a última e a próxima Data de Aniversário, sendo “dct” um 
+número inteiro. Exclusivamente para a primeira Data de Aniversário, “dut” será igual a 21 
+(vinte e um) dias.  
+ 
+5.2.2.4. 
+Define-se “Período de Capitalização Subordinado” como o intervalo de tempo 
+que se inicia na primeira Data de Integralização dos CRI Subordinados (inclusive), no caso 
+do primeiro Período de Capitalização Subordinado, ou na Data de Pagamento da 
+Remuneração dos CRI Subordinados imediatamente anterior (inclusive), no caso dos demais 
+Períodos de Capitalização, e termina na data prevista para o pagamento da Remuneração, a 
+ser realizado na forma da Cláusula 5.2.4 abaixo, correspondente ao período em questão 
+(exclusive). Cada Período de Capitalização Subordinado sucede o anterior sem solução de 
+continuidade, até a Data de Vencimento dos CRI Subordinados. 
+ 
+5.2.3. 
+Os CRI resgatados antecipadamente nos termos do Capítulo 6 abaixo serão 
+cancelados pela Emissora. Neste caso, para o cálculo Valor Nominal Unitário Atualizado dos 
+CRI a serem resgatados antecipadamente, será utilizado o último IPCA divulgado 
+oficialmente. 
+ 
+5.2.4. 
+Data de Pagamento da Remuneração. A Remuneração dos CRI será paga 
+conforme cronograma previsto no Anexo II do presente Termo de Securitização.  
+ 
+5.2.4.1. 
+Os pagamentos dos CRI ou outros necessários à viabilização da Amortização 
+dos CRI e/ou da Remuneração, sob regime fiduciário em Patrimônio Separado dos CRI, 
+conforme descrito neste Termo de Securitização, não contam com nenhuma espécie de 
+garantia nem coobrigação da Emissora.  
+ 
+5.3. 
+Amortização dos CRI 
+ 
+5.3.1. 
+O Valor Nominal Unitário Atualizado ou o saldo do Valor Nominal Unitário 
+Atualizado, conforme o caso, será amortizado conforme cronograma do Anexo II deste 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+50 
+ 
+ 
+Termo de Securitização, observada a possibilidade de Amortização Extraordinária dos CRI, 
+nos termos da Cláusula 6.2 abaixo.  
+ 
+5.4. 
+Encargos Moratórios 
+ 
+5.4.1. 
+Ocorrendo impontualidade no pagamento pela Emissora de qualquer quantia 
+por ela recebida e que seja devida aos Titulares de CRI, respeitado o fluxo de recebimento 
+dos valores devidos com relação aos Créditos Imobiliários, os valores a serem repassados 
+ficarão, desde a data da inadimplência até a data do efetivo pagamento, sujeitos a, 
+independentemente de aviso, notificação ou interpelação judicial ou extrajudicial, além da 
+respectiva Remuneração: (i) multa convencional, irredutível e não compensatória, de 2% 
+(dois por cento) sobre o valor devido; e (ii) juros moratórios à razão de 1% (um porcento) ao 
+mês, calculados pro rata temporis, desde a data do inadimplemento até a data do efetivo 
+pagamento, sendo que, caso a mora tenha sido comprovadamente ocasionada por falha ou 
+indisponibilidade de outras partes envolvidas, tais encargos não terão efeito.  
+ 
+5.5. 
+Atraso no Recebimento dos Pagamentos 
+ 
+5.5.1. 
+Sem prejuízo do disposto na Cláusula 5.4 acima, o não comparecimento do 
+Titular de CRI para receber o valor correspondente a qualquer das obrigações pecuniárias 
+devidas pela Emissora, nas datas previstas neste Termo de Securitização ou em comunicado 
+publicado pela Emissora, não lhe dará direito ao recebimento de qualquer acréscimo relativo 
+ao atraso no recebimento, sendo-lhe, todavia, assegurados os direitos adquiridos até a data 
+do respectivo vencimento. 
+ 
+5.6. 
+Local de Pagamentos 
+ 
+5.6.1. 
+Os pagamentos dos CRI serão efetuados pela Emissora utilizando-se os 
+procedimentos adotados pela B3 para os CRI que estiverem custodiados eletronicamente na 
+B3. Caso, por qualquer razão, na data de seu pagamento, qualquer dos CRI não estejam 
+custodiados eletronicamente na B3, a Emissora deixará, na Conta Centralizadora, o valor 
+correspondente ao respectivo pagamento à disposição do respectivo Titular de CRI. Nesta 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+51 
+ 
+ 
+hipótese, a partir de referida data de pagamento, não haverá qualquer tipo de acréscimo sobre 
+o valor colocado à disposição de referido Titular de CRI. 
+ 
+5.7. 
+Repactuação Programada 
+ 
+5.7.1. 
+Fica certo desde já que, após a integralização da totalidade dos CRI e 
+encerramento da Oferta, observada a possibilidade de distribuição parcial, nos termos da 
+Cláusula 3.8 acima, o presente Termo de Securitização poderá ser alterado, sem a 
+necessidade de qualquer aprovação prévia pelos Titulares de CRI em sede de Assembleia 
+Especial de Investidores, exclusivamente para fins de atualização da taxa de amortização 
+constante do Anexo II, de modo a atualizar o percentual de amortização dos CRI após a 
+aquisição da totalidade dos Créditos Imobiliários.  
+ 
+6. 
+RESGATE 
+ANTECIPADO 
+OBRIGATÓRIO 
+DOS 
+CRI, 
+AMORTIZAÇÃO 
+EXTRAORDINÁRIA 
+OBRIGATÓRIA 
+DOS 
+CRI 
+E 
+SUBORDINAÇÃO 
+ 
+6.1. 
+Resgate Antecipado Obrigatório dos CRI 
+ 
+6.1.1. 
+A Emissora deverá realizar resgate antecipado dos CRI Seniores, no prazo de 
+até 7 (sete) Dias Úteis, após atingido 98% (noventa e oito por cento) do Valor Nominal 
+Unitário Atualizado dos CRI Seniores, havendo saldo disponível na Conta Centralizadora, 
+excluindo-se o saldo do Fundo de Despesas (“Resgate Antecipado Obrigatório”).  
+ 
+6.1.2. 
+A Emissora deverá encaminhar comunicado ao Agente Fiduciário, à 
+Instituição Custodiante, ao Escriturador e à B3, com, no mínimo, 3 (três) Dias Úteis de 
+antecedência da data prevista para o efetivo Resgate Antecipado Obrigatório, informando 
+(i) a data em que o pagamento do valor do Resgate Antecipado Obrigatório será realizado, 
+que deverá ser um Dia Útil; (ii) o montante a ser pago a título de Resgate Antecipado 
+Obrigatório; e (iii) demais informações necessárias para a realização do Resgate Antecipado 
+Obrigatório. 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+52 
+ 
+ 
+6.1.3. 
+Por ocasião de Resgate Antecipado Obrigatório dos CRI Seniores, a Emissora 
+realizará o pagamento do Valor Nominal Unitário Atualizado dos CRI Seniores objeto de 
+Resgate Antecipado Obrigatório acrescido (i) da Remuneração dos CRI Seniores, calculadas 
+pro rata temporis desde a primeira Data de Integralização (inclusive) ou desde a Data de 
+Pagamento da Remuneração imediatamente anterior (inclusive), até a data do efetivo Resgate 
+Antecipado Obrigatório (exclusive) acrescido de eventuais Encargos Moratórios e quaisquer 
+outros valores devidos à Securitizadora.  
+ 
+6.1.4. 
+Não haverá Resgate Antecipado Obrigatório parcial dos CRI Seniores. 
+ 
+6.1.5. 
+O Resgate Antecipado Obrigatório dos CRI Seniores custodiados 
+eletronicamente na B3 seguirá os procedimentos de liquidação adotados pela B3. Caso os 
+CRI Seniores não estejam custodiados eletronicamente na B3, tal procedimento será 
+realizado por meio do Escriturador. 
+ 
+6.1.6. 
+O Resgate Antecipado Obrigatório somente será realizado caso o Patrimônio 
+Separado tenha recursos suficientes para arcar com os valores devidos aos Titulares de CRI 
+Seniores. 
+ 
+6.2. 
+Amortização Extraordinária Obrigatória dos CRI 
+ 
+6.2.1. 
+A partir de 10 de outubro de 2025, periodicamente, em cada Data de 
+Pagamento de Remuneração e, observada a Ordem de Prioridade de Pagamentos descrita 
+neste Termo de Securitização, a Securitizadora deverá verificar se existe saldo positivo 
+disponível na Conta Centralizadora, excluindo-se o saldo do Fundo de Despesas, saldo do 
+Fundo de Reserva e os recebimentos das CCB do mês corrente. Confirmada a existência de 
+saldo positivo, o referido saldo deverá ser destinado para amortização extraordinária 
+obrigatória dos CRI Seniores, conforme Ordem de Prioridade de Pagamentos descrita neste 
+Termo de Securitização, a ser realizada em cada Data de Pagamento de Remuneração 
+(“Amortização Extraordinária”). 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+53 
+ 
+ 
+6.3. 
+Prioridade e Subordinação 
+ 
+6.3.1. 
+Os CRI Seniores terão prioridade sobre os CRI Subordinados (i) no 
+recebimento da Remuneração dos CRI Seniores; (ii) nos pagamentos de Amortização 
+Extraordinária e/ou Resgate Antecipado dos CRI Seniores, conforme o caso; (iii) no 
+pagamento do Valor Nominal Unitário Atualizado dos CRI Seniores; e (iv) na hipótese de 
+liquidação do Patrimônio Separado, não havendo qualquer tipo de preferência, prioridade ou 
+subordinação entre os Titulares de CRI Seniores.  
+ 
+6.3.2. 
+Os CRI Subordinados subordinam-se aos CRI Seniores para todos os fins e 
+efeitos de direito, incluindo, sem limitação, com relação às hipóteses de pagamento de 
+Amortização Extraordinária e/ou Resgate Antecipado dos CRI, conforme o caso, pagamento 
+da Remuneração dos CRI, pagamento do Valor Nominal Unitário Atualizado dos CRI na 
+Data de Vencimento, e/ou de liquidação do Patrimônio Separado.  
+ 
+6.4. 
+Pagamento por conta e ordem dos Devedores 
+ 
+6.4.1 
+Nos termos do “Instrumento Particular de Contrato de Parceria e Outras 
+Avenças”, celebrado em 17 de abril de 2025 entre a Endossante, a MRV e a Securitizadora 
+(“Contrato de Parceria”), a MRV se obrigou a realizar o pagamento dos valores que os 
+Devedores eventualmente tenham a receber da MRV em caso de distrato de compromissos 
+de compra e venda de Imóvel que tenham dado origem a uma CCB, em favor da Endossante 
+para subsequente transferência em até 1 (um) Dia Útil para a Securitizadora, por conta e 
+ordem do respectivo Devedor, até o limite do saldo devedor atualizado da respectiva CCB, 
+desde que referido pagamento por conta e ordem do Devedor esteja expressamente previsto 
+na respectiva CCB. 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+54 
+ 
+ 
+7. 
+OBRIGAÇÕES E DECLARAÇÕES DA EMISSORA 
+ 
+7.1. 
+Sem prejuízo das demais obrigações assumidas neste Termo de Securitização, 
+a Emissora obriga-se, adicionalmente, a:  
+ 
+(i) 
+informar ao Agente Fiduciário todos os fatos relevantes acerca da Emissão, bem como 
+aqueles relativos à própria Emissora por meio de comunicação por escrito em até 5 
+(cinco) Dias Úteis da ocorrência de tais fatos e, ainda, obriga-se a disponibilizar ao 
+Agente Fiduciário os seguintes documentos e informações, sempre que solicitado ou, 
+conforme aplicável, de acordo com os prazos abaixo:  
+ 
+(a) 
+dentro de 15 (quinze) Dias Úteis a contar da divulgação, cópias de todos os 
+seus demonstrativos financeiros e/ou contábeis, auditados ou não, inclusive dos 
+demonstrativos do Patrimônio Separado, assim como de todas as informações 
+periódicas e eventuais exigidas pelos normativos da CVM, nos prazos ali previstos, 
+relatórios, comunicados ou demais documentos que devam ser entregues à CVM, 
+na data em que tiverem sido encaminhados, por qualquer meio, àquela autarquia; 
+ 
+(b) 
+dentro de 15 (quinze) Dias Úteis a contar da data de recebimento, cópias de 
+todos os documentos e informações, inclusive financeiras e contábeis, fornecidos 
+pela Endossante e desde que por ela entregue, nos termos da legislação vigente; 
+ 
+(c) 
+dentro de 15 (quinze) Dias Úteis ou em prazo inferior se assim solicitado por 
+autoridade competente, qualquer informação ou cópia de quaisquer documentos que 
+lhe sejam razoavelmente solicitados, permitindo que o Agente Fiduciário, por meio 
+de seus representantes legalmente constituídos e previamente indicados, tenha 
+acesso aos seus livros e registros contábeis, bem como aos respectivos registros e 
+relatórios de gestão e posição financeira referentes ao Patrimônio Separado;  
+ 
+(d) 
+dentro de 5 (cinco) Dias Úteis da data em que forem publicados, cópias dos 
+avisos de fatos relevantes e atas de assembleias gerais, reuniões do conselho de 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+55 
+ 
+ 
+administração e da diretoria da Emissora que, de alguma forma, envolvam o 
+interesse dos Titulares de CRI; e 
+ 
+(e) 
+cópia de qualquer notificação judicial, extrajudicial ou administrativa que, de 
+alguma forma, envolvam o interesse dos Titulares de CRI, recebida pela Emissora 
+em até 5 (cinco) Dias Úteis contados da data de seu recebimento ou prazo inferior 
+se assim exigido pelas circunstâncias.  
+ 
+(ii) 
+submeter, na forma da lei, suas contas e demonstrações contábeis, bem como as 
+demonstrações financeiras relacionadas ao Patrimônio Separado, a exame por 
+empresa de auditoria e em observância ao disposto na Resolução CVM 80; 
+ 
+(iii) 
+efetuar, em até 10 (dez) Dias Úteis contados da apresentação de cobrança pelo 
+Agente Fiduciário, o pagamento de todas as despesas razoavelmente incorridas e 
+comprovadas pelo Agente Fiduciário que sejam necessárias para proteger os 
+direitos, garantias e prerrogativas dos Titulares de CRI ou para a realização de seus 
+créditos;  
+ 
+(iv) 
+manter sempre atualizado seu registro de companhia aberta perante a CVM; 
+ 
+(v) 
+manter contratada, durante a vigência deste Termo de Securitização, instituição 
+financeira habilitada para a prestação do serviço de agente de liquidação; 
+ 
+(vi) 
+não realizar negócios e/ou operações (a) alheios ao objeto social definido em seu 
+estatuto social; (b) que não estejam expressamente previstos e autorizados em seu 
+estatuto social; ou (c) que não tenham sido previamente autorizados com a estrita 
+observância dos procedimentos estabelecidos em seu estatuto social, sem prejuízo 
+do cumprimento das demais disposições estatutárias, legais e regulamentares 
+aplicáveis; 
+ 
+(vii) 
+não praticar qualquer ato em desacordo com seu estatuto social, com este Termo de 
+Securitização e/ou com os demais Documentos da Operação, em especial os que 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+56 
+ 
+ 
+possam, direta ou indiretamente, comprometer o pontual e integral cumprimento das 
+obrigações assumidas neste Termo de Securitização; 
+ 
+(viii) 
+comunicar, em até 2 (dois) Dias Úteis, ao Agente Fiduciário, por meio de 
+notificação, a ocorrência de quaisquer eventos e/ou situações que possam, no juízo 
+razoável de pessoa diligente, colocar em risco o exercício, pela Emissora, de seus 
+direitos, garantias e prerrogativas, vinculados aos bens e direitos integrantes do 
+Patrimônio Separado e que possam, direta ou indiretamente, afetar negativamente 
+os interesses da comunhão dos Titulares de CRI conforme disposto no presente 
+Termo de Securitização;  
+ 
+(ix) 
+não pagar dividendos com os recursos vinculados ao Patrimônio Separado; 
+ 
+(x) 
+manter em estrita ordem a sua contabilidade, por meio da contratação de prestador 
+de serviço especializado, a fim de atender as exigências contábeis impostas pela 
+CVM às companhias abertas, bem como efetuar os respectivos registros de acordo 
+com os princípios fundamentais da contabilidade do Brasil, permitindo ao Agente 
+Fiduciário o acesso irrestrito aos livros e demais registros contábeis da Emissora; 
+ 
+(xi) 
+manter: 
+ 
+(a) 
+válidos e regulares todos os alvarás, licenças, autorizações ou aprovações 
+necessárias ao regular funcionamento da Emissora, efetuando todo e qualquer 
+pagamento necessário para tanto; 
+ 
+(b) 
+seus livros contábeis e societários regularmente abertos e registrados na junta 
+comercial de sua respectiva sede social, na forma exigida pela Lei das Sociedades 
+por Ações, pela legislação tributária e pelas demais normas regulamentares, em local 
+adequado e em perfeita ordem; e 
+ 
+(c) 
+em dia o pagamento de todos os tributos devidos em âmbito federal, estadual 
+ou municipal ou está em discussão na esfera administrativa ou judicial; 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+57 
+ 
+ 
+ 
+(xii) 
+manter ou fazer com que seja mantido em adequado funcionamento, diretamente ou 
+por meio de seus agentes, serviço de atendimento aos Titulares de CRI; 
+ 
+(xiii) caso entenda necessário e a seu exclusivo critério, substituir durante a vigência dos 
+CRI um ou mais prestadores de serviço envolvidos na presente Emissão, ressalvado 
+o Agente Fiduciário, que deverá seguir os procedimentos descritos na Resolução 
+CVM 17 e na Cláusula 10.6 abaixo, independentemente da anuência dos Titulares de 
+CRI por meio de Assembleia de Titulares de CRI ou outro ato equivalente, desde que 
+não prejudique o pagamento da Remuneração dos CRI, por outro prestador 
+devidamente habilitado para tanto, a qualquer momento. Nesta hipótese, caso a 
+remuneração dos novos prestadores de serviços seja superior àquela paga aos atuais, 
+tal substituição deverá ser aprovada previamente e por escrito pela Endossante;  
+ 
+(xiv) disponibilizar todos os dados financeiros, atos societários e organograma necessários 
+à realização do relatório anual, conforme Resolução CVM 17, que venham a ser 
+solicitados pelo Agente Fiduciário, os quais deverão ser devidamente encaminhados 
+pela Emissora em até 30 (trinta) dias antes do encerramento do prazo para 
+disponibilização do relatório anual do Agente Fiduciário. Referido organograma do 
+grupo societário da Emissora deverá conter, inclusive, controladores, controladas, 
+sociedades sob controle comum, coligadas, no encerramento de cada exercício social. 
+Os documentos deverão ser acompanhados de declaração assinada pelos 
+representantes legais da Emissora, na forma de seu estatuto social, atestando (a) que 
+permanecem válidas as disposições contidas nos Documentos da Operação; e (b) a 
+inexistência de descumprimento de obrigações da Emissora perante os Titulares de 
+CRI; e 
+ 
+(xv) 
+a Emissora obriga-se ainda a elaborar um relatório mensal, conforme Suplemento E 
+da Resolução CVM 60, e enviá-lo ao Agente Fiduciário na mesma periodicidade.  
+ 
+7.2. 
+A Emissora se responsabiliza pela exatidão das informações e declarações 
+prestadas neste Termo de Securitização e aos Titulares de CRI, ressaltando que analisou 
+diligentemente os documentos relacionados com os CRI, para verificação de sua legalidade, 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+58 
+ 
+ 
+veracidade, ausência de vícios, consistência, correção e suficiência das informações 
+disponibilizadas aos Titulares de CRI. 
+  
+7.3. 
+A Emissora obriga-se a fornecer aos Titulares de CRI e/ou ao Agente 
+Fiduciário, no prazo de 5 (cinco) Dias Úteis contados da respectiva solicitação, todas as 
+informações que lhe couberem e a que tiver acesso relativas aos Créditos Imobiliários.  
+ 
+7.4. 
+A Emissora, neste ato, declara que: 
+ 
+(i) 
+é uma sociedade devidamente organizada, constituída e existente sob a forma de 
+sociedade por ações com registro de companhia aberta de acordo com as leis 
+brasileiras; 
+ 
+(ii) 
+está devidamente autorizada pelos seus órgãos societários competentes e os atos a 
+serem praticados no âmbito da Operação de Securitização e não infringem ou 
+contrariam: (a) o estatuto social da Emissora; (b) qualquer lei, decreto ou 
+regulamento a que a Emissora esteja sujeita; ou (c) qualquer obrigação 
+anteriormente assumida pela Emissora em quaisquer contratos, inclusive 
+financeiros, nem irá resultar em (1) vencimento antecipado de qualquer obrigação 
+estabelecida em qualquer desses contratos ou instrumentos; (2) criação de qualquer 
+ônus sobre qualquer ativo ou bem da Emissora, exceto por aqueles já existentes 
+nesta data; ou (3) rescisão de qualquer desses contratos ou instrumentos; 
+ 
+(iii) 
+os representantes legais que assinam este Termo de Securitização e os demais 
+Documentos da Operação de que seja parte têm poderes estatutários e/ou delegados 
+para assumir, em seu nome, as obrigações ora estabelecidas e, sendo mandatários, 
+tiveram os poderes legitimamente outorgados, estando os respectivos mandatos em 
+pleno vigor;  
+ 
+(iv) 
+é legítima e única titular (a) dos Créditos Imobiliários, representados pela CCI, e da 
+Conta Centralizadora; (b) dos recursos depositados na Conta Centralizadora, 
+inclusive pelos recursos decorrentes dos Investimentos Permitidos; (c) do Fundo de 
+Despesas; e (d) do Fundo de Reserva;  
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+59 
+ 
+ 
+ 
+(v) 
+conforme declarado nos Documentos da Operação, não tem conhecimento da 
+existência de procedimentos administrativos ou ações judiciais, pessoais, reais, ou 
+arbitrais de qualquer natureza, contra si em qualquer tribunal, que afetem ou possam 
+vir a afetar sua capacidade de cumprir com as obrigações assumidas neste Termo de 
+Securitização e nos demais Documentos da Operação, os Créditos Imobiliários 
+representados pela CCI ou a Conta Centralizadora; 
+ 
+(vi) 
+não há qualquer ligação entre a Emissora e o Agente Fiduciário que impeça o Agente 
+Fiduciário de exercer plenamente suas funções;  
+ 
+(vii) 
+a celebração deste Termo de Securitização e o cumprimento de suas obrigações 
+(a) não violam qualquer disposição contida em seus documentos societários ou 
+constitutivos; (b) não violam qualquer lei, regulamento, decisão judicial, 
+administrativa ou arbitral, aos quais esteja vinculada; (c) não violam qualquer 
+instrumento ou contrato que tenha firmado, bem como não geram o vencimento 
+antecipado de nenhuma dívida contraída; e (d) não exigem qualquer consentimento, 
+ação ou autorização de qualquer natureza; 
+ 
+(viii) 
+este Termo de Securitização e os demais Documentos da Operação de que seja parte 
+constituem uma obrigação legal, válida e vinculativa da Emissora, exequível de 
+acordo com os seus termos e condições; e 
+ 
+(ix) 
+recomendou à EmCash a contratação de formador de mercado, o qual não foi 
+contratado para fins da Emissão. 
+ 
+8. 
+GARANTIAS E FUNDO DE RESERVA 
+ 
+8.1. 
+Não serão constituídas quaisquer garantias específicas, reais ou pessoais, a fim 
+de garantir o fiel e integral cumprimento das obrigações assumidas pela Emissora no âmbito 
+dos CRI ou às obrigações da Endossante no âmbito do Contrato de Endosso. 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+60 
+ 
+ 
+8.2. 
+Os CRI não contarão com garantia flutuante da Emissora, razão pela qual 
+qualquer bem ou direito integrante de seu patrimônio, que não componha o Patrimônio 
+Separado, não será utilizado para satisfazer as obrigações assumidas no âmbito do presente 
+Termo de Securitização. 
+ 
+8.3. 
+Fundo de Reserva. A cada Data de Aquisição, a Emissora deverá reter na 
+Conta do Fundo de Reserva o valor equivalente a 5,034% (cinco inteiros e trinta e quatro 
+milésimos por cento) do valor das CCB adquiridas, para constituição do Fundo de Reserva, 
+constituído proporcionalmente em cada uma das Datas de Aquisição.  
+ 
+8.3.1. 
+Os recursos do Fundo de Reserva serão utilizados para garantia da cobertura: 
+(i) dos pagamentos mensais inadimplentes dos Devedores, desde que inadimplência seja 
+superior ao Limite de Inadimplência da Carteira; e/ou (ii) do eventual descumprimento, pela 
+MRV, da obrigação de realizar o Pagamento da CCB-I Por Conta e Ordem do Cliente em 
+virtude de distrato do respectivo Contrato de Promessa de Compra e Venda, nos termos do 
+Contrato de Parceria. Na hipótese de utilização do Fundo de Reserva, observada a Ordem de 
+Prioridade de Pagamentos, e caso haja recebimento de determinados Créditos Imobiliários 
+em atraso posteriormente à referida utilização do Fundo de Reserva, os recursos relativos aos 
+Créditos Imobiliários inadimplidos e que tenham sido pagos mediante a utilização dos 
+recursos do Fundo de Reserva efetivamente recebidos deverão ser utilizados para recompor 
+o saldo do Fundo de Reserva.  
+ 
+8.3.2. 
+Após o vencimento final dos CRI, isto é, após a Data de Vencimento dos CRI, 
+100,00% (cem por cento) do eventual saldo do Fundo de Reserva deverá ser transferido à 
+MRV.  
+ 
+8.3.3. 
+Recomposição do Fundo de Reserva de Inadimplência. Nos termos do 
+Contrato de Parceria, caso, a qualquer momento, após a integralização da totalidade dos 
+CRI, o Fundo de Reserva seja utilizado, de modo que a Conta do Fundo de Reserva possua 
+um saldo inferior a R$3.000.000,00 (três milhões reais), a MRV compromete-se, de maneira 
+irrevogável e irretratável, a, mediante notificação da Securitizadora, depositar na Conta do 
+Fundo de Reserva, em até 5 (cinco) Dias Úteis contados da respectiva notificação, o valor 
+necessário para que o Fundo de Reserva possua o saldo equivalente a 5,034% (cinco inteiros 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+61 
+ 
+ 
+e trinta e quatro milésimos por cento) sobre o valor bruto das CCB endossadas, líquido da 
+Tarifa de Abertura de Conta e Utilização da Plataforma (“Recomposições”). As 
+Recomposições estão limitadas ao percentual de 28,00% (vinte e oito inteiros por cento) 
+sobre o valor bruto das CCB endossadas, líquido da Tarifa de Abertura de Conta e Utilização 
+da Plataforma, no momento da respectiva cessão, que corresponde a 36,88% (trinta e seis 
+inteiros e oitenta e oito centésimos por cento) sobre o Valor Total da Emissão do CRI 
+(“Limite de Recomposições”). Uma vez atingido o Limite de Recomposições, não haverá 
+recomposições adicionais. 
+ 
+8.3.4. 
+A Conta do Fundo de Reserva será movimentada exclusivamente nas 
+seguintes hipóteses: (i) constituição e recomposição do Fundo de Reserva, conforme 
+estabelecido nos Documentos da Operação; (ii) transferência para a Conta Centralizadora 
+para liquidação mensal de parcelas inadimplidas dos Créditos Imobiliários, caso atingido o 
+Limite de Inadimplência da Carteira; (iii) recebimento das parcelas mensais pagas em atraso 
+(valor recebido referente ao principal e juros), para recomposição do Fundo de Reserva e 
+Inadimplência, nos termos da Cláusula 8.3.1 acima, a crédito; (iv) recebimento dos valores 
+devidos pela MRV para recomposição do Fundo de Reserva, nos termos da Cláusula 8.3.3 
+acima; e (v) movimentações decorrentes de Investimentos Permitidos.  
+ 
+8.3.5. 
+Caso, a qualquer momento, sejam consumidos mais de 50% (cinquenta por 
+cento) do montante total de recursos correspondentes ao Fundo de Reservas, considerando, 
+nesse caso, tanto os valores correspondentes às retenções iniciais para composição do Fundo 
+de Reservas quanto os valores que a MRV se comprometeu a depositar na Conta do Fundo 
+de Reserva para fins das Recomposições, nos termos da Cláusula 8.3.4 acima, a 
+Securitizadora deverá, em até 3 (três) Dias Úteis contados da data em que referidos recursos 
+foram utilizados, convocar Assembleia de Titulares de CRI para que os Titulares de CRI 
+deliberem sobre a substituição da Endossante na qualidade de Agente de Cobrança.  
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+62 
+ 
+ 
+8.3.5.1. 
+Concomitantemente à convocação da Assembleia de Titulares de CRI de que 
+trata a Cláusula 8.3.5 acima, a Endossante deverá ser formalmente notificada pela 
+Securitizadora para que possa comparecer à referida Assembleia de Titulares de CRI.  
+ 
+8.3.5.2. 
+Caso os Titulares de CRI deliberem pela substituição do Agente de Cobrança, 
+observados os quóruns descritos na Cláusula 12.11 abaixo, a Securitizadora deverá celebrar 
+aditamento ao Contrato de Cobrança, a fim de fazer constar o novo agente de cobrança, 
+sendo certo que a substituição de que trata a presente Cláusula se dará exclusivamente em 
+relação ao papel da Endossante na qualidade de Agente de Cobrança, permanecendo a 
+Endossante sujeita a todos os direitos e obrigações dispostos no Contrato de Endosso.  
+ 
+8.4. 
+Regime Fiduciário. Os Créditos Imobiliários, a Conta Arrecadadora, a Conta 
+Centralizador e a Conta do Fundo de Reserva contarão com o Regime Fiduciário, com 
+consequente constituição do Patrimônio Separado.  
+ 
+8.5. 
+Fundo de Despesas. Nas respectivas Datas Aquisição, será retido, pela 
+Securitizadora, do pagamento do Preço de Endosso, o valor equivalente a 0,183% (cento e 
+oitenta e três milésimos por cento) do valor dos Créditos Imobiliários adquiridos, com valor 
+teto de R$200.000,00 (duzentos mil reais) para constituição do Fundo de Despesas, para fazer 
+frente às despesas incorridas pela Securitizadora na administração do Patrimônio Separado. 
+Os recursos do Fundo de Despesas serão aplicados e utilizados em consonância ao disposto 
+neste Termo de Securitização. 
+ 
+8.6. 
+Caso o Fundo de Despesas seja insuficiente para arcar com as Despesas, a 
+Emissora deverá utilizar os demais recursos existentes no Patrimônio Separado para 
+assegurar o pagamento das Despesas. 
+ 
+8.7. 
+Em nenhuma hipótese a Securitizadora incorrerá em antecipação de Despesas 
+e/ou suportará Despesas com recursos próprios. 
+ 
+8.8. 
+Caso, após o pagamento integral dos CRI e o cumprimento integral das 
+obrigações assumidas pela Endossante nos Documentos da Operação, ainda existam recursos 
+na Conta Centralizadora, incluindo o Fundo de Despesas e excluídos eventuais recursos 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+63 
+ 
+ 
+existentes na Conta do Fundo de Reserva, tais recursos deverão ser liberados, líquidos de 
+tributos, pela Securitizadora aos titulares dos CRI Subordinados, em até 5 (cinco) Dias Úteis, 
+à título de prêmio de subordinação (“Prêmio de Subordinação”).  
+ 
+8.9. 
+Investimentos Permitidos. Os recursos da Conta Centralizadora, Conta do 
+Fundo de Reserva e Conta Arrecadadora estarão abrangidos pela instituição do Regime 
+Fiduciário, e integrarão o patrimônio separado dos CRI. As Partes ajustam que os recursos 
+depositados na Conta Centralizadora poderão ser aplicados nas Aplicações dos Fundos, a 
+critério da Emissora, sem necessidade de autorização prévia da Endossante. A Securitizadora 
+não terá qualquer responsabilidade com relação a quaisquer eventuais prejuízos, 
+reivindicações, demandas, danos, tributos, ou despesas resultantes das aplicações em tais 
+investimentos, inclusive, entre outros, qualquer responsabilidade por demoras (não resultante 
+de transgressão deliberada) no investimento, reinvestimento ou liquidação dos referidos 
+investimentos, ou quaisquer lucros cessantes inerentes a essas demoras, bem como não 
+garante rentabilidade mínima. Todas as transferências realizadas pela Emissora à Endossante 
+oriundas de atualização do saldo dos Fundos, serão realizadas liquidas de tributos. (quando 
+em conjunto, “Investimentos Permitidos”).  
+ 
+8.10. 
+Os recursos oriundos dos rendimentos auferidos com Investimentos 
+Permitidos integrarão automaticamente o Patrimônio Separado, ressalvados à Securitizadora 
+os benefícios fiscais desses rendimentos. 
+ 
+9. 
+REGIME FIDUCIÁRIO E ADMINISTRAÇÃO DO PATRIMÔNIO 
+SEPARADO 
+ 
+9.1. 
+Na forma do artigo 25 da Lei nº 14.430, a Emissora institui Regime Fiduciário 
+sobre os Créditos Imobiliários, representados pelas CCI, e a Conta Centralizadora, 
+constituindo referidos Créditos Imobiliários lastro para a emissão dos CRI. 
+ 
+9.2. 
+Os Créditos Imobiliários, representados pelas CCI, as CCB e a Conta 
+Centralizadora permanecerão separados e segregados do patrimônio comum da Emissora até 
+o vencimento e pagamento integral dos CRI.  
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+64 
+ 
+ 
+9.2.1. 
+O Patrimônio Separado, único e indivisível, será composto pelos Créditos 
+Imobiliários, representados pelas CCI, pelas CCB e pela Conta Centralizadora e será 
+destinado especificamente ao pagamento dos CRI e das demais obrigações relativas ao 
+respectivo Regime Fiduciário, nos termos do artigo 27 Lei nº 14.430. 
+ 
+9.3. 
+Na forma do artigo 27 Lei nº 14.430, os Créditos Imobiliários, representados 
+pelas CCI, as CCB e a Conta Centralizadora estão isentos e imunes de qualquer ação ou 
+execução pelos credores da Emissora, não se prestando à constituição de garantias ou de 
+execução por quaisquer dos credores, por mais privilegiados que sejam, e só responderão 
+pelas obrigações inerentes aos CRI. 
+ 
+9.4. 
+A Emissora será responsável, no limite do Patrimônio Separado, perante os 
+Titulares de CRI, pelo ressarcimento do valor do Patrimônio Separado que houver sido 
+atingido em decorrência de ações judiciais ou administrativas de natureza fiscal, 
+previdenciária ou trabalhista da Emissora.  
+ 
+9.5. 
+Exceto nos casos previstos em legislação específica, em nenhuma hipótese os 
+Titulares de CRI terão o direito de haver seus créditos no âmbito da Emissão contra o 
+patrimônio da Emissora, sendo sua realização limitada à liquidação do Patrimônio Separado. 
+ 
+9.6. 
+A insuficiência dos bens do Patrimônio Separado não dará causa à declaração 
+de sua liquidação imediata, cabendo, nessa hipótese, ao Agente Fiduciário ou à Emissora 
+convocar Assembleia de Titulares de CRI para deliberar sobre as normas de administração 
+ou liquidação do Patrimônio Separado.  
+ 
+9.7. 
+A Assembleia de Titulares de CRI deverá ser convocada na forma da Cláusula 
+12 deste Termo de Securitização, no mínimo, 15 (quinze) dias e será instalada (i) em primeira 
+convocação, com a presença de beneficiários que representem, no mínimo, 2/3 (dois terços) 
+do valor global dos CRI; ou (ii) em segunda convocação, independentemente da quantidade 
+de beneficiários. Na Assembleia de Titulares de CRI, serão consideradas válidas as 
+deliberações tomadas pela maioria dos presentes, em primeira ou em segunda convocação, 
+nos termos dos parágrafos 3º e 4º do artigo 30 da Lei 14.430. Adicionalmente, a Emissora 
+poderá promover, a qualquer tempo e sempre sob a ciência do Agente Fiduciário, o resgate 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+65 
+ 
+ 
+da emissão mediante a dação em pagamento dos bens e direitos integrantes do Patrimônio 
+Separado aos Titulares de CRI nas seguintes hipóteses: (i) caso a Assembleia de Titulares de 
+CRI acima não seja instalada, por qualquer motivo, em segunda convocação; ou (ii) caso a 
+Assembleia de Titulares de CRI acima instalada e os Titulares de CRI não decidam a respeito 
+das medidas a serem adotadas. 
+ 
+9.8. 
+Na hipótese acima, os Titulares de CRI deverão deliberar, inclusive, sobre o 
+aporte de recursos pelos Titulares de CRI para arcar com as Despesas necessárias para sua 
+administração ou necessárias para a liquidação do Patrimônio Separado. No caso de 
+liquidação do Patrimônio Separado, a Emissora deverá (i) leiloar os ativos que compõem o 
+Patrimônio Separado e ratear os recursos obtidos entre os Titulares de CRI na proporção de 
+CRI detidos e observado o disposto neste Termo de Securitização, ou (ii) transferir os créditos 
+oriundos dos Créditos Imobiliários eventualmente não realizados aos Titulares de CRI, na 
+proporção de CRI detidos. 
+ 
+9.9. 
+O Patrimônio Separado: (i) responderá apenas pelas obrigações inerentes aos 
+CRI, pelo pagamento das despesas de administração do Patrimônio Separado e pelos 
+respectivos custos e obrigações fiscais, conforme previsto neste Termo de Securitização; (ii) 
+está isento de qualquer ação ou execução de outros credores da Emissora que não sejam os 
+Titulares de CRI; e (iii) não é passível de constituição de outras garantias ou excussão, por 
+mais privilegiadas que sejam, exceto conforme previsto neste Termo de Securitização. 
+ 
+9.10. 
+A Emissora administrará ordinariamente o Patrimônio Separado, promovendo 
+as diligências necessárias à manutenção de sua regularidade, notadamente a dos fluxos de 
+pagamento no âmbito dos CRI e demais encargos acessórios dos CRI, bem como mantendo 
+registro contábil independente do restante de seu patrimônio e elaborando e publicando as 
+respectivas demonstrações financeiras, em conformidade com o art. 28 Lei nº 14.430, em até 
+90 (noventa) dias contados do seu encerramento, que ocorrerá em 31 de março de cada ano, 
+sendo o primeiro encerramento de exercício do Patrimônio Separado em 31 de março de 
+2025. 
+ 
+9.11. 
+A Emissora somente responderá por prejuízos ou por insuficiência do 
+Patrimônio Separado em caso de descumprimento de disposição legal ou regulamentar, por 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+66 
+ 
+ 
+negligência dolosa ou administração temerária ou, ainda, por desvio da finalidade do 
+Patrimônio Separado, reconhecidos por sentença condenatória transitada em julgado. 
+ 
+9.12. 
+Ordem de Prioridade de Pagamentos: Os valores integrantes do Patrimônio 
+Separado, inclusive, sem limitação, aqueles recebidos em razão do pagamento dos Créditos 
+Imobiliários, representados pelas CCI, deverão ser aplicados de acordo com a seguinte ordem 
+de prioridade de pagamentos, de forma que cada item somente será pago caso haja recursos 
+disponíveis após o cumprimento do item anterior:  
+ 
+(i) 
+Despesas do Patrimônio Separado incorridas e não pagas; 
+ 
+(ii) 
+Encargos Moratórios eventualmente incorridos ao pagamento dos CRI Seniores, 
+caso existam; 
+ 
+(iii) 
+recomposição do Fundo de Reserva, na hipótese descrita na Cláusula 8.3.1 acima; 
+ 
+(iv) 
+Remuneração dos CRI Seniores;  
+ 
+(v) 
+Amortização dos CRI Seniores; 
+ 
+(vi) 
+Amortização Extraordinária e/ou Resgate Antecipado Obrigatório, conforme o caso, 
+dos CRI Seniores até sua liquidação; 
+ 
+(vii) 
+Encargos Moratórios eventualmente incorridos ao pagamento dos CRI 
+Subordinados, caso existam; 
+ 
+(viii) 
+Remuneração dos CRI Subordinados;  
+ 
+(ix) 
+Amortização dos CRI Subordinados; 
+ 
+(x) 
+caso aplicável, após a Data de Vencimento dos CRI, e se houver recursos financeiros 
+disponíveis na Conta do Fundo de Reserva, transferência à MRV dos recursos 
+disponíveis com relação ao Fundo de Reserva, conforme cláusula 8.3.2; e  
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+67 
+ 
+ 
+ 
+(xi) 
+caso aplicável, pagamento do Prêmio de Subordinação.  
+ 
+9.13. 
+Os recursos disponíveis na Conta Centralizadora oriundos dos pagamentos 
+dos Créditos Imobiliários, representados pelas CCI, quando retidos na Conta Centralizadora, 
+deverão ser aplicados pela Emissora, na qualidade de administradora da Conta 
+Centralizadora, exclusivamente nos Investimentos Permitidos, observada a Ordem de 
+Prioridade de Pagamentos estabelecida na Cláusula 9.12 acima, até o cumprimento integral 
+das obrigações da Emissora relativas aos CRI.  
+ 
+10. 
+AGENTE FIDUCIÁRIO 
+ 
+10.1. 
+A Emissora, neste ato, nomeia o Agente Fiduciário, que formalmente aceita a 
+sua nomeação, para desempenhar os deveres e atribuições que lhe competem, sendo-lhe 
+devida uma remuneração conforme a lei e este Termo de Securitização. 
+ 
+10.2. 
+Agente Fiduciário, neste ato, declara que:  
+ 
+(i) 
+é uma sociedade validamente constituída e existente, em situação regular, segundo as 
+leis da República Federativa do Brasil, bem como está devidamente autorizado a 
+desempenhar as atividades descritas em seu objeto social; 
+ 
+(ii) 
+está devidamente autorizado e obteve todas as autorizações necessárias à celebração 
+deste Termo de Securitização e dos Documentos da Operação, conforme o caso, à 
+Emissão dos CRI, bem como a cumprir com suas obrigações aqui previstas e nos 
+Documentos da Operação, tendo sido satisfeitos todos os requisitos legais e 
+estatutários necessários para tanto; 
+ 
+(iii) 
+o representante legal que assina este Termo de Securitização e os Documentos da 
+Operação, conforme o caso, tem poderes estatutários e/ou delegados para assumir, em 
+seu nome, as obrigações ora estabelecidas e, sendo mandatário, teve os poderes 
+legitimamente outorgados, estando o respectivo mandato em pleno vigor; 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+68 
+ 
+ 
+(iv) 
+a celebração e o cumprimento de suas obrigações previstas neste Termo de 
+Securitização, bem como a celebração dos demais Documentos da Operação, 
+conforme o caso, foram devidamente autorizadas pelos seus órgãos societários 
+competentes, e não infringem ou contrariam: (a) o estatuto social do Agente 
+Fiduciário; (b) qualquer lei, decreto ou regulamento a que o Agente Fiduciário esteja 
+sujeito; ou (c) qualquer obrigação anteriormente assumida pelo Agente Fiduciário em 
+quaisquer contratos, inclusive financeiros, nem irá resultar em: (1) vencimento 
+antecipado de qualquer obrigação estabelecida em qualquer desses contratos ou 
+instrumentos; (2) criação de qualquer ônus sobre qualquer ativo ou bem do Agente 
+Fiduciário, exceto por aqueles já existentes nesta data; ou (3) rescisão de qualquer 
+desses contratos ou instrumentos; 
+ 
+(v) 
+todas as declarações e garantias relacionadas ao Agente Fiduciário que constam deste 
+Termo de Securitização, bem como dos Documentos da Operação, conforme o caso 
+são, na data de assinatura deste Termo de Securitização, verdadeiras, corretas, 
+consistentes e suficientes em todos os seus aspectos;  
+ 
+(vi) 
+nenhum registro, consentimento, autorização, aprovação, licença, ordem de, ou 
+qualificação perante qualquer autoridade governamental ou órgão regulatório, 
+adicional aos já concedidos, é exigido para o cumprimento, pelo Agente Fiduciário, 
+de suas obrigações conforme o presente Termo de Securitização ou para a realização 
+da Emissão e/ou da Oferta;  
+ 
+(vii) 
+não omitiu ou omitirá nenhum fato relevante, de qualquer natureza, que seja de seu 
+conhecimento e que possa resultar em alteração substancial adversa de sua situação 
+econômico-financeira, jurídica ou de suas atividades em prejuízo dos Titulares de 
+CRI; 
+ 
+(viii) tem todas as autorizações e licenças (inclusive societárias e regulatórias) relevantes 
+exigidas pelas autoridades federais, estaduais e municipais para o exercício de suas 
+atividades; 
+ 
+Docusign Envelope ID: 92599D17-623C-486C-A7C2-86174427B9D5
+
+ 
+ 
+ 
+ 
+ 
+ 
+69 
+ 
+ 
+(ix) 
+está cumprindo as leis, regulamentos, normas administrativas e determinações dos 
+órgãos governamentais, autarquias ou tribunais, aplicáveis à condução de seus 
+negócios e que sejam relevantes para a execução das atividades do Agente Fiduciário;  
+ 
+(x) 
+cumpre a Legislação Socioambiental em vigor e aplicável às suas atividades, 
+inclusive, mas não limitado à legislação em vigor pertinente à Política Nacional do 
+Meio Ambiente, às Resoluções do Conama – Conselho Nacional do Meio Ambiente 
+e às demais legislações e regulamentações ambientais supletivas, devendo adotar as 
+medidas e ações preventivas ou reparatórias, destinadas a evitar e corrigir eventuais 
+danos ambientais apurados, decorrentes da atividade descrita em seu objeto social; 
+ 
+(xi) 
+cumpre a legislação em vigor, em especial a legislação trabalhista e previdenciária, 
+zelando sempre para que (a) não utilize, direta ou indiretamente, trabalho em 
+condições análogas às de escravo ou trabalho infantil; (b) os respectivos trabalhadores 
+estejam devidamente registrados nos termos da legislação em vigor; (c) cumpra as 
+obrigações decorrentes dos respectivos contratos de trabalho e da legislação 
+trabalhista e previdenciária em vigor; e (d) cumpra a legislação aplicável à saúde e 
+segurança públicas; 
+ 
+(xii) 
+está em dia com pagamento de todas as obrigações de natureza tributária (municipal, 
+estadual e federal), trabalhista, previdenciária, ambiental e de quaisquer outras 
+obrigações impostas por lei, ou está discutindo de boa-fé a realização de pagamentos 
+não realizados, nas esferas admin

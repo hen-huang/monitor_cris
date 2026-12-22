@@ -1,0 +1,2773 @@
+ 
+SEGUNDO ADITAMENTO AO TERMO DE SECURITIZAÇÃO DE DIREITOS CREDITÓRIOS 
+IMOBILIÁRIOS PARA A EMISSÃO DE CERTIFICADOS DE RECEBÍVEIS IMOBILIÁRIOS DA 189ª 
+(CENTÉSIMA OCTOGÉSIMA NONA) EMISSÃO, EM 2 (DUAS) SÉRIES, DE CLASSE ÚNICA, DA 
+ 
+ 
+ 
+COMPANHIA PROVÍNCIA DE SECURITIZAÇÃO 
+como Securitizadora e Emissora 
+ 
+e 
+ 
+ 
+ 
+HEDGE INVESTMENTS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA. 
+como Agente Fiduciário, representando a comunhão dos Titulares dos CRI 
+ 
+Lastreado em Créditos Imobiliários devidos pela Lotus Nation Empreendimentos Imobiliários Ltda. 
+ 
+Classificação ANBIMA: 
+Categoria: Corporativo 
+Concentração: Concentrado 
+Tipo de Segmento: Imóvel Comercial e/ou lajes corporativas 
+Tipo de Contrato Lastro: Valores Mobiliários Representativos de Dívida 
+ 
+datado de 
+23 de novembro de 2026 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+SEÇÃO I – PARTES 
+ 
+Pelo presente instrumento particular, as partes abaixo qualificadas: 
+ 
+(1) 
+COMPANHIA PROVÍNCIA DE SECURITIZAÇÃO, sociedade por ações com registro de 
+companhia securitizadora perante a Comissão de Valores Mobiliários (“CVM”), categoria S1, 
+sob o n.º 132, devidamente autorizada a funcionar como companhia securitizadora nos 
+termos da Resolução CVM n.º 60, de 23 de dezembro de 2021, conforme em vigor 
+(“Resolução CVM 60”), com sede na Avenida Engenheiro Luiz Carlos Berrini, n.º 550, 4º andar, 
+Cidade Monções, São Paulo, Estado de São Paulo, CEP 04.571-925, inscrita no Cadastro 
+Nacional da Pessoa Jurídica do Ministério da Fazenda (“CNPJ”) sob o n.º 04.200.649/0001-07, 
+neste ato representada na forma de seu estatuto social, na qualidade de emissora dos CRI, 
+titular dos Créditos Imobiliários, administradora do Patrimônio Separado e Intermediária 
+líder da Oferta (“Securitizadora”, “Emissora” ou “Província”); e 
+ 
+(2) 
+HEDGE INVESTMENTS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA., 
+instituição financeira com sede na Avenida Brigadeiro Faria Lima, n.º 3.600, 11º andar, 
+conjunto 112, Itaim Bibi, São Paulo, Estado de São Paulo, CEP 04.538-132, inscrita no CNPJ 
+sob o n.º 07.253.654/0001-76, neste ato representada na forma de seus atos societários 
+constitutivos, na qualidade de agente fiduciário, representando a comunhão dos Titulares 
+dos CRI, bem como na qualidade de banco liquidante dos CRI, de escriturador das Notas 
+Comerciais, de escriturador dos CRI e de instituição custodiante da Escritura de Emissão de 
+CCI (“Agente Fiduciário”, “Banco Liquidante CRI”, “Escriturador NC”, “Escriturador CRI” e 
+“Instituição Custodiante”, conforme o caso, ou “Hedge”). 
+ 
+A Securitizadora e o Agente Fiduciário são doravante designados, em conjunto, “Partes” e, individual e 
+indistintamente, “Parte”. 
+ 
+ 
+SEÇÃO II – TERMOS DEFINIDOS E REGRAS DE INTERPRETAÇÃO 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+Termos Definidos. Os termos e expressões grafados em letra maiúscula, empregados no singular ou 
+no plural, que não estejam de outra forma definidos neste instrumento, terão os significados a eles 
+atribuídos no Termo de Securitização (conforme definido abaixo), observado que os termos e 
+expressões não definidos no Termo de Securitização terão o significado a eles atribuído no Termo de 
+Emissão. 
+ 
+Regras de Interpretação. Aplicam-se a este Aditamento (conforme definido abaixo), mutatis 
+mutandis, as regras de interpretação previstas na Seção II (Termos Definidos e Regras de Interpretação) 
+do Termo de Securitização. 
+ 
+SEÇÃO III – CONSIDERAÇÕES PRELIMINARES 
+ 
+As Partes celebram este instrumento considerando que: 
+ 
+(i) 
+em 30 de setembro de 2026, as Partes celebraram o “Termo de Securitização de Direitos 
+Creditórios Imobiliários para a Emissão de Certificados de Recebíveis Imobiliários da 189ª (Centésima 
+Octogésima Nona) Emissão, em 2 (Duas) Séries, de Classe Única, da Companhia Província de Securitização, 
+Lastreados em Créditos Imobiliários devidos pela Lotus Nation Empreendimentos Imobiliários Ltda.” 
+(“Termo de Securitização”), por meio do qual foram emitidos os CRI, lastreados nos Créditos 
+Imobiliários decorrentes das Notas Comerciais emitidas nos termos do Termo de Emissão; 
+ 
+(ii) 
+as Partes celebraram em 08 de outubro de 2026 o Primeiro Aditamento ao Termo de 
+Securitização, de modo a alterar o Anexo IV (Destinação de Recursos) do Termo de Securitização para 
+refletir os termos da destinação de recursos prevista no Termo de Emissão, estabelecendo, dentre 
+outras disposições, a forma de utilização dos recursos captados por meio da Operação e o respectivo 
+cronograma indicativo de utilização, bem como a alteração do Anexo V; 
+ 
+(iii) 
+aos 21 de outubro de 2026 foi realizada a Ata de Assembleia Especial de Investidores (“1ª AEI”) 
+na qual os Titulares de CRI aprovaram a alteração da definição de “Seguradoras Autorizadas” indicadas 
+no Quadro de Definição do Termo de Emissão, cujo ajuste aprovado passa a refletir no Termo de 
+Securitização em sua Seção II.  
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+Assim, as Partes decidem, na melhor forma de direito, celebrar o presente Segundo Aditamento ao 
+Termo de Securitização (“Aditamento”), que será regido pelas cláusulas e condições a seguir. 
+ 
+SEÇÃO IV – CAPÍTULOS E CLÁUSULAS 
+ 
+1. ADITAMENTO À SEÇÃO II DO TERMO DE SECURITIZAÇÃO 
+ 
+1.1. 
+Alteração da definição de “Seguradoras Autorizadas”. Por meio deste Aditamento, as 
+Partes resolvem, de comum acordo, aditar a definição de “Seguradoras Autorizadas” prevista na Seção 
+II do Termo de Securitização, passando a viger conforme abaixo: 
+ 
+Seguradoras Autorizadas 
+As seguradoras junto às quais a Devedora deverá 
+contratar e manter os Seguros, quais sejam: (i) 
+Tokio Marine Seguradora S.A., inscrita no CNPJ sob 
+o n.º 33.164.021/0001-00; (ii) Zurich Minas Brasil 
+Seguros S.A., inscrita no CNPJ sob o n.º 
+17.197.385/0001-21; (iii) Allianz Seguros S.A., 
+inscrita no CNPJ sob o n.º 61.573.796/0001-66; (iv) 
+AXA Seguros S.A., inscrita no CNPJ sob o n.º 
+19.323.190/0001-06; (v) Swiss Re Corporate 
+Solutions Brasil Seguros S.A., inscrita no CNPJ sob 
+o n.º 72.145.931/0001-99; (vi) Chubb Seguros Brasil 
+S.A., inscrita no CNPJ sob o n.º 03.502.099/0001-18; 
+(vii) Pottencial Seguradora S.A., inscrita no CNPJ 
+sob o n.º 
+11.699.534/0001-74; e, (viii) Berkley International 
+do Brasil Seguros S.A., inscrita no CNPJ sob o n.º 
+07.021.544/0001-89. 
+ 
+ 
+2. RATIFICAÇÕES E CONSOLIDAÇÃO 
+ 
+2.1. 
+Ratificação. Ficam integralmente ratificadas todas as demais cláusulas, condições, 
+disposições e Anexos do Termo de Securitização que não tenham sido expressamente alterados por 
+este Aditamento, os quais permanecem em pleno vigor e produzindo todos os seus efeitos, inclusive 
+no que se refere ao Regime Fiduciário e ao Patrimônio Separado. 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+2.2. 
+Inexistência de Novação. Este Aditamento não importa novação, nos termos dos artigos 360 
+e seguintes do Código Civil, de quaisquer das obrigações assumidas pelas Partes no âmbito do Termo 
+de Securitização. 
+ 
+2.3. 
+Consolidação. Por meio deste Aditamento, as Partes resolvem consolidar o Termo de 
+Securitização, que passará a vigorar na forma constante no Anexo A deste Aditamento. 
+ 
+3. DISPOSIÇÕES GERAIS 
+ 
+3.1. 
+Limitação do Aditamento. As alterações previstas neste Aditamento não implicam em 
+qualquer alteração às demais disposições do Termo de Securitização, nem a criação de novas 
+obrigações para quaisquer das Partes. 
+ 
+3.2. 
+Integração ao Termo de Securitização. Este Aditamento é parte integrante e inseparável do 
+Termo de Securitização, devendo ambos ser lidos e interpretados em conjunto. 
+ 
+3.3. 
+Custódia e Registro. Este Aditamento será enviado à Instituição Custodiante, para fins de 
+custódia, e registrado na B3, nos termos das Cláusulas 2.6.2 (Envio de Aditamentos para Custódia) e 19.3 
+(Custódia e Registro) do Termo de Securitização. 
+ 
+3.4. 
+Irrevogabilidade e Irretratabilidade. Este Aditamento é celebrado em caráter irrevogável e 
+irretratável, obrigando as Partes e seus sucessores a qualquer título. 
+ 
+3.5. 
+Assinatura Eletrônica. Aplica-se a este Aditamento o disposto na Cláusula 23.17 (Assinatura 
+Eletrônica) do Termo de Securitização, devendo as assinaturas, em qualquer hipótese, ser realizadas 
+com certificado digital nos padrões ICP-Brasil. 
+ 
+3.5.1. Retroatividade dos Efeitos. Independentemente da data de conclusão das 
+assinaturas eletrônicas, os efeitos deste Aditamento retroagem à data abaixo indicada. 
+ 
+4. LEGISLAÇÃO APLICÁVEL E FORO 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+4.1. 
+Legislação Aplicável. Este Aditamento é regido e interpretado de acordo com as leis da 
+República Federativa do Brasil. 
+ 
+4.2. 
+Foro. Fica eleito o foro da Comarca de São Paulo, Estado de São Paulo, com renúncia a 
+qualquer outro, por mais privilegiado que seja, para dirimir quaisquer dúvidas ou controvérsias 
+oriundas deste Aditamento. 
+ 
+E, por estarem assim justas e contratadas, as Partes firmam o presente Aditamento em formato 
+eletrônico, com a utilização de processo de certificação disponibilizado pela Infraestrutura de Chaves 
+Públicas Brasileira – ICP-Brasil, nos termos do artigo 107 do Código Civil e da Medida Provisória n.º 
+2.200-2, de 24 de agosto de 2001. 
+ 
+ 
+São Paulo, 23 de novembro de 2026. 
+ 
+{o restante da página foi intencionalmente deixado em branco} 
+{seguem página de assinaturas e anexo} 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+ 
+PÁGINA DE ASSINATURAS DO SEGUNDO ADITAMENTO AO TERMO DE SECURITIZAÇÃO DE DIREITOS 
+CREDITÓRIOS IMOBILIÁRIOS DA 189ª (CENTÉSIMA OCTOGÉSIMA NONA) EMISSÃO, EM 2 (DUAS) SÉRIES, DE 
+CLASSE ÚNICA, DE CERTIFICADOS DE RECEBÍVEIS IMOBILIÁRIOS DA COMPANHIA PROVÍNCIA DE 
+SECURITIZAÇÃO, 
+LASTREADOS 
+EM 
+CRÉDITOS 
+IMOBILIÁRIOS 
+DEVIDOS 
+PELA 
+LOTUS 
+NATION 
+EMPREENDIMENTOS IMOBILIÁRIOS LTDA. 
+ 
+ 
+COMPANHIA PROVÍNCIA DE SECURITIZAÇÃO 
+ 
+____________________________________ 
+Nome: Daniele Marques Nunes 
+Cargo: Diretora 
+ 
+HEDGE INVESTMENTS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA. 
+ 
+____________________________________ 
+ 
+____________________________________ 
+Nome: Maria Cecilia Carrazedo de Andrade 
+ 
+Nome: Ricardo de Santos Freitas 
+Cargo: Diretora 
+ 
+ 
+ 
+ 
+Cargo: Diretor 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+ANEXO A DO SEGUNDO ADITAMENTO AO TERMO DE SECURITIZAÇÃO DE DIREITOS CREDITÓRIOS 
+IMOBILIÁRIOS DA 189ª (CENTÉSIMA OCTOGÉSIMA NONA) EMISSÃO, EM 2 (DUAS) SÉRIES, DE CLASSE ÚNICA, 
+DE CERTIFICADOS DE RECEBÍVEIS IMOBILIÁRIOS DA COMPANHIA PROVÍNCIA DE SECURITIZAÇÃO, LASTREADOS 
+EM CRÉDITOS IMOBILIÁRIOS DEVIDOS PELA LOTUS NATION EMPREENDIMENTOS IMOBILIÁRIOS LTDA. 
+ 
+Consolidação do 
+ 
+TERMO DE SECURITIZAÇÃO DE DIREITOS CREDITÓRIOS IMOBILIÁRIOS PARA A EMISSÃO DE 
+CERTIFICADOS DE RECEBÍVEIS IMOBILIÁRIOS DA 189ª (CENTÉSIMA OCTOGÉSIMA NONA) EMISSÃO, 
+EM 2 (DUAS) SÉRIES, DE CLASSE ÚNICA, DA COMPANHIA PROVÍNCIA DE SECURITIZAÇÃO E HEDGE 
+INVESTMENTS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA., LASTREADO EM 
+CRÉDITOS IMOBILIÁRIOS DEVIDOS PELA LOTUS NATION EMPREENDIMENTOS IMOBILIÁRIOS 
+ 
+SEÇÃO I – PARTES 
+ 
+Pelo presente instrumento particular, as partes abaixo qualificadas: 
+ 
+(3) 
+COMPANHIA PROVÍNCIA DE SECURITIZAÇÃO, sociedade por ações com registro de 
+companhia securitizadora perante a Comissão de Valores Mobiliários (“CVM”), categoria S1, 
+sob o n.º 132, devidamente autorizada a funcionar como companhia securitizadora nos 
+termos da Resolução CVM n.º 60, de 23 de dezembro de 2021, conforme em vigor 
+(“Resolução CVM 60”), com sede na Avenida Engenheiro Luiz Carlos Berrini, n.º 550, 4º andar, 
+Cidade Monções, São Paulo, Estado de São Paulo, CEP 04.571-925, inscrita no Cadastro 
+Nacional da Pessoa Jurídica do Ministério da Fazenda (“CNPJ”) sob o n.º 04.200.649/0001-07, 
+neste ato representada na forma de seu estatuto social, na qualidade de emissora dos CRI, 
+titular dos Créditos Imobiliários, administradora do Patrimônio Separado e Intermediária 
+líder da Oferta (“Securitizadora”, “Emissora” ou “Província”); e 
+ 
+ 
+(4) 
+HEDGE INVESTMENTS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA., 
+instituição financeira com sede na Avenida Brigadeiro Faria Lima, n.º 3.600, 11º andar, 
+conjunto 112, Itaim Bibi, São Paulo, Estado de São Paulo, CEP 04.538-132, inscrita no CNPJ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+sob o n.º 07.253.654/0001-76, neste ato representada na forma de seus atos societários 
+constitutivos, na qualidade de agente fiduciário, representando a comunhão dos Titulares 
+dos CRI, bem como na qualidade de banco liquidante dos CRI, de escriturador das Notas 
+Comerciais, de escriturador dos CRI e de instituição custodiante da Escritura de Emissão de 
+CCI (“Agente Fiduciário”, “Banco Liquidante CRI”, “Escriturador NC”, “Escriturador CRI” e 
+“Instituição Custodiante”, conforme o caso, ou “Hedge”). 
+ 
+A Securitizadora e o Agente Fiduciário são doravante designados, em conjunto, “Partes” e, individual e 
+indistintamente, “Parte”. 
+ 
+ 
+SEÇÃO II – TERMOS DEFINIDOS E REGRAS DE INTERPRETAÇÃO 
+ 
+ 
+Quadro de Definições. Para os efeitos deste Termo de Securitização, os termos e expressões 
+grafados em letra maiúscula, empregados no singular ou no plural, terão os significados a eles 
+atribuídos no quadro abaixo, ressalvados aqueles definidos ao longo do corpo deste instrumento ou 
+de seus Anexos, observado que os termos e expressões não definidos neste Termo de Securitização 
+terão o significado a eles atribuído no Termo de Emissão: 
+ 
+ 
+“AFI” 
+A alienação fiduciária de bem imóvel constituída pela 
+Devedora sobre as Unidades CRI 189, suas acessões, 
+benfeitorias, construções e matrículas resultantes, nos 
+termos do Termo de Emissão e do Contrato de AFI. 
+“AFI Terracap” 
+A alienação fiduciária constituída pela Devedora sobre o 
+Imóvel em favor da Terracap, em razão do parcelamento do 
+preço de sua aquisição, existente na Data de Emissão, nos 
+termos da Cláusula 10.4.2 (Alienação Fiduciária Existente e 
+Quitação perante a Terracap). 
+“Afiliada” 
+Com relação a qualquer pessoa, cada Controladora, 
+Controlada, coligada e/ou sociedade sob Controle comum, 
+direta ou indireta, de tal pessoa e/ou de seus respectivos 
+sócios ou acionistas. 
+“AFQ” 
+A alienação fiduciária da totalidade das Quotas e dos 
+respectivos 
+Direitos 
+Econômicos, 
+constituída 
+pelos 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+Garantidores AFQ, nos termos do Termo de Emissão e do 
+Contrato de AFQ. 
+“Agente de Medição” 
+A Plataforma Trinus, inscrita no CNPJ n.º 28.788.205/0001-
+00, responsável pela análise orçamentária, pela medição 
+inicial e pelo acompanhamento físico-financeiro mensal das 
+obras do Empreendimento, pela emissão dos Relatórios de 
+Medição e pela certificação do Orçamento de Obra 
+Certificado, nos termos do Contrato de Medição. 
+“Agente de Monitoramento” 
+A CCC Monitoramento Ltda., inscrita no CNPJ n.º 
+32.314.623/0001-25, responsável pelo monitoramento 
+financeiro mensal das contas do Empreendimento e dos 
+Recebíveis, pelo cálculo das Razões de Garantia, pelo 
+reporte das informações financeiras relacionadas às 
+Liberações 
+e 
+pela 
+emissão 
+dos 
+Relatórios 
+de 
+Monitoramento, 
+nos 
+termos 
+do 
+Contrato 
+de 
+Monitoramento. 
+“Agente Fiduciário”, “Banco 
+Liquidante CRI”, “Escriturador 
+NC”, 
+“Escriturador 
+CRI” 
+e 
+“Instituição Custodiante” 
+A Hedge,. 
+“Amortização” 
+O pagamento de parcela do Valor Nominal Unitário ou do 
+saldo do Valor Nominal Unitário dos CRI, de modo a reduzir 
+o principal devido. 
+“Amortização Extraordinária” 
+A Amortização realizada de forma antecipada em relação à 
+Data 
+de 
+Vencimento, 
+seja 
+de 
+forma 
+compulsória 
+(Amortização Extraordinária Compulsória), seja de forma 
+facultativa (Amortização Extraordinária Facultativa). 
+“Amortização 
+Extraordinária 
+Compulsória” 
+A Amortização Extraordinária dos CRI realizada de forma 
+obrigatória, em decorrência da Amortização Extraordinária 
+Compulsória das Notas Comerciais, nas hipóteses previstas 
+na Cláusula 7.7 (Amortização Extraordinária Compulsória). 
+“Amortização 
+Extraordinária 
+Facultativa” 
+A Amortização Extraordinária dos CRI realizada em 
+decorrência da Amortização Extraordinária Facultativa das 
+Notas Comerciais, por decisão unilateral da Devedora, nos 
+termos 
+da 
+Cláusula 
+7.8 
+(Amortização 
+Extraordinária 
+Facultativa). 
+“Amortização Ordinária” 
+A Amortização realizada na Data de Vencimento, em parcela 
+única (bullet), nos termos da Cláusula 7.6 (Amortização 
+Ordinária). 
+“ANBIMA” 
+A Associação Brasileira das Entidades dos Mercados 
+Financeiro e de Capitais. 
+“Anexos” 
+Os anexos que integram este Termo de Securitização, 
+listados na Cláusula 23.15 (Anexos). 
+“Anúncio de Encerramento” 
+O anúncio de encerramento da Oferta a ser divulgado na 
+forma do Anexo M da Resolução CVM 160. 
+“Anúncio de Início” 
+O anúncio de início da Oferta a ser divulgado na forma do 
+artigo 59, §3º da Resolução CVM 160. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+“Aplicações 
+Financeiras 
+Permitidas”  
+Os investimentos em ativos de renda fixa com liquidez 
+diária, de baixo risco, nos quais os recursos mantidos na 
+Conta 
+Centralizadora 
+poderão 
+ser 
+aplicados 
+pela 
+Securitizadora, a seu exclusivo critério, de acordo com as 
+opções de investimento que estejam disponíveis no Banco 
+Itaú Unibanco S.A., quais sejam: (i) fundos de investimento 
+de renda fixa de baixo risco, com liquidez diária, que 
+tenham seu patrimônio representado por títulos ou ativos 
+financeiros de renda fixa, pré ou pós-fixados, emitidos pelo 
+Tesouro Nacional ou pelo BACEN; (ii) certificados de 
+depósito bancário com liquidez diária ou operações 
+compromissadas de instituições financeiras de primeira 
+linha com liquidez diária; e (iii) títulos públicos federais de 
+emissão do Tesouro Nacional, excetuando-se títulos 
+indexados 
+a 
+IPCA, 
+e/ou 
+do 
+BACEN, 
+observada 
+a 
+regulamentação aplicável. Em todas as hipóteses, a 
+Securitizadora optará por investimentos com remuneração 
+atrelada ao CDI (Certificado de Depósito Interbancário) ou à 
+SELIC, desde que haja opções disponíveis na respectiva data 
+de aplicação, observadas as condições aqui estabelecidas. 
+Caso não haja, na respectiva data de aplicação, opções de 
+investimento disponíveis que atendam às condições aqui 
+estabelecidas, a aplicação dos recursos será submetida à 
+deliberação dos Titulares dos CRI reunidos em Assembleia 
+(CRI). São expressamente vedadas (i) a aplicação de 
+recursos no exterior; (ii) a aplicação em instrumentos 
+financeiros sem liquidez diária; e (iii) a realização de 
+aplicações em instrumentos financeiros emitidos, geridos, 
+administrados ou em que figure como contraparte a 
+Securitizadora ou qualquer sociedade integrante de seu 
+grupo econômico. 
+“Assembleia 
+(CRI)” 
+ou 
+“Assembleia” 
+A assembleia geral de Titulares dos CRI, convocada, 
+instalada e cujas matérias são deliberadas na forma do 
+Capítulo 16 (Assembleia de Titulares dos CRI). 
+ 
+ 
+“Atos Societários” 
+Todos os atos e aprovações societários exigidos em lei e nos 
+documentos constitutivos das partes dos Documentos da 
+Operação para a realização da Operação, a emissão das 
+Notas Comerciais, a constituição das Garantias e a 
+celebração dos Documentos da Operação, conforme 
+definidos no Termo de Emissão. 
+“Atraso Físico” 
+A diferença, expressa em pontos percentuais, entre o 
+percentual acumulado de avanço físico previsto para 
+determinada data-base no Cronograma de Obras e o 
+percentual acumulado de avanço físico efetivamente 
+realizado na mesma data-base, conforme apurada pelo 
+Agente de Medição no respectivo Relatório de Medição. 
+Para fins de esclarecimento, caso o avanço físico previsto 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+seja de 13% (treze por cento) e o avanço físico realizado seja 
+de 10% (dez por cento), o Atraso Físico será de 3 (três) 
+pontos percentuais. 
+“Auditor 
+Independente 
+do 
+Patrimônio Separado” 
+A BDO RCS AUDITORES INDEPENDENTES – SOCIEDADE 
+SIMPLES, com sede na cidade de São Paulo, estado de São 
+Paulo, na Rua Major Quedinho, n.º 90, Centro, CEP 01.050-
+030, inscrita no CNPJ sob o n.º 54.276.936/0001-79, ou outro 
+que venha a ser contratado pela Securitizadora em seu 
+lugar, 
+o 
+qual 
+será 
+responsável 
+por 
+auditar 
+as 
+demonstrações financeiras do Patrimônio Separado, na 
+forma prevista na Resolução CVM 60. 
+“Aval” 
+A garantia fidejussória prestada pelos Avalistas nos termos 
+do Termo de Emissão. 
+“Avaliador Independente”  
+A empresa avaliadora independente responsável pela 
+elaboração e pela atualização do Laudo de Avaliação, à 
+escolha da Securitizadora, dentre as seguintes: (i) Cushman 
+& Wakefield; (ii) CBRE; (iii) Colliers; (iv) Binswanger Brasil; (v) 
+Newmark Brasil; e (vi) Capright. 
+“Avalistas” ou “Patrocinadores 
+Ruy Guerra de Andrade Hernandez, inscrito no CPF sob o n.º 
+021.948.041-96, 
+e 
+Luiz 
+Felipe 
+Guerra 
+de 
+Andrade 
+Hernandez, inscrito no CPF sob o n.º 021.929.211-60, na 
+qualidade de avalistas e Patrocinadores, nos termos do 
+Termo de Emissão. 
+“B3” 
+A B3 S.A. – Brasil, Bolsa, Balcão – Balcão B3. 
+“Boletim de Subscrição” 
+Cada boletim de subscrição por meio do qual os 
+Investidores Profissionais subscrevem os CRI, na forma do 
+modelo constante do Anexo XI. 
+“Cash Sweep” 
+O mecanismo de destinação da integralidade dos 
+Recebimentos Líquidos à Amortização Extraordinária 
+Compulsória das Notas Comerciais e, consequentemente, 
+dos CRI, nos termos da Cláusula 7.7.1 (Cash Sweep). 
+“Cash-Out”  
+O montante correspondente a até R$ 4.650.000,00 (quatro 
+milhões, seiscentos e cinquenta mil reais), equivalente à 
+soma de (i) R$ 3.150.000,00 (três milhões, cento e cinquenta 
+mil reais) e (ii) a diferença positiva entre R$ 1.500.000,00 (um 
+milhão e quinhentos mil reais) e 50% (cinquenta por cento) 
+do valor das parcelas vincendas efetivamente devido à 
+Terracap, observado que o montante efetivamente pago à 
+Terracap não integra o Cash-Out, a ser liberado à Devedora, 
+na Conta da Devedora (Livre Movimentação), após a 
+apresentação do Termo de Quitação e Liberação da AF 
+Terracap, nos termos da Cláusula 5.4.4 (Cash-Out). 
+“CCI” 
+As cédulas de crédito imobiliário integrais, sem garantia 
+real, sob a forma escritural, emitidas por meio da Escritura 
+de Emissão de CCI para representar os Créditos 
+Imobiliários. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+“CETIP21” 
+O CETIP21 – Títulos e Valores Mobiliários, ambiente de 
+negociação de ativos administrado e operacionalizado pela 
+B3. 
+“CF” 
+A cessão fiduciária dos Recebíveis vinculados às Unidades 
+CRI 189, constituída pela Devedora nos termos do Termo de 
+Emissão e do Contrato de CF. 
+“Código Civil” 
+A Lei n.º 10.406, de 10 de janeiro de 2002, conforme em 
+vigor. 
+“Código de Processo Civil” 
+A Lei n.º 13.105, de 16 de março de 2015, conforme em 
+vigor. 
+“Compromisso 
+de 
+Investimento” 
+Instrumento Particular de Compromisso de Investimento e 
+Outras Avenças dos Certificados de Recebíveis Imobiliários 
+da 1ª Série da 1ª Emissão da Companhia Provincia de 
+Securitização, a ser firmado concomitantemente com o 
+Boletim de Subscrição. 
+“Condições Precedentes” 
+Em conjunto, as Condições Precedentes Iniciais e as 
+Condições Precedentes de Liberação, todas listadas no 
+Anexo III deste instrumento e no Termo de Emissão. 
+“Condições 
+Precedentes 
+de 
+Liberação” 
+As condições precedentes que devem ser integral e 
+cumulativamente implementadas para que cada Liberação, 
+após a Primeira Liberação, possa ocorrer, conforme listadas 
+no Anexo III deste instrumento. 
+“Condições 
+Precedentes 
+Iniciais” 
+As condições precedentes que devem ser integral e 
+cumulativamente implementadas para que a Primeira 
+Liberação possa ocorrer, conforme listadas no Anexo III 
+deste instrumento. 
+“Conta Centralizadora” 
+A conta corrente n.º 98030-5, agência n.º 0393, do Itaú 
+Unibanco 
+S.A. 
+(banco 
+n.º 
+341), 
+de 
+titularidade 
+e 
+movimentação exclusiva da Securitizadora, vinculada ao 
+Patrimônio Separado e destinada ao recebimento ou ao 
+pagamento, conforme o caso, dos Créditos Imobiliários, dos 
+Recebíveis e de quaisquer valores oriundos das Garantias. 
+“Conta da Devedora (Fundo de 
+Obras)” 
+A conta corrente n.º 65719-7, agência n.º 0919, do Itaú 
+(banco n.º 341), de titularidade da Devedora, destinada 
+exclusivamente ao recebimento das Liberações e ao 
+pagamento dos Custos Elegíveis. 
+“Conta da Devedora (Livre 
+Movimentação)” 
+A conta corrente n.º 49159-7, agência n.º 0919, do Itaú 
+Unibanco S.A. (banco n.º 341), de titularidade e livre 
+movimentação da Devedora, pela qual o Cash-Out será por 
+ela retirado. 
+"Contador 
+do 
+Patrimônio 
+Separado" 
+A LINK CONSULTORIA CONTÁBIL E TRIBUTÁRIA LTDA., com 
+sede na cidade de São Paulo, estado de São Paulo, na Rua 
+Siqueira Bueno, 1737 – Belenzinho, CEP: 03172-010, inscrita 
+no 
+CNPJ 
+sob 
+o 
+nº 03.997.580/0001-21, 
+o 
+auditor 
+independente registrado na CVM e responsável pela 
+elaboração das demonstrações contábeis individuais do 
+Patrimônio Separado na forma prevista na Resolução CVM 
+60, ou o prestador que vier a substituí-lo. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+“Contas 
+do 
+Patrimônio 
+Separado” 
+Em conjunto, a Conta Centralizadora e as subcontas ou 
+registros contábeis segregados nela mantidos para fins de 
+individualização do Fundo de Obras, do Fundo de Juros e do 
+Fundo de Despesas. 
+“Contrato de AFI” 
+O “Instrumento Particular de Alienação Fiduciária de Bem 
+Imóvel em Garantia e Outras Avenças”, celebrado entre a 
+Devedora, na qualidade de fiduciante, e a Securitizadora, na 
+qualidade de fiduciária, por meio do qual é constituída a AFI. 
+“Contrato de AFQ” 
+O “Instrumento Particular de Alienação Fiduciária de Quotas 
+e Direitos Econômicos em Garantia e Outras Avenças”, 
+celebrado entre os Garantidores AFQ, na qualidade de 
+fiduciantes, a Securitizadora, na qualidade de fiduciária, e a 
+Devedora, na qualidade de interveniente anuente, por meio 
+do qual é constituída a AFQ. 
+“Contrato de CF” 
+O “Instrumento Particular de Cessão Fiduciária de Direitos 
+Creditórios em Garantia e Outras Avenças”, celebrado entre 
+a Devedora, na qualidade de fiduciante, e a Securitizadora, 
+na qualidade de fiduciária, por meio do qual é constituída a 
+CF. 
+“Contrato de Medição” 
+O instrumento de contratação do Agente de Medição, 
+celebrado entre o Agente de Medição, na qualidade de 
+contratado, a Securitizadora, na qualidade de contratante, e 
+a Devedora, na qualidade de interveniente e responsável 
+pelo custeio. 
+“Contrato de Monitoramento” 
+O 
+instrumento 
+de 
+contratação 
+do 
+Agente 
+de 
+Monitoramento, 
+celebrado 
+entre 
+o 
+Agente 
+de 
+Monitoramento, 
+na 
+qualidade 
+de 
+contratado, 
+a 
+Securitizadora, na qualidade de contratante, e a Devedora, 
+na qualidade de interveniente e responsável pelo custeio. 
+“Contratos de Financiamento” 
+Cada contrato de financiamento imobiliário celebrado entre 
+um adquirente de Unidade e uma instituição financeira para 
+financiamento da respectiva aquisição. 
+“Contratos de Garantia” 
+Em conjunto: (i) o Termo de Emissão, para os fins do Aval e 
+dos Fundos; (ii) o Contrato de AFI; (iii) o Contrato de AFQ; e 
+(iv) o Contrato de CF. 
+“Contratos de Recebíveis” 
+Cada instrumento de que decorram Recebíveis, incluindo os 
+contratos de compra e venda, promessa de compra e venda 
+ou cessão de direitos aquisitivos de Unidades CRI 189, os 
+contratos de locação de Unidades CRI 189 e os Contratos de 
+Financiamento. 
+“Contratos 
+Relevantes 
+do 
+Empreendimento” 
+Os contratos celebrados pela Devedora com fornecedores 
+e prestadores de serviços relevantes das obras do 
+Empreendimento, assim entendidos aqueles cujo valor 
+individual seja igual ou superior a R$ 4.000.000,00 (quatro 
+milhões de reais) ou que sejam assim qualificados pelo 
+Agente de Medição no Relatório de Medição, nos termos do 
+Termo de Emissão. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+“Controle”, 
+“Controlada” 
+e 
+“Controladora” 
+O controle societário na acepção do artigo 116 da Lei 6.404, 
+aplicando-se, respectivamente, à sociedade controlada e à 
+pessoa controladora. 
+“Covenants” 
+As obrigações de fazer e de não fazer e os índices e 
+parâmetros que devem ser observados pela Devedora, 
+pelos Garantidores e pelos Intervenientes Anuentes, 
+previstos no Termo de Emissão, incluindo as Razões de 
+Garantia. 
+“Créditos Imobiliários” 
+Todos os direitos creditórios decorrentes do Termo de 
+Emissão, correspondentes à obrigação da Devedora de 
+pagar a integralidade dos valores devidos por força das 
+Notas Comerciais, incluindo o Valor Nominal Unitário, a 
+Remuneração, a Multa de Pré-Pagamento, os Encargos 
+Moratórios, as multas, as penalidades, as indenizações, os 
+prêmios de seguro, as Despesas da Operação e demais 
+acessórios, principais e acessórios, presentes e futuros. 
+“CRI” 
+Os Certificados de Recebíveis Imobiliários da 189ª 
+(centésima octogésima nona) emissão, em 2 (duas) séries, 
+de classe única, da Securitizadora, lastreados nos Créditos 
+Imobiliários representados pelas CCI, emitidos nos termos 
+deste Termo de Securitização. 
+“CRI em Circulação” 
+Todos os CRI subscritos e integralizados e não resgatados, 
+excluídos aqueles (i) de titularidade da Devedora, de 
+qualquer Garantidor, de qualquer Interveniente Anuente, 
+de suas respectivas Afiliadas e Partes Relacionadas, bem 
+como de seus administradores e respectivos cônjuges e 
+parentes até o segundo grau; (ii) qualquer Controladora 
+(direta e/ou indireta) da Securitizadora, da Devedora, de 
+qualquer Garantidor e/ou de respectiva Afiliada (bem como 
+respectivos cônjuges); (iii) qualquer Controlada ou coligada 
+(direta ou indireta) da Securitizadora, da Devedora e/ou de 
+qualquer Garantidor da Securitizadora, da Devedora, de 
+qualquer Garantidor e/ou de respectiva Afiliada (bem como 
+respectivos cônjuges); (iv) diretores ou conselheiros da 
+Securitizadora, da Devedora de qualquer Garantidor e/ou 
+de qualquer respectiva Afiliada (bem como respectivos 
+cônjuges); e/ou (v) funcionário(s) (e respectivo(s) cônjuge(s)) 
+da Securitizadora, da Devedora, de qualquer Garantidor 
+e/ou de respectiva Afiliada (bem como respectivos cônjuges) 
+“CRI Série 1” 
+Os CRI da 1ª (primeira) série da Emissão, lastreados nas 
+Notas Comerciais da 1ª (primeira) série. 
+“CRI Série 2” 
+Os CRI da 2ª (segunda) série da Emissão, lastreados nas 
+Notas Comerciais da 2ª (segunda) série. 
+“Cronograma 
+de 
+Integralização” 
+O cronograma indicativo de integralização das Notas 
+Comerciais e, consequentemente, dos CRI, constante do 
+Anexo I do Termo de Emissão, replicado no Anexo I deste 
+Termo 
+de 
+Securitização, 
+conforme 
+estabelecido 
+no 
+Compromisso de Investimento. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+“Cronograma de Obras” 
+O 
+cronograma 
+físico-financeiro 
+das 
+obras 
+do 
+Empreendimento, validado pelo Agente de Medição, 
+constante do Termo de Emissão, conforme atualizado de 
+tempos em tempos. 
+“Cronograma de Pagamentos” 
+O cronograma de pagamentos dos CRI constante do Anexo 
+I, deste Termo de Securitização. 
+“Curso Normal dos Negócios” 
+As 
+operações 
+praticadas 
+pela 
+Devedora 
+no 
+desenvolvimento ordinário do Empreendimento, em 
+condições de mercado e observados o Orçamento de Obra 
+Certificado, a Destinação de Recursos e os Covenants, 
+excluídas, em qualquer caso, as operações de natureza 
+financeira, 
+incluindo 
+mútuos, 
+adiantamentos 
+e 
+antecipações de receitas. 
+“Custo a Incorrer” 
+50% (cinquenta por cento) do montante necessário para a 
+conclusão física e financeira das obras do Empreendimento, 
+apurado pelo Agente de Medição no Relatório de Medição 
+imediatamente anterior à respectiva Data de Verificação. 
+“Custo Elegível” 
+50% (cinquenta por cento) do somatório (i) do custo de 
+aquisição 
+do 
+Imóvel; 
+(ii) 
+do 
+custo 
+de 
+obra 
+do 
+Empreendimento efetivamente incorrido, incluindo o custo 
+de 
+administração; 
+e 
+(iii) 
+do 
+custo 
+de 
+fit-out 
+do 
+Empreendimento, assim entendidos os custos efetivamente 
+incorridos e diretamente relacionados à adequação e à 
+instalação das áreas internas do Empreendimento para sua 
+utilização ou ocupação, incluindo o custo de administração, 
+em todos os casos conforme apurado e certificado pelo 
+Agente de Medição no respectivo Relatório de Medição. 
+“Custo Incorrido Elegível” 
+Exclusivamente para fins de cálculo das Razões de Garantia, 
+o Custo Elegível acumulado e efetivamente incorrido até a 
+respectiva Data de Verificação, conforme certificado pelo 
+Agente de Medição, observado que será liberado uma única 
+vez, a cada mês, devendo cada Liberação considerar 
+somente o incremento ainda não objeto de Liberação 
+anterior, sempre sujeito ao saldo e à mecânica do Fundo de 
+Obras. 
+“Data de Conclusão das Obras” 
+A 
+data 
+limite 
+para 
+a 
+conclusão 
+das 
+obras 
+do 
+Empreendimento e a obtenção do Habite-se, qual seja, 
+março de 2028, admitida a prorrogação exclusivamente nos 
+termos do Termo de Emissão. 
+“Data de Emissão” 
+A data de emissão dos CRI, qual seja, 30 de setembro de 
+2026 de setembro de 2026. 
+“Data de Integralização” 
+Cada data em que ocorrer uma Integralização, conforme o 
+Cronograma de Integralização, em moeda corrente 
+nacional, de acordo com os procedimentos da B3 
+(seguimento Balcão B3). 
+“Data de Pagamento” 
+Cada data de pagamento de Remuneração e/ou de 
+Amortização dos CRI, conforme indicada no Cronograma de 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+Pagamentos previsto no Anexo I deste Termo de 
+Securitização. 
+“Data de Vencimento” 
+A última Data de Pagamento, conforme indicado no 
+Cronograma de Pagamentos previsto no Anexo I deste 
+Termo de Securitização, ressalvadas as hipóteses de 
+Resgate Antecipado e de Vencimento Antecipado. 
+“Data de Verificação” 
+O 5º (quinto) Dia Útil anterior a cada Data de Pagamento, 
+quando serão apuradas as Razões de Garantia, o 
+enquadramento dos Fundos e o cumprimento dos 
+Covenants. 
+“Declaração de Adimplência e 
+Veracidade” 
+A declaração firmada pela Devedora e pelos Avalistas, nos 
+termos do modelo constante do Termo de Emissão. 
+“Despesas da Operação” 
+Em conjunto, as Despesas Iniciais, as Despesas Recorrentes 
+e as Despesas Extraordinárias, conforme discriminadas no 
+Anexo V deste Termo de Securitização. 
+“Despesas Extraordinárias” 
+As despesas eventualmente necessárias à manutenção da 
+Operação, à defesa dos direitos dos Titulares dos CRI e/ou à 
+excussão das Garantias, classificadas como tais no Anexo V 
+deste Termo de Securitização. 
+“Despesas Iniciais” 
+As despesas de natureza não recorrente necessárias à 
+implementação da Operação, classificadas como tais no 
+Anexo V deste Termo de Securitização, incluindo o Fee de 
+Estruturação. 
+“Despesas Recorrentes” 
+As 
+despesas 
+de 
+natureza 
+periódica 
+necessárias 
+à 
+manutenção da Operação, classificadas como tais no Anexo 
+V, deste Termo de Securitização. 
+“Destinação de Recursos” 
+A destinação dos recursos líquidos captados por meio da 
+Operação, a ser observada pela Devedora nos termos do 
+Capítulo 6 (Destinação dos Recursos) e do Anexo IV. 
+“Desvio de Orçamento” 
+O desvio positivo apurado entre o custo de obra do 
+Empreendimento projetado para conclusão e o Orçamento 
+de Obra Certificado vigente, corrigido pelo INCC, conforme 
+apurado pelo Agente de Medição no respectivo Relatório de 
+Medição. 
+“Devedora” 
+A Lotus Nation Empreendimentos Imobiliários Ltda., 
+sociedade empresária limitada, constituída sob a forma de 
+sociedade de propósito específico, com sede no SCS Quadra 
+09, Bloco A, Sala 1.105, Parte 17, Edifício Parque Cidade 
+Corporate, Asa Sul, Brasília, Distrito Federal, CEP 70.308-
+200, inscrita no CNPJ sob o n.º 51.867.439/0001-57, na 
+qualidade de emitente das Notas Comerciais e devedora 
+dos Créditos Imobiliários. 
+“Devolução do Cash-Out” 
+O aporte, direto ou indireto, pelos Patrocinadores, 
+diretamente na Devedora, de recursos em montante total 
+equivalente ao Cash-Out, nos termos do Termo de Emissão. 
+“Dia Útil” 
+Significa para fins deste instrumento, com relação a 
+qualquer pagamento: (i) realizado por meio da B3, qualquer 
+dia que não seja sábado, domingo ou feriado declarado 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+nacional; e (ii) que não seja realizado por meio da B3, bem 
+como com relação a outras obrigações previstas neste 
+instrumento, qualquer dia no qual haja expediente bancário 
+na cidade de São Paulo, estado de São Paulo, e que não seja 
+sábado ou domingo. 
+“Direitos Econômicos” 
+Todos os lucros, dividendos, juros sobre o capital próprio, 
+distribuições, bonificações, reduções de capital, devoluções 
+de adiantamento para futuro aumento de capital, 
+reembolsos, haveres e demais valores, presentes e futuros, 
+atribuíveis às Quotas, bem como o produto de sua 
+alienação. 
+“Documentos da Operação” 
+Em conjunto: (i) os Atos Societários; (ii) o Termo de Emissão; 
+(iii) os Contratos de Garantia; (iv) a Escritura de Emissão de 
+CCI; (v) este Termo de Securitização; (vi) o Contrato de 
+Medição; (vii) o Contrato de Monitoramento; (viii) os Boletins 
+de Subscrição; (ix) os documentos da Oferta exigidos pela 
+Resolução CVM 160; e (x) quaisquer aditamentos aos 
+documentos acima. 
+“Efeito Adverso Relevante” 
+Qualquer evento, fato ou circunstância que (i) comprometa, 
+em razão de alteração na situação econômica, financeira, 
+operacional, reputacional ou patrimonial da Devedora, de 
+qualquer Avalista, da Holding ou de qualquer Interveniente 
+Anuente, ou nos seus negócios, bens ou ativos, a 
+capacidade da respectiva parte de cumprir as obrigações 
+assumidas nos Documentos da Operação; (ii) comprometa 
+a capacidade jurídica e/ou econômico-financeira da 
+Devedora, de qualquer Avalista, da Holding ou de qualquer 
+Interveniente Anuente de cumprir pontualmente as 
+respectivas obrigações assumidas perante a Securitizadora 
+ou os Titulares dos CRI nos termos dos Documentos da 
+Operação; (iii) prejudique a validade, a eficácia, a 
+exequibilidade ou a suficiência de qualquer Garantia; ou (iv) 
+comprometa o desenvolvimento, a conclusão ou a 
+comercialização do Empreendimento. 
+“Emissão” 
+A presente 189ª (centésima octogésima nona) emissão de 
+certificados de recebíveis imobiliários da Securitizadora, em 
+2 (duas) séries, de classe única, realizada nos termos deste 
+Termo de Securitização. 
+“Emissão (NC)” 
+A 2ª (segunda) emissão de notas comerciais escriturais da 
+Devedora, realizada nos termos do Termo de Emissão. 
+“Empreendimento” 
+O empreendimento imobiliário denominado “Lotus Nation”, 
+a ser desenvolvido pela Devedora sobre o Imóvel, na Cidade 
+de Brasília, Distrito Federal, conforme descrito no Anexo IV. 
+“Encargos Moratórios” 
+São os encargos abaixo listados devidos em caso de 
+impontualidade no pagamento de qualquer quantia devida 
+à Securitizadora e aos Titulares dos CRI, de forma imediata 
+e independentemente de qualquer notificação, pelo 
+período que decorrer da data da efetiva mora até a efetiva 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+liquidação da dívida, calculados, cumulativamente, da 
+seguinte forma, sem prejuízo da Remuneração: (i) juros 
+moratórios de 1% (um por cento) ao mês, ou fração, 
+calculados 
+pro 
+rata 
+temporis, 
+desde 
+a 
+data 
+de 
+inadimplemento até a data do efetivo pagamento, incidente 
+sobre o valor em atraso; e (ii) multa moratória, de natureza 
+não compensatória, de 2% (dois por cento) sobre o saldo 
+total vencido e não pago. 
+“Escritura de Emissão de CCI” 
+O “Instrumento Particular de Emissão de Cédulas de Crédito 
+Imobiliário Integrais, sem Garantia Real, sob a Forma 
+Escritural”, celebrado entre a Securitizadora, na qualidade 
+de emissora, e a Instituição Custodiante, por meio do qual 
+são emitidas as CCI. 
+“Estruturador” 
+A Hedge Investments Real Estate Gestão de Recursos Ltda., 
+com sede na Avenida Brigadeiro Faria Lima, n.º 3.600, 11º 
+andar, conjunto 112 (parte), Itaim Bibi, São Paulo, Estado de 
+São Paulo, CEP 04.538-132, inscrita no CNPJ sob o n.º 
+26.843.225/0001-01. 
+“Eventos de Liquidação do 
+Patrimônio Separado” 
+Os eventos que poderão ensejar a liquidação do Patrimônio 
+Separado, previstos na Cláusula 13.8 (Eventos de Liquidação 
+do Patrimônio Separado). 
+“Eventos 
+de 
+Vencimento 
+Antecipado” 
+Em conjunto, os Eventos de Vencimento Antecipado 
+Automático e os Eventos de Vencimento Antecipado Não 
+Automático, previstos no Termo de Emissão e replicados no 
+Capítulo 12 (Vencimento Antecipado). 
+“Fee de Estruturação” 
+A remuneração devida ao Estruturador pela estruturação da 
+Operação, integralmente devida na Primeira Data de 
+Integralização, classificada como Despesa Inicial, conforme 
+Anexo V deste Termo de Securitização. 
+“Fundo de Despesas” 
+O fundo constituído e mantido na Conta Centralizadora 
+para fazer frente às Despesas da Operação, nos termos da 
+Cláusula 9.4 (Fundo de Despesas). 
+“Fundo de Juros” 
+O fundo constituído e mantido na Conta Centralizadora, 
+como reserva de liquidez, para fazer frente ao pagamento 
+da Remuneração em caso de insuficiência de recursos na 
+Conta Centralizadora, nos termos da Cláusula 9.5 (Fundo de 
+Juros). 
+“Fundo de Obras” 
+O fundo constituído e mantido na Conta Centralizadora com 
+os recursos das Integralizações ainda não liberados à 
+Devedora, destinado ao custeio dos Custos Elegíveis, nos 
+termos da Cláusula 9.3 (Fundo de Obras). 
+“Fundos” 
+Em conjunto, o Fundo de Obras, o Fundo de Juros e o Fundo 
+de Despesas. 
+“Garantias” 
+Em conjunto: (i) o Aval; (ii) a AFI; (iii) a AFQ; (iv) a CF; e (v) os 
+Fundos. 
+“Garantidores” 
+Em conjunto, os Avalistas, os Garantidores AFQ e a 
+Devedora, na qualidade de outorgante da AFI, da CF e dos 
+Fundos. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+“Garantidores AFQ” 
+A Holding e a Lotus Capital, ou quaisquer outros titulares de 
+Quotas, na qualidade de fiduciantes da AFQ, de forma a 
+assegurar que a AFQ recaia, a todo tempo, sobre a 
+totalidade das Quotas. 
+“Gerenciador 
+de 
+Obra 
+Independente” 
+A empresa gerenciadora de obra independente, de 
+reconhecida capacidade técnica, a ser contratada pela 
+Securitizadora, às expensas do Patrimônio Separado, nas 
+hipóteses previstas no Termo de Emissão. 
+“Habite-se” 
+O certificado de conclusão de obra, carta de habite-se ou 
+documento 
+equivalente 
+emitido 
+pela 
+autoridade 
+competente atestando a regularidade da conclusão das 
+obras do Empreendimento. 
+“Holding” 
+A Atrium Participações Ltda., inscrita no CNPJ sob o n.º 
+27.202.476/0001-61, na qualidade de controladora direta da 
+Devedora, interveniente anuente e Garantidora AFQ. 
+“Imóvel” 
+O imóvel objeto da matrícula n.º 171.777 do 2º Ofício de 
+Registro de Imóveis do Distrito Federal, sobre o qual será 
+desenvolvido o Empreendimento, incluindo suas acessões, 
+benfeitorias, construções e as matrículas que dele 
+resultarem. 
+“INCC” 
+O Índice Nacional de Custo da Construção, apurado e 
+divulgado pela Fundação Getulio Vargas. 
+“Integralização” 
+Cada integralização dos CRI pelos Titulares dos CRI e, na 
+mesma data e no mesmo montante, cada integralização das 
+Notas Comerciais pela Securitizadora, realizadas em 
+tranches, nos termos do Capítulo 5 (Subscrição e 
+Integralização) 
+e 
+do 
+Cronograma 
+de 
+Integralização, 
+conforme estabelecido no Compromisso de Investimento. 
+“Intervenientes Anuentes” 
+Em conjunto, a Holding, a Lotus Capital Desenvolvimento 
+Imobiliário Ltda., inscrita no CNPJ sob o n.º 30.865.645/0001-
+58 (“Lotus Capital”), e a Sutol Investimentos e Participações 
+Ltda., inscrita no CNPJ sob o n.º 48.368.375/0001-35 
+(“Sutol”), na qualidade de intervenientes anuentes do Termo 
+de Emissão. 
+“Investidores Profissionais” 
+Os investidores profissionais, assim definidos nos termos 
+do artigo 11 da Resolução CVM n.º 30, de 11 de maio de 
+2021, conforme em vigor. 
+“IPCA” 
+O Índice Nacional de Preços ao Consumidor Amplo, 
+apurado e divulgado pelo Instituto Brasileiro de Geografia e 
+Estatística. 
+“Junta” 
+A junta comercial competente. 
+“Laudo de Avaliação” 
+O laudo de avaliação do Empreendimento elaborado por 
+Avaliador Independente aprovado pela Securitizadora, que 
+indicará o Valor de Avaliação do Projeto Pronto, atualizado 
+nos termos do Termo de Emissão. 
+“Legislação Anticorrupção e 
+Antilavagem de Dinheiro” 
+Em conjunto, as Leis n.º 12.846, de 1º de agosto de 2013, n.º 
+9.613, de 3 de março de 1998, n.º 8.429, de 2 de junho de 
+1992, n.º 8.137, de 27 de dezembro de 1990, n.º 7.492, de 16 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+de junho de 1986, e n.º 14.133, de 1º de abril de 2021, o 
+Decreto n.º 11.129, de 11 de julho de 2022, o Decreto-Lei n.º 
+2.848, de 7 de dezembro de 1940, o U.S. Foreign Corrupt 
+Practices Act of 1977 (FCPA), o UK Bribery Act of 2010 
+(UKBA), bem como as demais normas nacionais e 
+estrangeiras aplicáveis relativas à prática de corrupção, atos 
+lesivos à administração pública e lavagem de dinheiro. 
+“Legislação Socioambiental” 
+As normas legais e infralegais de natureza trabalhista, social 
+e ambiental vigentes, incluindo aquelas relativas à saúde e 
+segurança ocupacional, à vedação ao trabalho infantil e ao 
+trabalho em condições análogas às de escravo, à 
+observância dos direitos humanos, à proteção dos direitos 
+dos povos indígenas e quilombolas, nos termos do Decreto 
+n.º 11.772, de 9 de novembro de 2023, aos crimes contra o 
+Estado Democrático de Direito previstos na Lei n.º 14.197, 
+de 1º de setembro de 2021, e à Política Nacional do Meio 
+Ambiente, às Resoluções do CONAMA – Conselho Nacional 
+do Meio Ambiente e ao SISNAMA – Sistema Nacional do 
+Meio Ambiente. 
+“Lei 10.931” 
+A Lei n.º 10.931, de 2 de agosto de 2004, conforme em vigor. 
+“Lei 11.101” 
+A Lei n.º 11.101, de 9 de fevereiro de 2005, conforme em 
+vigor. 
+“Lei 14.195” 
+A Lei n.º 14.195, de 26 de agosto de 2021, conforme em 
+vigor. 
+“Lei 14.430” 
+A Lei n.º 14.430, de 3 de agosto de 2022, conforme em vigor. 
+“Lei 6.404” 
+A Lei n.º 6.404, de 15 de dezembro de 1976, conforme em 
+vigor. 
+“Lei 9.514” 
+A Lei n.º 9.514, de 20 de novembro de 1997, conforme em 
+vigor. 
+“LGPD” 
+A Lei n.º 13.709, de 14 de agosto de 2018, conforme em 
+vigor. 
+“Liberação” 
+Cada disponibilização de recursos do Fundo de Obras à 
+Devedora, mediante depósito na Conta da Devedora (Fundo 
+de Obras), nos termos do Termo de Emissão e da Cláusula 
+5.5 (Liberações do Fundo de Obras). 
+“LTC” 
+A razão de garantia loan to cost, apurada nos termos da 
+Cláusula 11.2 (LTC). 
+“LTV” 
+A razão de garantia loan to value, apurada nos termos da 
+Cláusula 11.3 (LTV). 
+“MDA” 
+O MDA – Módulo de Distribuição de Ativos, ambiente de 
+distribuição primária administrado e operacionalizado pela 
+B3. 
+“Medidas de Adequação” 
+As 
+medidas 
+escalonadas 
+de 
+reforço, 
+correção 
+e 
+continuidade previstas no Termo de Emissão e replicadas 
+na Cláusula 12.4 (Medidas de Adequação), a serem adotadas 
+previamente 
+à 
+eventual 
+declaração 
+de 
+Vencimento 
+Antecipado Não Automático. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+“Montante Mínimo da Oferta” 
+R$ 13.775.000,00 (treze milhões e setecentos e setenta e 
+cinco mil reais), correspondente a 13.775 CRI na Data de 
+Emissão, montante mínimo para o encerramento da Oferta, 
+admitida a distribuição parcial nos termos da Cláusula 4.6 
+(Distribuição Parcial). 
+“Multa de Pré-Pagamento” 
+A multa devida pela Devedora, a título de break funding fee, 
+nas hipóteses e nos percentuais previstos na Cláusula 7.11 
+(Multa de Pré-Pagamento). 
+“Notas Comerciais” ou “Notas” 
+As notas comerciais escriturais objeto da Emissão (NC), 
+subscritas e integralizadas pela Securitizadora. 
+“Obrigações Garantidas” 
+Todas as obrigações, presentes e futuras, principais e 
+acessórias, pecuniárias e não pecuniárias, assumidas pela 
+Devedora, pelos Garantidores e pelos Intervenientes 
+Anuentes nos Documentos da Operação, incluindo (i) o 
+pagamento integral dos Créditos Imobiliários; (ii) as 
+Despesas da Operação; (iii) os custos e despesas de 
+excussão das Garantias, incluindo honorários advocatícios 
+e custas judiciais; e (iv) quaisquer outros valores devidos nos 
+termos dos Documentos da Operação. A enunciação acima 
+não é exaustiva. 
+“Oferta” 
+A oferta pública de distribuição dos CRI, submetida ao rito 
+de registro automático de distribuição, sem análise prévia, 
+nos 
+termos 
+da 
+Resolução 
+CVM 
+160, 
+destinada 
+exclusivamente a Investidores Profissionais, na qual a 
+Securitizadora atua como intermediária líder. 
+“Ônus” e o verbo correlato 
+“Onerar” 
+Qualquer garantia real ou fidejussória, cessão ou alienação 
+fiduciária, penhor, hipoteca, anticrese, usufruto, penhora, 
+arresto, 
+sequestro, 
+arrolamento, 
+indisponibilidade, 
+vinculação de bens ou direitos, concessão de preferência ou 
+prioridade, bem como a promessa de realizar qualquer dos 
+atos acima. 
+“Operação” 
+A operação estruturada de securitização de créditos 
+imobiliários que compreende a Emissão (NC), a constituição 
+das Garantias, a Emissão dos CRI e a captação de recursos 
+no mercado de capitais brasileiro, no volume de R$ 
+47.500.000,00 (quarenta e sete milhões e quinhentos mil 
+reais). 
+“Opinião Legal” 
+O parecer legal (legal opinion) elaborado pelos assessores 
+legais da Operação, em termos e conteúdo satisfatórios à 
+Securitizadora, atestando a regularidade jurídica dos 
+Documentos da Operação, a regularidade da constituição 
+das Garantias, os poderes de representação dos signatários 
+e a obtenção das autorizações necessárias à Operação. 
+“Orçamento 
+de 
+Obra 
+Certificado” 
+O valor do orçamento das obras do Empreendimento 
+mensurado, validado e atualizado pelo Agente de Medição, 
+conforme refletido no Relatório de Medição vigente. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+“Ordem 
+de 
+Prioridade 
+de 
+Pagamentos” 
+A ordem de prioridade de aplicação dos recursos 
+depositados na Conta Centralizadora, prevista na Cláusula 
+8.1 (Ordem de Prioridade de Pagamentos). 
+“Parte Relacionada” 
+Com relação a qualquer pessoa, (i) qualquer outra pessoa 
+que a Controle, seja por ela Controlada, esteja sob Controle 
+comum ou lhe seja coligada; (ii) tratando-se de pessoa 
+natural, os respectivos cônjuges, companheiros e parentes 
+até o segundo grau; e (iii) tratando-se de pessoa jurídica, os 
+fundos de investimento exclusivos e as entidades fechadas 
+de previdência complementar por ela patrocinados, 
+observado, ainda, o significado atribuído à expressão pelo 
+pronunciamento técnico do Comitê de Pronunciamentos 
+Contábeis recepcionado pela CVM. 
+“Patrimônio de Afetação” 
+O regime especial de afetação instituído sobre o Imóvel e o 
+Empreendimento, nos termos dos artigos 31-A e seguintes 
+da Lei n.º 4.591, de 16 de dezembro de 1964, conforme em 
+vigor. 
+“Patrimônio Separado” 
+O patrimônio separado constituído pela Securitizadora, por 
+meio do Regime Fiduciário instituído neste Termo de 
+Securitização, composto pelos Créditos Imobiliários, pelas 
+CCI, pelas Garantias, pela Conta Centralizadora, pelos 
+Fundos e pelos rendimentos das Aplicações Financeiras 
+Permitidas. 
+“Período de Arrecadação” 
+O período compreendido entre o 1º (primeiro) dia (inclusive) 
+e o último dia (inclusive) do mês imediatamente anterior a 
+cada Data de Pagamento. 
+“Período de Capitalização” 
+O intervalo de tempo que se inicia (i) na Primeira Data de 
+Integralização (inclusive) e termina na primeira Data de 
+Pagamento de Remuneração (exclusive), no caso do 
+primeiro período; ou (ii) na Data de Pagamento de 
+Remuneração imediatamente anterior (inclusive) e termina 
+na Data de Pagamento de Remuneração subsequente 
+(exclusive), nos demais casos, sucedendo-se sem solução de 
+continuidade até a Data de Vencimento. 
+“Pessoas Vinculadas” 
+As pessoas vinculadas à Oferta, assim definidas nos termos 
+do artigo 2º, inciso XII, da Resolução CVM 160. 
+“Preço de Integralização” 
+O preço de integralização dos CRI, correspondente (i) na 
+Primeira Data de Integralização, ao Valor Nominal Unitário; 
+e (ii) nas demais Datas de Integralização, ao Valor Nominal 
+Unitário acrescido da Remuneração calculada pro rata 
+temporis desde a Primeira Data de Integralização até a 
+respectiva Data de Integralização. 
+“Primeira 
+Data 
+de 
+Integralização” 
+A primeira Data de Integralização dos CRI, conforme o 
+Cronograma de Integralização. 
+“Primeira Liberação” 
+A primeira Liberação, realizada mediante pagamento direto 
+à Terracap, por conta e ordem da Devedora, no montante a 
+50% (cinquenta por cento) do necessário à quitação integral 
+das parcelas vincendas do preço de aquisição do Imóvel 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+perante a Terracap, realizada após a implementação 
+integral das Condições Precedentes Iniciais, nos termos da 
+Cláusula 5.5.7 (Valor da Primeira Liberação). 
+“Quotas” 
+As 6.332.664 (seis milhões, trezentas e trinta e duas mil, 
+seiscentas e sessenta e quatro) quotas representativas do 
+capital social da Devedora objeto da AFQ, sendo 6.332.614 
+(seis milhões, trezentas e trinta e duas mil, seiscentas e 
+catorze) de titularidade da Holding e 50 (cinquenta) de 
+titularidade da Lotus Capital. 
+“Razões de Garantia” 
+Em conjunto, o LTC e o LTV. 
+“Recebimentos Líquidos” 
+A totalidade dos recursos oriundos dos Recebíveis 
+efetivamente depositados na Conta Centralizadora em um 
+determinado 
+Período 
+de 
+Arrecadação, 
+deduzidos 
+exclusivamente (i) dos tributos e de eventuais comissões de 
+corretagem, limitadas a 5% (cinco por cento), se aplicáveis, 
+devidas a empresas ou pessoas não ligadas ao seu grupo 
+econômico, incidentes sobre tais recursos ou sobre a 
+respectiva cessão; (ii) das Despesas da Operação pagas no 
+período; e (iii) dos valores destinados à recomposição do 
+Fundo de Despesas e do Fundo de Juros, na forma da 
+Ordem de Prioridade de Pagamentos. 
+“Recebíveis” 
+Todos os direitos creditórios, presentes e futuros, de 
+titularidade 
+da 
+Devedora, 
+decorrentes 
+(i) 
+da 
+comercialização, a qualquer título, das Unidades CRI 189; (ii) 
+da locação das Unidades CRI 189; (iii) de indenizações 
+securitárias relativas aos Seguros; (iv) de indenizações por 
+desapropriação das Unidades CRI 189; e (v) dos demais 
+contratos relevantes vinculados às Unidades CRI 189 de que 
+a Devedora seja parte na qualidade de titular de direitos a 
+receber, bem como todos os respectivos acessórios. 
+“Regime Fiduciário” 
+O regime fiduciário instituído pela Securitizadora sobre os 
+Créditos Imobiliários, as CCI, as Garantias, a Conta 
+Centralizadora e os Fundos, nos termos dos artigos 25 e 
+seguintes da Lei 14.430, na forma do Capítulo 13 (Regime 
+Fiduciário e Patrimônio Separado). 
+“Relatório da Devedora” 
+O relatório mensal apresentado pela Devedora ao Agente 
+de Monitoramento e ao Agente de Medição, nos termos do 
+Termo de Emissão. 
+“Relatório de Medição” 
+O relatório mensal elaborado pelo Agente de Medição, nos 
+termos do Termo de Emissão. 
+“Relatório de Monitoramento” 
+O 
+relatório 
+mensal 
+elaborado 
+pelo 
+Agente 
+de 
+Monitoramento, contendo o monitoramento financeiro de 
+todas as contas do Empreendimento, incluindo entradas, 
+pagamentos de incorporação, obra e financiamento, 
+operações 
+com 
+Partes 
+Relacionadas, 
+aportes 
+e 
+distribuições, mútuos, vendas, Recebíveis, inadimplência, 
+distratos, regularidade fiscal, o cálculo das Razões de 
+Garantia 
+e 
+o 
+reporte 
+das 
+informações 
+financeiras 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+relacionadas às Liberações, a ser emitido em até 7 (sete) 
+Dias 
+Úteis 
+contados 
+do 
+recebimento 
+integral 
+das 
+informações, nos termos do Termo de Emissão. 
+“Relatório Semestral” 
+O relatório semestral de comprovação da Destinação de 
+Recursos, nos termos do modelo constante do Anexo IV. 
+“Remuneração” 
+Os juros remuneratórios dos CRI, correspondentes a 100% 
+(cem por cento) da variação acumulada da Taxa DI, 
+acrescida de sobretaxa (spread) de 3,85% (três inteiros e 
+oitenta e cinco centésimos por cento) ao ano, base 252 
+(duzentos e cinquenta e dois) Dias Úteis, calculados na 
+forma do Anexo II. 
+“Representantes” 
+Com relação a qualquer pessoa, seus sócios, acionistas, 
+administradores, conselheiros, diretores, empregados, 
+prepostos, procuradores, assessores e prestadores de 
+serviços que atuem em seu nome ou benefício. 
+“Resgate” 
+O pagamento da totalidade do saldo do Valor Nominal 
+Unitário dos CRI, acrescido da Remuneração e dos demais 
+valores 
+devidos, 
+com 
+a 
+consequente 
+quitação 
+e 
+cancelamento dos CRI. 
+“Resgate Antecipado” 
+O Resgate realizado em data anterior à Data de Vencimento, 
+seja 
+de 
+forma 
+compulsória 
+(Resgate 
+Antecipado 
+Compulsório), seja de forma facultativa (Resgate Antecipado 
+Facultativo). 
+“Resolução CMN 5.118” 
+A Resolução do Conselho Monetário Nacional n.º 5.118, de 
+1º de fevereiro de 2024, conforme em vigor. 
+“Resolução CVM 17” 
+A Resolução CVM n.º 17, de 9 de fevereiro de 2021, 
+conforme em vigor. 
+“Resolução CVM 160” 
+A Resolução CVM n.º 160, de 13 de julho de 2022, conforme 
+em vigor. 
+“Resolução CVM 30” 
+A Resolução da CVM nº 30, de 11 de maio de 2021, conforme 
+em vigor. 
+“Resolução CVM 60” 
+A Resolução CVM n.º 60, de 23 de dezembro de 2021, 
+conforme em vigor. 
+“Resolução CVM 80” 
+A Resolução CVM n.º 80, de 29 de março de 2022, conforme 
+em vigor. 
+“RET” 
+O Regime Especial de Tributação para Incorporações 
+Imobiliárias, criado pela Lei 10.931. 
+“RGI” 
+2º Cartório de Registro de Imóveis do Distrito Federal. 
+“RTD” 
+1º Ofício de Registro de Títulos e documentos competente. 
+“Saldo Devedor” 
+O saldo do Valor Nominal Unitário dos CRI efetivamente 
+integralizados, acrescido da Remuneração calculada pro 
+rata temporis e dos Encargos Moratórios, quando 
+aplicáveis. 
+“Seguradoras Autorizadas” 
+As seguradoras junto às quais a Devedora deverá contratar 
+e manter os Seguros, quais sejam: (i) Tokio Marine 
+Seguradora S.A., inscrita no CNPJ sob o n.º 
+33.164.021/0001-00; (ii) Zurich Minas Brasil Seguros S.A., 
+inscrita no CNPJ sob o n.º 17.197.385/0001-21; (iii) Allianz 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+Seguros S.A., inscrita no CNPJ sob o n.º 61.573.796/0001-
+66; (iv) AXA Seguros S.A., inscrita no CNPJ sob o n.º 
+19.323.190/0001-06; (v) Swiss Re Corporate Solutions Brasil 
+Seguros S.A., inscrita no CNPJ sob o n.º 72.145.931/0001-
+99; (vi) Chubb Seguros Brasil S.A., inscrita no CNPJ sob o n.º 
+03.502.099/0001-18; (vii) Pottencial Seguradora S.A., 
+inscrita no CNPJ sob o n.º 
+11.699.534/0001-74; e, (viii) Berkley International do Brasil 
+Seguros S.A., inscrita no CNPJ sob o n.º 07.021.544/0001-89. 
+“Seguros” 
+Os seguros contratados e mantidos pela Devedora junto a 
+quaisquer das Seguradoras Autorizadas, nos termos do 
+Termo de Emissão. 
+“Suporte dos Patrocinadores” 
+A obrigação dos Patrocinadores de aportar recursos na 
+Devedora nas hipóteses e na forma previstas no Termo de 
+Emissão. 
+“Taxa de Administração de 
+Obra” 
+O valor correspondente a 12% (doze por cento) do 
+Orçamento de Obra Certificado, proporcionalmente ao 
+avanço físico das obras do Empreendimento medido no 
+respectivo período conforme o Relatório de Medição, que a 
+Devedora poderá transferir mensalmente à Lotus Capital a 
+título 
+de 
+taxa 
+de 
+administração 
+das 
+obras 
+do 
+Empreendimento, nos termos do Termo de Emissão. 
+“Taxa DI” 
+As taxas médias diárias dos Depósitos Interfinanceiros – DI 
+de um dia, “over extra grupo”, expressas na forma 
+percentual ao ano, base 252 (duzentos e cinquenta e dois) 
+Dias Úteis, calculadas e divulgadas pela B3. 
+“Termo de Emissão” 
+O “Termo de Emissão da 2ª (Segunda) Emissão de Notas 
+Comerciais Escriturais, com Garantia Real e Garantia 
+Adicional Fidejussória, em Duas Séries, para Colocação 
+Privada, da Lotus Nation Empreendimentos Imobiliários 
+Ltda.”, celebrado entre a Devedora, a Securitizadora, os 
+Avalistas e os Intervenientes Anuentes, incluindo seus 
+anexos, conforme aditado de tempos em tempos, do qual 
+decorrem os Créditos Imobiliários. 
+“Termo de Securitização” 
+O presente instrumento, incluindo seus Anexos, conforme 
+aditado de tempos em tempos. 
+“Termo 
+de 
+Quitação 
+e 
+Liberação da AF Terracap” 
+O termo de liberação ou de cancelamento da AFI Terracap 
+emitido pela Terracap em razão da quitação da(s) parcela(s) 
+vincenda(s) do preço de aquisição do Imóvel, nos termos da 
+Cláusula 10.4.2 (Alienação Fiduciária Existente e Quitação 
+perante a Terracap). 
+“Terracap” 
+A Companhia Imobiliária de Brasília – Terracap, na 
+qualidade de antecessora e vendedora do Imóvel à 
+Devedora e titular do crédito garantido pela alienação 
+fiduciária existente sobre o Imóvel na Data de Emissão, nos 
+termos do Termo de Emissão. 
+“Threshold Devedora” 
+O valor, individual ou agregado, de R$ 3.000.000,00 (três 
+milhões de reais). 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+“Threshold Garantidores” 
+O valor, individual ou agregado, de R$ 3.000.000,00 (três 
+milhões de reais). 
+“Titulares dos CRI” 
+Os Investidores Profissionais que venham a subscrever, 
+integralizar ou de qualquer forma adquirir os CRI. 
+“Unidades” 
+As unidades autônomas resultantes do Empreendimento, 
+bem como as respectivas frações ideais e áreas privativas e 
+comuns. 
+“Unidades CRI 189” 
+As 8 (oito) unidades autônomas do Empreendimento 
+integrantes do Grupo 1 da divisão de unidades entre as 
+emissões (CRI 189), conforme o memorial de incorporação 
+e o quadro de áreas da ABNT NBR 12.721, com as 
+respectivas frações ideais, vagas de garagem vinculadas, 
+acessões e benfeitorias e as matrículas que vierem a ser 
+abertas para cada uma delas com o registro do memorial de 
+incorporação, a saber: (i) Sala A01, com área privativa total 
+de 883,90 m²; área de uso comum de 581,41 m²; área de uso 
+total de 1.465,31 m²; fração ideal correspondente a 
+0,068750; com as seguintes vagas de veículo: 167, 169, 193 
+a 200; (ii) Sala A02, com área privativa total de 1.005,24 m²; 
+área de uso comum de 664,30 m²; área de uso total de 
+1.669,54 m²; fração ideal correspondente a 0,079313; com 
+as seguintes vagas de veículo: 025, 168, 171, 172, 173, 180 a 
+185; (iii) Sala B04, com área privativa total de 1.342,11 m²; 
+área de uso comum de 1.228,66 m²; área de uso total de 
+2.570,77 m²; fração ideal correspondente a 0,138364; com 
+as seguintes vagas de veículo: 042, 052 a 056, 089 a 098, 156 
+a 161, 133, 134; (iv) Sala A1001, com área privativa total de 
+308,11 m²; área de uso comum de 292,22 m²; área de uso 
+total de 600,33 m²; fração ideal correspondente a 0,032814; 
+com as seguintes vagas de veículo: 026, 178, 179, 176, 177, 
+186, 187; (v) Sala A2001, com área privativa total de 308,11 
+m²; área de uso comum de 292,22 m²; área de uso total de 
+600,33 m²; fração ideal correspondente a 0,032814; com as 
+seguintes vagas de veículo: 008 a 012, 027; (vi) Sala B2001, 
+com área privativa total de 340,63 m²; área de uso comum 
+de 340,83 m²; área de uso total de 681,46 m²; fração ideal 
+correspondente a 0,036479; com as seguintes vagas de 
+veículo: 047 a 049, 067 a 071; (vii) Sala B2003, com área 
+privativa total de 322,61 m²; área de uso comum de 296,18 
+m²; área de uso total de 618,79 m²; fração ideal 
+correspondente a 0,033403; com as seguintes vagas de 
+veículo: 066, 080 a 082, 099, 100; e (viii) Sala B2004, com área 
+privativa total de 581,67 m²; área de uso comum de 524,76 
+m²; área de uso total de 1.106,43 m²; fração ideal 
+correspondente a 0,056733; com as seguintes vagas de 
+veículo: 044, 045, 143 a 148, 150 a 153.  
+“Valor de Avaliação do Projeto 
+Pronto” 
+O valor de mercado do Empreendimento concluído, 
+indicado no Laudo de Avaliação vigente. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+“Valor 
+de 
+Pagamento 
+Antecipado” 
+O valor devido em caso de Amortização Extraordinária, de 
+Resgate Antecipado ou de Vencimento Antecipado, apurado 
+nos termos da Cláusula 7.10 (Valor de Pagamento 
+Antecipado). 
+“Valor do Fundo de Despesas” 
+O 
+montante 
+equivalente 
+às 
+Despesas 
+Recorrentes 
+projetadas para os 12 (doze) meses subsequentes à 
+respectiva Data de Verificação. 
+“Valor do Fundo de Juros” 
+O montante equivalente à soma das 2 (duas) parcelas de 
+Remuneração imediatamente subsequentes à respectiva 
+Data de Verificação. 
+“Valor Mínimo do Fundo de 
+Despesas” 
+O 
+montante 
+equivalente 
+às 
+Despesas 
+Recorrentes 
+projetadas para os 2 (dois) meses subsequentes à 
+respectiva Data de Verificação. 
+“Valor Nominal Unitário” 
+O valor nominal unitário dos CRI, de R$ 1.000,00 (mil reais) 
+na Data de Emissão. 
+“Valor Total da Emissão” 
+R$ 47.500.000,00 (quarenta e sete milhões e quinhentos mil 
+reais) na Data de Emissão. 
+“Vencimento Antecipado” 
+A declaração de vencimento antecipado das Notas 
+Comerciais e, consequentemente, o Resgate Antecipado 
+Compulsório dos CRI, nos termos do Capítulo 12 
+(Vencimento Antecipado). 
+ 
+ 
+Regras de Interpretação. Este Termo de Securitização deve ser lido e interpretado de acordo com as 
+seguintes regras: 
+ 
+(i) 
+sempre que exigido pelo contexto, as definições aqui contidas aplicar-se-ão tanto no singular 
+quanto no plural, e o gênero masculino incluirá o feminino e vice-versa; 
+ 
+(ii) 
+qualquer referência a “R$” ou “Reais” significa a moeda corrente da República Federativa do 
+Brasil; 
+ 
+(iii) 
+o preâmbulo e os Anexos integram este Termo de Securitização e produzem os mesmos 
+efeitos, direitos e obrigações como se estivessem expressamente previstos em seu corpo, sendo certo 
+que qualquer referência a este Termo de Securitização inclui o preâmbulo e todos os Anexos; 
+ 
+(iv) 
+referências a qualquer Documento da Operação devem ser interpretadas como referências 
+ao respectivo documento, conforme aditado, modificado, repactuado, complementado ou substituído 
+de tempos em tempos; 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+ 
+(v) 
+quando a indicação de prazo contado por dia não vier acompanhada da expressão “Dia Útil” 
+ou “Dias Úteis”, entende-se que o prazo é contado em dias corridos; 
+ 
+(vi) 
+as expressões “deste Termo de Securitização”, “neste Termo de Securitização”, “neste 
+instrumento” e expressões de significado semelhante referem-se a este documento como um todo, e 
+não a disposição específica dele; 
+ 
+(vii) 
+salvo se expressamente estabelecido de outra forma, referências a “Capítulo”, “Cláusula”, 
+“subcláusula”, “item”, “alínea” e “Anexo” são referências aos capítulos, cláusulas, subcláusulas, itens, 
+alíneas e anexos deste Termo de Securitização, sendo certo que a referência a determinado Capítulo 
+ou Cláusula abrange todas as respectivas subcláusulas, itens e alíneas; 
+ 
+(viii) 
+os cabeçalhos e títulos servem exclusivamente para conveniência de referência e não limitarão 
+nem afetarão o significado dos dispositivos aos quais se aplicam; 
+ 
+(ix) 
+os termos “inclusive”, “incluindo”, “particularmente”, “especialmente” e expressões 
+semelhantes 
+serão 
+interpretados 
+como 
+se 
+estivessem 
+acompanhados 
+da 
+expressão 
+“exemplificativamente”; 
+ 
+(x) 
+referências a disposições legais e regulamentares serão interpretadas como referências às 
+disposições vigentes, conforme alteradas, estendidas, consolidadas ou substituídas; 
+ 
+(xi) 
+todas as referências às Partes incluem seus sucessores, representantes e cessionários 
+devidamente autorizados; 
+ 
+(xii) 
+os termos e expressões eventualmente não definidos neste Termo de Securitização e nos 
+demais Documentos da Operação deverão ser compreendidos e interpretados de acordo com os 
+usos, costumes e práticas do mercado de capitais brasileiro; e 
+ 
+(xiii) 
+na hipótese de incongruência, divergência ou discrepância entre os termos deste Termo de 
+Securitização e os do Termo de Emissão, no que se refere às condições comerciais, financeiras e 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+estruturais da Operação, prevalecerão os termos do Termo de Emissão, ressalvadas as disposições 
+deste Termo de Securitização relativas à Emissão, à Oferta, ao Regime Fiduciário, ao Patrimônio 
+Separado, às obrigações da Securitizadora e do Agente Fiduciário e à Assembleia (CRI), que 
+prevalecerão em relação aos demais Documentos da Operação. 
+ 
+ 
+SEÇÃO III – CONSIDERAÇÕES PRELIMINARES 
+ 
+ 
+As Partes celebram este Termo de Securitização considerando que: 
+ 
+ 
+(iv) 
+a Devedora emitiu as Notas Comerciais, nos termos da Lei 14.195 e do Termo de Emissão, as 
+quais foram integralmente subscritas pela Securitizadora, em colocação privada; 
+ 
+(v) 
+as Notas Comerciais conferem à Securitizadora direito de crédito em face da Devedora, 
+correspondente aos Créditos Imobiliários; 
+ 
+(vi) 
+os Créditos Imobiliários foram representados pelas CCI, emitidas pela Securitizadora por meio 
+da Escritura de Emissão de CCI, sob a forma escritural, nos termos da Lei 10.931 e da Lei 14.195; 
+ 
+(vii) 
+a Securitizadora vincula, por meio deste instrumento, os Créditos Imobiliários representados 
+pelas CCI aos CRI, como lastro, instituindo o Regime Fiduciário e constituindo o Patrimônio Separado, 
+nos termos da Lei 9.514, da Lei 14.430 e da Resolução CVM 60; 
+ 
+(viii) 
+os CRI serão objeto da Oferta, destinada exclusivamente a Investidores Profissionais, sob o 
+rito de registro automático de distribuição, sem análise prévia, nos termos da Resolução CVM 160; 
+ 
+(ix) 
+as Garantias foram constituídas em favor da Securitizadora, na qualidade de titular das Notas 
+Comerciais e administradora do Patrimônio Separado, em benefício dos Titulares dos CRI, para 
+assegurar o integral cumprimento das Obrigações Garantidas; e 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+(x) 
+as Partes têm ciência de que a Operação possui caráter de operação estruturada, razão pela 
+qual nenhum dos Documentos da Operação pode ser interpretado isoladamente. 
+ 
+Assim, as Partes decidem, na melhor forma de direito, celebrar o presente Termo de Securitização, 
+que será regido pelas cláusulas e condições a seguir. 
+ 
+ 
+SEÇÃO IV – CAPÍTULOS E CLÁUSULAS 
+ 
+ 
+5. AUTORIZAÇÃO E EMISSÃO DOS CRI 
+ 
+5.1. 
+Autorização Societária. A Emissão dos CRI foi aprovada de forma genérica pela diretoria da 
+Emissora, nos termos do estatuto social da Emissora e da legislação aplicável, conforme a assembleia 
+geral extraordinária da Emissora, realizada em 03 de outubro de 2025, cuja ata foi arquivada na 
+JUCESP em 10 de outubro de 2025, sob o n.º 352.730/25-0, por meio da qual foi autorizada, nos termos 
+do artigo 3º do estatuto social da Emissora, um limite global de emissões de certificados de recebíveis, 
+certificados de recebíveis imobiliários e certificados de recebíveis do agronegócio no montante total 
+de R$ 40.000.000.000,00 (quarenta bilhões de reais), sendo que os referidos certificados poderão ser 
+emitidos em uma ou mais emissões, podendo ser divididos em uma ou mais séries, nos termos da 
+legislação e regulamentação aplicáveis, admitida distribuição parcial, sendo que, até a presente data, 
+todas as emissões de Certificados realizadas pela Emissora, considerando inclusive os CRI objeto desta 
+Emissão, não atingiram esse limite, cabendo apenas a assinatura nos documentos das respectivas 
+emissões . 
+ 
+5.2. 
+Emissão. A Securitizadora, neste ato, emite os CRI, com lastro nos Créditos Imobiliários 
+representados pelas CCI, por meio deste instrumento, nos termos da Lei 9.514, da Lei 14.430 e da 
+Resolução CVM 60. 
+ 
+5.3. 
+Séries. A Emissão é realizada em 2 (duas) séries, de classe única, correspondentes aos CRI 
+Série 1 e aos CRI Série 2, os quais são lastreados, respectivamente, nas Notas Comerciais da 1ª 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+(primeira) série e nas Notas Comerciais da 2ª (segunda) série, observado que não há subordinação, 
+preferência ou prioridade entre as séries. 
+ 
+5.4. 
+Vedação à Alteração das Características. É vedada a alteração das características dos CRI e 
+dos Créditos Imobiliários sem prévia deliberação em Assembleia (CRI), observados os quóruns 
+previstos no Capítulo 16 (Assembleia de Titulares dos CRI) e as hipóteses de aditamento independentes 
+de deliberação previstas na Cláusula 23.13 (Aditamentos Independentes de Deliberação). 
+ 
+ 
+6. OBJETO, CRÉDITOS IMOBILIÁRIOS E CCI 
+ 
+6.1. 
+Vinculação dos Créditos Imobiliários. A Securitizadora realiza, neste ato, em caráter 
+irrevogável e irretratável, a vinculação da totalidade dos Créditos Imobiliários, representados pelas 
+CCI, aos CRI, como lastro. 
+ 
+6.2. 
+Origem dos Créditos Imobiliários. Os Créditos Imobiliários decorrem do Termo de Emissão 
+e correspondem à obrigação da Devedora de pagar a integralidade dos valores devidos por força das 
+Notas Comerciais, tendo sido representados pelas CCI, emitidas pela Securitizadora sob a forma 
+escritural, nos termos da Lei 10.931, da Lei 14.195 e da Escritura de Emissão de CCI. 
+ 
+6.3. 
+Titularidade. A titularidade dos Créditos Imobiliários, representados pelas CCI, foi adquirida 
+pela Securitizadora mediante a subscrição das Notas Comerciais, em colocação privada, nos termos 
+do Termo de Emissão, sendo certo que todos e quaisquer recursos decorrentes dos Créditos 
+Imobiliários, dos Recebíveis e das Garantias serão pagos direta e exclusivamente na Conta 
+Centralizadora. 
+ 
+6.4. 
+Características dos Créditos Imobiliários. Os Créditos Imobiliários, representados pelas CCI, 
+contam com as seguintes características: 
+ 
+(i) 
+Titular dos Créditos Imobiliários e das CCI: a Securitizadora; 
+ 
+(ii) 
+Devedora dos Créditos Imobiliários: a Devedora; 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+ 
+(iii) 
+Imóvel a que estão vinculados: as Unidades CRI 189. 
+ 
+(iv) 
+Cartório de registro do Imóvel: o 2º Ofício de Registro de Imóveis do Distrito Federal; 
+ 
+(v) 
+Matrícula do Imóvel: a matrícula n.º 171.777; 
+ 
+(vi) 
+Situação do registro: o registro do Imóvel encontra-se devidamente formalizado na 
+respectiva matrícula, observado o disposto no Termo de Emissão quanto à AFI Terracap; 
+ 
+(vii) 
+Valor dos Créditos Imobiliários: o valor total dos Créditos Imobiliários, na Data de Emissão, 
+equivale a R$ 47.500.000,00 (quarenta e sete milhões e quinhentos mil reais), observado o disposto 
+no Termo de Emissão; 
+ 
+(viii) 
+Atualização monetária: os Créditos Imobiliários não serão atualizados monetariamente; 
+ 
+(ix) 
+Remuneração: os Créditos Imobiliários fazem jus a juros remuneratórios equivalentes a 100% 
+(cem por cento) da variação acumulada da Taxa DI, acrescida de sobretaxa (spread) de 3,85% (três 
+inteiros e oitenta e cinco centésimos por cento) ao ano, base 252 (duzentos e cinquenta e dois) Dias 
+Úteis; 
+ 
+(x) 
+Amortização: o saldo do Valor Nominal Unitário será amortizado em parcela única, na Data 
+de Vencimento (bullet), ressalvadas as hipóteses de Amortização Extraordinária, de Resgate 
+Antecipado e de Vencimento Antecipado; 
+ 
+(xi) 
+Garantias: as Garantias, constituídas em favor da Securitizadora, em benefício dos Titulares 
+dos CRI, nos termos do Capítulo 10 (Garantias); e 
+ 
+(xii) 
+Titularidade das Notas Comerciais: a Securitizadora foi inscrita como titular das Notas 
+Comerciais perante o Escriturador NC, nos termos do Termo de Emissão. 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+6.5. 
+Níveis de Concentração. Os Créditos Imobiliários são integralmente concentrados na 
+Devedora. 
+ 
+6.6. 
+Custódia da Escritura de Emissão de CCI. A Instituição Custodiante é responsável pela 
+manutenção, em perfeita ordem, custódia e guarda dos documentos comprobatórios dos Créditos 
+Imobiliários e da Escritura de Emissão de CCI até a Data de Vencimento ou até a data de liquidação 
+integral do Patrimônio Separado, o que ocorrer por último, nos termos da Lei 10.931. 
+ 
+6.6.1. Limites da Atuação da Instituição Custodiante. A atuação da Instituição Custodiante 
+limitar-se-á à verificação do cumprimento dos requisitos formais dos documentos recebidos, não lhe 
+cabendo verificar a suficiência, veracidade, precisão, consistência, qualidade, validade ou atualidade 
+das informações técnicas e financeiras neles constantes, inclusive com o fim de informar, 
+complementar, esclarecer, retificar ou ratificar tais informações. 
+ 
+6.6.2. Envio de Aditamentos para Custódia. Sempre que houver aditamento ao Termo de Emissão 
+ou a este Termo de Securitização, a Securitizadora obriga-se a enviar à Instituição Custodiante, em até 
+5 (cinco) Dias Úteis contados da respectiva celebração, 1 (uma) via original eletrônica do aditamento, 
+para fins de custódia. 
+ 
+6.6.3. Registro das CCI. As CCI serão registradas na B3, na forma do parágrafo 4º do artigo 18 da Lei 
+10.931, pela Instituição Custodiante, em até 30 (trinta) Dias Úteis contados da Primeira Data de 
+Integralização ou do respectivo aditamento, na modalidade com liquidação financeira fora do âmbito 
+da B3. A Instituição Custodiante enviará à Securitizadora, com cópia ao Agente Fiduciário, a 
+comprovação do registro das CCI em até 5 (cinco) Dias Úteis contados de sua realização e a 
+Securitizadora enviará ao Agente Fiduciário a comprovação da vinculação do lastro aos CRI, em até 5 
+(cinco) Dias Úteis contados do recebimento da referida comprovação. 
+ 
+6.7. 
+Administração e Cobrança dos Créditos Imobiliários. A administração, a arrecadação, o 
+controle e a cobrança dos Créditos Imobiliários são de responsabilidade exclusiva da Securitizadora, 
+compreendendo o cálculo e o envio de informações de pagamento à Devedora previamente às 
+respectivas Datas de Pagamento, bem como o recebimento, de forma direta e exclusiva, na Conta 
+Centralizadora, de todos os pagamentos efetuados, deles dando quitação.  
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+ 
+6.7.1. Atuação do Agente Fiduciário na Cobrança. Nos termos do artigo 12 da Resolução CVM 17, 
+no caso de inadimplemento nos pagamentos relativos aos CRI, o Agente Fiduciário deverá realizar os 
+procedimentos de execução dos Créditos Imobiliários, incluindo a excussão das Garantias, de modo 
+a assegurar a satisfação do crédito dos Titulares dos CRI, caso a Securitizadora permaneça inerte e 
+mediante prévia orientação dos Titulares dos CRI reunidos em Assembleia (CRI). 
+ 
+6.7.2. Depósito dos Recursos. Os recursos obtidos com o recebimento e a cobrança dos Créditos 
+Imobiliários, dos Recebíveis e das Garantias serão depositados na Conta Centralizadora, 
+permanecendo segregados de quaisquer outros recursos e integrando o Patrimônio Separado. 
+ 
+6.8. 
+Apuração do Saldo Devedor. A apuração do Saldo Devedor será realizada pela 
+Securitizadora, por meio de planilha de cálculo detalhada, que evidenciará o saldo do Valor Nominal 
+Unitário, a Remuneração, os Encargos Moratórios, as multas e penalidades contratuais, as Despesas 
+da Operação e o valor total da dívida. 
+ 
+6.9. 
+Preservação das Características. A Securitizadora obriga-se a não Onerar os Créditos 
+Imobiliários e as CCI e a não praticar qualquer ato que possibilite a modificação de suas características, 
+sendo certo que eventual alteração dependerá de prévia deliberação em Assembleia (CRI). 
+ 
+ 
+7. CARACTERÍSTICAS DOS CRI 
+ 
+7.1. 
+Características dos CRI. Os CRI objeto da Emissão, cujo lastro é constituído pelos Créditos 
+Imobiliários representados pelas CCI, possuem as seguintes características: 
+ 
+Característica 
+CRI 
+Emissão 
+189ª (centésima octogésima nona) 
+Séries 
+2 (duas) séries, de classe única 
+Quantidade de CRI 
+47.500 (quarenta e sete mil e quinhentos), sendo 
+43.225 (quarenta e três mil, duzentos e vinte e cinco) 
+CRI Série 1 e 4.275 (quatro mil, duzentos e setenta e 
+cinco) CRI Série 2 
+Valor Total da Emissão 
+R$ 47.500.000,00 (quarenta e sete milhões e 
+quinhentos mil reais), sendo R$ 43.225.000,00 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+(quarenta e três milhões, duzentos e vinte e cinco mil 
+reais) referentes aos CRI Série 1 e R$ 4.275.000,00 
+(quatro milhões, duzentos e setenta e cinco mil reais) 
+referentes aos CRI Série 2 
+Valor Nominal Unitário 
+R$ 1.000,00 (mil reais) 
+Data de Emissão 
+30 de setembro de 2026 
+Data de Vencimento 
+20 de setembro de 2029 (1ª Série) e 21 de setembro 
+de 2029 (2ª Série), correspondente ao 36º (trigésimo 
+sexto) mês contado da Data de Emissão  
+Prazo da Emissão 
+1.086 dias corridos contados da Data de Emissão 
+para a 1ª Série; e 1.087 dias corridos contados da 
+Data de Emissão para a 2ª Série 
+Local de Emissão 
+São Paulo, SP 
+Forma de Emissão 
+Nominativa e escritural 
+Remuneração 
+100% (cem por cento) da variação acumulada da 
+Taxa DI, acrescida de sobretaxa (spread) de 3,85% 
+(três inteiros e oitenta e cinco centésimos por cento) 
+ao ano, base 252 (duzentos e cinquenta e dois) Dias 
+Úteis, calculada na forma do Anexo II 
+Atualização Monetária 
+Os CRI não serão atualizados monetariamente 
+Periodicidade 
+de 
+Pagamento 
+da 
+Remuneração 
+Mensal, sem carência, nas Datas de Pagamento 
+indicadas no Cronograma de Pagamentos, sendo a 
+primeira Data de Pagamento aquela correspondente 
+ao 1º (primeiro) mês subsequente à Data de Emissão 
+Amortização Ordinária 
+Parcela única (bullet), na Data de Vencimento 
+Amortização Extraordinária 
+Admitida, de forma compulsória ou facultativa, 
+observado o limite de 98% (noventa e oito por cento) 
+do Valor Total da Emissão, nos termos do Capítulo 7 
+(Remuneração, Amortização e Resgate) 
+Repactuação 
+Não haverá repactuação programada 
+Garantias 
+O Aval, a AFI, a AFQ, a CF e os Fundos, nos termos do 
+Capítulo 10 (Garantias) 
+Regime Fiduciário 
+Sim 
+Garantia Flutuante 
+Não há 
+Subordinação entre Séries 
+Não há 
+Coobrigação da Emissora 
+Não há 
+Encargos Moratórios 
+Os 
+Encargos 
+Moratórios, 
+quais 
+sejam, 
+cumulativamente e sem prejuízo da Remuneração: (i) 
+juros moratórios de 1% (um por cento) ao mês, 
+calculados pro rata temporis sobre o valor em 
+atraso; e (ii) multa moratória, de natureza não 
+compensatória, de 2% (dois por cento) sobre o valor 
+em atraso 
+Ambiente 
+de 
+Depósito, 
+Distribuição, 
+Negociação, 
+Liquidação 
+Financeira 
+e 
+Custódia Eletrônica 
+B3 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+Local de Pagamento 
+Os pagamentos dos CRI serão efetuados pela 
+Securitizadora 
+por 
+meio 
+dos 
+procedimentos 
+adotados pela B3. Caso, por qualquer razão, os CRI 
+não estejam custodiados eletronicamente na B3 na 
+data 
+de 
+seu 
+pagamento, 
+o 
+pagamento 
+correspondente será efetuado diretamente pela 
+Securitizadora. 
+Nessa 
+hipótese, 
+a 
+Emissora 
+procederá 
+com 
+à 
+retenção 
+dos 
+tributos 
+eventualmente aplicáveis, nos termos da Cláusula 18 
+abaixo. Ainda, nesta hipótese, a partir da referida 
+data de pagamento, não haverá qualquer tipo de 
+remuneração sobre o valor colocado à disposição do 
+Titular de CRI na sede da Emissora, inclusive 
+incidência de Encargos Moratórios. 
+Atraso no Recebimento dos Pagamentos 
+O não comparecimento do Titular dos CRI para 
+receber o valor correspondente a qualquer das 
+obrigações pecuniárias devidas pela Securitizadora, 
+nas datas previstas neste Termo de Securitização ou 
+em comunicado por ela divulgado, não lhe dará 
+direito ao recebimento de qualquer acréscimo 
+relativo ao atraso no recebimento, assegurados os 
+direitos adquiridos até a data do respectivo 
+vencimento 
+Classificação de Risco 
+Os CRI não serão objeto de classificação de risco 
+Fatores de Risco 
+Conforme Anexo XIII 
+Destinação dos Recursos 
+Conforme Capítulo 6 (Destinação dos Recursos) e 
+Anexo IV 
+Classificação ANBIMA 
+Categoria. Corporativo. Concentração. Os CRI 
+contam com lastro concentrado, sendo os Créditos 
+Imobiliários devidos integralmente pela Devedora. 
+Tipo de Segmento. Imóvel Comercial e/ou lajes 
+corporativas Tipo de Contrato Lastro. Valores 
+Mobiliários Representativos de Dívida, nos termos do 
+artigo 4º, inciso IV, alínea “c”, das Regras e 
+Procedimentos ANBIMA para Classificação de CRI 
+Código ISIN – 1ª Série 
+BRPVSCCRICF1 
+Código ISIN – 2ª Série 
+BRPVSCCRICE4 
+ 
+ 
+7.2. 
+Declarações Regulatórias. Para fins de atendimento ao disposto na Resolução CVM 60 e na 
+Resolução CVM 160, seguem como Anexos a este Termo de Securitização as declarações exigidas pelas 
+normas emitidas pela CVM. 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+7.2.1. Declaração da Devedora. A Devedora declarou, no âmbito do Termo de Emissão, estar apta 
+a figurar como devedora dos Créditos Imobiliários que são lastro dos CRI, nos termos da Resolução 
+CMN 5.118, cumprindo todos os requisitos ali estabelecidos, incluindo (a) ter o setor imobiliário como 
+setor principal de sua atividade, respondendo por mais de 2/3 (dois terços) de sua receita consolidada, 
+apurada com base nas demonstrações contábeis individuais e consolidadas para o exercício social 
+encerrado em 31 de dezembro de 2025, as quais correspondem às últimas demonstrações contábeis 
+individuais e consolidadas anuais publicadas pela Devedora; (b) não ser instituição financeira ou 
+entidade autorizada a funcionar pelo Banco Central do Brasil, entidade integrante de conglomerado 
+prudencial ou sua respectiva controlada; e (c) destinar os recursos obtidos com a Emissão (NC) em 
+conformidade com a Resolução CMN 5.118 e com a Resolução CVM 60. 
+ 
+7.2.2. Declaração dos Garantidores Pessoas Jurídicas. Os Garantidores AFQ declararam, no 
+âmbito do Termo de Emissão, estarem aptos a figurar como garantidores dos Créditos Imobiliários 
+que são lastro dos CRI, nos termos da Resolução CMN 5.118, cumprindo com todos os requisitos 
+estabelecidos na referida resolução, incluindo: (a) ter como setor principal de atividade de cada 
+Garantidor AFQ o imobiliário, sendo tal setor responsável por mais de 2/3 (dois terços) de sua receita 
+consolidada, apurada com base nas demonstrações contábeis individuais e consolidadas para o 
+exercício social encerrado em 31 de dezembro de 2025, as quais correspondem às últimas 
+demonstrações contábeis individuais e consolidadas anuais publicadas pelo respectivo Garantidor 
+AFQ; e (b) não ser instituição financeira ou entidade autorizada a funcionar pelo Banco Central do 
+Brasil, demais entidades integrantes de conglomerado prudencial, ou suas respectivas Controladas, 
+em conformidade com a Resolução CMN 5.118. 
+ 
+7.3. 
+Ausência de Coobrigação. A Securitizadora não assume qualquer coobrigação ou 
+responsabilidade pelo pagamento dos CRI, cujo pagamento depende exclusivamente do recebimento 
+dos Créditos Imobiliários, dos Recebíveis e dos valores oriundos das Garantias, observados os limites 
+do Patrimônio Separado. 
+ 
+8. DISTRIBUIÇÃO E OFERTA 
+ 
+8.1. 
+Depósito, Distribuição, Negociação, Custódia Eletrônica e Liquidação Financeira. Os CRI 
+serão depositados para: 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+ 
+(i) 
+distribuição no mercado primário por meio do MDA, administrado e operacionalizado pela B3, 
+sendo a liquidação financeira realizada por meio da B3, observado que a distribuição primária será 
+realizada pela própria Securitizadora, nos termos do artigo 43 da Resolução CVM 60; e 
+ 
+(ii) 
+negociação no mercado secundário por meio do CETIP21, administrado e operacionalizado 
+pela B3, sendo a liquidação financeira da negociação, os eventos de pagamento e a custódia eletrônica 
+dos CRI realizados por meio da B3. 
+ 
+8.2. 
+Distribuição dos CRI. A totalidade dos CRI será objeto de distribuição pública, sob o regime 
+de melhores esforços de colocação, sob o rito de registro automático de distribuição, sem análise 
+prévia, nos termos deste Termo de Securitização, da Resolução CVM 160, da Resolução CVM 60 e das 
+demais disposições legais e regulamentares aplicáveis, atuando a Securitizadora como intermediária 
+líder da Oferta. 
+ 
+8.2.1. Plano de Distribuição. A Oferta será conduzida pela Securitizadora conforme plano de 
+distribuição elaborado nos termos do artigo 49 da Resolução CVM 160, não havendo qualquer 
+limitação quanto à quantidade de Investidores Profissionais acessados, sendo possível a subscrição 
+ou aquisição dos CRI por qualquer número de Investidores Profissionais. 
+ 
+8.2.2. Registro na ANBIMA. A Securitizadora será responsável pelo registro da Oferta na ANBIMA, 
+para fins de composição da base de dados, no prazo de até 7 (sete) dias contados da data de 
+divulgação do anúncio de encerramento da Oferta, nos termos das Regras e Procedimentos ANBIMA 
+de Ofertas Públicas. 
+ 
+8.3. 
+Dispensa de Prospecto. Os CRI serão ofertados exclusivamente a Investidores Profissionais, 
+com a dispensa de divulgação de prospecto e de utilização de documento de aceitação da oferta, nos 
+termos do artigo 9º, inciso I, e parágrafo 3º, da Resolução CVM 160. 
+ 
+8.3.1. Reconhecimento dos Investidores Profissionais. Ao adquirirem os CRI, os Investidores 
+Profissionais reconhecerão que: 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+(a) 
+foi dispensada a divulgação de prospecto para a realização da Oferta; 
+ 
+(b) 
+a CVM não realizou análise prévia dos documentos da Oferta nem de seus termos e 
+condições; 
+ 
+(c) 
+existem restrições para a revenda dos CRI, nos termos do Capítulo VII da Resolução 
+CVM 160; 
+ 
+(d) 
+existem restrições de colocação para Pessoas Vinculadas no âmbito da Oferta; 
+ 
+(e) 
+efetuaram sua própria análise quanto à qualidade e aos riscos dos CRI e à capacidade 
+de pagamento da Devedora e dos Garantidores; e 
+ 
+(f) 
+optaram por realizar o investimento nos CRI exclusivamente com base nas 
+informações constantes deste Termo de Securitização e nos demais documentos da Oferta. 
+ 
+8.4. 
+Período de Distribuição. Os CRI somente poderão ser subscritos e integralizados após a 
+obtenção do registro automático da Oferta perante a CVM, nos termos da Resolução CVM 160, bem 
+como após a divulgação do anúncio de início da Oferta e seu encaminhamento à CVM e à B3. 
+ 
+8.4.1. Prazo Mínimo. A Oferta deverá permanecer em distribuição por, no mínimo, 3 (três) Dias 
+Úteis, exceto se a totalidade dos CRI for distribuída em prazo inferior. 
+ 
+8.5. 
+Formador de Mercado. Nos termos do Código ANBIMA, a Securitizadora, na qualidade de 
+intermediária líder da Oferta, recomendou formalmente à Devedora a contratação de instituição 
+integrante do sistema de distribuição de valores mobiliários para desenvolver atividades de formador 
+de mercado em relação aos CRI, não tendo sido contratado prestador de serviços para o exercício de 
+tal função no âmbito da Oferta. 
+ 
+8.6. 
+Distribuição Parcial. Nos termos do artigo 73 da Resolução CVM 160, será admitida a 
+distribuição parcial dos CRI, desde que observado o Montante Mínimo da Oferta, sendo que os CRI 
+que não forem efetivamente distribuídos até o encerramento da Oferta serão cancelados pela 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+Securitizadora, com o consequente cancelamento das Notas Comerciais não integralizadas, nos 
+termos do Termo de Emissão. 
+ 
+8.6.1. Condicionamento da Adesão. Em atendimento ao disposto no artigo 74 da Resolução CVM 
+160, os investidores poderão, no ato da subscrição dos CRI, por meio do Boletim de Subscrição ou 
+Compromisso de Investimento, conforme aplicável, condicionar sua adesão a que haja distribuição (i) 
+da totalidade dos CRI ofertados; ou (ii) de quantidade ou montante financeiro maior ou igual ao 
+Montante Mínimo da Oferta e menor que a totalidade dos CRI originalmente ofertados. 
+ 
+8.6.2. Aditamento para Refletir a Distribuição Parcial. Na hipótese prevista nesta Cláusula, as 
+Partes celebrarão aditamento a este Termo de Securitização para refletir a quantidade de CRI 
+efetivamente distribuída, independentemente de deliberação em Assembleia (CRI), nos termos da 
+Cláusula 23.13 (Aditamentos Independentes de Deliberação). 
+ 
+8.6.3. Ausência de Garantia Firme. O Montante Mínimo da Oferta não implica, em nenhuma 
+hipótese, garantia firme de colocação ou compromisso de subscrição por parte da Securitizadora, não 
+configurando qualquer obrigação, responsabilidade ou garantia quanto à efetiva colocação, 
+subscrição ou integralização dos CRI. 
+ 
+8.7. 
+Encerramento da Oferta. O encerramento da Oferta se dará com a subscrição e 
+integralização dos CRI em montante correspondente, no mínimo, ao Montante Mínimo da Oferta, ou 
+da totalidade dos CRI, por decisão da Securitizadora, ou pelo decurso do prazo de 180 (cento e oitenta) 
+dias contado da data de divulgação do anúncio de início, nos termos do artigo 48 da Resolução CVM 
+160 e das demais normas emitidas pela CVM. 
+ 
+8.7.1. Divulgação do Resultado. Nos termos do artigo 76 da Resolução CVM 160, o resultado da 
+Oferta será divulgado no anúncio de encerramento, pela Securitizadora, tão logo se verifique o 
+primeiro entre os seguintes eventos: (i) o encerramento do prazo estipulado para a Oferta; ou (ii) a 
+distribuição da totalidade dos CRI. 
+ 
+8.8. 
+Titularidade dos CRI. A titularidade dos CRI será comprovada por extrato emitido pela B3 em 
+nome dos Titulares dos CRI, enquanto os CRI estiverem eletronicamente custodiados na B3. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+ 
+8.8.1. Extrato do Escriturador. Será igualmente reconhecido como comprovante de titularidade 
+dos CRI o extrato emitido pelo Escriturador em nome dos Titulares dos CRI, com base nas informações 
+prestadas pela B3. 
+ 
+8.8.2. Pagamentos fora do Ambiente da B3. Na hipótese de os CRI deixarem de ser 
+eletronicamente custodiados na B3, todos os respectivos pagamentos aos Titulares dos CRI passarão 
+a ser realizados por meio de Transferência Eletrônica Disponível – TED, ou outra forma de 
+transferência equivalente, diretamente pela Securitizadora. 
+ 
+8.9. 
+Restrições de Negociação. A revenda dos CRI subscritos e integralizados por Investidores 
+Profissionais no âmbito da Oferta somente poderá ser destinada a Investidores Profissionais, não 
+podendo ocorrer para investidores qualificados ou para o público em geral, tendo em vista que a 
+Oferta não atende aos requisitos previstos nos parágrafos 10 e 11 do artigo 33, no inciso III do artigo 
+51 e no inciso II do parágrafo único do artigo 4º do Anexo Normativo I, todos da Resolução CVM 60. 
+ 
+8.10. 
+Pessoas Vinculadas. Caso seja verificado pela Securitizadora (i) excesso de demanda superior 
+em 1/3 (um terço) à quantidade de CRI inicialmente ofertada, considerando-se exclusivamente as 
+ordens expedidas por Pessoas Vinculadas; e (ii) que, excluídas as ordens expedidas por Pessoas 
+Vinculadas, a demanda remanescente seja superior à quantidade de CRI inicialmente ofertada, não 
+será permitida a colocação de CRI perante Pessoas Vinculadas, devendo os respectivos pedidos de 
+reserva e intenções de investimento ser automaticamente cancelados, nos termos do artigo 56 da 
+Resolução CVM 160. 
+ 
+ 
+9. SUBSCRIÇÃO E INTEGRALIZAÇÃO 
+ 
+9.1. 
+Subscrição. Os CRI serão subscritos em uma ou mais datas, por meio da celebração do 
+respectivo Boletim de Subscrição ou Compromisso de Investimento, conforme aplicável, na forma do 
+Anexo XI. 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+9.2. 
+Integralização em Tranches. Os CRI serão integralizados em uma ou mais Datas de 
+Integralização, em moeda corrente nacional, à vista, observado o Cronograma de Integralização e as 
+Condições Precedentes aplicáveis, sendo certo que cada Integralização de CRI corresponderá, na 
+mesma data e no mesmo montante, a uma Integralização das Notas Comerciais, nos termos do Termo 
+de Emissão. 
+ 
+9.2.1. Vinculação entre as Integralizações. Os recursos de cada Integralização de CRI serão 
+depositados na Conta Centralizadora e, uma vez depositados, serão integral e automaticamente 
+utilizados para a realização da respectiva Integralização das Notas Comerciais, por conta e ordem da 
+Devedora, de forma que (i) o valor de cada Integralização das Notas Comerciais será sempre 
+equivalente ao exato montante da respectiva Integralização de CRI; e (ii) ambas ocorrerão sempre na 
+mesma Data de Integralização. 
+ 
+9.2.2. Cronograma de Integralização. As Integralizações serão realizadas, de forma indicativa, nas 
+datas constantes do Cronograma de Integralização, em qualquer caso condicionadas à verificação das 
+Condições Precedentes Iniciais ou das Condições Precedentes de Liberação, conforme o caso. Por 
+serem meramente indicativos, as datas e montantes indicados no Cronograma de Integralização 
+poderão ser alterados sem a necessidade de aprovação pelos Titulares dos CRI ou de aditivo ao 
+presente instrumento. 
+ 
+9.2.3. Procedimentos da B3. A Integralização dos CRI observará os procedimentos estabelecidos 
+pela B3 e neste Termo de Securitização. 
+ 
+9.3. 
+Preço de Integralização. Os CRI serão integralizados pelo respectivo Preço de Integralização, 
+admitindo-se ágio ou deságio, desde que aplicado de forma uniforme à totalidade dos CRI 
+integralizados na mesma Data de Integralização, hipótese em que idêntico ágio ou deságio será 
+aplicado à integralização das Notas Comerciais, sem que o ágio ou o deságio implique em mudança 
+no custo efetivo para a Devedora, nos termos do Termo de Emissão. 
+ 
+9.4. 
+Ordem de Alocação dos Recursos das Integralizações. Os recursos oriundos de cada 
+Integralização serão alocados pela Securitizadora, por conta e ordem da Devedora, observada a 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+seguinte ordem de prioridade, de forma que cada item somente será atendido caso remanesçam 
+recursos após o integral atendimento do item anterior: 
+ 
+9.4.1. Primeira Integralização. Na 1ª (primeira) Integralização: 
+ 
+(a) 
+pagamento das Despesas Iniciais; 
+ 
+(b) 
+constituição do Fundo de Despesas, até o Valor do Fundo de Despesas; 
+ 
+(c) 
+constituição do Fundo de Juros, até o Valor do Fundo de Juros; 
+ 
+(d) 
+pagamento, pela Securitizadora, por conta e ordem da Devedora, diretamente à 
+Terracap, a título de Primeira Liberação, do montante correspondente a 50% (cinquenta por 
+cento) das parcelas vincendas do preço de aquisição do Imóvel, limitado a R$ 1.500.000,00 (um 
+milhão e quinhentos mil reais), na forma prevista no Termo de Emissão; 
+ 
+(e) 
+após a apresentação, pela Devedora à Securitizadora, do Termo de Quitação e 
+Liberação da AF Terracap, liberação do Cash-Out, na Conta da Devedora (Livre Movimentação), 
+nos termos da Cláusula 5.4.4 (Cash-Out); e 
+ 
+(f) 
+constituição do Fundo de Obras, com o saldo remanescente. 
+ 
+9.4.2. Demais Integralizações. Nas demais Integralizações: 
+ 
+(a) 
+recomposição do Fundo de Despesas, se necessário; 
+ 
+(b) 
+recomposição do Fundo de Juros, se necessário; e 
+ 
+(c) 
+reforço do Fundo de Obras, com o saldo remanescente. 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+9.4.3. Autorização para Retenção e Dedução. A Devedora autorizou, em caráter irrevogável e 
+irretratável, nos termos do Termo de Emissão, que a Securitizadora retenha e deduza, de cada 
+Integralização, os valores necessários ao atendimento da ordem de alocação prevista nesta Cláusula. 
+ 
+9.4.4. Cash-Out. Implementadas integralmente as Condições Precedentes Iniciais, apresentado à 
+Securitizadora o Termo de Quitação e Liberação da AF Terracap e desde que não esteja em curso 
+Evento de Vencimento Antecipado, a Securitizadora liberará à Devedora, mediante depósito na Conta 
+da Devedora (Livre Movimentação), o Cash-Out, observado que o Cash-Out (i) não se sujeita às regras 
+de Liberação previstas na Cláusula 5.5 (Liberações do Fundo de Obras); (ii) não integra o Fundo de Obras; 
+e (iii) não será computado como Custo Incorrido Elegível para fins de apuração das Razões de Garantia. 
+ 
+9.4.5. Devolução do Cash-Out. A Holding e a Lotus Capital, bem como os Patrocinadores, 
+indiretamente, obrigaram-se, nos termos do Termo de Emissão, em caráter irrevogável e irretratável 
+e de forma solidária entre si, a aportar diretamente na Devedora, a título de aumento de capital ou de 
+adiantamento para futuro aumento de capital, em ambos os casos sem qualquer contrapartida 
+financeira, remuneração ou direito de regresso enquanto não integralmente cumpridas as Obrigações 
+Garantidas, recursos em montante total equivalente ao Cash-Out, de forma proporcional às 
+Integralizações subsequentes à 1ª (primeira) Integralização e previamente a cada uma delas, sendo a 
+comprovação da Devolução do Cash-Out Condição Precedente de Liberação, nos termos do Anexo III, 
+e o seu descumprimento considerado inadimplemento de obrigação pecuniária da Devedora e dos 
+Patrocinadores. 
+ 
+9.5. 
+Liberações do Fundo de Obras. Os recursos existentes no Fundo de Obras serão 
+disponibilizados à Devedora por meio das Liberações, realizadas mensalmente mediante depósito na 
+Conta da Devedora (Fundo de Obras), em até 2 (dois) Dias Úteis contados da emissão do respectivo 
+Relatório de Medição, destinando-se exclusivamente ao custeio dos Custos Elegíveis efetivamente 
+incorridos no mês anterior, observados o previsto na Cláusula 4.7.1 do Termo de Emissão. 
+ 
+9.5.1. Condicionamento das Liberações. As Liberações somente serão realizadas mediante a 
+implementação integral e cumulativa das respectivas Condições Precedentes, ou sua dispensa 
+mediante prévia deliberação em Assembleia (CRI) ou através dos documentos de aceitação da oferta, 
+nos termos do Anexo III e do Termo de Emissão. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+ 
+9.5.2. Limite da Obrigação de Liberação. A obrigação da Securitizadora de realizar Liberações está 
+estritamente limitada aos recursos efetivamente existentes no Fundo de Obras, não lhe cabendo 
+qualquer obrigação de aporte de recursos próprios, tampouco de realizar qualquer Integralização ou 
+Liberação em montante superior aos valores efetivamente recebidos em razão da integralização dos 
+CRI. 
+ 
+9.5.3. Hipóteses de Bloqueio das Liberações. Nenhuma Liberação será realizada enquanto (i) não 
+implementadas integral e cumulativamente as Condições Precedentes aplicáveis; (ii) estiver em curso 
+Evento de Vencimento Antecipado, Efeito Adverso Relevante ou descumprimento de obrigação 
+prevista em qualquer Documento da Operação não sanado no respectivo prazo de cura; (iii) qualquer 
+Razão de Garantia estiver desenquadrada na respectiva Data de Verificação, observado o disposto na 
+Cláusula 11.6 (Descumprimento e Cura); (iv) qualquer Fundo estiver desenquadrado na respectiva Data 
+de Verificação; ou (v) ocorrida a hipótese de descumprimento da Devolução do Cash-Out prevista na 
+Cláusula 5.4.5 (Devolução do Cash-Out). 
+ 
+9.5.4. Liberações em Condições Diversas. Qualquer Liberação em valor ou forma diversos dos 
+previstos no Termo de Emissão, ainda que assim indicada no Relatório de Medição, dependerá de 
+prévia aprovação em Assembleia (CRI) ou através dos documentos de aceitação da oferta, conforme 
+aplicável. 
+ 
+9.5.5. Encerramento do Fundo de Obras. Concluídas as obras do Empreendimento e emitido o 
+Habite-se, conforme atestado no Relatório de Medição, o Fundo de Obras será encerrado e eventual 
+saldo remanescente será aplicado na forma da Ordem de Prioridade de Pagamentos. 
+ 
+9.5.6. Valor de Cada Liberação. O valor de cada Liberação  corresponderá ao percentual de 
+medição acumulado apurado pelo Agente de Medição multiplicado pela Base de Cálculo definida no 
+Termo de Emissão, descontado o somatório das Liberações do Fundo de Obras anteriores, e será 
+limitado ao saldo então existente no Fundo de Obras, conforme fórmula prevista na Cláusula 4.7.1 do 
+Termo de Emissão. 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+9.5.7. Valor da Primeira Liberação. Excepcionalmente, o valor da Primeira Liberação 
+corresponderá a 50% (cinquenta por cento) do montante necessário à quitação integral das parcelas 
+vincendas do preço de aquisição do Imóvel perante a Terracap, observado o limite previsto no item 
+(d) da Cláusula 5.4.1 (Primeira Integralização). 
+ 
+9.6. 
+Direito de Retenção. Observado o previsto na Cláusula 4.7.3. do Termo de Emissão, não será 
+realizada qualquer Liberação, devolução, restituição, pagamento ou disponibilização de recursos à 
+Devedora, aos Garantidores ou aos Intervenientes Anuentes, a qualquer título, caso, no momento da 
+respectiva disponibilização, (i) estiver em curso Evento de Vencimento Antecipado, Efeito Adverso 
+Relevante ou exista obrigação prevista em qualquer Documento da Operação descumprida e não 
+sanada no respectivo prazo de cura; (ii) não forem implementadas integral e cumulativamente as 
+Condições Precedentes aplicáveis; (iii) qualquer Razão de Garantia estiver desenquadrada; (iv) 
+qualquer Fundo estiver desenquadrado; ou (v) ocorrida a hipótese prevista na Cláusula 4.6.5 (Efeitos 
+do Descumprimento da Devolução do Cash-Out) do Termo de Emissão. 
+ 
+10. DESTINAÇÃO DOS RECURSOS 
+ 
+10.1. 
+Destinação de Recursos. Os recursos líquidos captados por meio da Operação serão 
+utilizados pela Devedora integral e exclusivamente no custeio de despesas futuras da obra, incorridas 
+a partir da Primeira Data de Integralização, de natureza imobiliária diretamente relacionadas à 
+quitação do montante correspondente a 50% (cinquenta por cento) da(s) parcela(s) vincenda(s) do 
+preço de aquisição do Imóvel devido à Terracap e ao desenvolvimento, à construção e à conclusão do 
+Empreendimento, na forma do Anexo IV, o qual reflete os termos da destinação de recursos prevista 
+no Termo de Emissão. 
+ 
+10.2. 
+Vedações da Resolução CMN 5.118. Os recursos líquidos captados por meio desta Emissão 
+não poderão ser direcionados pela Devedora e/ou por suas Controladas de forma diversa ao previsto 
+Resolução CMN 5.118. 
+ 
+10.3. 
+Comprovação da Destinação de Recursos. A comprovação da Destinação de Recursos será 
+realizada pela Devedora perante o Agente Fiduciário, com cópia à Securitizadora, mediante a 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+apresentação do Relatório Semestral, acompanhado dos respectivos documentos comprobatórios, na 
+forma e nos prazos do Anexo IV. 
+ 
+10.3.1. Guarda e Verificação dos Documentos Comprobatórios. A Devedora é responsável pela 
+guarda dos documentos comprobatórios da Destinação de Recursos e pela verificação de sua 
+veracidade e regularidade, não cabendo ao Agente Fiduciário ou à Securitizadora aferir a suficiência, 
+a validade, a qualidade ou a completude das informações técnicas e financeiras neles constantes. 
+ 
+10.3.2. Ausência 
+de 
+Acompanhamento 
+Físico. 
+O 
+Agente 
+Fiduciário 
+não 
+realizará 
+o 
+acompanhamento físico das obras do Empreendimento, estando sua atuação restrita à análise dos 
+documentos comprobatórios e do Relatório Semestral, podendo contratar terceiro especializado para 
+auxiliá-lo, às expensas da Devedora. 
+ 
+10.4. 
+Indenização por Desvio de Destinação. A Devedora obrigou-se, nos termos do Termo de 
+Emissão, em caráter irrevogável e irretratável, a indenizar a Securitizadora, o Agente Fiduciário e os 
+Titulares dos CRI por todos e quaisquer prejuízos, danos, perdas, custos e despesas 
+comprovadamente incorridos em decorrência da utilização dos recursos da Operação em desacordo 
+com este Capítulo e com o Anexo IV, exceto em caso de comprovada fraude, dolo ou má-fé da 
+Securitizadora, do Agente Fiduciário ou dos Titulares dos CRI, comprovada por meio de sentença 
+transitada em julgado, limitada tal indenização ao Valor Total da Emissão acrescido da Remuneração 
+e dos Encargos Moratórios aplicáveis. 
+ 
+10.5. 
+Subsistência da Obrigação de Destinação. Na hipótese de Resgate Antecipado ou de 
+Vencimento Antecipado, a Devedora permanecerá obrigada a (i) aplicar integralmente os recursos 
+líquidos captados na Destinação de Recursos, até a Data de Vencimento original dos CRI ou até a 
+comprovação da aplicação integral, o que ocorrer primeiro; e (ii) prestar contas ao Agente Fiduciário 
+a respeito da Destinação de Recursos, subsistindo, na mesma medida, as obrigações de verificação do 
+Agente Fiduciário. 
+ 
+10.6. 
+Alteração dos Imóveis Destinatários. A inclusão de novos imóveis destinatários  dependerá 
+de prévia deliberação em Assembleia (CRI) e será refletida em aditamento a este Termo de 
+Securitização e ao Termo de Emissão. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+ 
+11. REMUNERAÇÃO, AMORTIZAÇÃO E RESGATE 
+ 
+11.1. 
+Remuneração. Os CRI farão jus à Remuneração, correspondente a 100% (cem por cento) da 
+variação acumulada da Taxa DI, acrescida de sobretaxa (spread) de 3,85% (três inteiros e oitenta e 
+cinco centésimos por cento) ao ano, base 252 (duzentos e cinquenta e dois) Dias Úteis, calculada de 
+forma exponencial e cumulativa, pro rata temporis por Dias Úteis decorridos, incidente sobre o saldo 
+do Valor Nominal Unitário dos CRI efetivamente integralizados, desde a Primeira Data de 
+Integralização ou desde a Data de Pagamento de Remuneração imediatamente anterior, conforme o 
+caso, até a data do efetivo pagamento, na forma do Anexo II. 
+ 
+11.2. 
+Atualização Monetária. O Valor Nominal Unitário dos CRI e o respectivo saldo não serão 
+objeto de atualização monetária. 
+ 
+11.3. 
+Cálculo da Remuneração. A Remuneração será calculada de acordo com a fórmula constante 
+do Anexo II, observadas as disposições ali previstas quanto à indisponibilidade, à extinção ou à 
+inaplicabilidade da Taxa DI. 
+ 
+11.4. 
+Periodicidade de Pagamento da Remuneração. A Remuneração será paga mensalmente, 
+sem carência, nas Datas de Pagamento indicadas no Cronograma de Pagamentos, sendo a primeira 
+Data de Pagamento aquela correspondente ao 1º (primeiro) mês subsequente à Primeira Data de 
+Integralização. 
+ 
+11.4.1. Ausência de Repactuação. Não haverá repactuação programada da Remuneração. 
+ 
+11.5. 
+Pagamentos. Os pagamentos devidos aos Titulares dos CRI observarão as regras desta 
+Cláusula. 
+ 
+11.5.1. Titularidade para Fins de Pagamento. Farão jus ao recebimento de qualquer valor devido 
+aos Titulares dos CRI nos termos deste Termo de Securitização aqueles que forem Titulares dos CRI 
+no encerramento do Dia Útil imediatamente anterior à respectiva Data de Pagamento. 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+11.5.2. Local e Prazo de Pagamento. Todos os pagamentos devidos pela Devedora e pelos 
+Garantidores serão realizados exclusivamente mediante depósito na Conta Centralizadora, até as 
+18h00 (dezoito horas) do dia em que se tornarem devidos, nos termos do Termo de Emissão, e os 
+pagamentos aos Titulares dos CRI serão realizados por meio dos procedimentos adotados pela B3. 
+ 
+11.5.3. Prorrogação de Prazos. Considerar-se-ão automaticamente prorrogados, até o 1º (primeiro) 
+Dia Útil subsequente, sem qualquer acréscimo aos valores devidos, os prazos para cumprimento de 
+obrigações cuja data de vencimento não seja um Dia Útil. 
+ 
+11.6. 
+Amortização Ordinária. Ressalvadas as hipóteses de Amortização Extraordinária, de Resgate 
+Antecipado e de Vencimento Antecipado, o saldo do Valor Nominal Unitário dos CRI será 
+integralmente amortizado em parcela única, na Data de Vencimento (bullet), em espelho à 
+amortização das Notas Comerciais prevista no Termo de Emissão. 
+ 
+11.6.1. Cálculo da Amortização. O cálculo da Amortização será realizado de acordo com a fórmula 
+constante do Anexo II. 
+ 
+11.7. 
+Amortização Extraordinária Compulsória. Os CRI serão amortizados extraordinariamente, 
+de forma compulsória e proporcional, na ocorrência de Amortização Extraordinária Compulsória das 
+Notas Comerciais, nas seguintes hipóteses previstas no Termo de Emissão: 
+ 
+(i) 
+Cash Sweep, nos termos da Cláusula 7.7.1 (Cash Sweep); 
+ 
+(ii) 
+desenquadramento de qualquer das Razões de Garantia, nos termos da Cláusula 11.6 
+(Descumprimento e Cura), até o montante necessário ao integral reenquadramento; e 
+ 
+(iii) 
+existência de saldo remanescente no Fundo de Obras Conta Centralizadora após a conclusão 
+das obras do Empreendimento e a emissão do Habite-se, nos termos do item (viii) da Cláusula 8.1 
+(Ordem de Prioridade de Pagamentos), excetuados os recursos mantidos a título de retenção 
+caucionária que tenham que ser potencialmente liberados pela Devedora no futuro.  
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+11.7.1. Cash Sweep. A integralidade dos Recebimentos Líquidos apurados em cada Período de 
+Arrecadação será obrigatoriamente destinada à Amortização Extraordinária Compulsória das Notas 
+Comerciais e, consequentemente, dos CRI, observada a Ordem de Prioridade de Pagamentos, sendo 
+certo que a totalidade dos recursos provenientes da comercialização e da locação das Unidades CRI 
+189 deverá ser integral e exclusivamente depositada na Conta Centralizadora, nos termos do Contrato 
+de CF. 
+ 
+11.7.2. Multa Aplicável ao Cash Sweep. Sobre a Amortização Extraordinária Compulsória decorrente 
+do Cash Sweep incidirá a Multa de Pré-Pagamento exclusivamente durante o 1º (primeiro) ano 
+contado da Primeira Data de Integralização, no percentual de 3% (três por cento), não sendo devida 
+qualquer multa a partir do 2º (segundo) ano, contado da mesma data. 
+ 
+11.7.3. Complementação de Recursos pela Devedora. Caso os recursos disponíveis na Conta 
+Centralizadora sejam insuficientes para a Amortização Extraordinária Compulsória de que trata o item 
+(ii) da Cláusula 7.7 (Amortização Extraordinária Compulsória), a Devedora deverá depositar na Conta 
+Centralizadora, em até 10 (dez) Dias Úteis contados do recebimento de notificação da Securitizadora, 
+os recursos complementares necessários, observado o disposto na Cláusula 11.6 (Descumprimento e 
+Cura). 
+ 
+11.7.4. Não Incidência de Multa. Não será devida a Multa de Pré-Pagamento nas hipóteses dos itens 
+(ii) e (iii) da Cláusula 7.7 (Amortização Extraordinária Compulsória). 
+ 
+11.7.5. Momento da Realização. A Amortização Extraordinária Compulsória dos CRI somente será 
+efetuada após o efetivo recebimento, pela Securitizadora, dos respectivos recursos, os quais serão 
+aplicados na forma da Ordem de Prioridade de Pagamentos, na Data de Pagamento imediatamente 
+subsequente ao respectivo Período de Arrecadação. 
+ 
+11.8. 
+Amortização Extraordinária Facultativa das Notas Comerciais. Os CRI serão amortizados 
+extraordinariamente, de forma proporcional e compulsória, na ocorrência de Amortização 
+Extraordinária Facultativa das Notas Comerciais, realizada por decisão unilateral da Devedora, a 
+qualquer tempo a partir da Primeira Data de Integralização, observadas as condições previstas no 
+Termo de Emissão, notadamente: 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/NCUS5-C9GBK-LURMV-TB3NM.
+
+ 
+ 
+(i) 
+a notificação, pela Devedora, à Securitizadora, com cópia ao Agente Fiduciário, com 
+antecedência mínima de 5 (cinco) Dias Úteis em relação à data pretendida; 
+ 
+(ii) 
+a data da Amortização Extraordinária Facultativa deverá (a) preferencialmente coincidir

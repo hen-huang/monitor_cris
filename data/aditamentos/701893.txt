@@ -1,0 +1,531 @@
+ 
+ 
+ 
+ 
+ 
+ 
+      
+ 
+QUARTO ADITAMENTO AO TERMO DE SECURITIZAÇÃO DE CRÉDITOS IMOBILIÁRIOS DE  
+CERTIFICADOS DE RECEBÍVEIS IMOBILIÁRIOS DA 67ª EMISSÃO, EM SÉRIE ÚNICA, DA 
+ 
+ 
+ 
+VERT COMPANHIA SECURITIZADORA 
+Companhia Aberta – CVM nº 23.990 
+CNPJ nº 25.005.683/0001-09 
+ 
+ 
+LASTREADOS EM CRÉDITOS IMOBILIÁRIOS DEVIDOS PELA 
+ 
+ 
+Martini Meat S/A Armazéns Gerais 
+ 
+ 
+ 
+ 
+04 de junho de 2024 
+ 
+DocuSign Envelope ID: A46283E8-3F1E-464D-ACE1-482692957A42
+
+ 
+ 
+QUARTO ADITAMENTO AO TERMO DE SECURITIZAÇÃO DE CRÉDITOS IMOBILIÁRIOS DE CERTIFICADOS 
+DE RECEBÍVEIS IMOBILIÁRIOS DA 67ª EMISSÃO, EM SÉRIE ÚNICA, DA VERT COMPANHIA 
+SECURITIZADORA – MARTINI MEAT S/A ARMAZÉNS GERAIS 
+Pelo presente instrumento particular, e na melhor forma de direito, as partes: 
+(1) 
+VERT COMPANHIA SECURITIZADORA, sociedade por ações, com registro de emissor de valores 
+mobiliários perante a Comissão de Valores Mobiliários (“CVM”) sob o nº 23.990, com sede na cidade de São 
+Paulo, Estado de São Paulo, na Rua Cardeal Arcoverde, 2365, 11º andar, Bairro Pinheiros, CEP 05407-003, 
+inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda (“CNPJ/MF”) sob o nº 
+25.005.683/0001-09, neste ato representada na forma de seu Estatuto Social (“Emissora” ou 
+“Securitizadora”); 
+e, na qualidade de agente fiduciário nomeado artigo 25, da Medida Provisória nº 1.103, de 15 de março de 2022 
+(“MP 1.103”): 
+(2) 
+VÓRTX DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA., instituição financeira, com sede 
+na cidade de São Paulo, Estado de São Paulo, na Rua Gilberto Sabino, nº 215, 4º andar, Pinheiros, CEP 
+05425-020, inscrita no CNPJ/MF sob o nº 22.610.500/0001-88, neste ato representada na forma de seu 
+Contrato Social (“Agente Fiduciário” e, quando em conjunto com a Emissora, “Partes”); 
+(sendo a Securitizadora e o Agente Fiduciário denominados, conjuntamente, como “Partes” ou, 
+individualmente, como “Parte”) 
+CONSIDERANDO QUE: 
+(A) 
+as Partes celebraram, em 17 de junho de 2022, o “Termo de Securitização de Créditos Imobiliários de 
+Certificados de Recebíveis Imobiliários da 67ª Emissão, em Série Única, da VERT Companhia 
+Securitizadora – Martini Meat S/A Armazéns Gerais” (“Termo de Securitização”), por meio do qual a 
+Emissora vinculou os Créditos Imobiliários (conforme definidos no Termo de Securitização) aos Certificados 
+de Recebíveis Imobiliários de sua 67ª (septuagésima sétima) emissão (“CRI”);  
+(B) 
+as Partes celebraram em 24 de junho de 2022, o “Primeiro Aditamento ao Termo de Securitização de 
+Créditos Imobiliários de Certificados de Recebíveis Imobiliários da 67ª Emissão, em Série Única, da VERT 
+Companhia Securitizadora – Martini Meat S/A Armazéns Gerais” (“Primeiro Aditamento”);  
+(C) 
+as Partes celebraram em 27 de junho de 2022, o “Segundo Aditamento ao Termo de Securitização de 
+Créditos Imobiliários de Certificados de Recebíveis Imobiliários da 67ª Emissão, em Série Única, da VERT 
+Companhia Securitizadora – Martini Meat S/A Armazéns Gerais” (“Segundo Aditamento”);  
+(D) 
+em 01 de junho de 2023, a DMX LOGISTICA LTDA., sociedade empresária limitada, inscrita no CNPJ/MF 
+sob o nº 10.651.736/0001-83, registrada na Junta Comercial do Estado de Santa Catarina (“JUCESC”), sob 
+o NIRE nº 42.204.258.868, com sede na Cidade de Itajaí, Estado de Santa Catarina, na Rodovia Antonio 
+Heil, nº 2450, Área B, Sala 1 A, Bairro Itaipava, CEP 88316-000 (“Sociedade”) foi incorporada pela 
+MARTINI MEAT S/A ARMAZÉNS GERAIS, sociedade por ações sem registro de companhia aberta perante 
+a CVM, com sede na cidade de Paranaguá, estado do Paraná, Rodovia BR 277, s/n, km 6, CEP 83.203-
+540, inscrita no CNPJ/MF sob o nº 75.294.801/0001-06, com seus atos constitutivos arquivados na Junta 
+Comercial do Estado do Paraná (“JUCEPAR”) sob o NIRE 41.300.049.653 (“Devedora”), através da 18ª 
+Alteração do Contrato Social da Sociedade (“Incorporação”);  
+(E) 
+na forma do disposto no art. 227 da Lei nº 6.404/76 (conforme definida no Termo de Securitização), em 
+razão da Incorporação da Sociedade pela Devedora, deu-se a extinção da Sociedade, de pleno direito, 
+sendo a mesma sucedida pela Devedora, a título universal em todos os seus direitos e obrigações;  
+DocuSign Envelope ID: A46283E8-3F1E-464D-ACE1-482692957A42
+
+ 
+ 
+(F) 
+em 19 de janeiro de 2024, foi celebrada Assembleia Especial de Investidores dos CRI, na qual foi deliberada, 
+dentre outras, (i) a repactuação de determinados termos e condições das Debêntures e, consequentemente 
+dos CRI, no que tange a (a) alteração do prazo das Debêntures e, consequentemente dos CRI, para 10 
+(dez) anos, a contar da respectiva Data de Repactuação (sendo a “Data de Repactuação”, indistintamente, 
+18 de março de 2024 para as Debêntures e 20 de março de 2024 para os CRI); (b) inclusão da atualização 
+monetária e da remuneração das Debêntures e, consequentemente dos CRI, para prever (i) atualização 
+monetária das Debêntures e, consequentemente dos CRI, pela variação acumulada positiva do Índice 
+Nacional de Preços ao Consumidor Amplo (“IPCA”), que será (ii) acrescida de uma sobretaxa de 9,30% 
+(nove inteiro e trinta centésimos por cento), conforme fórmula a ser incluída nos aditamentos aos 
+Documentos da Operação; (c) inclusão de período de carência para pagamento da Amortização 
+Programada das Debêntures e, consequentemente dos CRI, o qual será equivalente ao período de 24 (vinte 
+e quatro) meses (inclusive) contados da respectiva Data de Repactuação, conforme tabela de pagamentos 
+prevista abaixo; (d) inclusão de previsão de Amortização Extraordinária Mensal das Debêntures e, 
+consequentemente, dos CRI; (e) alteração do prêmio do Resgate Antecipado Facultativo Total das 
+Debêntures e, consequentemente dos CRI, correspondente a 0,50% (cinquenta centésimos por cento), 
+multiplicados pelo prazo médio remanescente das Debêntures, conforme fórmula prevista abaixo; (f) 
+alteração do Valor Mínimo do Fundo de Reserva das Debêntures e, consequentemente dos CRI, passando 
+a considerar o montante equivalente à projeção das 3 (três) parcelas imediatamente subsequentes ao 24º 
+(vigésimo quarto) mês contado da respectiva Data de Repactuação (exclusive), e, após o 24º (vigésimo 
+quarto) mês contado da respectiva Data de Repactuação (exclusive), considerar sempre as próximas 3 
+(três) parcelas, de Amortização Programada e da Remuneração das Debêntures e, consequentemente dos 
+CRI, independentemente do respectivo período de carência para pagamento de principal; (g) alteração do 
+Fluxo Mínimo Mensal das Debêntures e, consequentemente dos CRI, de acordo com o fluxo de recursos 
+transitado na Conta do Patrimônio Separado, nas contas vinculadas decorrente dos direitos cedidos 
+fiduciariamente, que passará a considerar (i) 125% (cento e vinte e cinco por cento) da soma do valor da 
+Amortização Programada e da Remuneração das Debêntures, conforme aplicável, no caso de recebíveis 
+de locação de imóveis; (ii) e 170% (cento e setenta por cento) da soma do valor da Amortização Programada 
+e da Remuneração das Debêntures, conforme aplicável, no caso de recebíveis de prestação de serviços; e 
+(h) alteração do somatório do valor de mercado dos imóveis objeto de cada um dos Contratos de Alienação 
+Fiduciária de Imóveis formalizado no âmbito da Emissão, conforme estipulado no laudo de avaliação 
+indicado no Anexo I de cada um dos Contratos de Alienação Fiduciária de Imóveis, que deverá sempre 
+corresponder a, no mínimo, 1,4 (um inteiro e quatro décimos) do saldo devedor dos CRI, calculado 
+mensalmente e com base no menor valor entre laudo atualizado e laudo inicial da operação, sendo certo 
+que a atualização do laudo deverá ocorrer anualmente; e (ii) a autorização para que a Emissora, em 
+conjunto com o Agente Fiduciário, realizem todos os atos necessários para implementação das deliberações 
+da assembleia, incluindo, mas não se limitando, a celebração dos aditamentos necessários aos 
+Documentos da Operação, tanto no âmbito das Debêntures quanto dos CRI (“Repactuação” e “AGT”, 
+respectivamente);  
+(G) 
+em razão da Incorporação e da Repactuação, as Partes celebraram em 19 de março de 2024, o “Terceiro 
+Aditamento ao Termo de Securitização de Créditos Imobiliários de Certificados de Recebíveis Imobiliários 
+da 67ª Emissão, em Série Única, da VERT Companhia Securitizadora – Martini Meat S/A Armazéns Gerais” 
+(“Terceiro Aditamento”);  
+(H) 
+em 10 de junho de 2024, foi realizada a Assembleia Especial de Investidores dos CRI, reaberta em 17 de 
+junho de 2024, na qual foi deliberada, dentre outras, (i) a não declaração do Vencimento Antecipado Não 
+Automático, nos termos da cláusula 4.23.9 e item (z) da cláusula 4.24.5 da Escritura de Emissão de 
+Debêntures; (ii) alteração da previsão do “Fluxo Mínimo Mensal”, para estabelecer o período de apuração 
+do Fluxo Mínimo Mensal como o intervalo que se inicia no dia imediatamente posterior à última data 
+pagamento de parcela mensal e vai até a Data de Verificação (inclusive); (iii) a alteração dos períodos de 
+DocuSign Envelope ID: A46283E8-3F1E-464D-ACE1-482692957A42
+
+ 
+ 
+referência da Amortização Programada e da Remuneração, utilizada na apuração do Fluxo Mínimo Mensal, 
+com a inclusão do conceito de “PMT Apuração”, (iv) a liberação de parte dos Direitos Creditórios, objeto da 
+Cessão Fiduciária, para adequação ao volume do Fluxo Mínimo Mensal, após a Data de Repactuação; e (v) 
+a renovação da tolerância ao descumprimento do Fluxo Mínimo a cada eventual deliberação da Assembleia 
+Especial de Investidores dos CRI, (“AGT Cessão Fiduciária”); e  
+(I) 
+As Partes desejam, portanto, retificar o Terceiro Aditamento, em razão da necessidade de adequação do 
+item “(c)” do Considerando (F) acima, o qual ficou divergente do acordado na Repactuação, de modo a 
+refletir corretamente o período de carência para pagamento da Amortização Programada das Debêntures 
+e, consequentemente dos CRI, o qual será equivalente ao período de 24 (vinte e quatro) meses (inclusive) 
+contados da respectiva Data de Repactuação, com efetiva amortização a partir do 25º (vigésimo quinto) 
+após a Data de Repactuação, bem como incluir as deliberações celebradas na AGT Cessão Fiduciária. 
+Vêm, por este, e na melhor forma de direito, celebrar o presente “Quarto Aditamento ao Termo de 
+Securitização de Créditos Imobiliários de Certificados de Recebíveis Imobiliários da 67ª Emissão, em Série 
+Única, da VERT Companhia Securitizadora – Martini Meat S/A Armazéns Gerais” (“Quarto Aditamento”). 
+1 
+ALTERAÇÕES 
+1.1 
+Desejam as Partes alterar a Cláusula da 5.4 do Termo de Securitização para correção de erro formal, 
+considerando o disposto no AGT Repactuação, bem como a cláusula e 7.5  em razão da alteração dos 
+períodos de referência da Amortização Programada e da Remuneração, utilizada na apuração do Fluxo 
+Mínimo Mensal, com a inclusão do conceito de “PMT Apuração”, conforme deliberado na AGT Cessão 
+Fiduciária as quais passarão a vigorar nos seguintes termos:  
+“5.4. Amortização Programada. Sem prejuízo dos pagamentos em decorrência das hipóteses de vencimento 
+antecipado das Debêntures e/ou resgate antecipado dos CRI, nos termos da Escritura de Emissão de 
+Debêntures e deste Termo de Securitização, o Valor Nominal Unitário Atualizado foi amortizado 
+mensalmente entre o 13º (décimo terceiro) mês até o 21º (vigésimo primeiro) mês, sendo certo o Valor 
+Nominal Unitário Atualizado será amortizado mensalmente a partir do 25º (vigésimo quinto) mês (inclusive), 
+contado da Data de Repactuação, conforme previsto no Anexo II deste Termo de Securitização, a ser 
+calculada nos termos da fórmula abaixo (“Amortização Programada”): 
+Aai = VNa x Tai 
+onde: 
+Aai = Valor unitário da i-ésima parcela de Amortização, calculado com 8 (oito) casas decimais, sem 
+arredondamento; 
+VNa = Valor Nominal Unitário Atualizado; e 
+Tai = Taxa da i-ésima parcela do Valor Nominal Unitário Atualizado, informado com 4 (quatro) casas 
+decimais, conforme os percentuais informados nos termos estabelecidos no Anexo II a este Termo” 
+ 
+“7.5 Cessão Fiduciária: a Cessão Fiduciária outorgada pela Devedora, nos termos do Contrato de Cessão 
+Fiduciária, em garantia do fiel, pontual e integral adimplemento das Obrigações Garantidas. 
+7.5.1 Até o integral, fiel e pontual cumprimento de todas as Obrigações Garantidas, a Securitizadora dos 
+CRI verificará, mensalmente, no 3º (terceiro) Dia Útil imediatamente anterior a cada data de pagamento das 
+amortizações programadas e/ou da remuneração das Debêntures, conforme aplicável (“Data de 
+Verificação”) o fluxo de recursos transitado na Conta do Patrimônio Separado, nas contas vinculadas 
+decorrente dos direitos cedidos fiduciariamente. Em toda Data de Verificação, mencionado fluxo mensal 
+DocuSign Envelope ID: A46283E8-3F1E-464D-ACE1-482692957A42
+
+ 
+ 
+deverá ser equivalente a, no mínimo, 100% (cem por cento) da soma do valor da Amortização Programada 
+e da Remuneração das Debêntures em determinados meses (“PMT Apuração”), conforme a fórmula abaixo:  
+Fluxo Mínimo Mensal = valor decorrente do fluxo de pagamento dos Créditos Cedidos Fiduciariamente no 
+Período de Verificação (conforme abaixo definido) * Fator de Ponderação Créditos Cedidos 
+Fiduciariamente, sendo que: 
+a) Fator de Ponderação dos Créditos Cedidos Fiduciariamente no caso de recebíveis de locação de imóveis 
+será correspondente a 80,00% (oitenta por cento);  
+b) Fator de Ponderação dos Créditos Cedidos Fiduciariamente no caso de recebíveis de prestação de 
+serviços será correspondente a 58,82% (cinquenta e oito inteiros e oitenta e dois centésimos por cento). A 
+Securitizadora checará no mês a identificação do fluxo que se enquadra como locação de imóveis. O fluxo 
+que a Debenturista não identificar como locação de imóveis será presumido como sendo de prestação de 
+serviços; e 
+c) Período de Verificação é o intervalo que se inicia no dia imediatamente posterior à última data pagamento 
+de parcela mensal e vai até a Data de Verificação (inclusive). 
+d) Para cálculo do Fluxo Mínimo Mensal, a PMT Apuração observará os seguintes parâmetros: 
+(1) desde 10 de junho de 2024, até o 25º (vigésimo quinto) mês (inclusive), contado da Data 
+de Repactuação, o Fluxo Mínimo Mensal será calculado com base no valor da Amortização 
+Programada e da Remuneração a ser pago na 25ª (vigésima quinta) parcela contado da Data 
+de Repactuação. 
+(2) A partir do 26º (vigésimo sexto) mês (inclusive), contado da Data de Repactuação, o Fluxo 
+Mínimo Mensal será calculado com base no valor da Amortização Programada e da 
+Remuneração pago pela Devedora no mês imediatamente anterior. 
+e) Os valores oriundos dos Direitos Creditórios serão retidos na Conta Vinculada até que atinjam o valor do 
+Fluxo Mínimo Mensal para um determinado Período de Verificação. Após a retenção dos valores 
+equivalentes ao Fluxo Mínimo Mensal, exceto nas hipóteses previstas na Cláusula 3.5 abaixo, todos os 
+recursos excedentes serão imediatamente liberados para a Conta de Livre Movimentação Martini. 
+7.5.2 Caso, em qualquer Data de Verificação, não tenha sido verificado o atendimento ao Fluxo Mínimo 
+Mensal, ocorrerá a retenção dos valores que vierem a ser depositados na Conta do Patrimônio Separado 
+e/ou nas Contas Vinculadas e a partir de então e a Securitizadora deverá, na data de verificação do não 
+atendimento do Fluxo Mínimo Mensal, enviar comunicação à Devedora para que, com recursos próprios, 
+depositem na Conta do Patrimônio Separado, (i) os recursos financeiros que se façam necessários para o 
+restabelecimento do Fluxo Mínimo Mensal; ou (ii) montante equivalente a 100% (cem por cento) da parcela 
+vincenda de Amortização Programada e Remuneração, conforme aplicável, no mês em questão, sendo 
+certo que o depósito dos valores mencionados no item (i) ou o depósito dos valores mencionados no item 
+(ii) deverão ocorrer em até 10 (dez) Dias Úteis da notificação da Securitizadora solicitando tais providências. 
+Após tal depósito (i) a verificação mencionada no item 7.5.1 será interrompida, referente ao determinado 
+mês em questão, e (ii) os recursos que estiverem e que venham a ser depositados nas Contas Vinculadas 
+posteriormente deverão ser liberados diariamente à Devedora em suas respectivas contas de livre 
+movimentação. 
+7.5.3 Uma vez realizado qualquer dos aportes nos termos acima estabelecidos, a Securitizadora deverá 
+DocuSign Envelope ID: A46283E8-3F1E-464D-ACE1-482692957A42
+
+ 
+ 
+liberar à Devedora, em suas respectivas contas de livre movimentação, eventual Excedente que tenha sido 
+retido nas Contas Vinculadas e/ou na Conta do Patrimônio Separado na Data de Verificação. 
+7.5.4 Por outro lado, caso o aporte necessário não ocorra dentro do prazo previsto acima, eventual 
+Excedente que tenha sido retido nas Contas Vinculadas e na Conta do Patrimônio Separado seguirá retido 
+e será convocada Assembleia Especial de Investidores diante da configuração de Hipótese de Vencimento 
+Antecipado Não Automático, nos termos da Escritura de Emissão de Debêntures.” 
+1.2 
+Em virtude da correção de erro formal em relação ao valor do crédito imobiliário, a descrição do título e o 
+valor principal, indicados pelos itens 5, 6 e 8.2, respectivamente, da CCI, resolvem as Partes alterar o Anexo 
+I do Termo de Securitização, o qual passará a vigorar nos termos do Anexo A ao presente Quarto 
+Aditamento, considerando que o valor anteriormente indicado como R$ 170.000.000,00 (cento e setenta 
+milhões de reais), passará a ser de R$ 190.000.000,00 (cento e noventa milhões de reais). Além disso, 
+consoante deliberado na AGT, o Valor Nominal Unitário Atualizado será amortizado mensalmente a partir 
+do 25º (vigésimo quinto) mês (inclusive) contados da Data de Repactuação, e não no 24º (vigésimo quarto) 
+mês, conforme indicado anteriormente no Anexo I,  
+2 
+DISPOSIÇÕES GERAIS 
+2.1 
+Ratificação: Todos os termos e condições do Termo de Securitização que não tenham sido expressamente 
+alterados pelo presente Quarto Aditamento são neste ato ratificados e permanecem em pleno vigor e efeito. 
+2.2 
+Definições: Os termos iniciados em maiúsculas que não estiverem expressamente definidos neste Quarto 
+Aditamento têm o significado a eles atribuídos ao Termo de Securitização. 
+2.3 
+Independência das Cláusulas: Caso qualquer das disposições deste Quarto Aditamento venha a ser 
+julgada ilegal, inválida ou ineficaz, prevalecerão todas as demais disposições não afetadas por tal 
+julgamento, comprometendo-se as Partes, em boa fé, a substituir a disposição afetada por outra que, na 
+medida do possível, produza o mesmo efeito. 
+2.4 
+Comunicações: Todas as comunicações entre a Emissora e o Agente Fiduciário serão consideradas válidas 
+a partir do seu recebimento nos endereços constantes abaixo, ou em outro que a Emissora e o Agente 
+Fiduciário venham a indicar, por escrito, durante a vigência do Termo de Securitização, conforme alterado 
+pelo presente Quarto Aditamento. 
+Para a Emissora 
+VERT COMPANHIA SECURITIZADORA 
+Rua Cardeal Arcoverde, 2365, 11º andar, Bairro Pinheiros CEP 05407-003– São Paulo – SP 
+At.: Carlos Martins / Gabriel Lopes Telefone: (11) 3385-1800 
+E-mail: gestao.corp@vert-capital.com 
+Para o Agente Fiduciário 
+VÓRTX DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. 
+Rua Gilberto Sabino, 215 - 4º Andar, Pinheiros CEP: 05425-020, São Paulo – SP 
+At: Eugênia Souza / Marcio Teixeira Telefone: (11) 3030-7177 
+E-mail: corporate@vortx.com.br; pu@vortx.com.br (para fins de precificação de ativos) 
+2.4.1 
+Consideração das Comunicações: As comunicações serão consideradas entregues quando 
+recebidas com “aviso de recebimento” expedido pela Empresa Brasileira de Correios e Telégrafos – 
+ECT, nos endereços mencionados neste Quarto Aditamento, bem como e-mail, as quais serão 
+consideradas recebidas na data de seu envio, desde que seu recebimento seja confirmado através 
+DocuSign Envelope ID: A46283E8-3F1E-464D-ACE1-482692957A42
+
+ 
+ 
+de indicativo (recibo emitido pela máquina utilizada pelo remetente). A mudança de qualquer dos 
+endereços acima deverá ser comunicada à outra Parte por aquela que tiver seu endereço alterado, 
+sob pena de se considerar realizada a intimação não realizada por mudança de endereço que não 
+tenha sido comunicada. 
+2.5 
+Título Executivo Extrajudicial: O presente Quarto Aditamento constitui título executivo extrajudicial nos 
+termos dos incisos II e III do artigo 784 da Lei nº 13.105, de 16 de março de 2015, reconhecendo as Partes 
+desde já que, independentemente de quaisquer outras medidas cabíveis, as obrigações assumidas nos 
+termos deste Quarto Aditamento e do Termo de Securitização comportam execução específica e se 
+submetem às disposições dos artigos 497 e seguintes do Código de Processo Civil, sem prejuízo do direito 
+de declarar o vencimento antecipado dos CRI, nos termos do Termo de Securitização. 
+2.6 
+Irrevogabilidade: Este Quarto Aditamento é firmado em caráter irrevogável e irretratável, obrigando as 
+Partes por si e seus sucessores. 
+2.7 
+Invalidade: Caso qualquer das disposições ora aprovadas venha a ser julgada ilegal, inválida ou ineficaz, 
+prevalecerão todas as demais disposições não afetadas por tal julgamento, comprometendo-se as Partes, 
+em boa-fé, a substituírem as disposições afetadas por outra que, na medida do possível, produza o mesmo 
+efeito. 
+2.8 
+Lei Aplicável: Este Quarto Aditamento é regido pelas Leis da República Federativa do Brasil. 
+2.9 
+Foro: A Emissora e o Agente Fiduciário elegem o Foro da Comarca de São Paulo, Estado de São Paulo, 
+como o único competente para dirimir todo litígio ou controvérsia originária ou decorrente do Termo de 
+Securitização, conforme alterado pelo presente Quarto Aditamento, com renúncia a qualquer outro, por mais 
+especial que seja. 
+2.10 
+Assinatura Digital. As Partes concordam que o presente instrumento, bem como os demais documentos 
+correlatos poderão ser assinados digitalmente, nos termos da Lei 13.874, de 20 de setembro de 2019 (“Lei 
+13.874/19”), bem como da Medida Provisória 2.200-2 de 24 de agosto de 2001 (“MP 2.200-2”), do 
+Decreto 10.278, de 18 de março de 2020 (“Decreto 10.278/20”), e, ainda, no Enunciado nº 297 do Conselho 
+Nacional de Justiça. Para este fim, serão utilizados os serviços disponíveis no mercado e amplamente 
+utilizados que possibilitam a segurança, validade jurídica, autenticidade, integridade e validade da assinatura 
+eletrônica por meio de sistemas de certificação digital nos padrões ICP-Brasil capazes de validar a autoria, 
+bem como de traçar a “trilha de auditoria digital” (cadeia de custódia) do documento, a fim de verificar sua 
+integridade e autenticidade. Dessa forma, a assinatura física de documentos, bem como a existência física 
+(impressa), de tais documentos não serão exigidas para fins de cumprimento de obrigações previstas neste 
+instrumento, exceto se outra forma for exigida pelo cartório e demais órgãos competentes, hipótese em que 
+as Partes se comprometem a atender eventuais solicitações no prazo de 5 (cinco) Dias Úteis, a contar da data 
+da exigência. Em vista das questões relativas à formalização eletrônica deste instrumento, as Partes 
+reconhecem e concordam que, independentemente da data de conclusão das assinaturas eletrônicas, os 
+efeitos do presente instrumento retroagem à data abaixo descrita. 
+O presente Quarto Aditamento é firmado em formato digital, na presença de 2 (duas) testemunhas. 
+ 
+São Paulo, 04 de julho de 2024. 
+ 
+(Restante da página deixado intencionalmente em branco.) 
+DocuSign Envelope ID: A46283E8-3F1E-464D-ACE1-482692957A42
+
+ 
+ 
+(Página de assinaturas do “Quarto Aditamento ao Termo de Securitização de Créditos Imobiliários da 67ª 
+Emissão, em Série Única, de Certificados de Recebíveis Imobiliários da VERT Companhia Securitizadora – 
+Martini Meat S/A Armazéns Gerais” celebrado em 04 de julho de 2024) 
+ 
+ 
+VERT COMPANHIA SECURITIZADORA 
+Emissora 
+ 
+ 
+ 
+ 
+ 
+Nome:  
+CPF:  
+ 
+ 
+ 
+ 
+VÓRTX DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA. 
+Agente Fiduciário 
+ 
+ 
+ 
+ 
+ 
+Nome:  
+CPF:  
+Nome:  
+CPF:  
+ 
+ 
+ 
+ 
+ 
+ 
+TESTEMUNHAS: 
+ 
+ 
+ 
+ 
+ 
+ 
+Nome:  
+Nome:  
+CPF:  
+RG:  
+CPF:  
+RG:  
+ 
+ 
+ 
+DocuSign Envelope ID: A46283E8-3F1E-464D-ACE1-482692957A42
+Caio Luiz Cortez Silva
+44347307896
+387657733
+Giulia Paes Ferreira
+43018834879
+383512372
+
+ 
+Anexo A ao “Quarto Aditamento ao Termo de Securitização de Créditos Imobiliários de Certificados de 
+Recebíveis Imobiliários da 67ª Emissão, em Série Única, da VERT Companhia Securitizadora – Martini Meat S/A 
+Armazéns Gerais” 
+ 
+CÉDULA DE CRÉDITO IMOBILIÁRIO 
+LOCAL E DATA DE EMISSÃO:  
+São Paulo, 06 de junho de 2022  
+SÉRIE 
+ÚNICA 
+NÚMERO 
+001 
+TIPO DE CCI 
+INTEGRAL 
+1. EMISSOR 
+VERT COMPANHIA SECURITIZADORA, sociedade por ações, com registro de emissor de valores mobiliários 
+perante a Comissão de Valores Mobiliários (“CVM”) sob o nº 23.990, com sede na cidade de São Paulo, Estado 
+de São Paulo, na Rua Cardeal Arcoverde, 2365, 11º andar, Bairro Pinheiros, CEP 05407-003, inscrita no Cadastro 
+Nacional da Pessoa Jurídica do Ministério da Fazenda (“CNPJ/MF”) sob o nº 25.005.683/0001-09;  
+ 
+2. INSTITUIÇÃO CUSTODIANTE 
+OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., sociedade anônima com 
+filial situada na Cidade São Paulo, Estado de São Paulo, na Rua Joaquim Floriano, nº 1052, sala 132, Itaim Bibi, 
+CEP 04.534-004, inscrita no CNPJ/MF sob o nº 36.113.876/0004-34; 
+3. DEVEDORA 
+MARTINI MEAT S/A ARMAZÉNS GERAIS., sociedade por ações sem registro de companhia aberta perante a 
+CVM, com sede na cidade de Paranaguá, estado de Paraná, Rodovia BR 277, s/n, km 6, CEP 83.203-540, inscrita 
+no CNPJ/MF sob o nº 75.294.801/0001-06, com seus atos constitutivos arquivados na Junta Comercial do Estado 
+do Paraná (“JUCEPAR”) sob o NIRE 41300049653; 
+ 
+4. GARANTIAS – Fiança e Cessão Fiduciária; 
+5. VALOR DO CRÉDITO IMOBILIÁRIO: R$190.000.000,00 (cento e noventa milhões de reais), na Data de 
+Emissão.  
+6. DESCRIÇÃO DO TÍTULO: A “Escritura Particular da 1ª (primeira) Emissão de Debêntures Simples, Não 
+Conversíveis em Ações, em Série Única, da Espécie com Garantia Real, com Garantia Adicional Fidejussória, para 
+Colocação Privada, Martini Meat S/A Armazéns Gerais”, celebrada nesta data entre a Devedora, a Emissora e o 
+Fiador, conforme definido em referido instrumento, por meio da qual a Devedora emitiu 190.000 (cento e noventa 
+mil) debêntures (“Debêntures”), no valor nominal unitário de R$ 1.000,00 (um mil reais), totalizando o valor de 
+R$190.000.000,00 (cento e noventa milhões de reais). 
+ 
+7. IDENTIFICAÇÃO DO EMPREENDIMENTO ALVO: Conforme descrito na Tabela 1 do Anexo II. 
+8. CONDIÇÕES DE EMISSÃO 
+8.1 PRAZO EM DIAS CORRIDOS E DATA DE 
+VENCIMENTO FINAL 
+4.294 (quatro mil, duzentos e noventa e quatro) dias, 
+vencendo-se em 20 de março de 2034; 
+8.2 VALOR PRINCIPAL 
+R$190.000.000,00 (cento e noventa milhões de reais), na Data 
+de Emissão; 
+8.3 ATUALIZAÇÃO MONETÁRIA 
+As Debêntures terão o Valor Nominal Unitário ou o saldo do 
+Valor Nominal Unitário, conforme o caso, atualizado 
+monetariamente 
+mensalmente 
+a 
+partir 
+da 
+Data 
+de 
+Repactuação, exclusive, até a integral liquidação das 
+Debêntures, inclusive, pela variação positiva do IPCA/IBGE, 
+calculada de forma pro rata temporis por Dias Úteis, sendo que 
+o produto da atualização monetária das Debêntures será 
+incorporado automaticamente ao Valor Nominal Unitário ou ao 
+saldo do Valor Nominal Unitário, conforme o caso (“Valor 
+Nominal Unitário Atualizado”), conforme fórmula previsto na 
+Escritura de Emissão de Debêntures, conforme aditada; 
+ 
+8.4 JUROS REMUNERATÓRIOS 
+Sobre o Valor Nominal Unitário das Debêntures incidirão juros 
+remuneratórios de (i) 4,00% (quatro por cento) ao ano, com 
+base em um ano de 252 (duzentos e cinquenta e dois) Dias 
+Úteis, calculados de forma exponencial e cumulativa pro rata 
+DocuSign Envelope ID: A46283E8-3F1E-464D-ACE1-482692957A42
+
+ 
+temporis por dias úteis decorridos desde a Data de Emissão 
+até a Data de Repactuação; e (ii) 9,30% (nove inteiros e trinta 
+centésimos por cento) ao ano, com base em um ano de 252 
+(duzentos e cinquenta e dois) Dias Úteis (“Sobretaxa” e, em 
+conjunto 
+com 
+a 
+Atualização 
+Monetária, 
+“Juros 
+Remuneratórios” ou “Remuneração”), calculados de forma 
+exponencial e cumulativa pro rata temporis por dias úteis 
+decorridos desde a Data de Repactuação até o seu 
+vencimento. A Remuneração é calculada de acordo com a 
+fórmula prevista na Escritura de Emissão de Debêntures, 
+conforme aditada; 
+ 
+8.5 PERIODICIDADE DE PARAGAMENTO DOS 
+JUROS REMUNERATÓRIOS 
+Pagamento mensal de Juros Remuneratórios, conforme 
+tabela abaixo; 
+8.6. PERIODICIDADE DE PARAGAMENTO DA 
+AMORTIZAÇÃO PROGRAMADA 
+Sem prejuízo dos pagamentos em decorrência das Hipóteses 
+de Vencimento Antecipado das Debêntures ou do Resgate 
+Antecipado Facultativo Total, nos termos da Escritura de 
+Emissão de Debêntures, conforme aditada, o Valor Nominal 
+Unitário Atualizado foi amortizado mensalmente entre o 13º 
+(décimo terceiro) mês até o 21º (vigésimo primeiro) mês, 
+sendo certo que após a Data de Repactuação, o Valor Nominal 
+Unitário Atualizado será amortizado mensalmente a partir do 
+25º (vigésimo quinto) mês (inclusive) contados da Data de 
+Repactuação, conforme previsto no Anexo I da Escritura de 
+Emissão de Debêntures, conforme aditada, a ser calculada 
+nos termos da fórmula descrita na Escritura de Emissão de 
+Debêntures, conforme aditada (“Amortização Programada”). 
+ 
+8.7. LOCAL DE PAGAMENTO 
+São Paulo, SP. 
+8.8. ENCARGOS 
+(i) 
+juros de mora de 1% (um por cento) ao mês; e 
+(ii) 
+multa não compensatória de 2% (dois por cento) sobre 
+a importância total devida.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DocuSign Envelope ID: A46283E8-3F1E-464D-ACE1-482692957A42

@@ -1,0 +1,3260 @@
+‘‘ 
+ 
+ 
+ 
+ 
+1 
+ 
+TERCEIRO ADITAMENTO AO TERMO DE SECURITIZAÇÃO DE DIREITOS 
+CREDITÓRIOS DO AGRONEGÓCIO 
+ 
+ 
+para emissão de 
+ 
+CERTIFICADOS DE RECEBÍVEIS DO AGRONEGÓCIO DAS 1ª (PRIMEIRA) E 2ª 
+(SEGUNDA) SÉRIES DA 378ª (TRECENTÉSIMA SEPTUAGÉSIMA OITAVA) EMISSÃO 
+DA  
+ 
+ 
+ 
+ 
+ 
+ 
+ECO SECURITIZADORA DE DIREITOS CREDITÓRIOS DO AGRONEGÓCIO S.A. 
+como Emissora 
+ 
+ 
+LASTREADOS EM DIREITOS CREDITÓRIOS DO AGRONEGÓCIO DEVIDOS PELA 
+INTEGRADA COOPERATIVA AGROINDUSTRIAL  
+ 
+ 
+OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. 
+como Agente Fiduciário 
+ 
+ 
+ 
+ 
+ 
+ 
+São Paulo, 20 de fevereiro de 2025 
+ 
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+2 
+ 
+TERCEIRO ADITAMENTO AO TERMO DE SECURITIZAÇÃO DE DIREITOS CREDITÓRIOS 
+DO AGRONEGÓCIO PARA EMISSÃO DE CERTIFICADOS DE RECEBÍVEIS DO 
+AGRONEGÓCIO DAS 1ª (PRIMEIRA) E 2ª (SEGUNDA) SÉRIES DA 378ª (TRECENTÉSIMA 
+SEPTUAGÉSIMA OITAVA) EMISSÃO DA ECO SECURITIZADORA DE DIREITOS 
+CREDITÓRIOS DO AGRONEGÓCIO S.A. LASTREADOS EM DIREITOS CREDITÓRIOS 
+DO AGRONEGÓCIO DEVIDOS PELA INTEGRADA COOPERATIVA AGROINDUSTRIAL 
+ 
+Pelo presente instrumento particular, as partes: 
+ 
+1. 
+ECO SECURITIZADORA DE DIREITOS CREDITÓRIOS DO AGRONEGÓCIO S.A., 
+sociedade por ações com registro de companhia securitizadora perante a CVM sob o 
+nº 310, com sede na cidade de São Paulo, Estado de São Paulo, na Avenida Pedroso 
+de Morais, 1553, 3º andar, conjunto 32, inscrita no Cadastro Nacional da Pessoa 
+Jurídica do Ministério da Fazenda (“CNPJ/MF”) sob nº 10.753.164/0001-43, neste ato 
+representada na forma de seu estatuto social (“Emissora” ou “Securitizadora” ou 
+“Credora”); e 
+ 
+2. 
+OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., 
+sociedade por ações, com filial na Cidade de São Paulo, Estado de São Paulo, na 
+Avenida das Nações Unidas, nº 12.901, 11º andar, conjuntos 1101 e 1102, Torre Norte, 
+Centro Empresarial Nações Unidas (CENU), Brooklin, CEP 04.578-910, inscrita no 
+CNPJ/MF sob o nº 36.113.876/0004-34, neste ato representada na forma de seu 
+estatuto social, na qualidade de agente fiduciário nomeado nos termos da Resolução 
+CVM nº 17, de 09 de fevereiro de 2021 (“Resolução CVM 17” e “Agente Fiduciário”, 
+respectivamente). 
+ 
+CONSIDERANDO QUE: 
+ 
+a) 
+em 02 de dezembro de 2024 foi realizada Reunião Extraordinária do Conselho de 
+Administração da INTEGRADA COOPERATIVA AGROINDUSTRIAL, sociedade 
+cooperativa com sede na Cidade de Londrina, Estado do Paraná, na Rua São 
+Jerônimo, 200, Centro, inscrita no CNPJ/MF sob o nº 00.993.264/0001-93 
+(“Devedora”), cuja ata foi devidamente arquivada na Junta Comercial do Paraná em 
+03 de dezembro de 2024, sob o nº 20248971948, que, dentre outras deliberações, 
+aprovou a captação de recursos por meio da emissão, em favor da Emissora, pela 
+Devedora, das CPR-Financeiras (abaixo definidas), que serviram como lastro para a 
+oferta pública de emissão de certificados de recebíveis do agronegócio, em 2 (duas) 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+3 
+ 
+séries, da 378ª (tricentésima septuagésima oitava) emissão da Emissora (“Emissão” e 
+“CRA”, respectivamente);  
+ 
+b) 
+em 22 de janeiro de 2025, a Devedora emitiu, em favor da Emissora, a “Cédula de 
+Produto Rural com Liquidação Financeira nº 001/2029 - INT” (“CPR-Financeira nº 
+001/2029 - INT”), e a “Cédula de Produto Rural com Liquidação Financeira nº 002/2029 
+- INT” (“CPR-Financeira nº 002/2029 - INT” e, em conjunto, com a CPR-Financeira nº 
+001/2029 - INT, as “CPR-Financeiras”), sendo certo que a CPR-Financeira nº 002/2029 
+- INT será aditada para que o seu valor nominal passe a refletir o montante dos CRA 
+alocados na segunda série dos CRA objeto da Oferta (conforme abaixo definido), de 
+acordo com o resultado do Procedimento de Bookbuilding (conforme abaixo definido); 
+ 
+c) 
+a emissão das CPR-Financeiras insere-se no contexto de uma operação de 
+securitização de recebíveis do agronegócio, cujos direitos creditórios do agronegócio, 
+decorrentes das CPR-Financeiras, são lastro dos certificados de recebíveis do 
+agronegócio da 378ª (tricentésima septuagésima oitava) emissão da Emissora, nos 
+termos do “Termo de Securitização de Direitos Creditórios do Agronegócio para 
+Emissão de Certificados de Recebíveis do Agronegócio, das 1ª (Primeira) e 2ª 
+(Segunda) Séries da 378ª Emissão da Eco Securitizadora de Direitos Creditórios do 
+Agronegócio S.A., Lastreados em Direitos Creditórios do Agronegócio devidos pela 
+Integrada Cooperativa Agroindustrial”, celebrado em 22 de janeiro de 2025, entre a 
+Emissora e o Agente Fiduciário (“Termo de Securitização”); 
+ 
+d) 
+as Partes celebraram, em 17 de fevereiro de 2025, o “Primeiro Aditamento ao Termo 
+de Securitização de Direitos Creditórios do Agronegócio para Emissão de Certificados 
+de Recebíveis do Agronegócio, das 1ª (Primeira) e 2ª (Segunda) Séries da 378ª 
+Emissão da Eco Securitizadora de Direitos Creditórios do Agronegócio S.A., 
+Lastreados em Direitos Creditórios do Agronegócio devidos pela Integrada 
+Cooperativa Agroindustrial” (“Primeiro Aditamento ao Termo de Securitização”), de 
+modo a alterar determinadas disposições do Termo de Securitização, de modo a refletir 
+inclusões realizadas aos Eventos de Vencimento Antecipado Não-Automático das 
+CPR-Financeiras; 
+ 
+e) 
+as Partes celebraram, em 19 de fevereiro de 2025, o “Segundo Aditamento ao Termo 
+de Securitização de Direitos Creditórios do Agronegócio para Emissão de Certificados 
+de Recebíveis do Agronegócio, das 1ª (Primeira) e 2ª (Segunda) Séries da 378ª 
+Emissão da Eco Securitizadora de Direitos Creditórios do Agronegócio S.A., 
+Lastreados em Direitos Creditórios do Agronegócio devidos pela Integrada 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+4 
+ 
+Cooperativa Agroindustrial” (“Segundo Aditamento ao Termo de Securitização”) para, 
+dentre outros, e de acordo com os termos previstos na Cláusula 5.12 do Termo de 
+Securitização e nos termos do artigo 62 da Resolução CVM 160, incluir o resultado do 
+Procedimento de Bookbuilding, que foi concluído em 18 de fevereiro de 2025; 
+ 
+f) 
+as Partes desejam, em comum acordo, alterar determinadas disposições do Termo de 
+Securitização, indicar de maneira expressa a quantidade de CRA alocada em cada 
+série e seu respectivo valor; 
+ 
+g) 
+é dispensada a necessidade de convocação de Assembleia de Titulares de CRA para 
+a realização das alterações referidas acima, tendo em vista que os CRA ainda não 
+foram integralizados e por não se tratar de uma alteração em qualquer condição ou 
+termo da Emissão. 
+ 
+Resolvem, as Partes, por meio deste “Terceiro Aditamento ao Termo de Securitização de 
+Direitos Creditórios do Agronegócio para Emissão de Certificados de Recebíveis do 
+Agronegócio, das 1ª (Primeira) e 2ª (Segunda) Séries da 378ª Emissão da Eco Securitizadora 
+de Direitos Creditórios do Agronegócio S.A., Lastreados em Direitos Creditórios do 
+Agronegócio devidos pela Integrada Cooperativa Agroindustrial” (“Aditamento”) e na melhor 
+forma de direito, aditar o Termo de Securitização, em observância às seguintes cláusulas e 
+condições: 
+ 
+1. 
+DEFINIÇÕES 
+ 
+1.1. 
+Exceto se expressamente indicado: (i) palavras e expressões em maiúsculas, não 
+definidas neste Aditamento, terão o significado previsto no Termo de Securitização; e (ii) o 
+masculino incluirá o feminino e o singular incluirá o plural. Todas as referências contidas 
+neste Aditamento a quaisquer outros contratos ou documentos significam uma referência a 
+tais contratos ou documentos da maneira que se encontrem em vigor, conforme aditados 
+e/ou, de qualquer forma, modificado. 
+ 
+2. 
+ALTERAÇÕES  
+ 
+2.1. 
+As Partes resolvem incluir e alterar as seguintes definições na Cláusula de definições 
+do Termo de Securitização, a qual passará a contar com as seguintes novas redações:  
+ 
+ 
+“Terceiro Aditamento ao 
+Termo de Securitização” 
+significa o “Terceiro Aditamento ao Termo de Securitização 
+de Direitos Creditórios do Agronegócio para Emissão de 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+5 
+ 
+Certificados de Recebíveis do Agronegócio, das 1ª 
+(Primeira) e 2ª (Segunda) Séries da 378ª Emissão da Eco 
+Securitizadora de Direitos Creditórios do Agronegócio S.A., 
+Lastreados em Direitos Creditórios do Agronegócio devidos 
+pela Integrada Cooperativa Agroindustrial”, celebrado em 
+20 de fevereiro de 2025, entre a Emissora e o Agente 
+Fiduciário. 
+ 
+“Valor Total da Emissão” 
+significa o valor total da Emissão, equivalente a 
+R$ 450.000.000,00 (quatrocentos e cinquenta milhões de 
+reais), sendo (i) R$150.000.000,00 (cento e cinquenta 
+milhões de reais) correspondentes aos CRA Primeira 
+Série; e (ii) R$300.000.000,00 (trezentos milhões de reais) 
+correspondentes aos CRA Segunda Série. 
+ 
+2.2. As Partes resolvem alterar a Cláusula 4.2 do Termo de Securitização, a qual passará a 
+contar com a seguinte redação: 
+ 
+4.2. 
+O valor total dos Direitos Creditórios do Agronegócio vinculados à presente 
+Emissão é de R$ 450.000.000,00 (quatrocentos e cinquenta milhões de reais), conforme 
+definido no Procedimento de Bookbuilding, sendo (i) R$150.000.000,00 (cento e 
+cinquenta milhões de reais) correspondentes aos CRA Primeira Série; e (ii) 
+R$300.000.000,00 (trezentos milhões de reais) correspondentes aos CRA Segunda 
+Série.  
+ 
+2.3. As Partes resolvem alterar a Cláusula 5.1, subitens (ii), (iii) e (v) do Termo de 
+Securitização, as quais passarão a contar com a seguinte redação: 
+ 
+“5.1. Os CRA apresentam as seguintes características:  
+ 
+(...) 
+ 
+(ii) 
+Séries: A Emissão será composta por 2 (duas) séries.  
+ 
+(iii) 
+Quantidade de CRA: A Emissão compreenderá 450.000.000 (quatrocentos e 
+cinquenta mil) CRA, sendo (i) 150.000 (cento e cinquenta mil) CRA Primeira Série; e (ii) 
+R$300.000 (trezentos mil) CRA Segunda Série. 
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+6 
+ 
+(...) 
+ 
+(v) 
+Valor Total da Emissão: O Valor Total da Emissão é de R$ 450.000.000,00 
+(quatrocentos e cinquenta milhões de reais), sendo (i) R$150.000.000,00 (cento e 
+cinquenta milhões de reais) correspondentes aos CRA Primeira Série; e (ii) 
+R$300.000.000,00 (trezentos milhões de reais) correspondentes aos CRA Segunda 
+Série.” 
+ 
+2.4. As Partes resolvem, ainda, alterar o Anexo IV ao Termo de Securitização, o qual passará 
+a ser aquele transcrito no Anexo IV ao Anexo A ao presente Aditamento.  
+ 
+3. RATIFICAÇÕES 
+ 
+3.1. Ficam ratificadas, nos termos em que se encontram redigidas, todas as demais cláusulas, 
+itens, características e condições constantes dos CRA, conforme previstas no Termo de 
+Securitização e eventualmente não expressamente alteradas por este Aditamento, sendo 
+transcrita no Anexo A ao presente Aditamento a versão consolidada do Termo de 
+Securitização, refletindo as alterações objeto deste Aditamento. 
+ 
+3.2. A Emissora e o Agente Fiduciário ratificam e renovam, neste ato, as respectivas 
+declarações que prestaram no Termo de Securitização, as quais permanecem verdadeiras, 
+corretas e plenamente válidas. 
+ 
+4. DISPOSIÇÕES GERAIS 
+ 
+4.1. Na hipótese de qualquer disposição do presente Aditamento ser julgada ilegal, ineficaz 
+ou inválida, prevalecerão as demais disposições não afetadas por tal julgamento, 
+comprometendo-se a Securitizadora e o Agente Fiduciário a substituir a disposição afetada 
+por outra que, na medida do possível, produza efeitos semelhantes, conforme orientação dos 
+Titulares de CRA reunidos em Assembleia de Titulares de CRA, nos termos previstos no 
+Termo de Securitização. 
+ 
+4.2. A Securitizadora e o Agente Fiduciário declaram e reconhecem que o presente 
+Aditamento integra um conjunto de negociações de interesses recíprocos e complexos, 
+envolvendo a celebração, além deste Aditamento, dos demais Documentos da Oferta 
+(conforme definido no Termo de Securitização), razão pela qual nenhum dos Documentos da 
+Oferta poderá ser interpretado e/ou analisado isoladamente. 
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+7 
+ 
+4.3. Nenhum atraso, omissão ou liberalidade no exercício de qualquer direito, faculdade ou 
+remédio que caiba ao Agente Fiduciário e/ou aos Titulares de CRA em razão de qualquer 
+inadimplemento das obrigações da Emissora prejudicará tais direitos, faculdades ou 
+remédios, ou será interpretado como uma renúncia aos mesmos ou concordância com tal 
+inadimplemento, nem constituirá novação ou modificação de quaisquer outras obrigações 
+assumidas pela Emissora ou precedente no tocante a qualquer outro inadimplemento ou 
+atraso. 
+ 
+4.4. O presente Aditamento é firmado em caráter irrevogável e irretratável, obrigando as partes 
+signatárias por si e seus sucessores. 
+ 
+4.5. Exclusivamente em relação às obrigações assumidas pela Devedora nos Documentos da 
+Oferta, caso exista qualquer incongruência ou contradição entre o disposto neste Aditamento 
+e o disposto em qualquer outro Documento da Operação (conforme definido no Termo de 
+Securitização) celebrado pela Devedora, prevalecerão os termos do respectivo Documento 
+da Operação celebrado pela Devedora. 
+ 
+4.6. Para os fins do artigo 10, parágrafo 2º, da Medida Provisória nº 2.200-2, de 24 de agosto 
+de 2001 (“Medida Provisória nº 2.200/2001”), as Partes acordam e aceitam que este 
+instrumento e qualquer aditamento podem ser assinados eletronicamente por meio de 
+Docusign ou qualquer outra plataforma para assinaturas eletrônicas, com certificados digitais 
+emitidos pela ICP-Brasil, e tais assinaturas eletrônicas serão legítimas e suficientes para 
+comprovar: (i) a identidade de cada representante legal, (ii) a vontade de cada Parte em firmar 
+este instrumento e qualquer aditamento, e (iii) a integridade deste instrumento e qualquer 
+alteração. As Partes acordam que independentemente da data e do local em que a assinatura 
+eletrônica de qualquer dos signatários for realizada, a data e o local deste instrumento serão 
+aqueles escolhidos pelas Partes ao final deste instrumento. 
+ 
+4.7. As Partes e as testemunhas expressamente convencionam e reconhecem, conforme 
+disposto pelo artigo 10 da Medida Provisória nº 2.200/2001, de forma irrevogável e irretratável, 
+(i) a autenticidade, validade e a plena eficácia da assinatura deste Aditamento e quaisquer 
+outros aditamentos por meio eletrônico ou digital, para todos os fins de direito, constituindo 
+forma legítima e suficiente para a comprovação da identidade e da validade da declaração de 
+vontade das respectivas Partes em celebrar este Aditamento; (ii) que ainda que alguma das 
+Partes venha a assinar eletronicamente este Aditamento em local diverso, o local de 
+celebração deste Aditamento é, para todos os fins e efeitos, a Cidade de São Paulo, Estado 
+de São Paulo, e (iii) que não obstante a data em que a última das assinaturas eletrônicas for 
+efetivamente realizada por qualquer Parte ou testemunha, será considerada como data de 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+8 
+ 
+celebração deste Aditamento, para todos os fins e efeitos legais, a data indicada abaixo (“Data 
+de Celebração”), de forma que os efeitos da assinatura deste Aditamento retroagirão à Data 
+de Celebração, ficando todos e quaisquer atos relacionados a este instrumento a partir Data 
+de Celebração expressamente ratificados pelas Partes. 
+ 
+4.8. Este Aditamento produz efeitos para todas as Partes a partir da data nele indicada, ainda 
+que uma ou mais Partes realizem a assinatura eletrônica em data posterior. 
+ 
+4.9. Este Aditamento será regido e interpretado de acordo com as leis da República Federativa 
+do Brasil. 
+ 
+4.9. A Securitizadora e o Agente Fiduciário elegem o foro de São Paulo, Estado de São Paulo, 
+para dirimir as disputas decorrentes ou relacionadas com este Aditamento, renunciando 
+expressamente a qualquer outro, por mais privilegiado que seja ou venha a ser 
+ 
+O presente Aditamento é firmado em eletronicamente. 
+ 
+São Paulo, 20 de fevereiro de 2025. 
+ 
+(o restante da página foi deixado intencionalmente em branco.  
+As assinaturas seguem na próxima página) 
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+(Página de assinatura do Terceiro Aditamento ao Termo de Securitização de Direitos 
+Creditórios do Agronegócio para Emissão de Certificados de Recebíveis do Agronegócio, das 
+1ª (Primeira) e 2ª (Segunda) Séries da 378ª Emissão da Eco Securitizadora de Direitos 
+Creditórios do Agronegócio S.A., Lastreados em Direitos Creditórios do Agronegócio devidos 
+pela Integrada Cooperativa Agroindustrial)  
+ 
+ 
+ECO SECURITIZADORA DE DIREITOS CREDITÓRIOS DO AGRONEGÓCIO S.A. 
+ 
+ 
+_________________________________ 
+  
+__________________________________ 
+  
+ 
+ 
+OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. 
+ 
+ 
+_________________________________ 
+  
+__________________________________ 
+  
+ 
+TESTEMUNHAS 
+ 
+ 
+ 
+  
+ 
+ 
+  
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+ANEXO A 
+ 
+TERMO DE SECURITIZAÇÃO DE DIREITOS CREDITÓRIOS DO AGRONEGÓCIO 
+ 
+ 
+Para Emissão de 
+ 
+ 
+CERTIFICADOS DE RECEBÍVEIS DO AGRONEGÓCIO DAS 1ª (PRIMEIRA) E 2ª (SEGUNDA) 
+SÉRIES DA 378ª (TRECENTÉSIMA SEPTUAGÉSIMA OITAVA) EMISSÃO DA  
+ 
+ 
+ 
+ 
+ 
+ 
+ECO SECURITIZADORA DE DIREITOS CREDITÓRIOS DO AGRONEGÓCIO S.A. 
+como Emissora 
+ 
+ 
+LASTREADOS EM DIREITOS CREDITÓRIOS DO AGRONEGÓCIO DEVIDOS PELA 
+INTEGRADA COOPERATIVA AGROINDUSTRIAL  
+ 
+ 
+OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. 
+como Agente Fiduciário 
+ 
+ 
+ 
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+ÍNDICE 
+ 
+CLÁUSULA I – DAS DEFINIÇÕES .............................................................................................................. - 12 - 
+CLÁUSULA II – DA AUTORIZAÇÃO SOCIETÁRIA .................................................................................... - 36 - 
+CLÁUSULA III - DA VINCULAÇÃO DOS DIREITOS CREDITÓRIOS DO AGRONEGÓCIO E REGISTRO DO 
+TERMO DE SECURITIZAÇÃO ..................................................................................................................... - 36 - 
+CLÁUSULA IV – DAS CARACTERÍSTICAS DOS DIREITOS CREDITÓRIOS DO AGRONEGÓCIO ........ - 38 - 
+CLÁUSULA V – DAS CARACTERÍSTICAS DOS CRA E DA OFERTA ...................................................... - 42 - 
+CLÁUSULA VI – PREÇO DE SUBSCRIÇÃO E INTEGRALIZAÇÃO .......................................................... - 49 - 
+CLÁUSULA VII – REMUNERAÇÃO E AMORTIZAÇÃO DOS CRA ............................................................ - 50 - 
+CLÁUSULA VIII – DA INSTITUIÇÃO DO REGIME FIDUCIÁRIO ................................................................ - 73 - 
+CLÁUSULA IX – DA ADMINISTRAÇÃO DO PATRIMÔNIO SEPARADO................................................... - 75 - 
+CLÁUSULA X – DA LIQUIDAÇÃO DO PATRIMÔNIO SEPARADO ........................................................... - 75 - 
+CLÁUSULA XI – DAS DECLARAÇÕES E OBRIGAÇÕES DA EMISSORA ............................................... - 78 - 
+CLÁUSULA XII – DO AGENTE FIDUCIÁRIO .............................................................................................. - 85 - 
+CLÁUSULA XIII – DA ORDEM DE ALOCAÇÃO DE RECURSOS .............................................................. - 94 - 
+CLÁUSULA XIV – DAS ASSEMBLEIAS DE TITULARES DE CRA ............................................................ - 96 - 
+ANEXO I ...................................................................................................................................................... - 110 - 
+ANEXO II -................................................................................................................................................... - 114 - 
+ANEXO IV ................................................................................................................................................... - 116 - 
+ANEXO V .................................................................................................................................................... - 118 - 
+ANEXO VI ................................................................................................................................................... - 122 - 
+ANEXO VII .................................................................................................................................................. - 150 - 
+ANEXO VIII – PRESTADORES DE SERVIÇOS ......................................................................................... - 198 - 
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+TERMO DE SECURITIZAÇÃO DE DIREITOS CREDITÓRIOS DO AGRONEGÓCIO PARA 
+EMISSÃO DE CERTIFICADOS DE RECEBÍVEIS DO AGRONEGÓCIO DAS 1ª (PRIMEIRA) 
+E 2ª (SEGUNDA) SÉRIES DA 378ª (TRECENTÉSIMA SEPTUAGÉSIMA OITAVA EMISSÃO 
+DA ECO SECURITIZADORA DE DIREITOS CREDITÓRIOS DO AGRONEGÓCIO S.A. 
+LASTREADOS EM DIREITOS CREDITÓRIOS DO AGRONEGÓCIO DEVIDOS PELA 
+INTEGRADA COOPERATIVA AGROINDUSTRIAL 
+ 
+Pelo presente instrumento particular, as partes: 
+ 
+1. 
+ECO SECURITIZADORA DE DIREITOS CREDITÓRIOS DO AGRONEGÓCIO S.A., 
+sociedade por ações com registro de companhia securitizadora perante a CVM sob o 
+nº 310, com sede na cidade de São Paulo, Estado de São Paulo, na Avenida Pedroso 
+de Morais, 1553, 3º andar, conjunto 32, inscrita no CNPJ/MF sob nº 10.753.164/0001-
+43, neste ato representada na forma de seu estatuto social (“Emissora” ou 
+“Securitizadora” ou “Credora”); e 
+ 
+2. 
+OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., 
+sociedade por ações, com filial na Cidade de São Paulo, Estado de São Paulo, na 
+Avenida das Nações Unidas, nº 12.901, 11º andar, conjuntos 1101 e 1102, Torre 
+Norte, Centro Empresarial Nações Unidas (CENU), Brooklin, CEP 04.578-910, inscrita 
+no CNPJ/MF sob o nº 36.113.876/0004-34, neste ato representada na forma de seu 
+estatuto social, na qualidade de agente fiduciário nomeado nos termos da Resolução 
+CVM nº 17, de 09 de fevereiro de 2021 (“Resolução CVM 17” e “Agente Fiduciário”, 
+respectivamente). 
+ 
+firmam o presente “Termo de Securitização de Direitos Creditórios do Agronegócio para 
+Emissão de Certificados de Recebíveis do Agronegócio das 1ª (Primeira) e 2ª (Segunda) 
+Séries da 378ª (trecentésima septuagésima oitava) Emissão da Eco Securitizadora de 
+Direitos Creditórios do Agronegócio S.A. Lastreados em Direitos Creditórios do Agronegócio 
+Devidos pela Integrada Cooperativa Agroindustrial” (“Termo de Securitização”), de acordo 
+com a Lei 11.076, a Lei 14.430 e a Resolução CVM 60, bem como em consonância com o 
+estatuto social da Emissora, para formalizar a securitização de Direitos Creditórios do 
+Agronegócio e a correspondente emissão de certificados de recebíveis do agronegócio pela 
+Emissora, de acordo com as seguintes cláusulas e condições.  
+ 
+CLÁUSULA I – DAS DEFINIÇÕES 
+ 
+1.1. 
+Exceto se expressamente indicado, (i) palavras e expressões em maiúsculas, não 
+definidas neste Termo de Securitização, terão o significado previsto abaixo ou nos 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+demais Documentos da Operação (conforme abaixo definido); e (ii) o masculino 
+incluirá o feminino e o singular incluirá o plural. Todas as referências contidas neste 
+Termo de Securitização a quaisquer outros documentos significam uma referência a 
+tais documentos da maneira que se encontrem em vigor, conforme aditados e/ou, de 
+qualquer forma, modificados.  
+ 
+“Aditamento às CPR-
+Financeira”: 
+tem o significado atribuído na Cláusula 4.7 deste Termo de 
+Securitização. 
+ 
+“Aditamento ao Termo de 
+Securitização”: 
+tem o significado atribuído na Cláusula 4.7 deste Termo de 
+Securitização. 
+ 
+“Agente Fiduciário”: 
+ 
+significa a OLIVEIRA TRUST DISTRIBUIDORA DE 
+TÍTULOS E VALORES MOBILIÁRIOS S.A., conforme 
+qualificada no preâmbulo deste Termo de Securitização. 
+ 
+“ANBIMA”: 
+significa a Associação Brasileira das Entidades dos 
+Mercados Financeiro e de Capitais. 
+ 
+“Anexos”: 
+significam os anexos ao presente Termo de Securitização, 
+cujos termos são parte integrante e complementar deste 
+Termo de Securitização, para todos os fins e efeitos de 
+direito. 
+ 
+“Anúncio de Início”: 
+significa o anúncio de início previsto no artigo 59, inciso II, 
+e no parágrafo 3º de tal dispositivo, da Resolução CVM 160, 
+a ser divulgado quando do início do Período de Distribuição. 
+ 
+“Assembleia de Titulares de 
+CRA”: 
+significa a assembleia geral de Titulares de CRA em 
+Circulação. 
+ 
+“Auditor Independente 
+Elegível”: 
+ 
+significa qualquer uma das seguintes empresas de 
+auditoria, 
+que 
+seja 
+encarregada 
+de 
+auditar 
+as 
+demonstrações financeiras da Devedora: (i) KPMG 
+Auditores Independentes; (ii) Deloitte Touche Tohmatsu 
+Auditores Independentes; (iii) Ernst & Young Auditores 
+Independentes S/S; ou (iv) PricewaterhouseCoopers 
+Auditores Independentes.  
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+“Aval”: 
+significa a garantia fidejussória representada por aval 
+prestada pelos Avalistas, conforme Cláusula 6.4 e 
+seguintes da CPR-Financeira, por meio do qual os Avalistas 
+se tornam devedores solidários, principais pagadores e 
+responsáveis solidários com relação a todas as obrigações 
+principais e acessórias da Devedora no âmbito da CPR-
+Financeira; 
+ 
+“Avalistas”: 
+significa, em conjunto, Jorge e João Francisco. 
+ 
+“Aviso ao Mercado”: 
+significa o “Aviso ao Mercado da Oferta Pública de 
+Distribuição das 1ª (Primeira) e 2ª (Segunda) Séries da 378ª 
+(trecentésima 
+septuagésima 
+oitava) 
+Emissão 
+de 
+Certificados de Recebíveis do Agronegócio da Eco 
+Securitizadora de Direitos Creditórios do Agronegócio S.A. 
+Lastreados em Direitos Creditórios do Agronegócio Devidos 
+pela Integrada Cooperativa Agroindustrial”, a ser divulgado 
+nos termos do artigo 57 da Resolução CVM 160; 
+ 
+“B3”: 
+significa a B3 S.A. – BRASIL, BOLSA, BALCÃO – 
+BALCÃO B3, sociedade por ações, com sede na Cidade de 
+São Paulo, Estado de São Paulo, na Praça Antônio Prado, 
+nº 48, 7° andar, CEP 01.010-901, inscrita no CNPJ/MF sob 
+o nº 09.346.601/0001-25. 
+ 
+“BACEN”: 
+significa o Banco Central do Brasil. 
+ 
+“Banco Depositário”: 
+significa o BANCO CARGILL S.A., com sede na Avenida 
+Doutor Chucri Zaidan, nº 1.240, 8º Andar – Morumbi 
+Corporate, na cidade de São Paulo, Estado de São Paulo, 
+inscrito no CNPJ sob o nº 03.609.817/0001-50, no qual será 
+aberta a Conta Vinculante.  
+ 
+“Banco Liquidante”: 
+significa o BANCO BRADESCO S.A., instituição financeira 
+privada, com sede na Cidade de Osasco, Estado de São 
+Paulo, no Núcleo Cidade de Deus, s/n°, Vila Yara, inscrita 
+no CNPJ/MF sob o n° 60.746.948/0001-12, responsável 
+pela operacionalização do pagamento e a liquidação de 
+quaisquer valores devidos pela Emissora aos titulares de 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+CRA, ou outra empresa que venha a substitui-la na forma 
+prevista neste Termo de Securitização.  
+ 
+ 
+“Brasil” ou “País”: 
+significa a República Federativa do Brasil. 
+ 
+“Cartório Competente”:  
+significa o Cartório de Títulos e Documentos da Comarca 
+de Londrina, Estado do Paraná. 
+ 
+“Central Depositária”: 
+significa a entidade autorizada pelo Banco Central do Brasil 
+a exercer a atividade de registro ou de depósito centralizado 
+de ativos financeiros ou de valores mobiliários. 
+ 
+“Cessão Fiduciária de 
+Recebíveis”: 
+significa a garantia a ser constituída nos termos do Contrato 
+de Cessão Fiduciária, por meio da qual a Devedora 
+constituiu em favor da Emissora a cessão fiduciária dos 
+Direitos Creditórios em Garantia, decorrentes dos Contratos 
+de Compra e Venda, em valor, no mínimo, correspondente 
+ao Valor Mínimo de Garantia, em garantia do pontual e 
+integral pagamento das Obrigações Garantidas da CPR-
+Financeira nº 002/2029 - INT, observada a hipótese de 
+Reforço de Garantia, conforme definido no Contrato de 
+Cessão Fiduciária. 
+ 
+“Ciclo”: 
+significa (i) o período compreendido entre a primeira Data 
+de Integralização dos CRA e 15 de maio de 2025 (inclusive), 
+para o primeiro ano, e (ii) os períodos findos em cada Data 
+de Pagamento da Amortização dos CRA Segunda Série 
+(inclusive), para os demais anos. 
+ 
+“CMN”: 
+significa o Conselho Monetário Nacional. 
+ 
+“CNPJ/MF”: 
+significa o Cadastro Nacional de Pessoas Jurídicas do 
+Ministério da Fazenda. 
+ 
+“Código de Ofertas 
+ANBIMA” 
+significa o “Código de Ofertas Públicas” publicado pela 
+ANBIMA, conforme em vigor nesta data; 
+ 
+“Código Civil”: 
+significa a Lei nº 10.406, de 10 de janeiro de 2002. 
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+“Código de Processo Civil”: 
+significa a Lei nº 13.105 de 16 de março de 2015. 
+ 
+“Consultor Agro”: 
+ 
+significa a CARGILL AGRÍCOLA S.A., sociedade por 
+ações com sede na Cidade de São Paulo, Estado de São 
+Paulo, na Av. Dr. Chucri Zaidan, 1.240 - 8º andar - Vila São 
+Francisco, CEP 04711-130, inscrita no CNPJ/MF sob nº 
+60.498.706/0001-57, contratado para fins da assessoria 
+técnica, aconselhamento, know-how e análise de preços 
+relacionado ao mercado do agronegócio, junto às demais 
+partes, visando a perfeita constituição e emissão dos CRA.  
+ 
+“COFINS” 
+significa a Contribuição para Financiamento da Seguridade 
+Social. 
+ 
+“Compradora”: 
+significa o Consultor Agro e/ou outra empresa prévia e 
+expressamente aprovada pelos Titulares de CRA reunidos 
+em Assembleia Geral de Titulares de CRA.  
+ 
+ 
+“Comprovantes de 
+Pagamento”: 
+significam os documentos de comprovação do pagamento 
+do Preço de Aquisição. 
+ 
+“Condições Precedentes de 
+Aquisição”: 
+significam as condições para a aquisição das CPR-
+Financeiras pela Emissora descritas no item 4.5 abaixo.  
+ 
+“Conta Autorizada”: 
+significa a conta corrente nº 850182-3, agência nº 3306, 
+junto ao Banco do Brasil, em nome da Devedora, que será 
+movimentada exclusivamente pela Devedora, na qual 
+deverá ser depositado o Preço de Aquisição, após 
+cumpridas as Condições Precedentes de Aquisição.  
+ 
+“Conta Centralizadora”: 
+significa a conta corrente de titularidade da Emissora 
+mantida junto ao Banco Bradesco (237), sob nº 24209-8 e 
+agência 
+3396, 
+movimentada 
+exclusivamente 
+pela 
+Emissora, (1) na qual serão depositados (i) os valores 
+devidos pela Devedora nos termos das CPR-Financeiras; 
+(ii) os valores eventualmente recuperados em decorrência 
+da cobrança extrajudicial e/ou judicial das CPR-Financeiras 
+e/ou da Cessão Fiduciária de Recebíveis; e (iii) quaisquer 
+outros recursos legitimamente recebidos relacionados à 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+Emissão; (2) para a qual serão transferidos da Conta 
+Vinculante, pelo Banco Depositário, uma vez atingido o 
+Valor Retido de Garantia na Conta Vinculante no respectivo 
+Ciclo, os recursos destinados aos pagamentos da CPR-
+Financeira; e (3) deverão ser mantidos os recursos obtidos 
+com a integralização dos CRA, que serão utilizados para 
+pagamento do Preço de Aquisição das CPR-Financeiras, 
+até que sejam cumpridas pela Devedora as Condições 
+Precedentes de Aquisição.  
+ 
+“Contas da Emissão”: 
+significa a Conta Centralizadora, Conta Autorizada 
+Emitente, Conta Fundo de Despesas e a Conta Vinculante, 
+quando referidas em conjunto. 
+ 
+“Conta Fundo de Despesas” 
+significa a conta corrente n.º 24268-3, agência n.º 3396, 
+aberta no Banco Bradesco (237), em nome da Emissora, 
+que será movimentada exclusivamente pela Emissora, na 
+qual deverão ser depositados os recursos do Fundo de 
+Despesas.  
+ 
+“Conta Vinculante”: 
+significa a conta corrente de titularidade da Devedora 
+mantida junto ao Banco Depositário, sob nº 2378 e agência 
+0001, movimentada exclusivamente pela Emissora, na qual 
+serão depositados todos os recursos decorrentes da 
+Cessão Fiduciária de Recebíveis, de movimentação 
+exclusiva da Securitizadora.  
+ 
+“Contrato de Cessão 
+Fiduciária”: 
+significa o “Instrumento Particular de Cessão Fiduciária de 
+Direitos Creditórios Decorrentes de Contratos de Compra e 
+Venda”, celebrado em 22 de janeiro de 2025 entre a 
+Emissora e a Devedora; 
+ 
+“Contrato de Custódia”: 
+significa o “Termo de Adesão ao Instrumento Particular de 
+Prestação de Serviços de Registro e Custódia e Outras 
+Avenças”. 
+ 
+“Contrato de Distribuição”: 
+significa o “Contrato de Coordenação, Colocação e 
+Distribuição Pública, de Certificados de Recebíveis do 
+Agronegócio, sob o Regime Misto de Garantia Firme e 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+Melhores Esforços de Colocação, das 1ª (Primeira) e 2ª 
+(Segunda) Séries da da 378ª (trecentésima septuagésima 
+oitava) Emissão da Eco Securitizadora de Direitos 
+Creditórios do Agronegócio S.A.”, celebrado entre a 
+Securitizadora, os Coordenadores e a Devedora.  
+ 
+“Contrato de Escrituração” 
+significa o “Contrato de Prestação de Serviços de 
+Escrituração” e “Condições Negociais do Instrumento 
+Particular de Prestação de Serviços de Escrituração” 
+celebrado entre a Emissora e o Escriturador.  
+ 
+“Contrato de Prestação de 
+Serviços de Banco 
+Liquidante”: 
+significa o “Instrumento Particular de Contrato de Prestação 
+de Serviços de Banco Liquidante”, celebrado em 3 de 
+dezembro de 2013 e posteriormente aditado em 21 de maio 
+de 2018 entre a Emissora e o Banco Liquidante, para 
+regular a prestação de serviços de liquidação financeira de 
+certificados de recebíveis do agronegócio de emissão da 
+Emissora, por parte do Banco Liquidante.  
+ 
+“Contrato de Conta 
+Vinculante”:  
+significa 
+o 
+“Contrato 
+de 
+Administração 
+de 
+Conta 
+Vinculante”, que tem por objeto a contratação do Banco 
+Depositário para promover a gestão e acompanhamento da 
+Conta Vinculante, a ser celebrado entre a Devedora, a 
+Securitizadora e o Banco Depositário. 
+ 
+“Contratos de Compra e 
+Venda”: 
+significa os contratos de compra e venda de soja com preço 
+a fixar, com prazos individuais de 1 (um) ano e perfazendo, 
+em conjunto, um total de 4 (quatro) anos, correspondendo, 
+anualmente, no mínimo, ao Valor Mínimo de Garantia, 
+celebrados entre a Devedora e a Compradora, o qual: 
+(i) formaliza os Direitos Creditórios em Garantia; e (ii) está 
+devidamente descrito no Contrato de Cessão Fiduciária. 
+ 
+“Coordenadores”:  
+ 
+significam as instituições financeiras integrantes do sistema 
+de distribuição de valores mobiliários (sendo um deles o 
+Coordenador Líder da Oferta), contratadas para realizar 
+distribuição primária dos CRA nos termos do Contrato de 
+Distribuição. 
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+“CPF”: 
+significa o Cadastro de Pessoas Físicas do Ministério da 
+Fazenda. 
+ 
+“CPR-Financeiras”: 
+significa a CPR-Financeira nº 001/2029 - INT e a CPR-
+Financeira 
+nº 
+002/2029 
+- 
+INT, 
+quando 
+referidas 
+conjuntamente ou indistintamente. 
+ 
+ “CPR-Financeira nº 
+001/2029 - INT”: 
+significa a Cédula de Produto Rural com Liquidação 
+Financeira nº 001/2029 - INT, emitida pela Devedora em 
+benefício da Emissora em 22 de janeiro de 2025, de acordo 
+com a Lei 8.929, conforme identificada no Anexo I deste 
+Termo de Securitização.  
+ 
+“CPR-Financeira nº 
+002/2029 - INT”: 
+significa a Cédula de Produto Rural com Liquidação 
+Financeira nº 002/2029 - INT, emitida pela Devedora em 
+benefício da Emissora em 22 de janeiro de 2025, de acordo 
+com a Lei 8.929, conforme identificada no Anexo I deste 
+Termo de Securitização.  
+ 
+“CRA”: 
+significam os CRA Primeira Série e os CRA Segunda Série, 
+quando referidos conjunta ou indistintamente. 
+ 
+“CRA Primeira Série”: 
+significam os certificados de recebíveis do agronegócio da 
+1ª (primeira) Série da 378ª (trecentésima septuagésima 
+oitava) emissão da Emissora.  
+ 
+“CRA Segunda Série”: 
+significam os certificados de recebíveis do agronegócio da 
+2ª (segunda) Série da 378ª (trecentésima septuagésima 
+oitava) emissão da Emissora.  
+ 
+“CRA em Circulação”: 
+significa para fins dos quóruns de instalação e de 
+deliberação em assembleia previstos neste Termo de 
+Securitização, a totalidade dos CRA em circulação no 
+mercado, excluídos aqueles (i) que a Emissora ou a 
+Devedora possuírem em tesouraria, ou que sejam de 
+propriedade de seus respectivos controladores ou de 
+qualquer de suas respectivas controladas, ou coligadas, 
+dos fundos de investimento administrados por sociedades 
+integrantes do grupo econômico da Emissora ou da 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+Devedora ou que tenham suas carteiras geridas por 
+sociedades integrantes do grupo econômico da Emissora 
+ou da Devedora, bem como dos respectivos diretores ou 
+conselheiros e respectivos cônjuges ou companheiros, 
+ascendentes, descendentes e colaterais até o 2º grau; e (ii) 
+detidos por prestadores de serviços da Emissão, seus 
+sócios, diretores e funcionários e respectivas partes 
+relacionadas.  
+ 
+“CSSL”: 
+significa a Contribuição Social Sobre o Lucro Líquido. 
+ 
+“Custodiante” e “Agente 
+Registrador do Lastro”: 
+significa a VÓRTX DISTRIBUIDORA DE TÍTULOS E 
+VALORES MOBILIÁRIOS LTDA., instituição financeira 
+com sede na Cidade de São Paulo, Estado de São Paulo, 
+na Rua Gilberto Sabino, 215 – 4º Andar Pinheiros, CEP 
+05425-020, inscrita no CNPJ/MF sob o nº 22.610.500/0001-
+88, ou outra empresa que venha a substitui-la na forma 
+prevista neste Termo de Securitização.  
+ 
+“CVM”: 
+significa a Comissão de Valores Mobiliários. 
+ 
+“Data de Emissão”: 
+significa a data de emissão dos CRA, qual seja, 22 de 
+janeiro de 2025. 
+ 
+“Data de Integralização”: 
+significa a data em que ocorrer a primeira integralização e 
+liquidação dos CRA, em moeda corrente nacional, de 
+acordo com os procedimentos da B3. 
+ 
+“Data de Pagamento das 
+CPR-Financeiras”: 
+as datas em que a Devedora deverá proceder ao 
+pagamento do valor nominal das CPR-Financeiras ou de 
+seu saldo, conforme o caso, e da Remuneração das CPR-
+Financeiras, conforme descrito no Anexo I das CPR-
+Financeiras. 
+ 
+“Data de Pagamento da 
+Amortização da CPR-
+Financeira nº 002/2029 - 
+INT”: 
+significa as datas em que a Devedora deverá proceder ao 
+pagamento do Valor Nominal ou de seu saldo, conforme o 
+caso, da CPR-Financeira nº 002/2029 - INT, conforme 
+descrito no Anexo I da CPR-Financeira nº 002/2029 - INT. 
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+“Data de Pagamento da 
+Amortização dos CRA 
+Segunda Série”: 
+significa as datas em que a Emissora deverá proceder ao 
+pagamento do Valor Nominal dos CRA Segunda Série ou 
+de seu saldo, conforme o caso, conforme descrito no Anexo 
+II deste Termo de Securitização. 
+ 
+“Data de Pagamento da 
+Remuneração dos CRA 
+Primeira Série”: 
+significa as datas em que a Emissora deverá proceder ao 
+pagamento do Valor Nominal dos CRA Primeira Série ou de 
+seu saldo, conforme o caso, e da Remuneração dos CRA 
+Primeira Série, conforme descrito no Anexo II deste Termo 
+de Securitização. 
+ 
+“Data de Pagamento da 
+Remuneração dos CRA 
+Segunda Série” 
+significa as datas em que a Emissora deverá proceder ao 
+pagamento do Valor Nominal dos CRA Segunda Série ou 
+de seu saldo, conforme o caso, e da Remuneração dos 
+CRA Segunda Série, conforme descrito no Anexo II deste 
+Termo de Securitização. 
+ 
+“Data de Pagamento da 
+Remuneração dos CRA”: 
+significa as datas em que a Emissora deverá proceder ao 
+pagamento do Valor Nominal dos CRA ou de seu saldo, 
+conforme o caso, e da Remuneração dos CRA, conforme 
+descrito no Anexo II deste Termo de Securitização.  
+ 
+“Data de Vencimento dos 
+CRA Primeira Série”: 
+tem o significado previsto na Cláusula 5.1 deste Termo de 
+Securitização.  
+ 
+“Data de Vencimento dos 
+CRA Segunda Série”: 
+tem o significado previsto na Cláusula 5.1 deste Termo de 
+Securitização.  
+ 
+“Datas de Vencimento dos 
+CRA”: 
+significa a Data de Vencimento dos CRA Primeira Série e a 
+Data de Vencimento dos CRA Segunda Série, quando 
+referidas em conjunto. 
+ 
+“Data de Vencimento dos 
+Direitos Creditórios do 
+Agronegócio”: 
+significam as datas de vencimento de cada Direito 
+Creditório do Agronegócio, conforme identificados no 
+Anexo I deste Termo de Securitização.  
+ 
+“Data(s) de Verificação de 
+Performance”: 
+significa as datas em que a Securitizadora fará a validação 
+da manutenção do Valor Mínimo de Garantia, o que deve 
+ocorrer anualmente, a partir de 2025 para o Valor Projetado 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+de Garantia e a partir de 2026 para o Valor Retido de 
+Garantia, no 3º (terceiro) Dia Útil do mês de maio de cada 
+Ciclo, observado o disposto na Cláusula 5.3 do Contrato de 
+Cessão Fiduciária. 
+ 
+“Despesas”: 
+significam quaisquer despesas identificadas na Cláusula 
+XVI deste Termo de Securitização. 
+ 
+“Devedora”: 
+significa 
+a 
+INTEGRADA 
+COOPERATIVA 
+AGROINDUSTRIAL, sociedade cooperativa com sede na 
+Cidade de Londrina, Estado do Paraná, na Rua São 
+Jerônimo, 200, Centro, inscrita no CNPJ/MF sob o nº 
+00.993.264/0001-93. 
+ 
+“Dia Útil” ou “Dias Úteis”:  
+significa qualquer dia que não seja sábado, domingo, ou dia 
+declarado como feriado nacional no Brasil.  
+ 
+“Direitos Creditórios do 
+Agronegócio”: 
+significam os direitos creditórios representados pelas CPR-
+Financeiras, os quais compõem o lastro dos CRA, 
+consubstanciados 
+nas 
+CPR-Financeiras, 
+cujas 
+identificações e características estão indicadas no Anexo I 
+deste Termo de Securitização.  
+ 
+“Direitos Creditórios em 
+Garantia”: 
+Significam os direitos creditórios, presentes e futuros, 
+devidos pela Compradora à Devedora no âmbito dos 
+Contratos de Compra e Venda, equivalentes, no mínimo, ao 
+Valor Mínimo de Garantia, conforme verificado em cada 
+Data de Verificação de Performance. 
+ 
+“Documentos 
+Comprobatórios”: 
+significam os documentos que evidenciam a existência, 
+validade e exequibilidade dos Direitos Creditórios do 
+Agronegócio, quais sejam, (i) as CPR-Financeiras; (ii) este 
+Termo de Securitização; (iii) os Contratos de Compra e 
+Venda; (iv) o Contrato de Cessão Fiduciária; (v) o Contrato 
+de Conta Vinculante; e (vi) o(s) eventual(is) aditamento(s) 
+dos documentos mencionados nos itens acima. 
+  
+“Documentos da Operação”: significam os documentos relativos à Emissão e à Oferta, 
+conforme em vigor, quais sejam: (i) os Documentos 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+Comprobatórios; (ii) os Comprovantes de Pagamento; (iii) 
+o Contrato de Distribuição; (iv) o Contrato de Custódia; (v) 
+o Contrato de Escrituração; (vi) as declarações assinadas 
+pelos Investidores nos termos da Resolução CVM 160; e 
+(vii) outros documentos que venham a fazer parte da Oferta 
+ou da Emissão.  
+ 
+“Efeito Adverso Relevante”: 
+significa (i) qualquer efeito prejudicial relevante na situação 
+(financeira e/ou reputacional), negócio, bens, resultados 
+operacionais e/ou perspectivas da Devedora, que afete de 
+forma relevante a capacidade jurídica e/ou econômico-
+financeira da Devedora de cumprir com suas obrigações 
+financeiras e/ou não financeiras decorrentes das CPR-
+Financeiras e/ou dos CRA; e (ii) qualquer efeito prejudicial 
+relevante nos poderes ou na capacidade jurídica e/ou 
+econômico-financeira da Devedora de cumprir com suas 
+obrigações financeiras e/ou não financeiras decorrentes 
+das CPR-Financeiras. 
+ 
+“Emissão”: 
+significa a 378ª (trecentésima septuagésima oitava) 
+emissão das 1ª (Primeira) e 2ª (Segunda) séries dos CRA 
+da Emissora.  
+ 
+“Emissora” ou 
+“Securitizadora” ou 
+“Credora”: 
+significa a ECO SECURITIZADORA DE DIREITOS 
+CREDITÓRIOS DO AGRONEGÓCIO S.A, conforme 
+qualificada no preâmbulo deste Termo de Securitização. 
+ 
+“Evento de Retenção de 
+Tributos” 
+significa qualquer um dos seguintes eventos: (i) alterações 
+na legislação tributária, criando ou elevando alíquotas do 
+imposto de renda incidentes sobre as CPR-Financeiras; (ii) 
+mudanças na interpretação ou aplicação da legislação 
+tributária 
+por 
+parte 
+dos 
+tribunais 
+ou 
+autoridades 
+governamentais referentes às CPR-Financeiras; (iii) a 
+ocorrência de interpretação de tribunais ou autoridades 
+sobre a estrutura de outras emissões semelhantes às CPR-
+Financeiras anteriormente realizadas, de acordo com a qual 
+a Devedora, a Emissora, ou terceiros responsáveis pela 
+retenção de tributos fiquem obrigados a realizar o 
+recolhimento de tributos relacionados a essas operações 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+anteriores; ou (iv) outras exigências fiscais, a qualquer 
+título, relacionadas à estruturação, emissão, colocação, 
+custódia ou liquidação das CPR-Financeiras, que resultem 
+na obrigação de retenção ou pagamento de tributos que não 
+seriam incidentes caso o Evento de Retenção de Tributos 
+não tivesse ocorrido, nos termos das CPR-Financeiras. 
+Para os fins deste Termo de Securitização, também será 
+considerado um “Evento de Retenção de Tributos”, a 
+ocorrência de qualquer retenção de tributos sobre os 
+rendimentos dos CRA, criando ou elevando alíquotas do 
+imposto de renda incidentes sobre eles, exclusivamente 
+caso tal retenção de tributos ou criação ou elevação de 
+alíquotas seja decorrente de um desenquadramento das 
+CPR-Financeiras como lastro válido para os CRA por 
+inobservância ao disposto na Resolução CMN 5.118, em 
+razão de ato ou fato imputável à Devedora.  
+ 
+“Eventos de Liquidação do 
+Patrimônio Separado”: 
+significam os eventos que ensejarão a liquidação do 
+Patrimônio Separado, conforme previsto no item 10.1 deste 
+Termo de Securitização. 
+ 
+“Eventos de Vencimento 
+Antecipado”: 
+significa os eventos cuja ocorrência permite à Emissora 
+declarar as CPR-Financeiras antecipadamente vencidas e 
+exigir o pagamento imediato do saldo devedor e demais 
+valores devidos no âmbito das CPR-Financeiras, conforme 
+previstos na Cláusula 9 das CPR-Financeiras e na Cláusula 
+7.12 deste Termo de Securitização. 
+ 
+“Escriturador”: 
+significa a VÓRTX DISTRIBUIDORA DE TÍTULOS E 
+VALORES MOBILIÁRIOS LTDA., instituição financeira 
+com sede na cidade de São Paulo, estado de São Paulo, 
+na Rua Gilberto Sabino, 215 – 4º Andar Pinheiros, CEP 
+05425-020, inscrita no CNPJ/MF sob o nº 22.610.500/0001-
+88, ou outra empresa que venha a substitui-la na forma 
+prevista neste Termo de Securitização.  
+ 
+ 
+“Fundo de Despesas”: 
+significa a reserva constituída na Conta Fundo de Despesas 
+e obtidos (i) por meio de desconto no Preço de Aquisição 
+das CPR-Financeiras; (ii) com pagamento direto pela 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+Devedora; (iii) com os valores recebidos pelo adimplemento 
+dos Direitos Creditórios em Garantia; ou (iv) com recursos 
+do Patrimônio Separado, o qual será utilizado para 
+pagamento das Despesas incorridas durante a vigência dos 
+CRA Primeira Série e dos CRA Segunda Série, tal montante 
+deverá ser investido em Outros Ativos.  
+ 
+“Garantias”: 
+significa(i) o Aval prestado pelos Avalistas nas CPR-
+Financeiras e (ii) a Cessão Fiduciária de Recebíveis 
+vinculada à CPR-Financeira nº 002/2029 - INT; 
+ 
+“IBAMA”: 
+significa o Instituto Brasileiro do Meio Ambiente e dos 
+Recursos Naturais Renováveis. 
+ 
+“ICMS”: 
+significa o Imposto Sobre a Circulação de Mercadorias e 
+Serviços. 
+ 
+“IGP-M”: 
+significa o Índice Geral de Preços do Mercado – IGP-M, 
+calculado e divulgado pela Fundação Getúlio Vargas. 
+ 
+“IN”: 
+significa uma Instrução Normativa. 
+ 
+“Instituições Autorizadas”: 
+significam qualquer uma das seguintes instituições ou 
+instituição integrante do mesmo grupo econômico, inclusive 
+administradoras e gestoras de fundos de investimento: (i) 
+Banco Bradesco S.A.; (ii) Itaú Unibanco S.A.; (iii) Banco 
+Santander (Brasil) S.A.; e (v) Banco do Brasil S.A. 
+ 
+ 
+“Investidores” ou 
+“Investidores Profissionais”: 
+significam os investidores profissionais, nos termos do 
+artigo 11 da Resolução CVM nº 30. 
+ 
+“IOF/Câmbio”: 
+significa o Imposto sobre Operações Financeiras de 
+Câmbio. 
+ 
+“IOF/Títulos”: 
+significa o Imposto sobre Operações com Títulos e Valores 
+Mobiliários. 
+ 
+“IRPJ” 
+significa Imposto de Renda da Pessoa Jurídica.  
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+“IRRF”: 
+significa o Imposto de Renda Retido na Fonte. 
+ 
+“ISS” 
+significa o Imposto Sobre Serviços de qualquer natureza. 
+ 
+“João Francisco”: 
+significa JOÃO FRANCISCO SANCHES FILHO, brasileiro, 
+engenheiro agrônomo, inscrito no CPF sob o nº 
+504.994.406-68, casado sob regime de comunhão parcial 
+de bens com MARÍLIA PINHEIRO SANCHES, brasileira, 
+do lar, inscrita no CPF sob o nº 423.604.396-34, ambos 
+residentes e domiciliados na Cidade de Londrina, Estado do 
+Paraná, na Rua Antonio Pisicchio, nº 300, apartamento 
+1202, Gleba Fazenda Palhano, CEP 86050-482. 
+ 
+“Jorge”: 
+significa JORGE HASHIMOTO, brasileiro, engenheiro 
+agrônomo, inscrito no CPF sob o nº 201.919.109-10, 
+casado sob regime de comunhão universal de bens com 
+MARINA 
+MITSUKO 
+YAMASHIRO 
+HASHIMOTO, 
+brasileira, do lar, inscrita no CPF sob o nº 752.403.009-68, 
+ambos residentes e domiciliados na Cidade de Londrina, 
+Estado do Paraná, na rua Rangel Pestana, nº 673, quadra 
+03, lote 01, CEP 86062020. 
+ 
+“JTF”: 
+significa Jurisdição de Tributação Favorecida. 
+ 
+“JUCESP”: 
+significa a Junta Comercial do Estado de São Paulo. 
+ 
+“Lei 10.931”: 
+significa a Lei nº 10.931, de 2 de agosto de 2004. 
+ 
+“Lei 11.033” 
+significa a Lei nº 11.033, de 21 de dezembro de 2004. 
+ 
+“Lei 11.076”: 
+significa a Lei nº 11.076, de 30 de dezembro de 2004 
+ 
+“Lei 8.929” 
+significa a Lei nº 8.929, de 22 de agosto de 1994. 
+ 
+“Lei 8.981”: 
+significa a Lei nº 8.981, de 20 de janeiro de 1995. 
+ 
+“Lei 9.514”:  
+significa a Lei nº 9.514, de 20 de novembro de 1997. 
+ 
+“Lei 14.430”: 
+significa a Lei nº 14.430, de 3 de agosto de 2022. 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+ 
+“Lei das Cooperativas”: 
+significa a Lei nº 5.764, de 16 de dezembro de 1971, 
+conforme alterada. 
+ 
+“Lei das Sociedades por 
+Ações”: 
+ 
+significa a Lei nº 6.404, de 15 de dezembro de 1976. 
+ 
+“Leis Anticorrupção”: 
+significa 
+qualquer 
+dispositivo 
+de 
+qualquer 
+lei 
+ou 
+regulamento 
+relacionado 
+a 
+práticas 
+anti-suborno, 
+anticorrupção ou atos lesivos à administração pública, 
+nacional ou estrangeira, conforme aplicável, incluindo, mas 
+não se limitando, a Lei nº 12.846, de 1º de agosto de 2013, 
+o Decreto nº 11.129, de 11 de julho de 2022, e, desde que 
+aplicável, a U.S Foreign Corrupt Practice Act of 1977 e UK 
+Bribery Act of 2010. 
+ 
+“Legislação 
+Socioambiental”: 
+significa a legislação e regulamentação relacionadas à 
+saúde e segurança ocupacional, à medicina do trabalho e 
+ao meio ambiente, em especial, mas não se limitando, à 
+Política Nacional do Meio Ambienta, às Resoluções do 
+CONAMA – Conselho Nacional do Meio Ambiente. 
+ 
+“MDA”: 
+significa o Módulo de Distribuição de Ativos, ambiente de 
+distribuição primária de títulos e valores mobiliários, 
+administrado e operacionalizado pela B3. 
+ 
+“Medida Provisória 2.158-
+35”: 
+significa a Medida Provisória nº 2.158-35, de 24 de agosto 
+de 2001, em vigor. 
+ 
+ 
+“Obrigações Garantidas das 
+CPR-Financeiras”: 
+significa todos e quaisquer valores, principais e acessórios, 
+incluindo a remuneração das CPR-Financeiras e eventuais 
+encargos incidentes nas CPR-Financeiras, bem como todo 
+e qualquer custo e despesa que a Emissora ou o Agente 
+Fiduciário, caso esteja administrando o Patrimônio 
+Separado, incorram e/ou venham a incorrer em decorrência 
+de processos, procedimentos e/ou outras medidas judiciais 
+ou extrajudiciais necessárias à cobrança das CPR-
+Financeiras e/ou excussão do Aval. 
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+“Obrigações Garantidas da 
+CPR-Financeira nº 
+002/2029 - INT”: 
+ 
+significa todos e quaisquer valores, principais e acessórios, 
+incluindo a remuneração da CPR-Financeira nº 002/2029 - 
+INT e eventuais encargos incidentes na CPR-Financeira nº 
+002/2029 - INT, bem como todo e qualquer custo e despesa 
+que a Emissora ou o Agente Fiduciário, caso esteja 
+administrando o Patrimônio Separado, incorram e/ou 
+venham a incorrer em decorrência de processos, 
+procedimentos 
+e/ou 
+outras 
+medidas 
+judiciais 
+ou 
+extrajudiciais necessárias à cobrança da CPR-Financeira nº 
+002/2029 - INT e/ou excussão da Cessão Fiduciária. 
+ 
+“Oferta”: 
+significa a oferta pública de distribuição dos CRA Primeira 
+Série e dos CRA Segunda Série, a qual será objeto de 
+registro na CVM por meio do rito automático de distribuição, 
+nos termos do Artigo 26, inciso VIII, alínea “a”, da 
+Resolução CVM 160, e serão objeto de colocação pelos 
+Coordenadores sob o regime de garantia firme para os CRA 
+Primeira Série e regime misto de garantia firme e de 
+melhores esforços para os CRA Segunda Série, a qual (i) 
+será destinada a Investidores Profissionais; (ii) será 
+intermediada pelos Coordenadores; (iii) não terá seu 
+registro sujeito à análise prévia pela CVM. 
+ 
+“Oferta a Mercado”: 
+significa o período da Oferta em que poderão ser realizados 
+esforços de venda, inclusive sendo admitidas reservas, e 
+que se inicia com a divulgação do Aviso ao Mercado, 
+abrangendo também o Período de Distribuição, nos termos 
+do artigo 2º da Resolução CVM 160. 
+ 
+“Ordem de Alocação de 
+Recursos”: 
+ 
+significa a Ordem de Alocação de Recursos Geral e a 
+Ordem de Alocação de Recursos Cessão Fiduciária, 
+quando referidas em conjunto. 
+ 
+“Ordem de Alocação de 
+Recursos Geral”: 
+significa a ordem de alocação de recursos financeiros do 
+Patrimônio Separado decorrentes da integralização dos 
+CRA e dos recebimentos dos Direitos Creditórios do 
+Agronegócio, conforme Cláusula 13.1 deste Termo de 
+Securitização. 
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+“Ordem de Alocação de 
+Recursos Cessão 
+Fiduciária”: 
+significa a ordem de alocação de recursos financeiros do 
+Patrimônio Separado decorrentes exclusivamente de 
+eventual excussão da Cessão Fiduciária de Recebíveis, 
+conforme Cláusula 13.2 deste Termo de Securitização. 
+ 
+“Outros Ativos”: 
+significam (i) títulos públicos federais, (ii) operações 
+compromissadas com lastro em títulos públicos federais 
+contratadas com as Instituições Autorizadas, ou (iii) cotas 
+de fundos de investimento classificados nas categorias 
+“Renda Fixa – Curto Prazo” ou “Renda Fixa – Simples” 
+administrados ou geridos pelas Instituições Autorizadas. 
+ 
+“Patrimônio Separado”: 
+significa o patrimônio constituído após a instituição do 
+Regime Fiduciário pela Emissora, composto por (i) Direitos 
+Creditórios do Agronegócio; (ii) Fundo de Despesas; (iii) 
+aplicação em Outros Ativos; (iv) Contas da Emissão e os 
+valores que venham a ser depositados nas Contas da 
+Emissão, incluindo a Conta Vinculante, e inclusive aqueles 
+decorrentes dos investimentos em Outros Ativos; (v) 
+Cessão Fiduciária de Recebíveis; e (vi) bens e/ou direitos, 
+acessórios ou não, decorrentes dos itens (i) a (iv) acima, 
+conforme aplicável, observado o direito da Securitizadora, 
+eventualmente, valer-se dos recursos decorrentes das 
+aplicações em Outros Ativos, caso se faça necessário. O 
+Patrimônio Separado não se confunde com o patrimônio 
+comum da Emissora e se destina exclusivamente à 
+liquidação dos CRA da Emissora, bem como ao pagamento 
+dos respectivos custos de administração e obrigações 
+fiscais relacionadas à Emissão. 
+ 
+“Período de Distribuição”: 
+significa o período da Oferta no qual ocorrerá a subscrição 
+ou aquisição dos CRA, iniciando-se após, cumulativamente, 
+a obtenção do registro e a divulgação do Anúncio de Início 
+e encerrando-se quando do encerramento da Oferta, nos 
+termos do artigo 2º da Resolução CVM 160. 
+ 
+“PIS”: 
+significa a Contribuição ao Programa de Integração Social. 
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+“Prazo de Colocação”: 
+tem o significado previsto na Cláusula 5.13 deste Termo de 
+Securitização. 
+ 
+“Preço de Integralização”: 
+significa o preço de integralização do respectivo CRA, 
+conforme previsto na Cláusula VI deste Termo de 
+Securitização, observada a possibilidade de ágio ou 
+deságio. 
+ 
+“Preço de Aquisição”: 
+ 
+significa o valor a ser pago pela Emissora, ou à sua ordem, 
+em favor da Devedora, na Data de Integralização, 
+correspondente ao Valor Nominal das CPR-Financeiras, 
+observadas as condições de pagamento do Preço de 
+Aquisição, conforme previsto na Cláusula 7.1 das CPR-
+Financeiras e descrito no item 4.5 do Termo de 
+Securitização. 
+ 
+“Primeira Data de 
+Integralização”: 
+significa a data em que ocorrer a primeira integralização e 
+liquidação dos CRA Primeira Série e dos CRA Segunda 
+Série, em moeda corrente nacional, de acordo com os 
+procedimentos da B3. 
+ 
+“Primeiro Aditamento ao 
+Termo de Securitização” 
+significa o “Primeiro Aditamento ao Termo de Securitização 
+de Direitos Creditórios do Agronegócio para Emissão de 
+Certificados de Recebíveis do Agronegócio, das 1ª 
+(Primeira) e 2ª (Segunda) Séries da 378ª Emissão da Eco 
+Securitizadora de Direitos Creditórios do Agronegócio S.A., 
+Lastreados em Direitos Creditórios do Agronegócio devidos 
+pela Integrada Cooperativa Agroindustrial”, celebrado em 
+17 de fevereiro de 2025, entre a Emissora e o Agente 
+Fiduciário. 
+ 
+“Procedimento 
+de 
+Bookbuilding” 
+tem o significado previsto na Cláusula 5.12 deste Termo de 
+Securitização.  
+ 
+“Reforço de Garantia”: 
+significa a obrigação da Devedora de, após cada Data de 
+Verificação de Performance, caso seja constatado o 
+desenquadramento 
+do 
+Valor 
+Mínimo 
+de 
+Garantia, 
+providenciar: (i) na hipótese de desatendimento ao Valor 
+Retido de Garantia, o depósito na Conta Vinculante da 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+diferença entre o Valor Retido de Garantia e o volume 
+financeiro retido na Conta Vinculante auferido na Data de 
+Verificação de Performance, com no mínimo 2 (dois) Dias 
+Úteis de antecedência do final do Ciclo vigente; e/ou (ii) na 
+hipótese de desatendimento ao Valor Projetado de 
+Garantia, o reforço da garantia de Cessão Fiduciária, 
+mediante a cessão fiduciária de novos Direitos Creditórios 
+em Garantia decorrentes de novos Contratos de Compra e 
+Venda celebrados com a Compradora que atendam aos 
+Critérios de Elegibilidade e em até 45 (quarenta e cinco) 
+dias corridos contados da notificação da Securitizadora 
+nesse sentido. 
+ 
+“Regime Fiduciário”: 
+significa o regime fiduciário constituído pela Emissora sobre 
+o Patrimônio Separado, nos termos da Lei 14.430, 
+conforme aplicável, segregando-o do patrimônio comum da 
+Emissora, até o pagamento integral dos CRA Primeira Série 
+e dos CRA Segunda Série. 
+ 
+“Regras e Procedimentos 
+ANBIMA” 
+significa as Regras e Procedimentos de Ofertas Públicas 
+emitidos pela ANBIMA de forma complementar ao Código 
+ANBIMA, em vigor nesta data; 
+ 
+“Remuneração CRA 
+Primeira Série”: 
+significa a remuneração que será paga aos Titulares de 
+CRA Primeira Série, calculada de acordo com a fórmula 
+descrita no item 7.1 deste Termo de Securitização. 
+ 
+“Remuneração CRA 
+Segunda Série”: 
+significa a remuneração que será paga aos Titulares de 
+CRA Segunda Série, calculada de acordo com a fórmula 
+descrita no item 7.1 deste Termo de Securitização. 
+ 
+“Remuneração”: 
+significa a remuneração que será paga aos Titulares de 
+CRA Primeira Série e CRA Segunda Série, quando 
+referidos em conjunto. 
+ 
+“Resgate Antecipado”: 
+significa o resgate antecipado dos CRA que será realizado 
+na hipótese do item 7.11 deste Termo de Securitização. 
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+“Resgate Antecipado 
+Extraordinário Obrigatório 
+das CPR-Financeiras”: 
+significa a obrigação da Devedora de realizar o Resgate 
+Antecipado Obrigatório das CPR-Financeiras nas hipóteses 
+da ocorrência do Vencimento Antecipado das CPR-
+Financeiras ou do Contrato de Cessão Fiduciária, ocasião 
+em que a Devedora deverá resgatar antecipadamente as 
+CPR-Financeiras pelo saldo do Valor Nominal, acrescido da 
+respectiva Remuneração, conforme o caso, e demais 
+encargos devidos e não pagos até a data do Resgate 
+Antecipado Obrigatório, calculado pro rata temporis desde 
+a Data de Pagamento da Remuneração anterior, conforme 
+o caso, até a data do efetivo resgate da respectiva CPR-
+Financeira, em até 3 (três) Dias Úteis da decretação do 
+Vencimento Antecipado da CPR-Financeira ou do Contrato 
+de Cessão Fiduciária pela Securitizadora, nos termos da 
+Cláusula 10 das CPR-Financeiras. 
+ 
+“Resgate Antecipado 
+Facultativo das CPR-
+Financeiras”: 
+significa a faculdade da Devedora de efetuar resgate 
+antecipado das CPR-Financeiras mediante o pagamento 
+total das CPR-Financeiras, nos termos da Cláusula 10 das 
+CPR-Financeiras. 
+ 
+“Resgate Antecipado 
+Facultativo por Evento de 
+Retenção de Tributos”: 
+ 
+tem o significado previsto na Cláusula 7.11.7 deste Termo 
+de Securitização. 
+“Resolução CVM 17” 
+significa a Resolução CVM nº 17, de 9 de fevereiro de 2021. 
+ 
+ 
+“Resolução CVM 30” 
+significa a Resolução CVM nº 30, de 11 de maio de 2021. 
+ 
+“Resolução CVM 31”: 
+significa a Resolução da CVM nº 31, de 19 de maio de 2021. 
+ 
+ 
+“Resolução CVM 44”: 
+ 
+significa a Resolução da CVM nº 44, de 23 de agosto de 
+2021. 
+ 
+“Resolução CVM 60”: 
+significa a Resolução CVM 60, de 23 de dezembro de 2021. 
+ 
+“Resolução CVM 81”: 
+significa a Resolução CVM 81, de 29 de março de 2022. 
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+“Resolução CVM 160”: 
+significa a Resolução CVM nº 160, de 13 de julho de 2022, 
+conforme alterada. 
+ 
+“RFB”: 
+significa a Receita Federal do Brasil. 
+ 
+“Segundo Aditamento ao 
+Termo de Securitização” 
+significa o “Segundo Aditamento ao Termo de Securitização 
+de Direitos Creditórios do Agronegócio para Emissão de 
+Certificados de Recebíveis do Agronegócio, das 1ª 
+(Primeira) e 2ª (Segunda) Séries da 378ª Emissão da Eco 
+Securitizadora de Direitos Creditórios do Agronegócio S.A., 
+Lastreados em Direitos Creditórios do Agronegócio devidos 
+pela Integrada Cooperativa Agroindustrial”, celebrado em 
+19 de fevereiro de 2025, entre a Emissora e o Agente 
+Fiduciário. 
+ 
+“Taxa de Administração” 
+significa a taxa que a Securitizadora fará jus pela 
+administração do Patrimônio Separado corresponde ao 
+valor de 70.000,00 (setenta mil reais), devida na Primeira 
+Data de Integralização, líquida de todos e quaisquer 
+tributos. 
+ 
+“Taxa de Remuneração 
+Primeira Série”: 
+ 
+significa, para cada Período de Capitalização, juros 
+remuneratórios de 100% (cem por cento) da variação 
+acumulada da Taxa DI, calculada de forma exponencial e 
+cumulativa pro rata temporis por Dias Úteis decorridos, com 
+base em um ano de 252 (duzentos e cinquenta e dois) Dias 
+Úteis, acrescida de uma sobretaxa de 2,20% (dois inteiros 
+e vinte centésimos por cento) ao ano, calculada por Dias 
+Úteis em regime de capitalização composta de forma pro 
+rata temporis, com base em um ano de 252 (duzentos e 
+cinquenta e dois) Dias Úteis.  
+ 
+“Taxa de Remuneração 
+Segunda Série”: 
+ 
+significa, para cada Período de Capitalização, juros 
+remuneratórios de 100% (cem por cento) da variação 
+acumulada da Taxa DI, calculada de forma exponencial e 
+cumulativa pro rata temporis por Dias Úteis decorridos, com 
+base em um ano de 252 (duzentos e cinquenta e dois) Dias 
+Úteis, acrescida de uma sobretaxa de 2,35% (dois inteiros 
+e trinta e cinco centésimos por cento) ao ano, calculada por 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+Dias Úteis em regime de capitalização composta de forma 
+pro rata temporis, com base em um ano de 252 (duzentos 
+e cinquenta e dois) Dias Úteis.  
+ 
+“Taxa DI”: 
+significa a variação acumulada das taxas médias diárias 
+dos Depósitos Interfinanceiros – DI de um dia, “extra grupo”, 
+expressa na forma percentual ao ano, base 252 (duzentos 
+e cinquenta e dois) Dias Úteis, calculada e divulgada pela 
+B3, no informativo diário disponível em sua página na virtual 
+(http://www.b3.com.br). 
+ 
+ 
+“Terceiro Aditamento ao 
+Termo de Securitização” 
+significa o “Terceiro Aditamento ao Termo de Securitização 
+de Direitos Creditórios do Agronegócio para Emissão de 
+Certificados de Recebíveis do Agronegócio, das 1ª 
+(Primeira) e 2ª (Segunda) Séries da 378ª Emissão da Eco 
+Securitizadora de Direitos Creditórios do Agronegócio S.A., 
+Lastreados em Direitos Creditórios do Agronegócio devidos 
+pela Integrada Cooperativa Agroindustrial”, celebrado em 
+20 de fevereiro de 2025, entre a Emissora e o Agente 
+Fiduciário. 
+ 
+“Termo de Securitização”: 
+significa o presente “Termo de Securitização de Direitos 
+Creditórios do Agronegócio para Emissão de Certificados 
+de Recebíveis do Agronegócio, das 1ª (Primeira) e 2ª 
+(Segunda) Séries da 378ª Emissão da Eco Securitizadora 
+de Direitos Creditórios do Agronegócio S.A., Lastreados em 
+Direitos Creditórios do Agronegócio devidos pela Integrada 
+Cooperativa Agroindustrial”. 
+ 
+“Titulares de CRA”: 
+ 
+significam os titulares de CRA Primeira Série e os Titulares 
+de CRA Segunda Série, quando referidos em conjunto. 
+ 
+“Titulares de CRA Primeira 
+Série”: 
+ 
+significa os titulares dos CRA Primeira Série. 
+ 
+“Titulares de CRA Segunda 
+Série”: 
+ 
+significa os titulares dos CRA Segunda Série. 
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+“Valor Inicial do Fundo de 
+Despesas”: 
+significa 
+o 
+montante 
+equivalente 
+a 
+R$ 400.000,00 
+(quatrocentos mil reais), a ser descontado do Preço de 
+Aquisição para constituição do Fundo de Despesas pela 
+Securitizadora, nos termos deste Termo de Securitização.  
+ 
+“Valor Mínimo de Garantia”: 
+significa os montantes que a Securitizadora deverá verificar 
+em cada Data de Verificação de Performance, quais sejam: 
+(i) o Valor Retido de Garantia; e (ii) o Valor Projetado de 
+Garantia. 
+ 
+“Valor Mínimo do Fundo de 
+Despesas:” 
+significa o valor mínimo a partir do qual o Fundo de 
+Despesas deverá ser recomposto em cada recomposição, 
+equivalente a R$ 185.000,00 (cento e oitenta e cinco mil 
+reais). 
+ 
+“Valor Nominal Unitário”: 
+significa o Valor Nominal Unitário dos CRA que, na Data de 
+Emissão, corresponde a R$1.000,00 (mil reais) com relação 
+aos CRA. O Valor Nominal Unitário não será objeto de 
+atualização monetária. 
+ 
+“Valor Mínimo da Emissão”: 
+significa o montante mínimo da Emissão, equivalente a 
+R$ 300.000.00,00 (trezentos milhões de reais). 
+ 
+“Valor Projetado de 
+Garantia”: 
+significa a verificação que a Securitizadora deverá realizar 
+em cada Data de Verificação de Performance, qual seja, se 
+o somatório dos Contratos de Compra e Venda vincendos 
+da próxima safra correspondem a, no mínimo, 100% (cem 
+por cento) da parcela do Valor Nominal dos CRA Segunda 
+Série ou seu saldo, acrescida da respectiva Remuneração 
+CRA Segunda Série, projetada e prevista para pagamento 
+ao final do Ciclo que se encerra no ano subsequente, 
+calculado na Data de Verificação de Performance. 
+ 
+“Valor Retido de Garantia”: 
+significa a verificação que a Securitizadora deverá realizar 
+a partir de 2026 em cada Data de Verificação de 
+Performance ou em cada Verificação Extraordinária de 
+Performance, conforme o caso, qual seja, se o volume 
+financeiro retido na Conta Vinculante, auferido na Data de 
+Verificação 
+de 
+Performance 
+ou 
+na 
+ 
+Verificação 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+Extraordinária de Performance mediante projeção a ser 
+realizada pela Securitizadora, corresponde a, no mínimo, 
+105% (cento e cinco por cento) da parcela do Valor Nominal 
+dos CRA Segunda Série ou seu saldo, acrescida da 
+respectiva Remuneração CRA Segunda Série, conforme 
+aplicável, devida ao final do Ciclo vigente.  
+ 
+“Valor Total da Emissão”: 
+significa o valor total da Emissão, equivalente a 
+R$ 450.000.000,00 (quatrocentos e cinquenta milhões de 
+reais), sendo (i) R$150.000.000,00 (cento e cinquenta 
+milhões de reais) correspondentes aos CRA Primeira Série; 
+e (ii) R$300.000.000,00 (trezentos milhões de reais) 
+correspondentes aos CRA Segunda Série. 
+ 
+“Vencimento Antecipado”: 
+significam as hipóteses previstas na Cláusula 9 das CPR-
+Financeiras e na Cláusula 7.12 deste Termo de 
+Securitização, ocasião em que a Devedora deverá proceder 
+ao pagamento total do saldo do Valor Nominal acrescido da 
+Remuneração das CPR-Financeiras.  
+ 
+ 
+1.2. 
+Todos os prazos aqui estipulados serão contados em dias corridos, exceto se 
+expressamente indicado de modo diverso. Na hipótese de qualquer data aqui prevista 
+não ser Dia Útil, haverá prorrogação para o primeiro Dia Útil subsequente, sem 
+qualquer penalidade. 
+ 
+CLÁUSULA II – DA AUTORIZAÇÃO SOCIETÁRIA 
+ 
+2.1. 
+A Emissão dos CRA e a Oferta não dependem de aprovação societária específica da 
+Emissora, nos termos do artigo 19, parágrafo sétimo, do estatuto social da Emissora 
+aprovado pela Assembleia Geral Extraordinária da Emissora, realizada em 28 de 
+novembro de 2024, registrada na JUCESP sob o nº 433.019/24-4.  
+ 
+CLÁUSULA III - DA VINCULAÇÃO DOS DIREITOS CREDITÓRIOS DO AGRONEGÓCIO 
+E REGISTRO DO TERMO DE SECURITIZAÇÃO 
+ 
+3.1. 
+Pelo presente Termo de Securitização, a Emissora vincula e vinculará, conforme o 
+caso, em caráter irrevogável e irretratável, os Direitos Creditórios do Agronegócio, 
+incluindo seus respectivos acessórios, aos CRA objeto da Emissão, conforme 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+características descritas abaixo, de forma que todos e quaisquer recursos relativos 
+aos pagamentos dos Direitos Creditórios do Agronegócio estão expressamente 
+vinculados aos CRA por força do Regime Fiduciário constituído pela Emissora em 
+conformidade com o presente Termo de Securitização, não estando sujeitos a 
+qualquer tipo de retenção, desconto ou compensação com ou em decorrência de 
+outras obrigações da Emissora. Nesse sentido, os Direitos Creditórios do 
+Agronegócio: 
+ 
+(i) 
+constituem e constituirão Patrimônio Separado, não se confundindo com o 
+patrimônio comum da Emissora em nenhuma hipótese; 
+ 
+(ii) 
+permanecerão segregados do patrimônio comum da Emissora até o 
+pagamento integral da totalidade dos CRA; 
+ 
+(iii) 
+destinam-se e destinar-se-ão exclusivamente ao pagamento dos CRA e dos 
+custos da administração (incluindo obrigações fiscais relacionadas à Emissão), 
+observada a Ordem de Alocação de Recursos, na forma deste Termo de 
+Securitização; 
+ 
+(iv) 
+estão e estarão isentos e imunes de qualquer ação ou execução promovida 
+por credores da Emissora; 
+ 
+(v) 
+não podem e não poderão ser utilizados na prestação de garantias e não 
+podem e não poderão ser excutidos por quaisquer credores da Emissora, por 
+mais privilegiados que sejam; e 
+ 
+(vi) 
+somente respondem e responderão pelas obrigações decorrentes dos CRA a 
+que estão e estarão expressamente vinculados. 
+ 
+3.2. 
+Este Termo de Securitização e eventuais aditamentos serão custodiados junto ao 
+Custodiante, que assinará a declaração constante do Anexo III ao presente Termo de 
+Securitização, para fins de atender ao disposto no artigo 33, inciso I, e no artigo 34 da 
+Resolução CVM 60. Este Termo de Securitização e eventuais aditamentos serão 
+registrados na B3, nos termos do §1º, art. 26 da Lei 14.430/22. 
+ 
+3.3. 
+A Securitizadora e o Agente Fiduciário declaram que não há qualquer conflito de 
+interesses existentes entre si e/ou quaisquer prestadores de serviços da Emissão e 
+da Oferta no momento da Emissão. O Agente Fiduciário apresenta declaração 
+constante do Anexo IV deste Termo de Securitização. 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+ 
+CLÁUSULA IV – DAS CARACTERÍSTICAS DOS DIREITOS CREDITÓRIOS DO 
+AGRONEGÓCIO 
+ 
+Direitos Creditórios do Agronegócio 
+ 
+4.1. 
+As características dos Direitos Creditórios do Agronegócio vinculados à Emissão, nos 
+termos do artigo 2º, inciso V, do Suplemento A à Resolução CVM 60, conforme 
+aplicável, encontram-se descritas no Anexo I a este Termo de Securitização. 
+ 
+4.2. 
+O valor total dos Direitos Creditórios do Agronegócio vinculados à presente Emissão 
+é de R$ 450.000.000,00 (quatrocentos e cinquenta milhões de reais), conforme 
+definido no Procedimento de Bookbuilding, sendo (i) R$150.000.000,00 (cento e 
+cinquenta milhões de reais) correspondentes aos CRA Primeira Série; e (ii) 
+R$300.000.000,00 (trezentos milhões de reais) correspondentes aos CRA Segunda 
+Série.  
+ 
+4.3. 
+As CPR-Financeiras representam direitos creditórios do agronegócio que atendem 
+aos requisitos previstos no artigo 2º do Anexo Normativo II da Resolução CVM 60, 
+uma vez que a Devedora caracteriza-se como cooperativa de produtores rurais, 
+conforme prevê o artigo 23, parágrafo 1º da Lei 11.076, o artigo 146, inciso XXI da IN 
+RFB 2.110, o artigo 82 e seguintes da Lei das Cooperativas, e o artigo 1.093 e 
+seguintes do Código Civil, sendo que suas atividades atendem aos requisitos 
+previstos no Anexo II, artigo 2º da Resolução CVM 60.  
+ 
+4.3.1. A Devedora destinará os recursos para a gestão ordinária de seus negócios, 
+que atendem aos requisitos previstos no Anexo Normativo II, artigo 2º da 
+Resolução CVM 60. 
+ 
+4.4. 
+Em observância ao artigo 7º, inciso III da Lei 7.492, de 16 de junho de 1986, a 
+Securitizadora confirma que não serão distribuídos CRA em montante superior aos 
+Direitos Creditórios do Agronegócio a eles vinculados. 
+ 
+4.5. 
+Condições Precedentes para Aquisição das CPR-Financeiras. Pela aquisição das 
+CPR-Financeiras, a Emissora pagará à Devedora o Preço de Aquisição, o que poderá 
+ser feito em parcelas, desde que cumpridas todas as Condições Precedentes de 
+Aquisição, de modo proporcional e na medida em que ocorra a integralização dos 
+CRA, observado o disposto na Cláusula 4.6 abaixo. 
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+4.5.1. A Devedora, nos termos da Cláusula 7.3 das CPR-Financeiras, autorizou a 
+Securitizadora a descontar do Preço de Aquisição (i) o montante a ser 
+destinado ao Fundo de Despesas nos termos da Cláusula 15.1 abaixo; e (ii) o 
+montante equivalente ao valor projetado da parcela da Remuneração CRA 
+Segunda Série devida na primeira Data de Pagamento dos CRA Segunda 
+Série. 
+ 
+4.5.2. O desconto descrito no item (ii) da Cláusula 4.5.1 acima deverá ser transferido 
+pela Securitizadora para a Conta Vinculante em até 2 (dois) Dias Úteis 
+contados da Primeira Data de Integralização dos CRA. Este montante deverá 
+ser utilizado para pagamento da parcela da Remuneração CRA Segunda Série 
+devida na primeira Data de Pagamento dos CRA Segunda Série.  
+ 
+4.6. 
+A aquisição das CPR-Financeiras pela Emissora se dará juntamente e 
+proporcionalmente à integralização dos CRA, em montante suficiente para a aquisição 
+das CPR-Financeiras, e ficará sujeita ao cumprimento das seguintes condições 
+precedentes (“Condições Precedentes de Aquisição”): 
+ 
+(i) 
+cumprimento das Condições Precedentes de Distribuição, conforme definidas 
+no Contrato de Distribuição;  
+ 
+(ii) 
+assinatura e formalização dos Documentos da Operação, conforme aplicável, 
+incluindo o registro das CPR-Financeiras, nos termos das CPR-Financeiras; 
+ 
+(iii) 
+finalização da auditoria legal (due diligence) e recebimento pela Emissora de 
+parecer jurídico dos assessores legais contratados para a Oferta, confirmando 
+a validade e exequibilidade dos Documentos da Operação, tudo em termos 
+satisfatórios para a Emissora e para o assessor legal contratado; 
+ 
+(iv) 
+a subscrição e integralização dos CRA pelos Titulares de CRA, as quais 
+poderão ocorrer de forma continuada até o Prazo de Colocação; 
+ 
+(v) 
+apresentação do Contrato de Cessão Fiduciária devidamente assinado pelas 
+partes signatárias, bem como de seu respectivo protocolo no Cartório 
+Competente, nos termos da Cláusula 6.2 da CPR-Financeira nº 002/2029 - 
+INT, em valor equivalente, no mínimo, ao Valor Mínimo da Garantia, 
+representada pelos Direitos Creditórios em Garantia;  
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+(vi) 
+manutenção das autorizações, concessões, subvenções, alvarás ou licenças, 
+inclusive as ambientais, da Devedora, de modo que o regular exercício das 
+atividades desenvolvidas pela Devedora seja inalterado; 
+ 
+(vii) 
+inexistência de inadimplemento da Devedora com relação a quaisquer das 
+obrigações assumidas pela Devedora nas CPR-Financeiras e nos demais 
+Documentos da Operação dos quais seja parte; 
+ 
+(viii) 
+obtenção das autorizações societárias necessárias da Devedora, nos termos 
+de seu estatuto social. 
+ 
+4.6.1. Após o cumprimento das Condições Precedentes de Aquisição, a Emissora 
+reterá o valor necessário para composição do Fundo de Despesas, na Primeira 
+Data de Integralização dos CRA, conforme previsto na Cláusula 15.1 abaixo. 
+ 
+4.7. 
+Aditamento a este Termo de Securitização e às CPR-Financeira. As Partes desde já 
+acordam que, caso os CRA sejam distribuídos e integralizados parcialmente, em 
+montante insuficiente para fins de pagamento da totalidade do Preço de Aquisição das 
+CPR-Financeiras, este Termo de Securitização deverá ser objeto de aditamento pelas 
+Partes, de modo a: (i) a consignar o cancelamento dos CRA que não forem 
+integralizados, bem como a redução do volume total de CRA desta Emissão; (ii) o 
+Preço de Aquisição, de modo que este seja proporcional aos CRA distribuídos e 
+integralizados até o término do Prazo de Colocação (“Aditamento ao Termo de 
+Securitização”). De igual forma, as CPR-Financeiras deverão ser objeto de 
+aditamento pelas Partes, de modo a alterar (i) o Valor Nominal; e (ii) o Preço de 
+Aquisição das CPR-Financeiras, de modo que estes sejam proporcionais ao montante 
+de CRA distribuídos e integralizados até o término do Prazo de Colocação 
+(“Aditamentos às CPR-Financeiras”). O Aditamento ao Termo de Securitização e os 
+Aditamentos às CPR-Financeiras deverão ser assinados pelos respectivos signatários 
+em até 10 (dez) Dias Úteis contados do término do Prazo de Colocação. 
+ 
+4.8. 
+Cessão Fiduciária de Recebíveis. Em garantia ao fiel e integral pagamento das 
+Obrigações Garantidas da CPR-Financeira nº 002/2029 - INT, a Devedora obrigou-se 
+a constituir e formalizar a Cessão Fiduciária sobre os Contratos de Compra e Venda 
+em favor da Emissora, na melhor forma de direito, em caráter irrevogável e irretratável, 
+nos termos do Contrato de Cessão Fiduciária, no montante equivalente ao Valor 
+Mínimo de Garantia. 
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+4.8.1. A Securitizadora deverá, em cada Data(s) de Verificação de Performance, 
+verificar se os recursos advindos dos Contratos de Compra e Venda atendem 
+ao Valor Mínimo de Garantia. Caso negativo, a Devedora ficará obrigada a 
+proceder ao Reforço de Garantia (conforme definido do Contrato de Cessão 
+Fiduciária). 
+ 
+4.8.2. Caso, na respectiva Data de Verificação de Performance, Securitizadora 
+identifique que o Valor Mínimo Garantia se encontra desenquadrado, a 
+Securitizadora notificará a Devedora no prazo de 2 (dois) Dias Úteis contados 
+da Data de Verificação de Performance para que a Devedora exerça o Reforço 
+de Garantia. Caso a Devedora deseje constituir a cessão fiduciária de novos 
+Direitos Creditórios em Garantia decorrentes de novos Contratos de Compra e 
+Venda celebrados com a Compradora, nos termos do item (ii) da Cláusula 8.2 
+do Contrato de Cessão Fiduciária, e referidos Contratos de Compra e Venda 
+não atendam aos Critérios de Elegibilidade previstos no Contrato de Cessão 
+Fiduciária, poderá ser realizada a Assembleia de Titulares de CRA Segunda 
+Série nos termos deste Termo de Securitização, para fins de deliberação sobre 
+eventual Reforço de Garantia, sendo certo que o quórum para tal deliberação 
+será aquele previsto na Cláusula 14.12 deste Termo de Securitização, 
+observado que referida Assembleia de Titulares de CRA será realizada 
+exclusivamente entre os Titulares de CRA Segunda Série, nos termos da 
+Cláusula 14.1, (iii), deste Termo de Securitização. 
+ 
+4.9. 
+Aval. As CPR-Financeiras contam com garantia fidejussória, representada pelo Aval 
+prestado pelos Avalistas, na forma regulada pelas CPR-Financeiras, por meio do qual 
+os Avalistas se tornaram devedores solidários e principais pagadores perante a 
+Securitizadora das Obrigações Garantidas das CPR-Financeiras. 
+ 
+4.10. Multiplicidade de Garantias. A Devedora e os Avalistas confirmaram, no âmbito da 
+CPR-Financeira nº 002/2029 - INT, o caráter não excludente, mas cumulativo entre si, 
+do Aval e da Cessão Fiduciária, podendo a Securitizadora, a seu exclusivo critério, e 
+desde que haja a declaração de vencimento antecipado da CPR-Financeira nº 
+002/2029 - INT ou o vencimento final da CPR-Financeira nº 002/2029 - INT sem que 
+todas suas obrigações tenham sido quitadas, executar todas ou cada uma delas 
+indiscriminadamente, para os fins de quitar as obrigações previstas na CPR-
+Financeira nº 002/2029 - INT, neste Termo de Securitização e no Contrato de Cessão 
+Fiduciária. 
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+4.11. Comprovantes de Pagamento. Os comprovantes de depósito bancário ou as 
+respectivas ordens de pagamento emitidas pela Emissora, servirão, para todos os fins 
+de direito, como prova do cumprimento da obrigação da Emissora de pagamento do 
+Preço de Aquisição junto à Devedora. 
+ 
+CLÁUSULA V – DAS CARACTERÍSTICAS DOS CRA E DA OFERTA  
+ 
+5.1. 
+Os CRA apresentam as seguintes características:  
+ 
+(i) 
+Emissão: 378ª emissão de CRA da Emissora. 
+ 
+(ii) 
+Séries: A Emissão será composta por 2 (duas) séries.  
+ 
+(iii) 
+Quantidade de CRA: A Emissão compreenderá 450.000 (quatrocentos e 
+cinquenta mil) CRA, sendo (i) 150.000 (cento e cinquenta mil) CRA Primeira 
+Série; e (ii) R$300.000 (trezentos mil) CRA Segunda Série. 
+ 
+(iv) 
+Valor Nominal Unitário: Os CRA têm Valor Nominal Unitário de R$1.000,00 (mil 
+reais) na Data de Emissão. 
+ 
+(v) 
+Valor Total da Emissão: O Valor Total da Emissão é de R$ 450.000.000,00 
+(quatrocentos e cinquenta milhões de reais), sendo (i) R$150.000.000,00 
+(cento e cinquenta milhões de reais) correspondentes aos CRA Primeira Série; 
+e (ii) R$300.000.000,00 (trezentos milhões de reais) correspondentes aos CRA 
+Segunda Série. 
+ 
+(vi) 
+Data e Local de Emissão: Para todos os efeitos e fins legais, a Data de 
+Emissão dos CRA é 22 de janeiro de 2025. O local de emissão é a Cidade de 
+São Paulo, Estado de São Paulo. 
+ 
+(vii) 
+Forma e Comprovação de Titularidade: Os CRA serão da forma nominativa e 
+escritural. Para todos os fins de direito, será conhecido como comprovante de 
+titularidade dos CRA: (a) o extrato emitido pela B3 em nome do Titular de CRA, 
+enquanto estiverem custodiados eletronicamente na B3; e (b) o extrato emitido 
+pelo Escriturador com base nas informações fornecidas pela B3, caso os CRA 
+estejam eletronicamente custodiados na B3.  
+ 
+(viii) 
+Data de Vencimento dos CRA Primeira Série: Observadas as hipóteses de 
+Resgate Antecipado, previstas neste Termo de Securitização, os CRA Primeira 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+Série vencerão na Data de Vencimento dos CRA Primeira Série, qual seja 17 
+de janeiro de 2028, equivalente a 1.090 (mil e noventa) dias corridos da Data 
+da Emissão.  
+ 
+(ix) 
+Data de Vencimento dos CRA Segunda Série: Observadas as hipóteses de 
+Resgate Antecipado, previstas neste Termo de Securitização, os CRA 
+Segunda Série vencerão na Data de Vencimento dos CRA Segunda Série, 
+qual seja 15 de maio de 2029, equivalente a 1.574 (mil, quinhentos e setenta 
+e quatro) dias corridos da Data da Emissão. 
+ 
+(x) 
+Garantias: Não serão constituídas garantias específicas, reais, pessoais ou 
+flutuantes sobre os CRA, apenas sobre os Direitos Creditórios do Agronegócio, 
+conforme definido neste Termo de Securitização. 
+ 
+(xi) 
+Ambiente para Depósito, Distribuição, Negociação, Custódia Eletrônica e 
+Liquidação Financeira: B3. 
+ 
+(xii) 
+Condições Precedentes para Integralização: Os CRA serão integralizados 
+pelos respectivos Investidores desde que atendidas as condições precedentes 
+descritas no Contrato de Distribuição, observado que os CRA deverão ser 
+integralizados concomitantemente e proporcionalmente à aquisição dos 
+Direitos Creditórios do Agronegócio, conforme estabelecido nas Condições 
+Precedentes de Aquisição. 
+ 
+(xiii) 
+Código ISIN dos CRA: 
+ 
+1ª Série: BRECOACRAI66 
+2ª Série: BRECOACRAI74 
+ 
+Distribuição e Negociação dos CRA  
+ 
+5.2. 
+Os CRA serão objeto de distribuição pública, a qual será objeto de registro pela CVM 
+por meio do rito automático de distribuição, nos termos do artigo 26 da Resolução 
+CVM 160, e serão objeto de colocação pelos Coordenadores sob o regime misto de 
+garantia firme e de melhores esforços de colocação.  
+ 
+5.3. 
+A Oferta (i) será destinada exclusivamente aos Investidores; (ii) será intermediada 
+pelos Coordenadores; e (iii) não terá seu registro sujeito à análise prévia pela CVM. 
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+5.4. 
+A Oferta a Mercado terá início anteriormente à concessão do registro da Oferta 
+perante a CVM, mediante a publicação do Aviso ao Mercado, ocasião na qual poderão 
+ser realizados esforços de venda pelos Coordenadores.  
+ 
+5.5. 
+O Período de Distribuição terá início após: (i) o cumprimento ou dispensa expressa 
+pelos Coordenadores das condições precedentes dispostas no Contrato de 
+Distribuição; (ii) a concessão do registro automático da Oferta pela CVM; (iii) o 
+depósito para distribuição e negociação dos CRA na B3; e (iv) a divulgação do 
+Anúncio de Início da Oferta. 
+ 
+5.6. 
+Os CRA serão depositados: (i) para distribuição no mercado primário por meio do 
+MDA, administrado e operacionalizado pela B3, sendo a liquidação financeira 
+realizada por meio da B3; e (ii) para negociação no mercado secundário, por meio da 
+CETIP21, administrado e operacionalizado pela B3, sendo a liquidação financeira dos 
+eventos de pagamento e a custódia eletrônica dos CRA realizada por meio da B3. 
+ 
+5.7. 
+Os CRA serão subscritos e integralizados à vista pelos Investidores, devendo estes 
+fornecer, por escrito, declaração atestando que estão cientes que: (i) o registro da 
+Oferta junto à CVM não foi objeto de análise prévia pela CVM, tendo sido requerido e 
+concedido de forma automática, nos termos do artigo 27 da Resolução CVM 160; e 
+(ii) os CRA ofertados estão sujeitos às restrições de negociação previstas no inciso III 
+do artigo 86 da Resolução CVM 160, conforme indicados na Cláusula 5.8 abaixo. 
+ 
+5.8. 
+Os CRA somente poderão ser negociados nos mercados regulamentados de valores 
+mobiliários entre Investidores Profissionais, a qualquer momento, nos termos do artigo 
+86, incisos II da Resolução CVM 160, do artigo 43-A da Resolução CVM 60 e do artigo 
+7º, parágrafo 5º do Anexo Normativo II à Resolução CVM 60, e desde que cumpridos 
+os demais requisitos previstos na Resolução CVM 160 e na Resolução CVM 60.  
+ 
+5.9. 
+Os Coordenadores se obrigam a cumprir as disposições do artigo 24, parágrafo 1º, da 
+Resolução CVM 160. 
+ 
+5.10. A Oferta poderá ser concluída mesmo na hipótese de distribuição parcial dos CRA, 
+observada a Cláusula 4.7 deste Termo de Securitização e o Valor Mínimo da Emissão. 
+Caso não haja a colocação de CRA em montante igual ou superior ao Valor Mínimo 
+da Emissão, a Oferta será cancelada, aplicando-se, neste caso, as disposições do 
+artigo 71 da Resolução CVM 160 
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+5.11. Os Coordenadores organizarão a colocação dos CRA perante os Investidores 
+interessados, levando em conta suas relações com clientes e outras considerações 
+de natureza comercial ou estratégica. 
+ 
+5.12. Os Coordenadores organizaram o procedimento de coleta de intenções de 
+investimento, nos termos do Contrato de Distribuição e do artigo 62 da Resolução 
+CVM 160, com recebimento de reservas dos Investidores, para verificar a demanda 
+do mercado pelos CRA Segunda Série para a definição (i) da quantidade de CRA 
+alocada na segunda série, e, consequentemente, do valor nominal da CPR-Financeira 
+nº 002/2029 - INT; e (ii) do volume final da emissão dos CRA Segunda Série e, 
+consequentemente, do volume final da CPR-Financeira nº 002/2029 - INT 
+(“Procedimento de Bookbuilding”), sendo certo que o resultado do Procedimento de 
+Bookbuilding foi refletido por meio do Segundo Aditamento ao Termo de Securitização 
+e será divulgado, nos termos do artigo 61, parágrafo 4º, da Resolução CVM 160, sem 
+a necessidade de nova aprovação societária pela Devedora, pela Emissora e/ou de 
+Assembleia de Titulares de CRA. Dessa forma, nos termos do artigo 61, parágrafo 4º, 
+da Resolução CVM 160, a determinação realizada no Procedimento de Bookbuilding 
+foi presidida por critérios objetivos. 
+ 
+5.13. A subscrição ou aquisição dos CRA deverá ocorrer em até 180 (cento e oitenta) dias 
+contados da data de divulgação do Anúncio de Início da Oferta, ou até a data de 
+divulgação do Anúncio de Encerramento, o que ocorrer primeiro, nos termos da 
+regulamentação aplicável (“Prazo de Colocação”), sendo certo que a Oferta estará 
+sujeita ao rito de registro automático previsto na Resolução CVM 160. 
+ 
+5.14. Formador de Mercado: Os Coordenadores recomendaram formalmente à Emissora e 
+à Devedora a contratação de instituição integrante do sistema de distribuição de 
+valores mobiliários para desenvolver atividades de formador de mercado em relação 
+aos CRA, nos termos do artigo 4º, inciso II, das Regras e Procedimentos ANBIMA. 
+Entretanto, não haverá a contratação de formador de mercado para a Oferta.  
+ 
+5.15. A Oferta encerrar-se-á após o primeiro dos eventos a seguir: (i) encerramento do 
+Prazo de Colocação; ou (ii) colocação da totalidade dos CRA emitidos, nos termos do 
+artigo 76 da Resolução CVM 160. 
+ 
+Custódia 
+ 
+5.16. Os Documentos Comprobatórios representam e comprovam a origem e a existência 
+dos Direitos Creditórios do Agronegócio. As vias originais dos Documentos 
+Comprobatórios serão mantidas pelo Custodiante, que, nos termos do Contrato de 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+Custódia, será fiel depositário, nos termos dos artigos 627 e seguintes do Código Civil, 
+contratado, pela Emissora, com a remuneração prevista no Contrato de Custódia, a 
+ser por ela arcada com os recursos do Fundo de Despesas, com as funções de: (i) 
+receber este Termo de Securitização e os Documentos Comprobatórios; (ii) fazer o 
+registro, a custódia, guarda digital e conservação deste Termo de Securitização e dos 
+Documentos 
+Comprobatórios; 
+e 
+(iii) diligenciar 
+para 
+que 
+os Documentos 
+Comprobatórios sejam mantidos, às suas expensas, atualizados e em perfeita ordem.  
+ 
+5.17. O Custodiante será responsável pela guarda das vias eletrônicas dos Documentos 
+Comprobatórios que evidenciam a existência dos Direitos Creditórios do Agronegócio 
+e deste Termo de Securitização, como depositário fiel, em lugar seguro, sob as penas 
+previstas na legislação aplicável, como se seus fossem, na forma de depósito 
+voluntário, nos termos da Lei 11.076, artigo 34 da Resolução CVM 60 e conforme 
+previsto no artigo 627 e seguintes do Código Civil. 
+ 
+5.18. No exercício de suas funções, o Custodiante deverá: (i) manter, conforme o caso, sob 
+sua custódia, os Documentos Comprobatórios zelando pela sua boa guarda e 
+conservação; (ii) permitir o acesso a tais documentos à Emissora e/ou quaisquer 
+terceiros por ela indicados, em até 1 (um) Dia Útil contado da solicitação da Emissora 
+nesse sentido, ou por prazo inferior caso a Emissora seja compelida, em decorrência 
+de decisão judicial, a apresentar qualquer dos documentos listados no item (i) acima 
+em prazo inferior ao indicado acima, caso em que o Custodiante se comprometeu a 
+envidar seus melhores esforços para que a Emissora consiga cumprir o prazo judicial; 
+(iii) observar as instruções que lhe forem dadas pela Emissora na execução dos 
+serviços ora contratados, observado o disposto no Contrato de Custódia e na 
+regulamentação aplicável da B3; e (iv) observar os princípios e normas profissionais 
+de diligência, prudência e perícia para a execução dos serviços de Custodiante. 
+ 
+5.19. Qualquer outro documento que, de maneira complementar, mediante solicitação, vier 
+a ser disponibilizado pela Devedora ao Custodiante serão mantidos sob a guarda e 
+custódia do Custodiante, nos mesmos termos aplicáveis aos Documentos 
+Comprobatórios e documentos relativos à Cessão Fiduciária de Recebíveis. 
+ 
+5.20. Na forma do artigo 12 da Lei nº 8.929/94, a CPR-Financeira será registrada pelo 
+Custodiante, em sistemas de registro e de liquidação financeira de ativos devidamente 
+autorizados pelo Banco Central do Brasil a exercer a atividade de registro ou de 
+depósito centralizado de ativos financeiros ou de valores mobiliários, tais como a B3 
+(“Central Depositária”), em até 30 (trinta) Dias Úteis da data de sua emissão. Neste 
+sentido, a Devedora compromete-se a envidar seus melhores esforços para auxiliar a 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+Securitizadora e o Custodiante ou terceiro indicado pela Securitizadora com todas e 
+quaisquer providências justificadamente necessárias para a devida realização do 
+registro ou depósito centralizado mencionado nesta cláusula, de acordo com o 
+regulamento oficial de tais sistemas, bem como solicitações efetuadas por 
+representantes dos referidos sistemas. 
+ 
+5.21. O Custodiante enviará à Securitizadora, com cópia ao Agente Fiduciário, a 
+comprovação do registro da presente CPR-Financeira realizada na Central 
+Depositária em até 5 (cinco) dias úteis após o registro nos termos acima. A 
+Securitizadora, por sua vez, enviará ao Agente Fiduciário, a comprovação da 
+vinculação do ativo junto ao CRA, em até 5 (cinco) dias úteis após o recebimento da 
+comprovação do registro da CPR-Financeira. 
+ 
+5.22. A atuação do Custodiante limitar-se-á, tão somente, a verificar o preenchimento dos 
+requisitos formais relacionados aos documentos recebidos, nos termos da legislação 
+vigente. O Custodiante não será responsável por verificar a suficiência, validade, 
+qualidade, veracidade ou completude das informações técnicas e financeiras 
+constantes de qualquer documento que lhe seja enviado, inclusive com o fim de 
+informar, complementar, esclarecer, retificar ou ratificar as informações dos 
+documentos recebidos. 
+ 
+5.23. Adicionalmente, sempre que houver aditamento ao presente instrumento, a Devedora 
+obriga-se a enviar no prazo de 5 (cinco) dias úteis ao Custodiante 1 (uma) via original 
+emitida eletronicamente do aditamento para fins de custódia. 
+ 
+Escrituração  
+ 
+5.24. O Escriturador atuará como escriturador dos CRA, os quais serão emitidos sob a 
+forma nominativa e escritural. Serão reconhecidos como comprovante de titularidade 
+dos CRA: (i) o extrato de posição de custódia expedido pela B3, conforme os CRA 
+estejam eletronicamente custodiados na B3, respectivamente, em nome de cada 
+titular de CRA; ou (ii) o extrato emitido pelo Escriturador, a partir das informações 
+prestadas com base na posição de custódia eletrônica constante da B3, conforme 
+aplicável, em nome de cada titular de CRA. 
+ 
+Prestadores de Serviços 
+ 
+5.25. A Emissora identifica no Anexo VIII deste Termo de Securitização (i) os prestadores 
+de serviços contratados às expensas do Patrimônio Separado, nos termos do 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+parágrafo 1º do artigo 33 e inciso xi do artigo 2º do Suplemento A à Resolução CVM 
+60, para manutenção da Emissão, bem como as respectivas remunerações; e (ii) os 
+Coordenadores, bem como a suas respectivas remunerações, nos termos do artigo 
+78 da Resolução CVM 160. 
+ 
+Substituição dos Prestadores de Serviço 
+ 
+5.26. O Custodiante e Escriturador, em conjunto, os “Prestador(es) de Serviço(s)” poderão 
+ser substituídos pela Emissora, desde que a substituição não onere o Patrimônio 
+Separado, (i) em caso de inadimplemento de suas obrigações junto à Emissora ou 
+prestação de serviços de forma insatisfatória, não sanado no prazo de 15 (quinze) 
+Dias Úteis após o recebimento da notificação para sanar o referido inadimplemento; 
+(ii) na superveniência de qualquer norma ou instrução das autoridades competentes, 
+que impeça a sua contratação; (iii) caso o Prestador de Serviço encontre-se em 
+processo de falência, recuperação judicial ou extrajudicial, ou tenha a sua intervenção 
+judicial ou liquidação decretada; (iv) em caso de descredenciamento para o exercício 
+da sua atividade; (v) se o Prestador de Serviço suspender suas atividades por 
+qualquer período de tempo igual ou superior a 30 (trinta) dias, ou por período inferior, 
+desde que impacte negativamente os Titulares de CRA; (vi) se for constatada a 
+ocorrência de práticas irregulares pelo Prestador de Serviço; e (vii) de comum acordo 
+entre o Prestador de Serviço e a Emissora, por meio de notificação prévia da Emissora 
+ou do Custodiante, com, pelo menos, 30 (trinta) dias de antecedência. 
+ 
+5.27. Deverá ser realizada, no prazo de até 30 (trinta) dias contados da ocorrência de 
+qualquer desses eventos, Assembleias de Titulares de CRA para que os Titulares de 
+CRA elejam o novo Prestador de Serviço a ser contratada pela Emissora. Caso as 
+referidas assembleias não sejam instaladas por falta de quórum em primeira e 
+segunda convocações, obedecidos os quóruns previstos na CLÁUSULA XIV deste 
+Termo de Securitização, a Emissora poderá, em conjunto com o Agente Fiduciário, 
+eleger e contratar, a seu exclusivo critério, o Prestador de Serviço, desde que não 
+prejudique o pagamento da Remuneração dos CRA.  
+ 
+Classificação ANBIMA 
+ 
+5.28. Nos termos do artigo 15 e seguintes, Capítulo VII, Seção I, das Regras e 
+Procedimentos de Ofertas Públicas, a Oferta será registrada na ANBIMA, no prazo de 
+até 7 (sete) dias corridos contados da data de divulgação do Anúncio de Encerramento 
+da Oferta. Nos termos do Anexo Complementar IX Capítulo II, Seção II, artigo 8º às 
+Regras e Procedimentos ANBIMA, os CRA serão classificados como: 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+ 
+(i) 
+Concentração: Concentrados, uma vez que 100% (cem por cento) ou seja, 
+mais de 20% (vinte por cento), dos Direitos Creditórios do Agronegócio são 
+devidos pela Devedora, nos termos da alínea “b”, inciso I, do artigo 8º, Capítulo 
+II, Seção II, do Anexo Complementar IX às Regras e Procedimentos ANBIMA; 
+ 
+(ii) 
+Revolvência: Não revolvente, nos termos do inciso II, artigo 8º, Capítulo II, 
+Seção II, do Anexo Complementar IX às Regras e Procedimentos ANBIMA; 
+ 
+(iii) 
+Atividade da Devedora: Cooperativas, uma vez que a Devedora caracteriza-se 
+como cooperativa de produtores rurais, conforme prevê o artigo 23, parágrafo 
+1º da Lei 11.076, o artigo 146, inciso XXI da IN RFB 2.110, o artigo 82 e 
+seguintes da Lei 5.764, e o artigo 1.093 e seguintes do Código Civil, nos termos 
+da alínea “a”, inciso III, do artigo 8º, Capítulo II, Seção II, do Anexo 
+Complementar IX às Regras e Procedimentos ANBIMA; e  
+ 
+(iv) 
+Segmento: Grãos, em observância ao objeto social da Devedora, nos termos 
+de seu estatuto social e da alínea “a”, inciso IV, do artigo 8º, Capítulo II, Seção 
+II, do Anexo Complementar IX às Regras e Procedimentos ANBIMA.  
+ 
+(v) 
+Existência de crédito não performado: Os Direitos Creditórios do Agronegócio 
+são representados por créditos performados no momento de sua subscrição. 
+ 
+5.29. Para fins do Código ANBIMA, os CRA não são classificados como “verde”, “social”, 
+“sustentável” ou correlato. 
+ 
+5.30. A classificação dos CRA foi realizada no momento inicial da Oferta, estando as 
+caraterísticas deste papel sujeitas a alterações. 
+ 
+CLÁUSULA VI – PREÇO DE SUBSCRIÇÃO E INTEGRALIZAÇÃO 
+ 
+6.1. 
+Os CRA serão subscritos e integralizados pelo Preço de Integralização.  
+ 
+6.2. 
+O Preço de Integralização dos CRA na Primeira Data de Integralização será 
+equivalente ao Valor Nominal Unitário dos CRA. Após a Primeira Data de 
+Integralização, o Preço de Integralização dos CRA será equivalente ao Valor Nominal 
+Unitário dos CRA acrescido da Remuneração dos CRA até a data da efetiva 
+integralização dos CRA. Fica observada a possibilidade de integralização dos CRA, 
+em qualquer uma das Datas de Integralização, com a aplicação de ágio ou deságio, 
+de acordo com os procedimentos da B3, desde que aplicado de forma igualitária aos 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+CRA integralizados em uma mesma data. O ágio ou deságio, conforme o caso, será 
+aplicado na ocorrência de uma ou mais condições objetivas de mercado, incluindo, 
+mas não se limitando a, as seguintes: (i) alteração da taxa SELIC; (ii) alteração nas 
+taxas de juros dos títulos do tesouro nacional; (iii) alteração na Taxa DI; ou (iv) 
+alteração material nas taxas indicativas de negociação de títulos de renda fixa 
+(debêntures, certificados de recebíveis imobiliários, certificados de recebíveis do 
+agronegócio e outros) divulgadas pela ANBIMA. 
+ 
+6.3. 
+O Preço de Integralização dos CRA será pago à vista, no ato da subscrição, em moeda 
+corrente nacional e por intermédio dos procedimentos estabelecidos pela B3, nos 
+termos da respectiva intenção de investimento. 
+ 
+6.4. 
+Os CRA que não forem integralizados em razão da não adesão dos respectivos 
+Investidores à Oferta serão cancelados pela Securitizadora, devendo este Termo de 
+Securitização ser objeto do Aditamento ao Termo de Securitização, nos termos da 
+Cláusula 4.7 acima. 
+ 
+CLÁUSULA VII – REMUNERAÇÃO E AMORTIZAÇÃO DOS CRA 
+ 
+7.1. 
+Remuneração CRA Primeira Série. Os CRA Primeira Série farão jus à remuneração 
+composta pela Taxa de Remuneração Primeira Série incidente sobre o Valor Nominal 
+Unitário dos CRA Primeira Série ou o saldo do Valor Nominal Unitário dos CRA 
+Primeira Série, a partir da Primeira Data de Integralização até a Data de Vencimento 
+dos CRA Primeira Série, ou na data em que ocorrer o Resgate Antecipado. 
+ 
+7.1.1. 
+A Remuneração CRA Primeira Série será calculada conforme fórmula abaixo:  
+ 
+J = VNe x (Fator de Juros -1) 
+onde: 
+ 
+“J” =  
+valor unitário da Remuneração CRA Primeira Série acumulada no período, 
+devida no Período de Capitalização, calculado com 8 (oito) casas decimais, 
+sem arredondamento;  
+ 
+“VNe” =  Valor Nominal Unitário ou saldo do Valor Nominal Unitário, conforme o caso, 
+de cada CRA Primeira Série, informado/calculado com 8 (oito) casas decimais, 
+sem arredondamento; 
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+“Fator de Juros” = corresponde ao fator de juros composto pelo parâmetro de flutuação 
+acrescido de spread, calculado com 9 (nove) casas decimais, com 
+arredondamento, apurado da seguinte forma: 
+ 
+Fator de Juros = FatorDI x FatorSpread 
+ 
+onde: 
+ 
+“Fator DI” =  
+Produtório das Taxas DI-Over desde a Primeira Data de Integralização 
+(inclusive) ou Data de Pagamento da Remuneração dos CRA Primeira 
+Série (inclusive) imediatamente anterior, conforme o caso, até a data 
+de cálculo (exclusive), calculado com 8 (oito) casas decimais, com 
+arredondamento, apurado da seguinte forma: 
+ 
+ 
+ 
+ 
+onde: 
+ 
+“nDI”  
+corresponde ao número total de Taxas DI-Over consideradas no Período de 
+Capitalização, sendo 'nDI' um número inteiro; 
+ 
+TDIk =  Taxa DI-Over de ordem k, expressa ao dia, calculada com 8 (oito) casas 
+decimais, com arredondamento, na base 252 (duzentos e cinquenta e dois) 
+Dias Úteis, apurado da seguinte forma: 
+ 
+ 
+ 
+ 
+ 
+onde: 
+ 
+"DIk" =  Taxa DI-Over, de ordem k, divulgada pela B3, válida por 1 (um) dia (overnight), 
+utilizada com 2 (duas) casas decimais; 
+ 
+Fator Spread: corresponde ao spread de juros fixos calculado com 9 (nove) casas 
+decimais, com arredondamento, conforme fórmula abaixo: 
+1
+1
+100
+DI
+TDI
+252
+1
+k
+k
+−
+
+
+
+
+
+
++
+=
+(
+)
+[
+]
+∏
+=
++
+=
+DI
+n
+k
+k
+TDI
+FatorDI
+1
+1
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+ 
+ 
+onde: 
+ 
+Spread:  
+definido em 2,2000; e  
+ 
+DP -  
+corresponde ao número de Dias Úteis desde a Primeira Data de Integralização 
+(inclusive) ou Data de Pagamento da Remuneração dos CRA Primeira Série 
+(inclusive) imediatamente anterior, conforme o caso, até a data de cálculo 
+(exclusive) sendo “DP” um número inteiro. 
+ 
+O fator resultante da expressão (Fator DI x Fator Spread) é considerado com 9 (nove) 
+casas decimais, com arredondamento. 
+ 
+Observações: 
+ 
+(i) 
+para fins da Remuneração CRA Primeira Série, considera-se “Período de 
+Capitalização” o intervalo de tempo que se inicia: (a) a partir da Primeira Data de 
+Integralização (inclusive) e termina na primeira Data de Pagamento da Remuneração 
+dos CRA Primeira Série (exclusive), no caso do primeiro Período de Capitalização; e 
+(b) na Data de Pagamento da Remuneração dos CRA Primeira Série imediatamente 
+anterior (inclusive), no caso dos demais Períodos de Capitalização, e termina na Data 
+de Pagamento da Remuneração dos CRA Primeira Série do respectivo período 
+(exclusive), tudo conforme as datas na coluna “Datas de Pagamento” da tabela 
+constante do Anexo II. Cada Período de Capitalização sucede o anterior sem solução 
+de continuidade, até a Data de Vencimento, resgate antecipado, pagamento antecipado 
+ou vencimento antecipado, conforme o caso; 
+ 
+(ii) 
+a Taxa DI-Over deverá ser utilizada considerando idêntico número de casas 
+decimais divulgado pela B3; 
+ 
+(iii) 
+o fator resultante da expressão (1 + TDIk) é considerado com 16 (dezesseis) 
+casas decimais, sem arredondamento; 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
++
+=
+ 
+1
+100
+spread
+ 
+ 
+ d
+FatorSprea
+252
+DP
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+(iv) 
+efetua-se o produtório dos fatores diários (1 + TDIk), observado que a cada 
+fator diário acumulado, trunca-se o resultado com 16 (dezesseis) casas decimais, 
+aplicando-se o próximo fator diário, e assim por diante até o último considerado; 
+ 
+(v) 
+uma vez os fatores estando acumulados, considera-se o fator resultante "Fator 
+DI" com 8 (oito) casas decimais, com arredondamento. 
+ 
+Para efeito do cálculo de TDIk, será sempre considerada a Taxa DI divulgada com 2 
+(dois) Dias Úteis de defasagem em relação à data de cálculo da Remuneração 
+(exemplo: para cálculo dos CRA Primeira Série no dia 15 (quinze), será considerado a 
+Taxa DI, divulgada no dia 13 (treze), considerando que os dias 13 (treze), 14 (quatorze) 
+e 15 (quinze) são Dias Úteis).  
+ 
+7.2. 
+Remuneração CRA Segunda Série. Os CRA Segunda Série farão jus à remuneração 
+composta pela Taxa de Remuneração Segunda Série incidente sobre o Valor Nominal 
+Unitário dos CRA Segunda Série ou o saldo do Valor Nominal Unitário dos CRA 
+Segunda Série, a partir da Primeira Data de Integralização até a Data de Vencimento 
+dos CRA Segunda Série, ou na data em que ocorrer o Resgate Antecipado. 
+ 
+7.2.1. 
+A Remuneração CRA Segunda Série será calculada conforme fórmula abaixo:  
+ 
+J = VNe x (Fator de Juros -1) 
+onde: 
+ 
+“J” =  
+valor unitário da Remuneração CRA Segunda Série acumulada no período, 
+devida no Período de Capitalização, calculado com 8 (oito) casas decimais, 
+sem arredondamento;  
+ 
+“VNe” =  Valor Nominal Unitário ou saldo do Valor Nominal Unitário, conforme o caso, 
+de cada CRA Segunda Série, informado/calculado com 8 (oito) casas 
+decimais, sem arredondamento; 
+ 
+“Fator de Juros” = 
+corresponde ao fator de juros composto pelo parâmetro de 
+flutuação acrescido de spread, calculado com 9 (nove) casas decimais, 
+com arredondamento, apurado da seguinte forma: 
+ 
+Fator de Juros = FatorDI x FatorSpread 
+ 
+onde: 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+ 
+“Fator DI” =  
+Produtório das Taxas DI-Over desde a Primeira Data de Integralização 
+(inclusive) ou Data de Pagamento da Remuneração dos CRA Segunda 
+Série (inclusive) imediatamente anterior, conforme o caso, até a data 
+de cálculo (exclusive), calculado com 8 (oito) casas decimais, com 
+arredondamento, apurado da seguinte forma: 
+ 
+ 
+ 
+ 
+ 
+onde: 
+ 
+“nDI”  
+corresponde ao número total de Taxas DI-Over consideradas no Período de 
+Capitalização, sendo 'nDI' um número inteiro; 
+ 
+TDIk =  Taxa DI-Over de ordem k, expressa ao dia, calculada com 8 (oito) casas 
+decimais, com arredondamento, na base 252 (duzentos e cinquenta e dois) 
+Dias Úteis, apurado da seguinte forma: 
+ 
+ 
+ 
+ 
+ 
+onde: 
+ 
+"DIk" =  Taxa DI-Over, de ordem k, divulgada pela B3, válida por 1 (um) dia (overnight), 
+utilizada com 2 (duas) casas decimais; 
+ 
+Fator Spread: corresponde ao spread de juros fixos calculado com 9 (nove) casas 
+decimais, com arredondamento, conforme fórmula abaixo: 
+ 
+ 
+ 
+ 
+onde: 
+1
+1
+100
+DI
+TDI
+252
+1
+k
+k
+−
+
+
+
+
+
+
++
+=
+(
+)
+[
+]
+∏
+=
++
+=
+DI
+n
+k
+k
+TDI
+FatorDI
+1
+1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
++
+=
+ 
+1
+100
+spread
+ 
+ 
+ d
+FatorSprea
+252
+DP
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+ 
+Spread:  
+definido em 2,3500; e  
+ 
+“DP” -  corresponde ao número de Dias Úteis desde a Primeira Data de Integralização 
+(inclusive) ou Data de Pagamento da Remuneração dos CRA Segunda Série 
+(inclusive) imediatamente anterior, conforme o caso, até a data de cálculo 
+(exclusive) sendo “DP” um número inteiro. 
+ 
+O fator resultante da expressão (Fator DI x Fator Spread) é considerado com 9 (nove) 
+casas decimais, com arredondamento. 
+ 
+Observações: 
+ 
+(vi) 
+para fins da Remuneração CRA Segunda Série, considera-se “Período de 
+Capitalização” o intervalo de tempo que se inicia: (a) a partir da Primeira Data de 
+Integralização (inclusive) e termina na primeira Data de Pagamento da Remuneração 
+dos CRA Segunda Série (exclusive), no caso do primeiro Período de Capitalização; e 
+(b) na Data de Pagamento da Remuneração dos CRA Segunda Série imediatamente 
+anterior (inclusive), no caso dos demais Períodos de Capitalização, e termina na Data 
+de Pagamento da Remuneração dos CRA Segunda Série do respectivo período 
+(exclusive), tudo conforme as datas na coluna “Datas de Pagamento” da tabela 
+constante do Anexo II. Cada Período de Capitalização sucede o anterior sem solução 
+de continuidade, até a Data de Vencimento, resgate antecipado, pagamento antecipado 
+ou vencimento antecipado, conforme o caso; 
+ 
+(vii) 
+a Taxa DI-Over deverá ser utilizada considerando idêntico número de casas 
+decimais divulgado pela B3; 
+ 
+(viii) 
+o fator resultante da expressão (1 + TDIk) é considerado com 16 (dezesseis) 
+casas decimais, sem arredondamento; 
+ 
+(ix) 
+efetua-se o produtório dos fatores diários (1 + TDIk), observado que a cada 
+fator diário acumulado, trunca-se o resultado com 16 (dezesseis) casas decimais, 
+aplicando-se o próximo fator diário, e assim por diante até o último considerado; 
+ 
+(x) 
+uma vez os fatores estando acumulados, considera-se o fator resultante "Fator 
+DI" com 8 (oito) casas decimais, com arredondamento. 
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+Para efeito do cálculo de DIk, será sempre considerada a Taxa DI divulgada com 2 
+(dois) Dias Úteis de defasagem em relação à data de cálculo da Remuneração 
+(exemplo: para cálculo dos CRA Segunda Série no dia 15 (quinze), será considerado a 
+Taxa DI, divulgada no dia 13 (treze), considerando que os dias 13 (treze), 14 (quatorze) 
+e 15 (quinze) são Dias Úteis).  
+ 
+Pagamento da Remuneração dos CRA 
+ 
+7.3. 
+Sem prejuízo da Ordem de Alocação de Recursos, exceto nas hipóteses de Resgate 
+Antecipado, o pagamento da Remuneração dos CRA Primeira Série ocorrerá nas 
+Datas de Pagamento da Remuneração dos CRA Primeira Série, enquanto o 
+pagamento da Remuneração dos CRA Segunda Série ocorrerá nas Datas de 
+Pagamento da Remuneração dos CRA Segunda Série.  
+ 
+7.4. 
+A Remuneração dos CRA somente poderá ser paga em moeda corrente nacional, 
+respeitados os procedimentos da B3. 
+ 
+7.5. 
+Atualização Monetária. Não será devida aos Titulares de CRA qualquer tipo de 
+atualização monetária do Valor Nominal Unitário. 
+ 
+Indisponibilidade, Impossibilidade de Aplicação ou Extinção da Taxa DI 
+ 
+7.6. 
+No caso de extinção, indisponibilidade temporária ou ausência de apuração da Taxa 
+DI por mais de 10 (dez) Dias Úteis consecutivos após a data esperada para sua 
+apuração e/ou divulgação, ou, ainda, no caso de sua extinção ou impossibilidade de 
+sua aplicação por imposição legal ou determinação judicial, deverá ser aplicada, em 
+sua substituição: (i) a taxa que vier legalmente a substituí-la, ou (ii) no caso de inexistir 
+substituto legal para a Taxa DI, o Agente Fiduciário ou a Emissora deverá convocar, 
+em até 5 (cinco) Dias Úteis contados da data em que tomar conhecimento de 
+quaisquer dos eventos referidos acima, Assembleia de Titulares de CRA, a qual terá 
+como objeto a deliberação pelos Titulares de CRA, de comum acordo com a Emissora, 
+sobre o novo parâmetro de remuneração dos CRA, parâmetro este que deverá 
+preservar o valor real e os mesmos níveis da Remuneração dos CRA. Tal Assembleia 
+de Titulares de CRA deverá ser convocada com no mínimo 20 (vinte) dias de 
+antecedência da Assembleia de Titulares de CRA e realizada dentro do prazo de 30 
+(trinta) dias contados da publicação do edital de convocação, ou, caso não se verifique 
+quórum para realização da Assembleia de Titulares de CRA em primeira convocação, 
+no prazo de 8 (oito) dias contados da nova publicação do edital de convocação ou da 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+data previamente estabelecida para a realização da Assembleia de Titulares de CRA 
+em primeira convocação. 
+ 
+7.7. 
+Até a deliberação da taxa substitutiva aplicável, será utilizada, para o cálculo do valor 
+de quaisquer obrigações previstas neste Termo de Securitização, a última Taxa DI 
+divulgada oficialmente, até a data da definição ou aplicação, conforme o caso, do novo 
+parâmetro, não sendo devidas quaisquer compensações financeiras entre a Emissora 
+e os Titulares de CRA quando da divulgação posterior da taxa/índice de 
+remuneração/atualização que seria aplicável. 
+ 
+7.8. 
+Caso a Taxa DI venha a ser divulgada antes da realização da Assembleia de Titulares 
+de CRA, a referida Assembleia de Titulares de CRA não será mais realizada, e a Taxa 
+DI divulgada passará novamente a ser utilizada para o cálculo da Remuneração. 
+ 
+7.9. 
+Caso não haja acordo sobre a taxa substitutiva entre a Emissora e os Titulares de 
+CRA ou caso não seja realizada a Assembleia de Titulares de CRA mencionada no 
+item 7.7 acima, tal fato caracterizará um Evento de Liquidação do Patrimônio 
+Separado e a Emissora deverá realizar o Resgate Antecipado dos CRA. 
+ 
+7.10. Amortização Programada 
+ 
+7.10.1. Observadas as hipóteses de Resgate Antecipado descritas no item 7.11 
+abaixo, os valores devidos a título de amortização do Valor Nominal dos CRA 
+ou seu saldo, conforme o caso, deverão ser pagos nas Datas de Pagamento 
+previstas no Anexo II deste Termo de Securitização. 
+ 
+7.11. Resgate Antecipado 
+ 
+7.11.1. Caso receba os recursos referentes ao Patrimônio Separado em razão da 
+cobrança judicial ou extrajudicial dos Direitos Creditórios do Agronegócio e/ou 
+da Cessão Fiduciária de Recebíveis, e/ou em razão do vencimento antecipado 
+das CPR-Financeiras e/ou de quaisquer dos Documentos Comprobatórios, 
+conforme aplicável, a Emissora deverá promover o Resgate Antecipado dos 
+CRA, quando total, pelo saldo do Valor Nominal acrescido da Remuneração 
+dos CRA do referido período. 
+ 
+7.11.2. A Emissora deverá, ainda, realizar o Resgate Antecipado dos CRA, conforme 
+o caso, na hipótese de ocorrência de: 
+ 
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+(i) 
+Resgate Antecipado Obrigatório das CPR-Financeiras; ou  
+ 
+(ii) 
+Resgate Antecipado Facultativo das CPR-Financeiras.  
+ 
+7.11.3. A Emissora comunicará aos Titulares de CRA sobre o Resgate Antecipado dos 
+CRA, conforme aplicável, mediante publicação de comunicado no website da 
+Securitizadora e por meio do sistema de envio de Informações Periódicas e 
+Eventuais da CVM, ao Agente Fiduciário, ao Custodiante, ao Escriturador e à 
+B3, com antecedência mínima de 3 (três) Dias Úteis, com relação ao respectivo 
+pagamento, informando as informações consideradas relevantes pela 
+Emissora para conhecimento dos Titulares de CRA. 
+ 
+7.11.4. Nos termos das CPR-Financeiras, diante da ocorrência de qualquer das 
+hipóteses de Resgate Antecipado Obrigatório das CPR-Financeiras e, 
+consequentemente, dos CRA, conforme aplicável, a Emissora foi autorizada a 
+proceder com o Resgate Antecipado Obrigatório das CPR-Financeiras e, 
+consequentemente, com o Resgate Antecipado Obrigatório dos CRA, em 
+ambos os casos, mediante a utilização de quaisquer recursos disponíveis na 
+Conta Vinculante, para pagamento antecipado do Valor Nominal das CPR-
+Financeiras, acrescido da Remuneração, mediante débito dos recursos 
+recepcionados na Conta Vinculante e transferência para a Conta 
+Centralizadora, em até 3 (três) dias contados da ocorrência da respectiva 
+hipótese de Resgate Antecipado Obrigatório, observados os termos previstos 
+no Contrato de Cessão Fiduciária. 
+ 
+7.11.5. A Emissora deverá, com antecedência mínima de 3 (três) Dias Úteis da data 
+do respectivo Resgate Antecipado dos CRA, comunicar, por meio do envio de 
+correspondência neste sentido, à B3 informando a data do respectivo Resgate 
+Antecipado dos CRA. O Resgate Antecipado dos CRA, caso ocorra, seguirá 
+os procedimentos operacionais da B3. 
+ 
+7.11.6. Caso ocorra o Resgate Antecipado dos CRA em decorrência do Resgate 
+Antecipado Facultativo das CPR-Financeiras, o qual poderá ser realizado a 
+partir de 22 de janeiro de 2027 e desde que atendidas as condições previstas 
+nas CPR-Financeiras, a Securitizadora deverá informar, além das informações 
+indicadas na Cláusula 7.11.5 acima, o valor do prêmio sobre o saldo do Valor 
+Nominal Unitário dos CRA Primeira Série e do Valor Nominal Unitário dos CRA 
+Segunda Série, aplicado de acordo com a tabela abaixo (“Prêmio”), 
+correspondente aos seguintes valores:  
+Docusign Envelope ID: E891A584-BFAD-46C6-B737-A6ACE1A7756A
+
+‘‘ 
+ 
+ 
+ 
+ 
+JUR_SP - 53918913v2 - 360003.543561 
+ 
+Período do Resgate Antecipado Facultativo – Primeira Série 
+Prêmio  
+A partir de 22 de janeiro de 2027 (exclusive) 
+0,35% 
+ 
+Período do Resgate Antecipado Facultativo -Segunda Série 
+Prêmio  
+Entre 22 de janeiro de 2027 (inclusive) e 22 de janeiro de 2028 
+(exclusive) 
+1,05% 
+Entre 22 de janeiro de 2028 (inclusive) e 22 de janeiro de 2029 
+(exclusive) 
+0,70% 
+A partir de 22 de janeiro de 2029 (inclusive) 
+0,35% 
+ 
+7.11.7. Resgate Antecipado por Evento de Retenção de Tributos. A Devedora poderá, 
+a qualquer tempo, na ocorrência de um Evento de Retenção de Tributos, 
+realizar o resgate antecipado facultativo da totalidade das CPR-Financeiras, 
+com o seu consequente cancelamento, mediante envio de comunicação e 
+comprovação, direta à Emissora, com cópia ao Agente Fiduciário dos CRA, 
+com anteced

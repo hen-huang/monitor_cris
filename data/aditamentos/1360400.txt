@@ -1,0 +1,2805 @@
+ 
+ 
+PRIMEIRO ADITAMENTO AO TERMO DE SECURITIZAÇÃO DE CRÉDITOS IMOBILIÁRIOS DOS 
+CERTIFICADOS DE RECEBÍVEIS IMOBILIÁRIOS DA SÉRIE ÚNICA DA 120ª (CENTÉSIMA 
+VIGÉSIMA) EMISSÃO DA LEVERAGE COMPANHIA SECURITIZADORA, LASTREADOS EM 
+CRÉDITOS IMOBILIÁRIOS CEDIDOS PELO HEDGE AAA FUNDO DE INVESTIMENTO 
+IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA E PELO HEDGE OFFICE INCOME FUNDO DE 
+INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA 
+ 
+Pelo presente instrumento particular: 
+ 
+LEVERAGE COMPANHIA SECURITIZADORA, sociedade por ações, com registro de companhia 
+securitizadora perante a Comissão de Valores Mobiliários (“CVM”) na categoria S1, sob o nº 
+949, com sede na cidade de São Paulo, estado de São Paulo, na Avenida Paulista, 1912, 13º 
+andar, sala 132, Bela Vista, CEP 01310-924, inscrita no Cadastro Nacional de Pessoas Jurídicas 
+(“CNPJ”) sob o nº 48.415.978/0001-40, neste ato representada na forma de seu estatuto 
+social, por seus representantes legais infra identificados (“Emissora” ou “Securitizadora”); 
+ 
+E, na qualidade de agente fiduciário, nos termos do artigo 26 da Lei nº 14.430/22, e da 
+Resolução da Comissão de Valores Mobiliários nº 17, de 09 de fevereiro de 2021: 
+ 
+OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., sociedade 
+anônima com filial situada na cidade de São Paulo, estado de São Paulo, na Avenida das 
+Nações Unidas, nº 12.901, 11º andar, conjuntos 1101 e 1102, Torre Norte, Centro Empresarial 
+Nações Unidas (CENU), Brooklin, CEP 04.578-910, inscrita no CNPJ sob o nº 36.113.876/0004-
+34, neste ato devidamente representada na forma de seu estatuto social (“Agente 
+Fiduciário”).  
+ 
+CONSIDERANDO: 
+(A) 
+Em 19 de outubro de 2026 as Partes celebraram o “Termo de Securitização de Créditos 
+Imobiliários da 120ª (Centésima Vigésima) Emissão, em Série Única, de Certificados de 
+Recebíveis Imobiliários da Leverage Companhia Securitizadora, Lastreados em Créditos 
+Imobiliários 
+Cedidos 
+pelo 
+Hedge 
+AAA 
+Fundo 
+de 
+Investimento 
+Imobiliário 
+Responsabilidade Limitada e pelo Hedge Office Income Fundo de Investimento 
+Imobiliário de Responsabilidade Limitada” (“Termo de Securitização”), para vincular os 
+Créditos Imobiliários à série única de certificados de recebíveis imobiliários da 120ª 
+(centésima vigésima) emissão da Securitizadora (“CRI”);  
+(B) 
+Nesta data, os CRI ainda não foram subscritos e integralizados, de modo que não há 
+Titulares dos CRI e, por conseguinte, não é necessária a realização de Assembleia 
+Especial para aprovar as alterações objeto deste instrumento. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+2 
+(C) 
+as Partes desejam aditar o Termo de Securitização para (i) corrigir erro material na 
+indicação da quantidade de CRI emitidos, constante da Cláusula 3.6, do Anexo V, do item 
+“b.3” do Anexo X e do Anexo XI do Termo de Securitização, que indicaram 179.351 
+(cento e setenta e nove mil, trezentos e cinquenta e um) CRI, quando a quantidade 
+correta, resultante da divisão do Valor Total da Emissão de R$ 89.657.500,00 (oitenta e 
+nove milhões, seiscentos e cinquenta e sete mil e quinhentos reais) pelo Valor Nominal 
+Unitário de R$ 500,00 (quinhentos reais), é de 179.315 (cento e setenta e nove mil, 
+trezentos e quinze) CRI; (ii) incluir as definições de “Conta de Liquidação” e “Contas 
+Arrecadadoras”, atualizar as definições de “Conta Centralizadora”, “Conta Arrecadadora 
+Thera” e “Conta Arrecadadora Morumbi” e alterar a Cláusula 12.1 do Termo de 
+Securitização; (iii) retificar as datas de celebração das Escrituras de Emissão de CCIs e 
+dos Contratos de Cessão e de emissão das CCIs; (iv) atualizar as informações relativas 
+aos laudos de avaliação e ao valor dos Imóveis constantes do item (v) da Cláusula 13.2; 
+(v) substituir o Anexo IX do Termo de Securitização, para incluir o Fee de Estruturação 
+entre as Despesas; (vi) alterar as Cláusulas 7, 9.3.1, 9.4, 9.5 9.7 e 12.7 e os Anexos X e XI 
+do Termo de Securitização; (vii) incluir a Cláusula 9.5.1; e (viii) Consolidar o Termo de 
+Securitização, na forma do Anexo B a este Aditamento; 
+ 
+RESOLVEM firmar o presente “Primeiro Aditamento ao Termo de Securitização de Créditos 
+Imobiliários da 120ª (Centésima Vigésima) Emissão, em Série Única, de Certificados de 
+Recebíveis Imobiliários da Leverage Companhia Securitizadora, Lastreados em Créditos 
+Imobiliários Cedidos pelo Hedge AAA Fundo de Investimento Imobiliário Responsabilidade 
+Limitada e pelo Hedge Office Income Fundo de Investimento Imobiliário de Responsabilidade 
+Limitada” (“Aditamento”) 
+CLÁUSULA PRIMEIRA – DEFINIÇÕES 
+1.1. 
+ Os termos iniciados em letra maiúscula utilizados neste Aditamento que não 
+estiverem aqui definidos terão o significado a eles atribuído no Termo de Securitização. 
+CLÁUSULA SEGUNDA – ALTERAÇÕES AO TERMO DE SECURITIZAÇÃO 
+2.1. 
+Retificação da quantidade de CRI. As Partes resolvem corrigir o erro material constante 
+da Cláusula 3.6, do Anexo V, do item “b.3” do Anexo X e do Anexo XI do Termo de 
+Securitização, de modo que, onde se lê “179.351 (cento e setenta e nove mil, trezentos e 
+cinquenta e um)”, leia-se “179.315 (cento e setenta e nove mil, trezentos e quinze)”, 
+quantidade correspondente à divisão do Valor Total da Emissão, de R$ 89.657.500,00 (oitenta 
+e nove milhões, seiscentos e cinquenta e sete mil e quinhentos reais), pelo Valor Nominal 
+Unitário, de R$ 500,00 (quinhentos reais). Em consequência, a Cláusula 3.6 do Termo de 
+Securitização passa a vigorar com a seguinte redação:  
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+3 
+ 
+“3.6. Quantidade de CRI: Serão emitidos 179.315 (cento e setenta e nove mil, 
+trezentos e quinze) CRI.” 
+ 
+2.2. 
+Inclusão de definições. As Partes resolvem incluir na Cláusula 1 da Seção II do Termo 
+de Securitização, em ordem alfabética, imediatamente após a definição de “Conta 
+Centralizadora”, as seguintes definições: 
+“Conta Arrecadadora 
+Morumbi”: 
+Significa a conta corrente nº 97894-5, 
+agência 0393, do Banco Itaú (341), de 
+titularidade da Securitizadora, vinculada ao 
+Patrimônio Separado do CRI; 
+“Conta Arrecadadora Thera”: 
+Significa a conta corrente nº 97893-7, 
+agência 0393, do Banco Itaú (341), de 
+titularidade da Securitizadora, vinculada ao 
+Patrimônio Separado do CRI; 
+“Contas Arrecadadoras”: 
+Significam a Conta Arrecadadora Thera e a 
+Conta Arrecadadora Morumbi, quando 
+referidas em conjunto. 
+“Conta Centralizadora”: 
+Significa a conta corrente nº 97892-9, 
+agência 0393, do Banco Itaú (341), de 
+titularidade da Securitizadora, vinculada ao 
+Patrimônio Separado do CRI; 
+“Conta de Liquidação”:  
+Significa a conta corrente nº 464003-3, 
+agência 0001, do Banco 458, de titularidade 
+da Securitizadora, vinculada ao Patrimônio 
+Separado do CRI, destinada ao recebimento 
+dos recursos decorrentes da liquidação 
+financeira da integralização dos CRI e ao 
+processamento dos pagamentos devidos aos 
+Titulares dos CRI por meio da B3. 
+ 
+2.3. 
+Alteração da Cláusula 7.2.4. As Partes resolvem alterar a Cláusula 7.2.4 do Termo de 
+Securitização para prever que o pagamento à securitizadora será calculado desde a Data de 
+Integralização, passando a vigorar com a seguinte redação: 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+4 
+“7.2.4. Caso os Titulares dos CRI deliberem por decretar o Resgate Antecipado 
+Compulsório dos Créditos Imobiliários, e, consequentemente, o Resgate Antecipado 
+Compulsório dos CRI, a Securitizadora deverá enviar notificação ao Devedor para que 
+este, dentro do prazo de 05 (cinco) Dias Úteis, a contar da data de recebimento da 
+referida notificação, efetue o pagamento à Securitizadora o montante 
+correspondente ao Valor Nominal Unitário Atualizado ou seu saldo, conforme 
+aplicável, acrescido da Remuneração, calculados pro rata temporis, desde a Data de 
+Integralização, ou a Data de Pagamento imediatamente anterior, conforme o caso, 
+até a data do efetivo pagamento, acrescido dos Encargos Moratórios e eventuais 
+despesas, se aplicável.” 
+ 
+2.4. 
+Alteração da Cláusula 9.4. As Partes resolvem alterar a Cláusula 9.4 do Termo de 
+Securitização para definir o valor inicial do Fundo de Despesas e o valor mínimo do Fundo de 
+Despesas, passando a vigorar com a seguinte redação: 
+ 
+“9.4. Fundo de Despesas: Na mesma data de pagamento do Valor da Cessão, a 
+Securitizadora deverá reter do Valor da Cessão o montante de R$ 45.000,00 (quarenta 
+e cinco mil reais) (“Valor Inicial do Fundo de Despesas”), por meio do qual será 
+constituído, na Conta Centralizadora, o fundo para o pagamento de quaisquer 
+Despesas. O Fundo de Despesas deverá ser mantido, durante toda a vigência dos CRI, 
+em montante igual ou superior a R$ 15.000,00 (quinze mil reais) (“Valor Mínimo do 
+Fundo de Despesas”).” 
+ 
+2.5. 
+Inclusão da Cláusula 9.5.1. As Partes resolvem incluir a Cláusula 9.5.1 do Termo de 
+Securitização para definir o valor inicial do Fundo de Reserva, passando a vigorar com a 
+seguinte redação 
+ 
+“9.5.1. Nos termos do Contrato de Cessão, a Securitizadora reterá do Valor da 
+Cessão, o valor de aproximadamente R$ 330.000,00 (trezentos e trinta mil reais), 
+correspondente a 50% (cinquenta por cento) do Valor Inicial do Fundo de Reserva.” 
+ 
+2.6. 
+Alteração da Cláusula 9.7. As Partes resolvem alterar as Cláusulas 9.7, 9.7.4 e 9.7.5 do 
+Termo de Securitização para esclarecer que o valor da avaliação recai sobre a fração ideal dos 
+Imóveis alienados fiduciariamente,  passando a vigorar com a seguinte redação: 
+“9.7 LTV. Nos termos dos Contratos de Cessão, o Devedor obrigou-se a manter a razão 
+entre o saldo devedor atualizado dos CRI e o valor de avaliação da fração ideal dos 
+Imóveis alienada fiduciariamente em favor do Patrimônio Separado, inferior a 75% 
+(setenta e cinco por cento), apurada mensalmente pela Securitizadora. O valor de 
+avaliação será atualizado anualmente, em fevereiro de cada ano, por laudo elaborado 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+5 
+por empresa especializada independente contratada às expensas do Devedor; sendo 
+certo que, no primeiro ano, considerar-se-á o valor de aquisição dos Imóveis. Caso o 
+laudo atualizado não seja entregue até a Data de Apuração, será considerado o valor 
+de avaliação constante do último laudo vigente (ou, no primeiro ano, o valor de 
+aquisição dos Imóveis), corrigido anualmente, a cada aniversário da Data de Emissão, 
+pela variação acumulada do IPCA no período, até a entrega de novo laudo.” 
+ 
+“9.7.4. O valor de avaliação será atualizado anualmente, em fevereiro de cada ano, por 
+laudo elaborado por empresa especializada independente contratada às expensas do 
+Devedor, dentre uma das Empresas de Avaliação Autorizadas (abaixo definidas); sendo 
+certo que, na avaliação a ser realizada em fevereiro de 2027, considerar-se-á o valor 
+de aquisição dos Imóveis. Caso o laudo atualizado não seja entregue até a Data de 
+Apuração, será considerado, para fins do cálculo do LTV, o valor de avaliação constante 
+do último laudo vigente (ou, no primeiro ano, o valor de aquisição dos Imóveis), 
+corrigido anualmente, a cada aniversário da Data de Emissão, pela variação 
+acumulada do IPCA no período, até a entrega de novo laudo, que substituirá o valor 
+assim corrigido. O descumprimento da razão de LTV disparará a obrigação de 
+reenquadramento em até 10 (dez) Dias Úteis, mediante Amortização Extraordinária, 
+aporte em conta vinculada, reforço ou substituição de garantia, a ser aprovada via 
+Assembleia Especial de Investidores dos CRI, observados os termos específicos deste 
+Termo de Securitização e dos Contratos de Cessão.” 
+ 
+“9.7.5. A atualização do valor de avaliação para fins do LTV será realizada pelo Devedor 
+anualmente, até o dia 28 de fevereiro de cada ano subsequente (“Data de Verificação 
+LTV”), sempre com base nos laudos de avaliação das Frações Ideais atualizados 
+emitidos por uma das seguintes empresas de avaliação: (i) CBRE Consultoria do Brasil 
+Ltda., inscrita no CNPJ sob o nº 51.718.575/0001-85; (ii) Jones Lang Lasalle Ltda., 
+inscrita no CNPJ sob o nº 00.999.856/0001-12; (iii) Colliers International do Brasil 
+Consultoria Ltda., inscrita no CNPJ sob o nº 02.636.857/0001-28; (iv) Cushman & 
+Wakefield Consultoria Imobiliária Ltda., inscrita no CNPJ sob o nº 02.730.611/0001-10; 
+(v) Binswanger Brasil Ltda., inscrita no CNPJ sob o nº 02.164.894/0001-80; ou (vi) 
+Capright Brasil Ltda., inscrita no CNPJ sob o nº 17.697.132/0001-17 (“Empresas de 
+Avaliação Autorizadas”), a serem fornecidos à Securitizadora pelo Devedor em até 10 
+(dez) dias antes da Data de Verificação LTV. Uma cópia do laudo de avaliação será 
+enviada ao Agente Fiduciário para fins de acompanhamento. Adicionalmente, a partir 
+da segunda Data de Verificação LTV, caso os Titulares dos CRI, conforme deliberação 
+tomada em sede de Assembleia Especial de Investidores, entendam que os valores de 
+avaliação dos Imóveis apresentados nos laudos não refletem as condições de mercado 
+de forma adequada, poderão, a seu critério e às suas expensas, solicitar a elaboração 
+de novo laudo junto a uma Empresa de Avaliação Autorizada em até 30 (trinta) dias 
+após a Data de Verificação LTV, arcando com os custos de elaboração de tal novo 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+6 
+laudo. Neste caso, o valor de avaliação das Frações Ideais objeto das Alienações 
+Fiduciárias para fins da verificação do LTV será a média simples dos dois laudos.” 
+ 
+2.7. 
+Alteração da Cláusula 12.1. As Partes resolvem alterar a Cláusula 12.1 do Termo de 
+Securitização, para inserção da Conta de Liquidação, que passa a vigorar com a seguinte 
+redação: 
+“12.1. Patrimônio Separado: Nos termos do inciso II do artigo 26 da Lei 
+14.430, a Securitizadora constitui patrimônio destinado especificamente ao 
+pagamento das obrigações oriundas dos CRI, composto: (i) pelos Créditos 
+Imobiliários, representados pelas CCIs; (ii) pela Conta Centralizadora, pelas 
+Contas Arrecadadoras e pela Conta de Liquidação; (iii) pelos recursos que 
+venham a ser depositados na Conta Centralizadora, nas Contas 
+Arrecadadoras e na Conta de Liquidação (incluindo aqueles referentes aos 
+Fundos); (iv) pelos Investimentos Permitidos; (v) pelos recursos mantidos em 
+Investimentos Permitidos (incluindo aqueles referentes ao Fundo de 
+Despesas); (vi) pelas Garantias; e (vii) pelos respectivos bens, direitos e/ou 
+garantias decorrentes dos itens “(i)” a “(vi)” anteriores.” 
+2.8. 
+Alteração da Cláusula 13.2 (v). Em razão da aquisição dos Imóveis pelo Devedor em 23 
+de setembro de 2026, foram emitidos novos laudos de avaliação dos Imóveis, com data-base 
+de 31 de agosto de 2026, elaborados pela Capright Brasil Ltda., inscrito no CNPJ sob o nº 
+17.697.132/0001-17, com relação ao Imóvel Morumbi, e pela CBRE Consultoria do Brasil Ltda., 
+inscrito no CNPJ sob o nº 51.718.575/0001-85, com relação ao Imóvel Thera, datados de 21 
+de outubro de 2026 e 22 de outubro de 2026, respectivamente (“Laudos de Avaliação”), razão 
+pela qual as Partes resolvem alterar o item (v) da Cláusula 13.2 do Termo de Securitização, 
+que passa a vigorar com a seguinte redação: 
+ 
+“13.2. Declarações: O Agente Fiduciário declara que:  
+ 
+v) verificou, no momento de aceitar a função, a veracidade das informações 
+relativas às Garantias e ao Ônus Existente e a consistência das demais informações 
+contidas neste Termo de Securitização, diligenciando no sentido de que sejam 
+sanadas as omissões, falhas ou defeitos de que tenha conhecimento, sendo certo 
+que verificará a constituição e exequibilidade das Garantias quando do registro da 
+Alienação Fiduciária de Imóveis, na medida em que for registrada junto ao Cartório 
+de Registro de Imóveis competente, e dos Contratos de Cessão Fiduciária e dos 
+Contratos de Cessão, quando do registro no Cartório de Registro de Títulos e 
+Documentos da cidade de São Paulo, nos prazos previstos nos Documentos da 
+Operação, bem como verificará o registro e a vinculação do lastro junto aos CRI na 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+7 
+B3 nos termos deste Termo de Securitização. Dessa forma, em que pese a 
+Securitizadora possuir os direitos sobre o objeto das Garantias na data de 
+assinatura do presente Termo de Securitização, cujos contratos das Garantias 
+deverão ser celebrados e registrados nos termos acima descritos, existe o risco de 
+atrasos em razão da burocracia e de eventuais exigências cartorárias ou, ainda, de 
+impossibilidade na completa constituição das Garantias, podendo impactar a 
+devida constituição e consequente excussão das Garantias caso as condições 
+acima não sejam implementadas. Ademais, (a) até o registro da Escritura 
+Definitiva Thera, a Alienação Fiduciária de Imóveis recairá sobre os direitos 
+aquisitivos do Devedor relativos à metade ideal do Imóvel Thera; (b) o registro da 
+Alienação Fiduciária de Imóveis sobre o Imóvel Morumbi depende da liberação do 
+Ônus Existente; e (c) a eficácia da cessão fiduciária dos direitos creditórios 
+locatícios do Imóvel Morumbi está sujeita à Condição Suspensiva prevista no 
+respectivo Contrato de Cessão Fiduciária. Adicionalmente, não é possível assegurar 
+que na eventualidade de execução das Garantias estas sejam suficientes tendo em 
+vista as possíveis variações de mercado. Por fim, (i) segundo convencionado pelas 
+partes no Contrato de Alienação Fiduciária de Imóveis, o valor da totalidade dos 
+Imóveis corresponde a R$ 294.100.000,00 (duzentos e noventa e quatro milhões e 
+cem mil reais), sendo (a) R$ 87.000.000,00 (oitenta e sete milhões de reais) 
+referentes ao Imóvel Morumbi; e (b) R$ 207.100.000,00 (duzentos e sete milhões 
+e cem mil reais) referentes ao Imóvel Thera, conforme os Laudos de Avaliação, 
+correspondendo a fração ideal de 50% (cinquenta por cento) dos Imóveis objeto da 
+Alienação Fiduciária de Imóveis ao montante de R$ 147.050.000,00 (cento e 
+quarenta e sete milhões e cinquenta mil reais), sendo certo que o valor de 
+avaliação dos Imóveis será atualizado anualmente, por meio de novo laudo de 
+avaliação ou, na sua ausência, pela variação do IPCA, nos termos da Cláusula 9.7.4 
+deste Termo de Securitização; e (ii) segundo convencionado pelas partes nos 
+Contratos de Cessão Fiduciária, a Cessão Fiduciária de Recebíveis corresponde a 
+50% (cinquenta por cento) dos direitos creditórios decorrentes dos contratos de 
+locação dos Imóveis e do Valor Mensal Garantido, cujo valor, para fins de 
+verificação de suficiência, corresponde ao fluxo dos respectivos Direitos 
+Creditórios.”  
+ 
+2.9. 
+Alteração das datas de Assinaturas. As Partes resolvem retificar o Termo de 
+Securitização para que conste que (i) a Escritura de Emissão de CCI Morumbi e a Escritura de 
+Emissão de CCI Thera foram celebradas, e a CCI Morumbi e a CCI Thera foram emitidas, em 20 
+de outubro de 2026; e (ii) o Contrato de Cessão Morumbi e o Contrato de Cessão Thera foram 
+celebrados em 20 de outubro de 2026. 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+8 
+2.10. Alteração do item b.5 do Anexo X. As Partes resolvem retificar o Termo de 
+Securitização para que conste que a remuneração será calculada a partir da data de 
+integralização dos CRI. 
+ 
+“b.5) Taxa de remuneração (intervalo) 
+O Valor Nominal Unitário dos CRI será atualizado pela variação acumulada do IPCA, 
+apurado e aplicado mensalmente. 
+A Remuneração será calculada a partir da Data de Integralização dos CRI, fazendo jus 
+a juros remuneratórios, incidentes sobre o Valor Nominal Unitário Atualizado ou saldo 
+do Valor Nominal Unitário Atualizado dos CRI efetivamente integralizados, atualizado 
+pela variação acumulada do IPCA/IBGE, acrescido de juros remuneratórios 
+correspondentes a uma taxa de 9,20% (nove inteiros e vinte centésimos por cento), 
+base 252 (duzentos e cinquenta e dois) dias úteis.” 
+ 
+2.11. Substituição do Anexo IX. As Partes resolvem, de comum acordo, substituir 
+integralmente o Anexo IX do Termo de Securitização, que passa a vigorar na forma do Anexo 
+A ao presente Aditamento, de modo a incluir, entre as Despesas da Operação a remuneração 
+devida à HEDGE INVESTMENTS REAL ESTATE GESTÃO DE RECURSOS LTDA., sociedade 
+limitada, com sede na cidade de São Paulo, estado de São Paulo, na Avenida Brigadeiro Faria 
+Lima, nº 3.600, 11º andar, conjunto 112 (parte), Itaim Bibi, CEP 04538-132, inscrita no CNPJ 
+sob o nº 26.843.225/0001-01 (“Estruturador”), a título de comissão de estruturação (“Fee de 
+Estruturação”), correspondente a 1,20% (um inteiro e vinte centésimos por cento) incidente 
+sobre o valor da Oferta com base nos CRI efetivamente distribuídos junto aos Investidores 
+Profissionais, valor este bruto, já incluídos todos os tributos incidentes, a ser pago em parcela 
+única, na primeira Data de Integralização.  
+ 
+2.12. Alteração do Resgate Antecipado Compulsório dos CRI. As Partes resolvem alterar as 
+cláusulas relativas ao Resgate Antecipado Compulsório dos CRI, em espelho às alterações 
+feitas aos Eventos de Recompra previstos nos Contratos de Cessão, de modo que todas as 
+hipóteses de Resgate Antecipado Compulsório dos CRI passam a ser consideradas como 
+Eventos de Resgate Antecipado Compulsório Não Automático, sujeitos exclusivamente à 
+deliberação prévia dos Titulares dos CRI reunidos em Assembleia Especial, convocada nos 
+termos deste Termo de Securitização, incorporando ainda os ajustes para espelhamento aos 
+Contratos de Cessão constantes das Cláusulas 7.1 e 7.2 do Anexo B a este Aditamento. 
+ 
+2.13. Demais alterações em espelho aos Contratos de Cessão. As Partes resolvem alterar (i) 
+a Cláusula 9.3.1 e o item “(viii)” da Cláusula 7.2 do Termo de Securitização, de modo que o 
+registro do Contrato de Alienação Fiduciária de Imóveis deverá ser concluído em até 60 
+(sessenta) dias, prorrogáveis por mais 30 (trinta) dias, apenas em caso de exigências do 
+Cartório de Registro de Imóveis competente; (ii) o item “(ii)” da Cláusula 7.5 do Termo de 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+9 
+Securitização, para que faça referência aos Eventos de Recompra e à Recompra previstos nos 
+Contratos de Cessão; (iii) a Cláusula 12.7 do Termo de Securitização, para refletir que as 
+Despesas Flat são arcadas pelos Cedentes, mediante retenção do Valor da Cessão, nos termos 
+dos Contratos de Cessão; (iv) o Anexo X do Termo de Securitização, para refletir que a 
+Recompra dos Créditos Imobiliários e o Pagamento Antecipado Facultativo cabem ao 
+Devedor, sem coobrigação dos Cedentes; e (v) o Anexo XI do Termo de Securitização, para que 
+o início da rentabilidade corresponda à primeira Data de Integralização, tudo conforme 
+redação constante do Anexo B a este Aditamento. 
+ 
+2.14. Substituição do Termo de Securitização. Em razão das alterações aprovadas no 
+presente Aditamento, as Partes resolvem consolidar o Termo de Securitização, que passa a 
+vigorar na forma do Anexo B a este Aditamento, o qual dele é parte integrante e inseparável 
+para todos os fins e efeitos de direito. 
+CLÁUSULA TERCEIRA – RATIFICAÇÃO 
+3.1. 
+Ficam ratificadas todas as demais cláusulas, termos e condições do Termo de 
+Securitização que não tenham sido expressamente alterados por este Aditamento, as quais 
+permanecem em pleno vigor e efeito, passando este Aditamento a integrar o Termo de 
+Securitização para todos os fins de direito. 
+ 
+3.2. 
+As Partes declaram e ratificam, nesta data, todas as declarações e garantias prestadas 
+no Termo de Securitização, como se aqui estivessem integralmente transcritas. 
+CLÁUSULA QUARTA – REGISTRO E CUSTÓDIA 
+4.1. 
+Este Aditamento será registrado pela Emissora na B3, nos termos do §1º do artigo 26 
+da Lei 14.430 e da Cláusula 20.1 do Termo de Securitização, e 1 (uma) via original emitida 
+eletronicamente será enviada à Instituição Custodiante, para fins de custódia, nos termos da 
+Cláusula 2.7.4 do Termo de Securitização. 
+CLÁUSULA QUINTA – DISPOSIÇÕES GERAIS 
+5.1. 
+Este Aditamento é celebrado em caráter irrevogável e irretratável, obrigando as Partes 
+e seus sucessores a qualquer título. 
+ 
+5.2. 
+Se qualquer disposição deste Aditamento for considerada nula, inválida ou ineficaz, as 
+demais disposições não serão afetadas, permanecendo em pleno vigor e efeito. 
+ 
+5.3. 
+As Partes reconhecem como válida, eficaz e vinculante a assinatura deste Aditamento 
+por meio eletrônico, com ou sem a utilização de certificados emitidos pela ICP-Brasil, nos 
+termos do artigo 10, §2º, da Medida Provisória nº 2.200-2, de 24 de agosto de 2001, sendo 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+10 
+dispensada a assinatura de testemunhas, nos termos do artigo 784, §4º, da Lei nº 13.105, de 
+16 de março de 2015. Este Aditamento produzirá efeitos a partir da data nele indicada, ainda 
+que uma ou mais Partes o assinem eletronicamente em data posterior. 
+5.4. 
+Este Aditamento será regido e interpretado de acordo com as leis da República 
+Federativa do Brasil. 
+ 
+5.5. 
+As Partes elegem o Foro da Comarca da Capital do Estado de São Paulo como o único 
+competente para dirimir quaisquer controvérsias oriundas deste Aditamento, com renúncia a 
+qualquer outro, por mais privilegiado que seja. 
+E, por estarem assim justas e contratadas, as Partes firmam o presente Aditamento em 
+formato eletrônico. 
+São Paulo, 27 de outubro de 2026. 
+(O restante da página foi intencionalmente deixado em branco.) 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+11 
+(Página de assinaturas do “ Primeiro Aditamento ao Termo de Securitização de Créditos 
+Imobiliários da 120ª (centésima vigésima) Emissão, em Série Única, de Certificados de 
+Recebíveis Imobiliários da Leverage Companhia Securitizadora, Lastreados em Créditos 
+Imobiliários Cedidos pelo Hedge AAA Fundo de Investimento Imobiliário Responsabilidade 
+Limitada e pelo Hedge Office Income Fundo de Investimento Imobiliário de Responsabilidade 
+Limitada” celebrado em 27 de outubro de 2026) 
+ 
+LEVERAGE COMPANHIA SECURITIZADORA 
+Securitizadora/Emissora 
+ 
+Nome: Henrique Luís Alexandre Neto 
+ 
+Nome: Lucas Ribeiro de Almeida 
+CPF: 022.410.475-62
+CPF: 013.181.121-50
+ 
+ 
+ 
+ 
+ 
+OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. 
+Agente Fiduciário
+ 
+ 
+ 
+Nome: Bianca Galdino Batistela 
+ 
+Nome: Maria Carolina Abrantes Lodi de 
+Oliveira
+CPF: 090.766.477-63
+CPF: 092.675.697-40
+ 
+ 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+ 
+ANEXO A 
+DESPESAS 
+Despesas Flat
+PRESTADOR 
+DESCRIÇÃO 
+PERIODICIDADE 
+Custo %
+VALOR BASE 
+GROSS UP 
+VALOR BRUTO 
+CVM ** 
+Taxa de Fiscalização 
+FLAT 
+0,03%
+R$                      26.897,25 
+0,00%
+R$              26.897,25 
+B3 | CETIP* 
+Registro CRI 
+FLAT 
+0,0230%
+R$                       20.621,23 
+0,00%
+R$               20.621,23 
+B3 | CETIP* 
+Registro CCI 
+FLAT 
+0,0010%
+R$                            896,58 
+0,00%
+R$                    896,58 
+B3 | CETIP* 
+Taxa Liquidação Financeira 
+FLAT 
+0,0010%
+R$                            224,96 
+0,00%
+R$                    224,96 
+Anbima 
+Taxa de Registro de base de dados de 
+CRIs 
+FLAT 
+0,004%
+R$                        2.830,00 
+0,00%
+R$                2.830,00 
+Anbima 
+Taxa de Registro de oferta (sistema 
+SDO) 
+FLAT 
+0,003%
+R$                          9.919,00 
+0,00%
+R$                  9.919,00 
+Leverage 
+Emissão  
+FLAT 
+-
+R$                     40.000,00 
+11,15%
+R$               45.019,70 
+Leverage 
+Primeira taxa de gestão 
+FLAT 
+-
+R$                        4.000,00 
+11,15%
+R$                  4.501,97 
+Hedge 
+Coordenador líder  
+FLAT 
+-
+R$                     25.000,00 
+11,15%
+R$                28.137,31 
+KLA 
+Assessor Legal 
+FLAT 
+-
+R$                    187.500,00 
+9,25%
+R$              206.611,57 
+Hedge 
+Escriturador de CRI e Liquidante 
+FLAT 
+-
+R$                        4.800,00 
+11,15%
+R$                 5.402,36 
+Hedge 
+Registro - Custodiante 
+FLAT 
+-
+R$                        7.000,00 
+11,15%
+R$                7.878,45 
+Oliveira Trust Implantação Agente Fiduciário 
+FLAT 
+-
+R$                        5.000,00 
+16,75%
+R$                 6.006,01 
+Oliveira Trust Agente Fiduciário 
+FLAT 
+-
+R$                      17.000,00 
+16,75%
+R$              20.420,42 
+Castilho 
+Castro 
+Assessor Legal 
+FLAT 
+R$                     70.000,00 
+11,15%
+R$             78.784,47 
+Hedge 
+Estruturador 
+FLAT 
+1,200%
+R$                1.075.890,00 
+0,00%
+R$          1.075.890,00 
+TOTAL 
+  
+  
+  
+ R$               1.497.579,01  
+  
+ R$        1.540.041,28  
+*Custos 
+estimados 
+1,72%
+**Taxa mínima da CVM R$809,16 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+13 
+ 
+Despesas Recorrentes 
+PRESTADOR 
+DESCRIÇÃO 
+PERIODICIDADE 
+Custo %
+VALOR BASE 
+GROSS UP 
+VALOR BRUTO
+VALOR BRUTO ANUAL 
+Oliveira Trust  
+Agente Fiduciário 
+ANUAL 
+- 
+R$  17.000,00 
+16,75% R$ 20.420,42  
+R$  20.420,42 
+Hedge 
+Custodiante 
+ANUAL 
+- 
+R$  7.000,00 
+16,75% R$   8.408,41  
+R$    8.408,41 
+Hedge 
+Escriturador de CRI e Liquidante 
+ANUAL 
+- 
+R$  4.800,00 
+16,75% R$  5.765,77  
+R$   5.765,77 
+BLB 
+Auditoria 
+ANUAL 
+- 
+R$  2.638,25 
+6,15% R$      2.811,13  
+R$ 2.811,13 
+Akrual¹ 
+Software de gestão 
+MENSAL 
+- 
+R$   250,00 
+0,00% R$      250,00  
+R$3.000,00 
+Link 
+Balanço anual 
+ANUAL 
+- 
+R$   300,00 
+0,00% R$     300,00  
+R$   300,00 
+Link 
+Contabilidade 
+MENSAL 
+- 
+R$  300,00 
+0,00% R$     300,00  
+R$   3.600,00 
+Leverage 
+Taxa de Gestão 
+MENSAL 
+- 
+R$ 4.000,00 
+11,15% R$   4.501,97  
+R$  54.023,64 
+Leverage** 
+Distribuição 
+EVENTUAL 
+- 
+R$ 900,00 
+11,15% R$   1.012,94  
+R$  1.012,94 
+Serasa* 
+Reembolso 
+MENSAL 
+- 
+R$ 50,00 
+0,00% R$ 50,00  
+R$     600,00 
+Itaú 
+Tarifa de Conta 
+MENSAL 
+- 
+R$ 261,00 
+0,00% R$  261,00  
+R$     3.132,00 
+B3 | CETIP* 
+Custódia de CRI 
+MENSAL 
+0,0008%
+R$ 717,26 
+0,00% R$ 717,26  
+R$    8.607,12 
+B3 | CETIP* 
+Custódia de CCI 
+MENSAL 
+0,0011%
+R$ 986,23 
+0,00% R$  986,23  
+R$   11.834,76 
+TOTAL 
+  
+  
+  
+  
+  
+  
+ R$             123.516,19  
+*Custos 
+estimados 
+0,14%
+**Valor por dia de liquidação após a primeira 
+liquidação 
+ 
+ 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+ 
+ANEXO B 
+ TERMO DE SECURITIZAÇÃO CONSOLIDADO 
+ 
+__________________________________________________________________________ 
+TERMO DE SECURITIZAÇÃO DE CRÉDITOS IMOBILIÁRIOS DOS CERTIFICADOS DE RECEBÍVEIS 
+IMOBILIÁRIOS DA SÉRIE ÚNICA DA 120ª (CENTÉSIMA VIGÉSIMA) EMISSÃO DA LEVERAGE 
+COMPANHIA SECURITIZADORA, LASTREADOS EM CRÉDITOS IMOBILIÁRIOS CEDIDOS PELO 
+HEDGE AAA FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA E 
+PELO 
+HEDGE 
+OFFICE 
+INCOME 
+FUNDO 
+DE 
+INVESTIMENTO 
+IMOBILIÁRIO 
+DE 
+RESPONSABILIDADE LIMITADA 
+ 
+ 
+ 
+LEVERAGE COMPANHIA SECURITIZADORA  
+CNPJ nº 48.415.978/0001-40 
+ 
+ 
+ 
+celebrado com 
+ 
+ 
+ 
+OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.  
+ 
+Agente Fiduciário 
+ 
+ 
+ 
+ 
+ 
+lastreados em créditos imobiliários cedidos pelo 
+HEDGE AAA FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA E 
+PELO HEDGE OFFICE INCOME FUNDO DE INVESTIMENTO IMOBILIÁRIO DE 
+RESPONSABILIDADE LIMITADA 
+ 
+ 
+ 
+Datado de 19 de outubro de 2026. 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+15 
+___________________________________________________________________________ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+ 
+TERMO DE SECURITIZAÇÃO DE CRÉDITOS IMOBILIÁRIOS DOS CERTIFICADOS DE RECEBÍVEIS 
+IMOBILIÁRIOS DA SÉRIE ÚNICA DA 120ª (CENTÉSIMA VIGÉSIMA) EMISSÃO DA LEVERAGE 
+COMPANHIA SECURITIZADORA, LASTREADOS EM CRÉDITOS IMOBILIÁRIOS CEDIDOS PELO 
+HEDGE AAA FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA E 
+PELO 
+HEDGE 
+OFFICE 
+INCOME 
+FUNDO 
+DE 
+INVESTIMENTO 
+IMOBILIÁRIO 
+DE 
+RESPONSABILIDADE LIMITADA 
+ 
+Pelo presente instrumento particular: 
+ 
+LEVERAGE COMPANHIA SECURITIZADORA, sociedade por ações, com registro de companhia 
+securitizadora perante a Comissão de Valores Mobiliários (“CVM”) na categoria S1, sob o nº 
+949, com sede na cidade de São Paulo, estado de São Paulo, na Avenida Paulista, 1912, 13º 
+andar, sala 132, Bela Vista, CEP 01310-924, inscrita no Cadastro Nacional de Pessoas Jurídicas 
+(“CNPJ”) sob o nº 48.415.978/0001-40, neste ato representada na forma de seu estatuto 
+social, por seus representantes legais infra identificados (“Emissora” ou “Securitizadora”); 
+ 
+E, na qualidade de agente fiduciário, nos termos do artigo 26 da Lei nº 14.430/22, e da 
+Resolução da Comissão de Valores Mobiliários nº 17, de 09 de fevereiro de 2021: 
+ 
+OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., sociedade 
+anônima com filial situada na cidade de São Paulo, estado de São Paulo, na Avenida das 
+Nações Unidas, nº 12.901, 11º andar, conjuntos 1101 e 1102, Torre Norte, Centro Empresarial 
+Nações Unidas (CENU), Brooklin, CEP 04.578-910, inscrita no CNPJ sob o nº 36.113.876/0004-
+34, neste ato devidamente representada na forma de seu estatuto social (“Agente 
+Fiduciário”).  
+ 
+RESOLVEM firmar o presente “Termo de Securitização de Créditos Imobiliários da 120ª 
+(centésima vigésima) Emissão, em Série Única, de Certificados de Recebíveis Imobiliários da 
+Leverage Companhia Securitizadora, Lastreados em Créditos Imobiliários Cedidos pelo Hedge 
+AAA Fundo de Investimento Imobiliário Responsabilidade Limitada e pelo Hedge Office 
+Income Fundo de Investimento Imobiliário de Responsabilidade Limitada” (“Termo” ou 
+“Termo de Securitização”), o qual dispõe sobre a emissão de certificados de recebíveis 
+imobiliários pela Securitizadora, consubstanciada de acordo com os termos, as cláusulas e as 
+condições a seguir estabelecidos. 
+ 
+Seção II – Termos Definidos e Regras de Interpretação 
+ 
+1. 
+Termos Definidos: Para os fins deste Termo de Securitização, adotam-se as seguintes 
+definições, sem prejuízo daquelas que forem estabelecidas no corpo do presente 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+17 
+instrumento: 
+ 
+“Agente Fiduciário”: 
+Tem o seu significado definido no preâmbulo deste Termo 
+de Securitização. 
+“Alienação 
+Fiduciária 
+de 
+Imóveis” 
+Significa, em conjunto, 50% (cinquenta por cento) dos 
+direitos advindos do Imóvel Thera e 50% (cinquenta por 
+cento) do Imóvel Morumbi, a ser constituída nos termos do 
+Contrato de Alienação Fiduciária. 
+“Amortização Extraordinária” 
+Significa a amortização extraordinária do Valor Nominal 
+Unitário Atualizado que poderá ser realizada na forma 
+detalhada na Cláusula 6.1 deste Termo de Securitização. 
+“Amortização Extraordinária 
+Cash Sweep” 
+Significa a amortização extraordinária do Valor Nominal 
+Unitário Atualizado que poderá ser realizada em caso de 
+alienação, pelo Devedor, de qualquer dos Imóveis, nos 
+termos previstos nos Contratos de Cessão e neste Termo de 
+Securitização. 
+“Amortização Ordinária” ou 
+“Amortização Programada”: 
+Significa a amortização programada do Valor Nominal 
+Unitário Atualizado, conforme detalhado na Cláusula 4.4 
+deste Termo de Securitização. 
+“ANBIMA”: 
+A ASSOCIAÇÃO BRASILEIRA DAS ENTIDADES DOS 
+MERCADOS FINANCEIRO E DE CAPITAIS, pessoa jurídica de 
+direito privado, com sede na cidade de Rio de Janeiro, 
+Estado de Rio de Janeiro, na Praia de Botafogo, n.º 501, 
+Bloco II, conjunto 704, CEP 22.250-911, inscrita no CNPJ sob 
+o n.º 34.271.171/0001-77. 
+“Anexos”: 
+Os anexos ao presente Termo de Securitização, os quais são 
+partes integrantes e complementares deste instrumento, 
+para todos os fins e os efeitos de direito. 
+“Anúncio de Encerramento da 
+Distribuição”: 
+Nos termos do artigo 76 da Resolução CVM 160, o anúncio 
+de divulgação do resultado da Oferta, a ser disponibilizado 
+na página da rede mundial de computadores: (i) da 
+Securitizadora; (ii) da B3; e (iii) da CVM, tão logo se verifique 
+o primeiro entre os seguintes eventos: (a) encerramento do 
+prazo estipulado para a Oferta; ou (b) distribuição da 
+totalidade dos CRI. 
+“Anúncio 
+de 
+Início 
+da 
+Distribuição”: 
+Significa, nos termos do §3º do artigo 59 da Resolução CVM 
+160, o aviso resumido que comunica o início da distribuição 
+da Oferta, a ser disponibilizado na página da rede mundial 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+18 
+de computadores: (i) da Securitizadora; (ii) da B3; e (iii) da 
+CVM. 
+“Assembleia Especial”: 
+Significa a assembleia especial dos Titulares dos CRI, a ser 
+realizada observando-se o disposto nos artigos 25 e 
+seguintes da Resolução CVM 60, na forma do Capítulo 15 
+deste Termo de Securitização. 
+“Auditor Independente do 
+Patrimônio Separado”: 
+Significa o auditor independente a ser contratado pela 
+Emissora para a realização de auditoria das demonstrações 
+financeiras do Patrimônio Separado em conformidade com 
+o disposto na Lei 6.404 e na RCVM 60. 
+“B3”: 
+Significa a B3 S.A. – BRASIL, BOLSA, BALCÃO, instituição 
+devidamente autorizada pelo BACEN para a prestação de 
+serviços de depositária de ativos escriturais e liquidação 
+financeira, com sede na cidade de São Paulo, Estado de São 
+Paulo, na Praça Antônio Prado n.º 48, 7º andar, CEP 01.010-
+901, inscrita no CNPJ sob o n.º 09.346.601/0001-25, a qual 
+disponibiliza sistema de depósito, registro e de liquidação 
+financeira de ativos financeiros autorizado a funcionar pelo 
+BACEN e pela CVM. 
+“BACEN”: 
+Significa o Banco Central do Brasil. 
+“Banco 
+Liquidante” 
+e 
+“Escriturador”: 
+HEDGE INVESTMENTS DISTRIBUIDORA DE TÍTULOS E 
+VALORES MOBILIÁRIOS LTDA., instituição financeira com 
+sede na cidade de São Paulo, Estado de São Paulo, na 
+Avenida Brigadeiro Faria Lima n.º 3.600, 11º andar, 
+conjunto 112 (parte), Itaim Bibi, CEP 04.538-132, inscrita no 
+CNPJ sob o n.º 07.253.654/0001-76 
+“Boletim de Subscrição”: 
+Significa cada um dos boletins de subscrição por meio dos 
+quais os Investidores Profissionais subscreverão os CRI. 
+“CCI Morumbi”: 
+Significa a cédula de crédito imobiliário integral, sem 
+garantia real imobiliária, sob a forma escritural, 
+representativa dos Créditos Imobiliários Morumbi, nos 
+termos da Escritura de Emissão de CCI Morumbi. 
+“CCI Thera”: 
+Significa a cédula de crédito imobiliário integral, sem 
+garantia real imobiliária, sob a forma escritural, 
+representativa dos Créditos Imobiliários Thera, nos termos 
+da Escritura de Emissão de CCI Thera.  
+“CCIs”: 
+Significam a CCI Morumbi e a CCI Thera, quando em 
+conjunto.  
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+19 
+“Cedente Morumbi”: 
+Significa 
+a 
+HEDGE 
+OFFICE 
+INCOME 
+FUNDO 
+DE 
+INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE 
+LIMITADA, fundo de investimento imobiliário, inscrita no 
+CNPJ sob o n.º 31.894.369/0001-19, administrada pela 
+HEDGE INVESTMENTS DISTRIBUIDORA DE TÍTULOS E 
+VALORES MOBILIÁRIOS LTDA., instituição financeira 
+devidamente autorizada pela CVM para administrar fundos 
+de 
+investimentos, 
+inscrita 
+no 
+CNPJ 
+sob 
+o 
+nº 
+07.253.654/0001-76.  
+“Cedente Thera”: 
+Significa o HEDGE AAA FUNDO DE INVESTIMENTO 
+IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA, fundo de 
+investimento imobiliário, inscrito no CNPJ sob o n.º 
+27.445.482/0001-40, 
+administrado 
+pela 
+HEDGE 
+INVESTMENTS DISTRIBUIDORA DE TÍTULOS E VALORES 
+MOBILIÁRIOS LTDA., acima qualificada.  
+“Cedentes”: 
+Significam, em conjunto, o Cedente Morumbi e o Cedente 
+Thera. 
+“Cessão de Créditos”: 
+Significa a cessão dos Créditos Imobiliários, realizada pelos 
+Cedentes em favor da Securitizadora, nos termos dos 
+Contratos de Cessão. 
+“Cessão 
+Fiduciária 
+de 
+Recebíveis”: 
+Significa a cessão fiduciária dos Recebíveis advindos a ser 
+outorgada pelo Devedor em favor da Securitizadora, que 
+tem por objeto a: (i) a cessão fiduciária de 50% (cinquenta 
+por cento) dos créditos por ele detidos em relação aos 
+contratos de locação celebrados em relação ao Imóvel 
+Thera, presentes e futuros, incluindo aluguéis, reajustes, 
+encargos moratórios, multas, indenizações securitárias, 
+valores recebidos por rescisão ou resilição e receitas de 
+estacionamento e áreas comuns; (ii) a cessão fiduciária, 
+com condição suspensiva da quitação integral do CRI 
+Vigente ou da liberação dos respectivos direitos creditórios 
+pela Opea, o que ocorrer primeiro, de 50% (cinquenta por 
+cento) dos créditos por ele detidos em relação aos 
+contratos de locação celebrados sobre o Imóvel Morumbi; 
+(iii) a cessão fiduciária sobre 50% (cinquenta por cento) dos 
+créditos por ele detidos em relação ao Valor Mensal 
+Garantido (conforme definido nos Títulos Aquisitivos) 
+devido pelos Cedentes, respectivamente; e (iv) caso 
+existentes, a cessão fiduciária sobre 50% (cinquenta por 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+20 
+cento) de quaisquer valores substitutivos ou acessórios dos 
+itens (i) a (iii) acima, (em conjunto “Recebíveis”) nos termos 
+dos Contratos de Cessão Fiduciária. 
+“CETIP21”: 
+Significa o CETIP21 – TÍTULOS E VALORES MOBILIÁRIOS, 
+sistema administrado e operacionalizado pela B3. 
+“CMN”: 
+Significa o Conselho Monetário Nacional. 
+“Código ANBIMA”: 
+Significa o Código de Ofertas Públicas editado pela ANBIMA 
+atualmente vigente. 
+“Código Civil”: 
+Significa a Lei n.º 10.406, de 10 de janeiro de 2002, 
+conforme em vigor. 
+“Código 
+de 
+Processo
+Civil”: 
+Significa a Lei n.º 13.105, de 16 de março de 2015, 
+conforme em vigor. 
+“COFINS”: 
+Significa a Contribuição para Financiamento da Seguridade 
+Social. 
+“Contrato de Usufruto”: 
+Significa o "Instrumento Particular de Compromisso de 
+Cessão de Usufruto sobre Imóvel e Outras Avenças", 
+celebrado entre o Cedente Morumbi, na qualidade de 
+vendedor, e o TRX REAL ESTATE FUNDO DE INVESTIMENTO 
+IMOBILIÁRIO RESPONSABILIDADE LIMITADA, inscrito no 
+CNPJ sob o nº 28.548.288/0001-52 (“Comprador Original”), 
+na qualidade de comprador original, celebrado em 04 de 
+setembro de 2026, conforme aditado por meio do 
+“Primeiro Aditamento ao Instrumento Particular de 
+Compromisso de Cessão de Usufruto sobre Imóvel e Outras 
+Avenças”, celebrado em 23 de setembro de 2026, tendo por 
+objeto a aquisição do usufruto do Imóvel Morumbi. 
+“Contrato de Venda e 
+Compra Thera”: 
+Significa o "Instrumento Particular de Compromisso de 
+Venda e Compra de Bens Imóveis e Outras Avenças", 
+celebrado em 04 de setembro de 2026, conforme aditado 
+em 23 de setembro de 2026, tendo por objeto a venda e 
+compra do Imóvel Thera. 
+“Contrato de Compra e 
+Venda Morumbi”: 
+Significa o “Contrato de Compra e Venda de Quotas e 
+Outras Avenças”, celebrado em 04 de setembro de 2026, 
+conforme aditado em 23 de setembro de 2026, tendo por 
+objeto a compra e venda da totalidade das quotas de 
+emissão da HOFC EMPREENDIMENTOS IMOBILIÁRIOS 
+LTDA., inscrita no CNPJ sob o nº 37.576.628/0001-40, na 
+qualidade de titular da nua propriedade do Imóvel 
+Morumbi. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+21 
+“Condições Precedentes”: 
+Significa, quando referidas em conjunto, as condições 
+precedentes que deverão ser atendidas, em caráter integral 
+e cumulativo, conforme previstas nos Contratos de Cessão, 
+para que a Securitizadora realize o pagamento o Valor da 
+Cessão ao respectivo Cedente. 
+“Conta 
+Arrecadadora 
+Morumbi”: 
+Significa a conta corrente nº 97894-5, agência 0393, do 
+Banco Itaú (341), de titularidade da Securitizadora, 
+vinculada ao Patrimônio Separado do CRI; 
+“Conta Arrecadadora Thera”: 
+Significa a conta corrente nº 97893-7, agência 0393, do 
+Banco Itaú (341), de titularidade da Securitizadora, 
+vinculada ao Patrimônio Separado do CRI; 
+“Contas Arrecadadoras”: 
+Significam a Conta Arrecadadora Thera e a Conta 
+Arrecadadora Morumbi, quando referidas em conjunto. 
+“Conta Centralizadora”: 
+Significa a conta corrente nº 97892-9, agência 0393, do 
+Banco Itaú (341), de titularidade da Securitizadora, 
+vinculada ao Patrimônio Separado do CRI; 
+“Conta 
+de 
+Livre 
+Movimentação”: 
+Significa a conta corrente nº 60449-9, agência 3100, do 
+Banco Itaú (341), de titularidade do Devedor. 
+“Conta de Liquidação”:  
+Significa a conta corrente nº 464003-3, agência 0001, do 
+Banco 458, de titularidade da Securitizadora, vinculada ao 
+Patrimônio Separado do CRI, destinada ao recebimento 
+dos recursos decorrentes da liquidação financeira da 
+integralização dos CRI e ao processamento dos 
+pagamentos devidos aos Titulares dos CRI por meio da B3.
+“Contrato 
+de 
+Alienação 
+Fiduciária de Imóveis”: 
+É o “Instrumento Particular de Alienação Fiduciária de 
+Imóveis em Garantia e Outras Avenças”, a ser celebrado 
+pelo Devedor e pela Sociedade, por meio do qual será 
+formalizada a Alienação Fiduciária de 50% (cinquenta por 
+cento) do Imóvel Morumbi e a Alienação Fiduciária de 50% 
+(cinquenta por cento) do Imóvel Thera. 
+“Contrato 
+de 
+Cessão 
+Morumbi”: 
+Significa o “Instrumento Particular de Contrato de Cessão 
+de Créditos Imobiliários e Outras Avenças”, celebrado 
+entre o Cedente Morumbi e a Securitizadora, o qual dispõe 
+sobre a cessão dos Créditos Imobiliários Morumbi, pelo 
+Cedente Morumbi em favor da Securitizadora, sem 
+qualquer coobrigação. 
+“Contrato de Cessão Thera”: 
+Significa o “Instrumento Particular de Contrato de Cessão 
+de Créditos Imobiliários e Outras Avenças”, celebrado 
+entre o Cedente Thera e a Securitizadora, o qual dispõe 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+22 
+sobre a cessão dos Créditos Imobiliários Thera, pelo 
+Cedente Thera em favor da Securitizadora, sem qualquer 
+coobrigação. 
+“Contratos de Cessão”: 
+Significa, em conjunto, o Contrato de Cessão Thera e o 
+Contrato de Cessão Morumbi. 
+“Contratos 
+de 
+Cessão 
+Fiduciária”: 
+Significa, cessão fiduciária em garantia das Obrigações 
+Garantidas que o Devedor concederá  que tem por objeto 
+a: (i) a cessão fiduciária de 50% (cinquenta por cento) dos 
+créditos por ele detidos em relação aos contratos de 
+locação celebrados em relação ao Imóvel Thera, presentes 
+e futuros, incluindo aluguéis, reajustes, encargos 
+moratórios, multas, indenizações securitárias, valores 
+recebidos por rescisão ou resilição e receitas de 
+estacionamento e áreas comuns; (ii) a cessão fiduciária, 
+com condição suspensiva da quitação integral do CRI 
+Vigente ou da liberação dos respectivos direitos creditórios 
+pela Opea, o que ocorrer primeiro, de 50% (cinquenta por 
+cento) dos créditos por ele detidos em relação aos 
+contratos de locação celebrados sobre o Imóvel Morumbi; 
+(iii) a cessão fiduciária sobre 50% (cinquenta por cento) dos 
+créditos por ele detidos em relação ao Valor Mensal 
+Garantido (conforme definido nos Títulos Aquisitivos) 
+devido pelos Cedentes, respectivamente; e (iv) caso 
+existentes, a cessão fiduciária sobre 50% (cinquenta por 
+cento) de quaisquer valores substitutivos ou acessórios 
+dos itens (i) a (iii) acima, nos termos dos “Instrumentos 
+Particulares de Cessão Fiduciária de Direitos Creditórios em 
+Garantia e Outras Avenças” relativos ao Imóvel Thera e ao 
+Imóvel Morumbi, a serem celebrados entre o Devedor e a 
+Securitizadora. 
+“Contrato de Distribuição”: 
+Significa o “Contrato de Distribuição e Estruturação de 
+Pública, sob Rito de Registro Automático, sob Regime de 
+Melhores Esforços de Colocação, de Certificados de 
+Recebíveis Imobiliários, em Série Única, da 120ª (centésima 
+vigésima) 
+Emissão 
+da 
+Leverage 
+Companhia 
+Securitizadora”, celebrado, entre o Coordenador Líder, a 
+Securitizadora, os Cedentes e o Devedor, o qual dispõe 
+sobre os termos e as condições relacionados à distribuição 
+e estruturação do CRI.  
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+23 
+“Coordenador 
+Líder” 
+ou 
+“Instituição Custodiante”: 
+Significa a HEDGE INVESTMENTS DISTRIBUIDORA DE 
+TÍTULOS E VALORES MOBILIÁRIOS LTDA., instituição 
+financeira com sede na cidade de São Paulo, estado de São 
+Paulo, na Avenida Brigadeiro Faria Lima n.º 3.600, 11º 
+andar, conjunto 112 (parte), Itaim Bibi, CEP 04.538-132, 
+inscrita no CNPJ sob o n.º 07.253.654/0001-76. 
+“CPF”: 
+significa o Cadastro de Pessoas Físicas do Ministério da 
+Fazenda. 
+“Créditos Imobiliários 
+Morumbi”: 
+Significa a fração de 50% (cinquenta por cento) dos direitos 
+creditórios decorrentes exclusivamente da parcela final do 
+preço de aquisição da totalidade das quotas de emissão da 
+Sociedade, titular da nua-propriedade do Imóvel Morumbi, 
+nos termos descritos no Contrato de Compra e Venda 
+Morumbi, conforme aditado,, que inclui todos os acessórios 
+a ela relacionados, tais como atualização monetária, juros 
+remuneratórios, encargos moratórios e demais encargos 
+contratuais e legais previstos, os quais são caracterizados 
+como direitos creditórios imobiliários nos termos da Lei 
+14.430, da Resolução CVM 60 e demais leis e 
+regulamentação aplicáveis, cedidos à Securitizadora por 
+meio do Contrato de Cessão Morumbi, sem qualquer 
+coobrigação do Cedente Morumbi, os quais, em conjunto 
+com os Créditos Imobiliários Thera, compõem o lastro dos 
+CRI e a eles se vinculam em caráter irrevogável e 
+irretratável. 
+“Créditos Imobiliários Thera”:
+Significa a fração de 50% (cinquenta por cento) dos direitos 
+creditórios decorrentes exclusivamente da parcela final do 
+preço de aquisição do Imóvel Thera, conforme prevista no 
+Contrato de Venda e Compra Thera, incluindo todos os 
+acessórios a ela relacionados, tais como atualização 
+monetária, juros remuneratórios, encargos moratórios e 
+demais encargos contratuais e legais previstos no Contrato 
+de Venda e Compra Thera, os quais são caracterizados 
+como direitos creditórios imobiliários nos termos da Lei 
+14.430, da Resolução CVM 60 e das demais leis e 
+regulamentação aplicáveis, cedidos à Securitizadora por 
+meio do Contrato de Cessão Thera, sem qualquer 
+coobrigação do Cedente Thera, os quais, em conjunto com 
+os Créditos Imobiliários Morumbi, compõem o lastro dos 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+24 
+CRI e a eles se vinculam em caráter irrevogável e 
+irretratável. 
+“Créditos Imobiliários”: 
+Significam os Créditos Imobiliários Morumbi e os Créditos 
+Imobiliários Thera, quando mencionados em conjunto.  
+“CRI”: 
+Significa os certificados de recebíveis imobiliários, emitidos 
+em série única, da 120ª (centésima vigésima) emissão da 
+Securitizadora, lastreados nos Créditos Imobiliários, 
+representados pelas CCI, nos termos da Lei 9.514, da 
+Resolução CVM 60 e da Lei 14.430. 
+“CRI em Circulação”: 
+Todos os CRI em circulação no mercado, excluídos aqueles 
+mantidos em tesouraria pela Emissora e/ou titulados pelo 
+Devedor e/ou pelo Comprador Original e/ou pelos 
+Cedentes, ou por fundos de investimento administrados ou 
+geridos pela administradora fiduciária ou pela gestora do 
+Devedor ou dos Cedentes, que sejam de titularidade de 
+suas respectivas empresas ligadas, assim entendidas 
+empresas que sejam subsidiárias, coligadas, Controladas, 
+direta ou indiretamente, empresas sob controle comum ou 
+qualquer de seus respectivos diretores, conselheiros, 
+acionistas, funcionários e respectivos cônjuges ou 
+companheiros, ascendentes, descendentes e colaterais até 
+o 2º (segundo) grau ou pessoa que esteja em situação de 
+conflito de interesses, observado o disposto na RCVM 60. 
+“Cronograma de 
+Pagamentos”: 
+Significa o cronograma de pagamento da Remuneração e 
+do Valor Nominal Unitário Atualizado no vencimento, 
+conforme definido no “Anexo II”. 
+“Data de Emissão”: 
+Significa a data de emissão dos CRI, que para todos os 
+efeitos, será considerada como o dia 19 de outubro de 
+2026. 
+“Data de Início”: 
+Significa, com relação a cada um dos Créditos Imobiliários, 
+a data do pagamento do respectivo Valor da Cessão, 
+conforme prevista nos Títulos Aquisitivos, sendo certo que 
+ambas possuem como prazo limite o 31º (trigésimo 
+primeiro) dia contado do pagamento da parcela inicial do 
+preço de aquisição dos respectivos Imóveis. 
+“Data(s) de Integralização”: 
+Significa a data em que ocorrer a subscrição e integralização 
+da totalidade dos CRI, em data única, a ser realizada pelos 
+Investidores Profissionais, em moeda corrente nacional e à 
+vista, durante o Período de Distribuição, de acordo com os 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+25 
+procedimentos da B3, observados os eventos que ensejam 
+o encerramento da Oferta, conforme previsto no Contrato 
+de Distribuição.  
+“Data(s) de Pagamento”: 
+Significa cada data de pagamento do Valor Nominal 
+Unitário Atualizado (ou seu saldo, conforme aplicável), 
+acrescido dos Remuneração, conforme especificadas no 
+“Anexo II” ao presente Termo de Securitização, ressalvadas 
+as hipóteses de Resgate Antecipado Compulsório dos CRI e 
+amortização extraordinária do Valor Nominal Unitário 
+Atualizado (ou o seu saldo, conforme aplicável), conforme 
+disposto neste Termo de Securitização. 
+“Data do Pagamento do Valor 
+da Cessão”: 
+Significa a data de pagamento do Valor da Cessão, a ser 
+realizado pela Securitizadora ao respectivo Cedente, o qual 
+será realizado em até 1 (um) Dia Útil contado da Data de 
+Integralização, mediante o cumprimento integral das 
+Condições Precedentes, nas respectivas Contas dos 
+Cedentes. 
+“Decreto 6.306”: 
+Significa o Decreto n.º 6.306, de 14 de dezembro de 2007, 
+conforme em vigor. 
+“Despesas”: 
+Significa todas as despesas incorridas no âmbito da 
+Operação, 
+sejam 
+estas 
+iniciais, 
+recorrentes 
+e 
+extraordinárias, conforme indicadas no “Anexo IX” deste 
+Termo de Securitização. 
+“Despesas Flat”: 
+Significa as despesas iniciais da Operação, conforme 
+descritas no “Anexo IX” deste Termo de Securitização. 
+“Devedor”: 
+Significa o HEDGE RENDA CORPORATIVA FUNDO DE 
+INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE 
+LIMITADA, fundo de investimento imobiliário, inscrito no 
+CNPJ sob o nº 69.169.489/0001-26, representado por sua 
+administradora 
+fiduciária, 
+a 
+HEDGE 
+INVESTMENTS 
+DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS 
+LTDA., acima qualificada. 
+“Dia Útil”: 
+Significa, com relação a: (i) qualquer pagamento realizado 
+por meio da B3, qualquer dia que não seja sábado, domingo 
+ou feriado declarado nacional; e (ii) qualquer outro 
+pagamento que não seja realizado por meio da B3, bem 
+como com relação a outras obrigações previstas nos 
+Documentos da Operação, qualquer dia no qual haja 
+expediente bancário na cidade de São Paulo, estado de São 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+26 
+Paulo, e que não seja sábado ou domingo, de modo que, 
+caso as datas em que venham a ocorrer eventos nos termos 
+dos Documentos da Operação não forem um Dia Útil, 
+considerar-se-á como a data do referido evento o Dia Útil 
+imediatamente seguinte. 
+“Documentos da Oferta”: 
+Significa, quando referidos em conjunto: (i) o Anúncio de 
+Início da Distribuição; (ii) o Anúncio de Encerramento da 
+Distribuição, (iii) os Boletins de Subscrição; e (iv) quaisquer 
+outros documentos relacionados à Oferta. 
+“Documentos da Operação”: 
+Significa, quando referidos em conjunto: (i) os Documentos 
+da Oferta; (ii) os Títulos Aquisitivos; (iii) os Contratos de 
+Cessão; (iv) o Contrato de Alienação Fiduciária de Imóveis; 
+(v) as Escrituras de Emissão de CCIs; (vi) os Contratos de 
+Cessão Fiduciária; (vii) este Termo de Securitização; (viii) o 
+Contrato de Distribuição; e (ix) outros instrumentos que 
+integrem ou venha a integrar a Operação, bem como seus 
+respectivos aditamentos. 
+“Emissão”: 
+Significa a 120ª (centésima vigésima) emissão, realizada em 
+série única, de certificados de recebíveis imobiliários da 
+Securitizadora, com instituição de Regime Fiduciário e de 
+Patrimônio Separado, consubstanciada neste Termo de 
+Securitização. 
+“Emissora” 
+ou 
+“Securitizadora”: 
+Significa a LEVERAGE COMPANHIA SECURITIZADORA, já 
+acima qualificada, na qualidade de emissora dos CRI. 
+“Encargos Moratórios”: 
+Significa os encargos devidos em caso de mora do 
+Devedor, conforme previstos no item 3.11 abaixo. O 
+disposto acima igualmente se aplica à Securitizadora em 
+caso 
+de 
+impontualidade 
+pela 
+Securitizadora, 
+no 
+pagamento de qualquer quantia devida aos Titulares dos 
+CRI caso ela tenha recebido os recursos no Patrimônio 
+Separado, quando esta deverá arcar com os Encargos 
+Moratórios, a Remuneração e a Atualização Monetária.  
+“Escritura 
+de 
+Emissão 
+de CCI Morumbi”: 
+Significa o “Instrumento Particular de Emissão de Cédula de 
+Crédito Imobiliário Integral, sem Garantia Real, sob a Forma 
+Escritural”, por meio do qual a Securitizadora emitiu a CCI 
+Morumbi, celebrada em conjunto com a HEDGE 
+INVESTMENTS DISTRIBUIDORA DE TÍTULOS E VALORES 
+MOBILIÁRIOS 
+LTDA., 
+na 
+qualidade 
+de 
+instituição 
+custodiante da CCI. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+27 
+“Escritura 
+de 
+Emissão 
+de CCI Thera”: 
+Significa o “Instrumento Particular de Emissão de Cédula de 
+Crédito Imobiliário Integral, sem Garantia Real, sob a Forma 
+Escritural”, por meio do qual a Securitizadora emitiu a CCI 
+Thera, celebrada em conjunto com a HEDGE INVESTMENTS 
+DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS 
+LTDA., na qualidade de instituição custodiante da CCI. 
+“Escrituras de Emissão de 
+CCIs”: 
+Significa a Escritura de Emissão de CCI Morumbi e a 
+Escritura de Emissão de CCI Thera, quando mencionados 
+em conjunto.  
+“Estruturador”: 
+A HEDGE INVESTMENTS REAL ESTATE GESTÃO DE 
+RECURSOS LTDA., sociedade limitada, com sede na cidade 
+de São Paulo, estado de São Paulo, na Avenida Brigadeiro 
+Faria Lima, nº 3.600, 11º andar, cj. 112 (parte), Itaim Bibi, 
+São Paulo/SP, CEP 04538-132, inscrita no CNPJ sob o nº 
+26.843.225/0001-01.  
+“Eventos de Liquidação do 
+Patrimônio Separado”: 
+significa qualquer um dos eventos previstos na Cláusula 
+14.2 deste Termo de Securitização, os quais poderão 
+ensejar a assunção imediata da administração do 
+Patrimônio Separado pelo Agente Fiduciário, se aplicável. 
+“Fundo de Despesas”: 
+Significa o fundo de despesas, nos termos do item 9.4 deste 
+Termo de Securitização, o qual deverá ser mantido na Conta 
+Centralizadora 
+até 
+que 
+haja 
+o 
+cumprimento 
+da 
+integralidade das obrigações assumidas no âmbito da 
+emissão dos CRI. 
+“Fundo de Reserva”: 
+Significa o fundo de reserva, nos termos da Cláusula 9.5 
+deste Termo de Securitização, correspondente a 1 (uma) 
+parcela de pagamento da Remuneração, o qual deverá ser 
+mantido na Conta Centralizadora até que haja o 
+cumprimento da integralidade das obrigações assumidas 
+no âmbito da emissão dos CRI, e utilizado nas hipóteses de 
+insuficiência de recursos para pagamento da Remuneração.
+“Fundos”: 
+Significa, em conjunto, o Fundo de Despesas e o Fundo de 
+Reserva. 
+“Garantias”: 
+Significa, quando em conjunto: (i) a Alienação Fiduciária de 
+Imóveis; e (ii) a Cessão Fiduciária de Recebíveis.  
+“IBGE”: 
+Significa o Instituto Brasileiro de Geografia e Estatística. 
+“ICP-Brasil”: 
+significa a Infraestrutura de Chaves Públicas Brasileira. 
+“IPCA”: 
+Significa o Índice Nacional de Preços ao Consumidor Amplo.
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+28 
+“Imóvel Morumbi”: 
+Significa o imóvel constituído por dois prédios situados na 
+Avenida Morumbi, nº 8.234, e na Rua Caetano José 
+Baptista, nº 105, 30º Subdistrito, Ibirapuera, São Paulo/SP, 
+com área total construída de 15.756 m² e área de terreno 
+de 7.621 m², objeto da Matrícula nº 256.042 do 15º Oficial 
+de Registro de Imóveis da Comarca de São Paulo/SP. 
+“Imóvel Thera”: 
+Significa em conjunto, as 10 (dez) unidades autônomas 
+integrantes do Subcondomínio Thera Corporate, Torre 3 – 
+Setor B – Thera Commercial, do Condomínio Thera One, 
+situado na Avenida Engenheiro Luiz Carlos Berrini, nº 105, 
+30º Subdistrito, Ibirapuera, São Paulo/SP, objeto das 
+Matrículas nºs 234.681, 234.682, 234.683, 234.684, 
+234.705, 234.706, 234.707, 234.708, 234.709 e 234.710, 
+todas do 15º Oficial de Registro de Imóveis da Comarca de 
+São Paulo/SP. 
+“Índice LTV”: 
+Significa o quociente, expresso em percentual, entre (i) o 
+saldo devedor atualizado dos CRI (Valor Nominal Unitário 
+Atualizado ou seu saldo, conforme o caso); e (ii) o valor de 
+avaliação da fração ideal dos Imóveis, apurado nos termos 
+da 
+Cláusula 
+9.7., 
+com 
+verificação 
+mensal 
+pela 
+Securitizadora. 
+“Investidores Profissionais”: 
+Significa o investidor que atenda aos requisitos de 
+enquadramento na referida classificação, nos termos do 
+artigo 11 da Resolução CVM 30. 
+“Investimentos Permitidos”: 
+Significam (i) Os certificados de depósito bancário – CDB, 
+com liquidez diária emitidos pelo Itaú Unibanco S.A, pelo 
+Banco Bradesco S.A., pelo Banco do Brasil S.A., pelo Banco 
+Santander (Brasil) S.A., ou por outro banco classificado 
+como S1 conforme a segmentação do Sistema Financeiro 
+Nacional definida pelo Conselho Monetário Nacional; e (ii) 
+As cotas de fundos de investimento geridos pelo Itaú 
+Unibanco S.A, pelo Banco Bradesco S.A., pelo Banco do 
+Brasil S.A., pelo Banco Santander (Brasil) S.A., ou por outro 
+banco classificado como S1 conforme a segmentação do 
+Sistema Financeiro Nacional definida pelo Conselho 
+Monetário Nacional, classificados como renda fixa, com 
+liquidez diária e de baixo risco, que tenham seu patrimônio 
+representado por títulos ou ativos financeiros de renda fixa 
+emitidos pelas instituições financeiras acima mencionada, 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+29 
+sendo vedada a aplicação de recursos no exterior, bem 
+como a contratação de derivativos; (iii) Títulos de emissão 
+do Tesouro Nacional; e (iv) Operações compromissadas 
+com liquidez diária. 
+“IOF”: 
+Significa o Imposto sobre Operações Financeiras. 
+“IRPJ”: 
+Significa o Imposto de Renda da Pessoa Jurídica. 
+“IRRF”: 
+Significa o Imposto de Renda Retido na Fonte. 
+“ISS”: 
+Significa o Imposto Sobre Serviços de Qualquer Natureza. 
+“JUCESP”: 
+Significa a Junta Comercial do Estado de São Paulo. 
+“Legislação Anticorrupção”: 
+Significa a legislação brasileira contra prática de corrupção, 
+atos lesivos à administração pública ou ao patrimônio 
+público nacional, incluindo, sem limitação: (i) Lei 9.613; (ii) 
+Lei 12.846; (iii) Lei n.º 12.529, de 30 de novembro de 2011, 
+conforme em vigor; (iv) Decreto n.º 11.129, de 11 de julho 
+de 2022; (v) U.S. Foreign Corrupt Practices Act of 1977; (vi) 
+Organisation for Economic Co-operation and Development 
+Convention on Combating Bribery of Foreign Public Officials 
+in International Business Transactions; e (vii) o United 
+Kingdom Bribery Act 2010, as portarias e instruções 
+normativas expedidas pela Controladoria Geral da União 
+nos termos da lei e decreto acima mencionados, bem como 
+todas as leis, decretos, regulamentos e demais atos 
+normativos expedidos por autoridade governamental com 
+jurisdição relacionada a esta matéria. 
+“Legislação Socioambiental”: 
+Significa, quando referidas em conjunto e indistintamente: 
+(i) a legislação relativa a ilícitos e crimes ambientais, ao 
+trabalho análogo a escravo, ao trabalho infantil ou ao 
+incentivo à prostituição; e (ii) as demais normas e leis 
+ambientais e trabalhistas em vigor, inclusive, mas não 
+apenas, a Política Nacional do Meio Ambiente, as 
+Resoluções do Conselho Nacional do Meio Ambiente e 
+demais legislações e a regulamentação ambiental supletiva.
+“Lei 8.981”: 
+Significa a Lei n.º 8.981, de 20 de janeiro de 1995, conforme 
+em vigor. 
+“Lei 9.065”: 
+Significa a Lei n.º 9.065, de 20 de junho de 1995, conforme 
+em vigor. 
+“Lei 9.249”: 
+Significa a Lei n.º 9.249, de 26 de dezembro de 1995, 
+conforme em vigor. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+30 
+“Lei 9.514”: 
+Significa a Lei n.º 9.514, de 20 de novembro de 1997, 
+conforme em vigor. 
+“Lei 9.613”: 
+Significa a Lei n.º 9.613, de 3 de março de 1998, conforme 
+em vigor. 
+“Lei 10.931”: 
+Significa a Lei n.º 10.931, de 2 de agosto de 2004, conforme 
+em vigor. 
+“Lei 11.033”: 
+Significa a Lei n.º 11.033, de 21 de dezembro de 2004, 
+conforme em vigor. 
+“Lei 11.101”: 
+Significa a Lei n.º 11.101, de 9 de fevereiro de 2005, 
+conforme em vigor. 
+“Lei 12.431”: 
+Significa a Lei n.º 12.431 de 24 de junho de 2011, conforme 
+em vigor. 
+“Lei 12.844”: 
+Significa a Lei n.º 12.844, de 19 de julho de 2013, conforme 
+em vigor. 
+“Lei 12.846”: 
+Significa a Lei n.º 12.846 de 1º de agosto de 2013, conforme 
+em vigor, regulamentada pelo Decreto n.º 11.129, de 11 de 
+julho de 2022. 
+“Lei 13.874”: 
+Significa a Lei n.º 13.874, de 20 de setembro de 2019, 
+conforme em vigor. 
+“Lei 14.195”: 
+Significa a Lei n.º 14.195, de 26 de agosto de 2021, 
+conforme em vigor. 
+“Lei 
+das 
+Sociedades 
+por 
+Ações”: 
+Significa a Lei n.º 6.404, de 15 de dezembro de 1976, 
+conforme em vigor. 
+“Medida 
+Provisória 
+2.158-35”: 
+Significa a Medida Provisória n.º 2.158-35, de 24 de agosto 
+de 2001, conforme em vigor. 
+“Medida 
+Provisória
+2.189-49”: 
+Significa a Medida Provisória n.º 2.189-49, 23 de agosto de 
+2001, conforme em vigor. 
+“Medida 
+Provisória 
+2.200-2”: 
+Significa a Medida Provisória n.º 2.200-2, de 24 de agosto 
+de 2001, conforme em vigor. 
+“Multa Indenizatória”: 
+Significa a multa indenizatória devida pelo Cedente e/ou 
+pelo Devedor, conforme o caso, na ocorrência de qualquer 
+dos Eventos de Multa Indenizatória previstos nos 
+respectivos Contratos de Cessão, nos termos da Cláusula 
+7.5 deste Termo de Securitização. 
+“Obrigações Garantidas”: 
+Significa todas as obrigações, principais, acessórias e/ou 
+moratórias, presentes ou futuras, assumidas ou que 
+venham a ser assumidas pelo Devedor, no âmbito da cessão 
+dos Créditos Imobiliários, nos termos dos Contratos de 
+Cessão, o que inclui, mas não se limita, ao pagamento 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+31 
+integral do saldo devedor dos CRI, bem como todos e 
+quaisquer outros pagamentos devidos pelo Devedor no 
+âmbito da Operação de Securitização, incluindo, mas não se 
+limitando ao pagamento de encargos moratórios, multas, 
+penalidades, honorários e demais encargos contratuais e 
+legais previstos, bem como todo e qualquer custo ou 
+despesa 
+comprovadamente 
+incorrido 
+pelo 
+Agente 
+Fiduciário, pela Securitizadora e/ou pelos Titulares dos CRI, 
+inclusive, mas não exclusivamente se em decorrência de 
+processos, 
+procedimentos 
+e/ou 
+outras 
+medidas, 
+administrativas e/ou judiciais e/ou extrajudiciais e/ou 
+arbitrais, necessários à salvaguarda dos direitos e das 
+prerrogativas dos Titulares dos CRI, incluindo todos os 
+custos e despesas incorridos para a cobrança dos Créditos 
+Imobiliários e/ou execução de garantias, inclusive com o 
+ressarcimento 
+de 
+toda 
+e 
+qualquer 
+importância 
+desembolsada 
+em 
+razão 
+da 
+constituição, 
+do 
+aperfeiçoamento e do exercício de direitos e prerrogativas 
+decorrentes dos CRI, incluindo honorários advocatícios, 
+custas e despesas judiciais, extrajudiciais e/ou arbitrais, 
+além de eventuais tributos, taxas, comissões e custos de 
+manutenção e monitoramento. 
+“Oferta”: 
+significa a oferta pública dos CRI, a ser realizada pelo 
+Coordenador Líder, sob o regime de melhores esforços de 
+colocação, sujeita ao Registro Automático de Distribuição, 
+nos termos da Resolução CVM 160. 
+“Ônus Existente” ou “CRI 
+Vigente”: 
+Significa o ônus de alienação fiduciária e de cessão 
+fiduciária do Edifício Morumbi constituído em favor da 
+OPEA SECURITIZADORA S.A., na qualidade de sucessora do 
+acervo cindido da TRUE SECURITIZADORA S.A., inscrita no 
+CNPJ sob o nº 02.773.542/0001-22, em garantia dos 
+certificados de recebíveis imobiliários da 288ª Série da 1ª 
+Emissão, cuja baixa será promovida nos termos do Contrato 
+de Compra e Venda Morumbi. 
+“Operação”: 
+Significa, presente operação financeira estruturada, para 
+fins de captação de recursos de terceiros no mercado de 
+capitais brasileiro, que envolve a Cessão dos Créditos 
+Imobiliários, a Operação de Securitização e a Oferta. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+32 
+“Operação de Securitização”: 
+Significa 
+a 
+vinculação 
+dos 
+Créditos 
+Imobiliários, 
+representados pelas CCIs, aos CRI, pela Securitizadora, 
+consubstanciada pelo Termo de Securitização. 
+“Ordem de Prioridade de 
+Pagamentos”: 
+Significa a ordem de prioridade de pagamentos prevista na 
+Cláusula 8 deste Termo de Securitização, conforme a qual 
+os recursos depositados na Conta Centralizadora e nas 
+Contas Arrecadadoras devem ser aplicados, de forma que 
+cada item somente será pago caso haja recursos disponíveis 
+após o cumprimento do item anterior. 
+“Pagamento 
+Antecipado 
+Facultativo”: 
+A qualquer momento, observados os termos e as condições 
+estabelecidos nos respectivos Contratos de Cessão, o 
+Devedor poderá, independentemente da vontade da 
+Emissora, realizar o pagamento antecipado facultativo, 
+parcial ou total, dos Créditos Imobiliários, além de 
+eventuais despesas e/ou encargos moratórios devidos e 
+não pagos, acrescido do prêmio, calculado na forma 
+prevista abaixo, hipótese em que a Securitizadora deverá 
+efetuar o Pagamento Antecipado Facultativo dos CRI ou a 
+Amortização Extraordinária, conforme o caso, na forma 
+prevista neste Termo de Securitização. 
+“Parcela Final Thera” 
+Significa a parcela final do preço de aquisição do Imóvel 
+Thera, no valor de R$ 154.007.000,00 (cento e cinquenta e 
+quatro milhões e sete mil reais), a ser paga nos termos e 
+condições previstos no Contrato de Venda e Compra Thera. 
+“Parcela Final Morumbi” 
+Significa a parcela final do preço de aquisição da Sociedade, 
+sendo indiretamente o preço de aquisição do Imóvel 
+Morumbi, no valor de R$ 25.308.000,00 (vinte e cinco 
+milhões, trezentos e oito mil reais), a ser paga nos termos e 
+condições previstos no Contrato de Compra e Venda 
+Morumbi.  
+“Parte(s)”: 
+Significa, quando referidos, em conjunto ou individual e 
+indistintamente, neste Termo de Securitização: (i) a 
+Securitizadora; e (ii) o Agente Fiduciário. 
+“Partes Indenizáveis”: 
+Significa a Securitizadora, suas controladas, controladores, 
+coligadas, sociedades sob controle comum, respectivos 
+administradores, empregados e/ou prepostos, o Agente 
+Fiduciário e/ou os Titulares dos CRI. 
+“Patrimônio Separado”: 
+Significa o patrimônio constituído em favor dos Titulares 
+dos CRI, após a instituição do Regime Fiduciário por: (i) 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+33 
+Créditos Imobiliários; (ii) a propriedade fiduciária sobre os 
+Imóveis e Recebíveis, conforme aplicável; (iii) a Conta 
+Centralizadora, Conta Arrecadadora, Conta de Liquidação e 
+os valores que venham a ser nela depositados; e (iv) 
+respectivos bens e/ou direitos e garantias decorrentes dos 
+itens “(i)” a “(iii)”, anteriores, conforme aplicável, e dos 
+Investimentos Permitidos, o qual não se confunde com o 
+patrimônio comum da Securitizadora e destina-se 
+exclusivamente à liquidação dos CRI. 
+“Período de Capitalização” 
+Significa o intervalo de tempo que se inicia na primeira Data 
+de Integralização (inclusive), no caso do primeiro Período 
+de Capitalização, ou na Data de Pagamento imediatamente 
+anterior (inclusive), no caso dos demais Períodos de 
+Capitalização, e termina na Data de 
+Pagamento 
+subsequente (exclusive), conforme datas previstas no 
+Anexo II deste Termo de Securitização. Cada Período de 
+Capitalização sucede o 
+anterior sem 
+solução de 
+continuidade, até a Data de Vencimento ou a data de 
+eventual Resgate Antecipado Facultativo dos CRI ou 
+Resgate Antecipado Compulsório dos CRI, conforme o caso.
+“Período de Distribuição”: 
+Significa, nos termos do artigo 59 da Resolução CVM 160, o 
+período da Oferta caracterizado pela possibilidade de 
+efetiva liquidação da subscrição e integralização dos CRI, 
+iniciando após, cumulativamente, a obtenção do registro da 
+Oferta e a divulgação do Anúncio de Início de Distribuição. 
+“Período 
+de 
+Oferta 
+a 
+Mercado”: 
+Significa, nos termos do artigo 57 da Resolução CVM 160, o 
+período da Oferta em que se dá ampla divulgação à Oferta, 
+podendo ser realizados esforços de venda. 
+“Preço de Integralização”: 
+Significa o preço de subscrição e integralização dos CRI, 
+correspondente ao Valor Nominal Unitário, de acordo com 
+os procedimentos da B3. 
+“Regime Fiduciário”: 
+Significa, na forma do artigo 25 da Lei 14.430, o regime 
+fiduciário 
+constituído 
+pela 
+Securitizadora 
+sobre 
+o 
+Patrimônio Separado em favor dos Titulares dos CRI. 
+“Registro 
+Automático 
+de 
+Distribuição”: 
+Significa o registro automático de oferta pública de 
+distribuição de valores mobiliários, nos termos do artigo 26 
+da Resolução CVM 160. 
+“Remuneração”: 
+Significa os juros remuneratórios incidentes sobre o Valor 
+Nominal Unitário Atualizado, correspondentes 9,20% (nove 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+34 
+inteiros e vinte centésimos por cento) ao ano, calculados de 
+forma exponencial e cumulativa pro rata temporis, com 
+base em um ano de 252 (duzentos e cinquenta e dois) Dias 
+Úteis, nos termos previstos neste Termo de Securitização. 
+“Resgate 
+Antecipado 
+Facultativo dos CRI”: 
+Significa o resgate antecipado da totalidade dos CRI, a ser 
+realizado pela Securitizadora no caso de o Devedor efetuar 
+o Pagamento Antecipado Facultativo, total, sendo que o 
+Pagamento Antecipado facultativo parcial ensejará a 
+Amortização 
+Extraordinária, 
+conforme previsto 
+nos 
+respectivos Contratos de Cessão, observado o disposto na 
+Cláusula 5 deste Termo de Securitização 
+“Resgate 
+Antecipado 
+Compulsório dos CRI”: 
+Significa o resgate antecipado total dos CRI oriundo da 
+decretação de Recompra Compulsória dos Créditos 
+Imobiliários, observado o disposto na Cláusula 7 deste 
+Termo de Securitização. 
+“Resolução CVM 27”: 
+Significa a Resolução da CVM n.º 27, de 8 de abril de 2021, 
+conforme em vigor. 
+“Resolução CVM 30”: 
+Significa a Resolução da CVM n.º 30, de 11 de maio de 2021, 
+conforme em vigor. 
+“Resolução CVM 44”: 
+Significa a Resolução CVM n.º 44, de 23 de agosto de 2021, 
+conforme em vigor. 
+“Resolução CVM 81”: 
+Significa a Resolução da CVM n.º 81, de 29 de março de 
+2022, conforme em vigor. 
+“Resolução CVM 160”: 
+Significa a Resolução da CVM n.º 160, de 13 de julho de 
+2022, conforme em vigor. 
+“Resolução CVM 166”: 
+Significa a Resolução da CVM n.º 166, de 1º de setembro de 
+2022, conforme em vigor. 
+“RFB”: 
+Significa a Receita Federal do Brasil. 
+“SRE”: 
+Significa a Superintendência de Registro de Valores 
+Mobiliários da CVM. 
+“Seguros”: 
+Significa o Seguro Patrimonial, conforme definido na 
+Cláusula 9.6, a ser contratado e mantido vigente nos termos 
+dos Contratos de Cessão. 
+“Sociedade”: 
+Significa a HOFC EMPREENDIMENTOS IMOBILIÁRIOS LTDA., 
+sociedade empresária limitada, inscrita no CNPJ sob o nº 
+37.576.628/0001-40, titular da nua-propriedade do Imóvel 
+Morumbi. 
+“Sobejo”: 
+Significa o remanescente de recursos e/ou créditos do 
+Patrimônio Separado, após a integral liquidação dos CRI e 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+35 
+dos custos do Patrimônio Separado, a ser devolvido ao 
+Devedor, conforme aplicável. 
+“Taxa 
+de 
+Fiscalização 
+da 
+CVM”: 
+Significa a taxa de fiscalização recolhida na forma da Lei n.º 
+7.940, de 20 de dezembro de 1989, conforme em vigor. 
+“TED”: 
+Significa a Transferência Eletrônica Disponível. 
+“Titulares dos CRI”: 
+Significa os subscritores e detentores dos CRI. 
+“Títulos Aquisitivos”: 
+Significam, em conjunto, o Contrato de Venda e Compra 
+Thera, o Contrato de Compra e Venda Morumbi e o 
+Contrato de Usufruto. 
+“Valor da Cessão Morumbi”: 
+Significa o montante bruto total de R$ 12.654.000,00 (doze 
+milhões, seiscentos e cinquenta e quatro mil reais), 
+referente a 50% (cinquenta por cento) da Parcela Final 
+Morumbi, devido ao Cedente, pela Securitizadora, em 
+razão da Cessão de Créditos Imobiliários.  
+“Valor da Cessão Thera”: 
+Significa o montante bruto total de R$ 77.003.500,00 
+(setenta e sete milhões, três mil e quinhentos reais), 
+referente a 50% (cinquenta por cento) da Parcela Final 
+Thera, devido ao Cedente, pela Securitizadora, em razão da 
+Cessão de Créditos Imobiliários.  
+“Valor da Cessão”  
+Quando em conjunto ou indistintamente, o Valor da Cessão 
+Morumbi e o Valor da Cessão Thera. 
+“Valor 
+Mínimo 
+do 
+Fundo de Despesas” 
+Significa montante de R$ 15.000,00 (quinze mil reais). 
+“Usufruto”: 
+Significa o usufruto sobre o Imóvel Morumbi, de 
+titularidade do Cedente Morumbi, constituído por meio da 
+Escritura Pública de Usufruto de 23 de julho de 2020 e 
+objeto do Contrato de Usufruto. 
+“Valor 
+Mínimo 
+do 
+Fundo de Reserva”: 
+Significa o montante equivalente a 1 (uma) parcela de 
+Remuneração, correspondente ao valor da Remuneração 
+paga na Data de Pagamento imediatamente anterior à data 
+de apuração ou, até a primeira Data de Pagamento, ao 
+Valor Inicial do Fundo de Reserva, nos termos da Cláusula 
+9.5 deste Termo de Securitização. 
+“Valor Nominal Unitário”: 
+Significa o valor nominal unitário dos CRI, correspondente 
+a R$500,00 (quinhentos reais), na respectiva Data de 
+Emissão. 
+“Valor Total da Oferta”: 
+Significa o valor total da Oferta, correspondente ao 
+montante de R$ 89.657.500,00 (oitenta e nove milhões, 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+36 
+seiscentos e cinquenta e sete mil e quinhentos reais), na 
+Data de Emissão.   
+“Recompra Compulsória dos 
+Créditos Imobiliários”: 
+Significa a ocorrência das hipóteses previstas nos Contratos 
+de 
+Cessão, 
+nas 
+quais 
+o 
+Devedor 
+deverá 
+pagar 
+antecipadamente os Créditos Imobiliários, conforme 
+descrita neste Termo de Securitização e/ou nos Contratos 
+de Cessão. 
+ 
+2. 
+Regras de Interpretação: O presente Termo de Securitização deve ser lido e 
+interpretado de acordo com as seguintes premissas: 
+ 
+(i) 
+sempre que exigido pelo contexto, as definições contidas neste Termo de 
+Securitização aplicar-se-ão tanto no singular quanto no plural e o gênero masculino 
+incluirá o feminino e vice-versa; 
+ 
+(ii) 
+qualquer menção a “R$” ou “reais” referir-se-á à moeda corrente no Brasil; 
+ 
+(iii) 
+o preâmbulo e os Anexos integram este Termo de Securitização e deverão 
+vigorar e produzir os mesmos efeitos como se estivessem expressamente previstos 
+no corpo deste instrumento; 
+ 
+(iv) 
+que qualquer referência a este Termo de Securitização deve incluir todos os 
+itens do preâmbulo e todos os Anexos; 
+ 
+(v) 
+referências a este Termo de Securitização ou a qualquer outro Documento 
+da Operação devem ser interpretadas como referências a este Termo de 
+Securitização ou a tal outro Documento da Operação, conforme aditado, modificado, 
+repactuado, complementado ou substituído, de tempos em tempos; 
+ 
+(vi) 
+quando a indicação de prazo contado por dia no presente Termo de 
+Securitização não vier acompanhada da indicação de “Dia Útil”, entende-se que o 
+prazo é contado em dias corridos; 
+ 
+(vii) 
+as expressões “deste instrumento”, “neste instrumento” e “conforme 
+previsto neste instrumento” e palavras de significado semelhante quando 
+empregadas neste Termo de Securitização, a não ser que de outra forma exigido pelo 
+contexto, referem-se a este documento como um todo e não a uma disposição 
+específica dele; 
+ 
+(viii) 
+salvo se de outra forma expressamente estabelecido neste instrumento, 
+referências a cláusulas, subcláusulas, itens, alíneas, adendos e/ou anexos, são 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+37 
+referências a cláusulas, subcláusulas, itens, alíneas, adendos e/ou anexos deste 
+instrumento; 
+ 
+(ix) 
+todos os termos aqui definidos terão as definições a eles atribuídas neste 
+instrumento quando utilizados em qualquer certificado ou documento celebrado ou 
+formalizado de acordo com os termos aqui previstos; 
+ 
+(x) 
+os cabeçalhos e os títulos deste instrumento servem apenas para 
+conveniência de referência e não limitarão ou afetarão o significado dos dispositivos 
+aos quais se aplicam; 
+ 
+(xi) 
+os termos “inclusive”, “incluindo”, “particularmente”, “especialmente” e 
+outros termos semelhantes serão interpretados como se estivessem acompanhados 
+do termo “exemplificativamente”; 
+ 
+(xii) 
+referências a qualquer documento ou outros instrumentos incluem todas as 
+suas alterações, substituições, consolidações e respectivas complementações, salvo 
+se expressamente disposto de forma diferente; 
+ 
+(xiii) 
+referências a disposições legais serão interpretadas como referências às 
+disposições, respectivamente, alteradas, estendidas, consolidadas ou reformuladas; 
+ 
+(xiv) 
+todas as referências a quaisquer Partes incluem seus sucessores, 
+representantes e cessionários devidamente autorizados; 
+ 
+(xv) 
+as palavras e as expressões eventualmente sem definição neste instrumento 
+e nos Documentos da Operação, deverão ser compreendidas e interpretadas, com os 
+usos, os costumes e as práticas do mercado de capitais brasileiro; e 
+ 
+(xvi) 
+na hipótese de incongruências, diferenças ou discrepâncias entre os termos 
+e/ou as regras dispostos neste instrumento e os termos e/ou as regras dispostas em 
+outro Documento da Operação, prevalecerão os termos e as regras deste Termo de 
+Securitização. 
+ 
+SEÇÃO III – CLÁUSULAS 
+ 
+1. 
+APROVAÇÃO SOCIETÁRIA 
+ 
+1.1. 
+Aprovação Societária: A Emissão e a Oferta foram devidamente aprovadas de acordo 
+com as deliberações tomadas pelos conselheiros da Emissora, reunidos em Reunião de 
+Conselho de Administração da Emissora, realizada em 29 de abril de 2023, cuja ata foi 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+38 
+registrada na Junta Comercial do Estado de São Paulo, em 19 de junho de 2023, sob o nº 
+247.340/23-6, por meio da qual foi autorizada, nos termos do artigo 17, inciso XI do estatuto 
+da Emissora, à emissão de Certificados de Recebíveis Imobiliários - CRI e Certificados de 
+Recebíveis do Agronegócio - CRA até R$10.000.000.000,00 (dez bilhões de reais), que se 
+refere tanto à ofertas públicas com registro automático de distribuição quanto para aquelas 
+com registro ordinário de distribuição, conforme ritos da Resolução CVM 160 
+ 
+2. 
+CARACTERÍSTICAS DOS CRÉDITOS IMOBILIÁRIOS 
+ 
+2.1. 
+Créditos Imobiliários: Os créditos Imobiliários, representados pela CCIs, vinculadas aos 
+CRI na forma prevista neste Termo de Securitização, bem como as suas características 
+específicas, estão descritos no Anexo I ao presente Termo de Securitização. Conforme descrito 
+nos Contratos de Cessão, os valores relacionados aos Créditos imobiliários serão creditados 
+na Conta Centralizadora e passarão a integrar o Patrimônio Separado. 
+ 
+2.1.1. 
+ Os Créditos Imobiliários correspondem à fração de 50% (cinquenta por cento) 
+da Parcela Final Thera e a fração de 50% (cinquenta por cento) da Parcela Final 
+Morumbi conforme previstos e descritos nos respectivos Títulos Aquisitivos, incluindo 
+os acessórios, tais como atualização monetária, juros remuneratórios, encargos 
+moratórios, multas, penalidades e eventuais indenizações e/ou direitos de regresso, 
+garantias, reembolso de despesas, custas, honorários e demais encargos contratuais e 
+legais ali previstos, conforme identificados nos Contratos de Cessão.  
+ 
+2.1.2. 
+Pelo presente Termo de Securitização, a Securitizadora vincula, em caráter 
+irrevogável e irretratável, a totalidade dos Créditos Imobiliários, representados pela 
+CCIs, aos certificados de recebíveis imobiliários, em série única, da sua 120ª (centésima 
+vigésima) emissão. 
+ 
+2.1.3. 
+Até que ocorra o pagamento integral dos CRI, a Emissora obriga-se a manter 
+os Créditos Imobiliários, as Garantias e a Conta Centralizadora, bem como todos os 
+rendimentos deles decorrentes, agrupados no Patrimônio Separado, constituído 
+especialmente para esta finalidade, na forma descrita no presente Termo de 
+Securitização. 
+ 
+2.1.4. 
+Os Créditos Imobiliários encontram-se, na presente data, livres e 
+desembaraçados de quaisquer ônus, produzindo na respectiva Data da Emissão, todos 
+os efeitos que correspondem ao lastro dos CRI, aos quais estão vinculados em caráter 
+irrevogável e irretratável, segregados do restante do patrimônio da Emissora, mediante 
+instituição do Regime Fiduciário. 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+39 
+2.1.5. 
+Os 
+Créditos 
+Imobiliários, 
+representados 
+pelas 
+CCIs, 
+destinam-se 
+exclusivamente a viabilizar a emissão dos CRI, aos quais estarão vinculados até a 
+integral liquidação dos CRI, de modo que, é essencial que os Créditos Imobiliários 
+mantenham o seu curso e a sua conformação, conforme estabelecido nos Contratos de 
+Cessão, nas CCIs, neste Termo de Securitização e nos demais Documentos da Operação, 
+sendo certo que eventual alteração dessas características interfere no lastro dos CRI, o 
+que poderá comprometer a viabilidade da Oferta. 
+ 
+2.1.6. 
+As CCIs, representativas dos Créditos Imobiliários, foram emitidas pela 
+Securitizadora, sob a forma escritural, nos termos da Lei 10.931. 
+ 
+2.1.7. 
+As Escrituras de Emissão de CCI encontram-se custodiadas pela Instituição 
+Custodiante. 
+ 
+2.1.8. 
+As CCIs serão devidamente registradas na B3, na forma prevista nos parágrafos 
+3º e 4º do artigo 18º da Lei 10.931.  
+ 
+2.2. 
+Classificação ANBIMA: Nos termos das Regras ANBIMA para Classificação, os CRI são 
+classificados de acordo com as características dos Créditos Imobiliários, conforme segue:  
+ 
+(i) 
+Natureza: Corporativo; 
+(ii) 
+Concentração: Concentrado; 
+(iii) 
+Tipo de segmento: Lajes Corporativas; e 
+(iv) 
+Tipo de contrato: Compra e Venda. 
+ 
+2.2.1. 
+A classificação dos CRI, indicada na Cláusula 2.2 acima, foi estabelecida no 
+momento inicial da Oferta. 
+ 
+2.2.2. 
+As características dos Créditos Imobiliários e, consequentemente, a 
+classificação dos CRI indicada na Cláusula 2.2 acima, estão sujeitas a alterações durante 
+a vigência dos CRI. 
+ 
+2.3. 
+Total dos Créditos Imobiliários: O valor nominal dos Créditos Imobiliários, na data de 
+emissão das CCIs, perfaz o montante de R$ 89.657.500,00 (oitenta e nove milhões, seiscentos 
+e cinquenta e sete mil e quinhentos reais), correspondente à soma de (i) R$ 77.003.500,00 
+(setenta e sete milhões, três mil e quinhentos reais), equivalente a 50% (cinquenta por cento) 
+da Parcela Final Thera, observado o disposto na Cláusula 2.4.2 abaixo; e (ii) R$ 12.654.000,00 
+(doze milhões, seiscentos e cinquenta e quatro mil reais), equivalente a 50% (cinquenta por 
+cento) da Parcela Final Morumbi.  
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+40 
+2.4. 
+Formalização da Aquisição dos Créditos Imobiliários: Os Créditos Imobiliários serão 
+formalmente adquiridos pela Securitizadora, livres e desonerados de todo e quaisquer ônus, 
+desde que verificadas as respectivas Condições Precedentes, observadas a forma e os prazos 
+previstos nos Contratos de Cessão. 
+ 
+2.4.1. 
+Verificado o disposto na Cláusula 2.4 acima, os Créditos Imobiliários passarão 
+a ser de titularidade da Securitizadora, integrando o Patrimônio Separado, e serão 
+expressamente vinculados aos CRI, por força do Regime Fiduciário, não estando 
+sujeitos a qualquer tipo de retenção, desconto ou compensação, com ou em razão de 
+outras obrigações do Devedor e/ou da Securitizadora. 
+ 
+2.4.2. 
+O Valor da Cessão será pago, pela Securitizadora aos respectivos Cedentes, 
+com os recursos oriundos da integralização dos CRI depositados na Conta 
+Centralizadora, após a verificação do atendimento das respectivas Condições 
+Precedentes.  
+ 
+2.4.3. 
+Os CRI serão subscritos e integralizados à vista, em moeda corrente nacional, 
+em uma única data (“Data de Integralização”), mediante a assinatura do respectivo 
+Boletim de Subscrição pelos Investidores dos CRI. O Valor da Cessão será pago ao 
+Cedente exclusivamente com os recursos advindos da integralização dos CRI, no 
+mesmo dia da Data de Integralização, na forma prevista neste Termo de Securitização 
+e observadas as condições precedentes previstas no Contrato de Cessão. 
+ 
+2.4.4. 
+Caberá à Securitizadora a verificação do atendimento às respectivas 
+Condições Precedentes, observado o disposto neste Termo de Securitização e nos 
+Contratos de Cessão. 
+ 
+2.5. 
+Desembolso para os Cedentes: Desde que atendidas as Condições Precedentes, em 
+caráter integral e cumulativo, conforme estabelecidas nos Contratos de Cessão, a 
+Securitizadora pagará o Valor de Cessão aos respectivos Cedentes, com recursos oriundos 
+da integralização dos CRI, por meio de transferência dos referidos recursos para a Conta dos 
+respectivos Cedentes, nos termos dos Contratos de Cessão. 
+ 
+2.6. 
+Conta Centralizadora: Todos e quaisquer recursos decorrentes dos Créditos Imobiliários 
+serão depositados diretamente na Conta Centralizadora, mediante TED ou por outra forma 
+permitida ou não vedada pelas normas então vigentes, e permanecerão separados e 
+segregados do patrimônio comum da Securitizadora até que se complete a integral liquidação 
+dos CRI. 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+41 
+2.6.1. 
+Os pagamentos referentes aos valores a que fazem jus os Titulares dos CRI 
+serão efetuados pela Securitizadora na medida em que existam recursos no Patrimônio 
+Separado, utilizando-se dos procedimentos adotados pela B3. 
+ 
+2.7. 
+Custódia: As vias originais eletrônicas das CCIs, dos Títulos Aquisitivos, dos Contratos 
+de Cessão e deste Termo de Securitização serão custodiadas pela Instituição Custodiante, a 
+qual atuará como fiel depositária contratada, nos termos da proposta de serviços de 
+custódia e registro apresentada pela Instituição Custodiante e aceita pela Securitizadora, 
+bem como da declaração assinada pela Instituição Custodiante, na forma substancialmente 
+prevista com base no modelo do Anexo IV a este Termo de Securitização, para exercer as 
+seguintes funções, entre outras: 
+ 
+(i) 
+receber os documentos indicados na declaração, assinada nos termos do 
+Anexo IV, e realizar a verificação formal do lastro dos CRI; 
+ 
+(ii) 
+fazer a custódia e guarda dos documentos recebidos conforme previsto no 
+inciso “(i)” anterior, incluindo, sem limitação, as vias originais eletrônicas das CCIs, e 
+dos Contratos de Cessão, até a liquidação dos CRI;  
+ 
+(iii) 
+diligenciar para que sejam mantidos, às suas expensas, atualizados e em 
+perfeita ordem, os documentos recebidos conforme previsto no inciso “(i)” anterior; 
+e  
+ 
+(iv) 
+fazer o registro das CCIs no sistema de registro da B3. 
+ 
+2.7.1. 
+A Instituição Custodiante será responsável pela guarda dos documentos 
+que evidenciam a existência dos Créditos Imobiliários, incluindo eventuais vias 
+físicas, se houver, de modo que, a verificação da correta formalização do lastro dos 
+CRI será realizada pela Instituição Custodiante de forma individualizada e integral, 
+quando referidos documentos forem apresentados para custódia à Instituição 
+Custodiante e, exceto em caso de solicitação expressa por Titulares dos CRI, reunidos 
+em Assembleia Especial, a Instituição Custodiante estará dispensada de realizar 
+verificações posteriores do lastro durante a vigência dos CRI. 
+ 
+2.7.2. 
+A atuação da Instituição Custodiante limitar-se-á, tão somente, a verificar o 
+preenchimento dos requisitos formais relacionados aos documentos recebidos, nos 
+termos da legislação vigente. 
+ 
+2.7.3. 
+A Instituição Custodiante não será responsável por verificar a suficiência, 
+validade, qualidade, veracidade ou completude das informações técnicas e 
+financeiras constantes de qualquer documento que lhe seja enviado, inclusive com 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+42 
+o fim de informar, complementar, esclarecer, retificar ou ratificar as informações 
+dos documentos recebidos. 
+ 
+2.7.4. 
+Sempre que houver aditamento ao presente instrumento, a Securitizadora 
+obriga-se a enviar, à Instituição Custodiante, 1 (uma) via original emitida 
+eletronicamente do referido aditamento para fins de custódia. 
+ 
+2.8. 
+Pagamento dos Créditos Imobiliários: O pagamento dos Créditos Imobiliários deverá 
+ocorrer até as respectivas datas de pagamento previstas nas Escrituras de Emissão de CCIs. 
+ 
+2.9. 
+Execução dos Créditos Imobiliários: Nos termos do artigo 12 da Resolução CVM 17 e 
+do artigo 29, §1º, inciso II da Lei 14.430, no caso de inadimplemento nos pagamentos 
+relativos aos CRI, o Agente Fiduciário, caso a Securitizadora seja inerte e mediante 
+orientação dos Titulares dos CRI, deverá realizar os procedimentos de execução dos Créditos 
+Imobiliários, incluindo, mas não se limitando, à excussão da Alienação Fiduciária de Imóveis, 
+para garantir a satisfação do crédito dos Titulares dos CRI, de modo que os recursos obtidos 
+com o recebimento e cobrança dos créditos serão depositados na Conta Centralizadora, 
+permanecendo segregados de outros recursos.  
+ 
+2.10. Registro das CCIs: As CCIs serão devidamente registrada na B3, na forma prevista no 
+parágrafo 4º do artigo 18º da Lei 10.931 pela Instituição Custodiante em até 30 (trinta) Dias 
+Úteis da Data de Emissão, na modalidade com liquidação financeira fora do âmbito da B3. 
+A Instituição Custodiante enviará a Securitizadora, com cópia ao Agente Fiduciário, a 
+comprovação do registro das CCIs realizada na B3 em até 5 (cinco) dias úteis após o registro. 
+A Securitizadora, por sua vez, enviará ao Agente Fiduciário, a comprovação da vinculação 
+do ativo junto ao CRI, em até 5 (cinco) Dias Úteis após o recebimento da comprovação do 
+registro da CCIs. 
+ 
+3. 
+CARACTERÍSTICAS DA EMISSÃO E DOS CRI  
+ 
+3.1. 
+Números de Séries e da Emissão: O presente Termo de Securitização consubstancia a  
+120ª (centésima vigésima) emissão, realizada em série única, de certificados de recebíveis 
+imobiliários da Securitizadora. 
+ 
+3.2. 
+Lastro dos CRI: O lastro dos CRI é constituído pelos Créditos Imobiliários, representados 
+pelas CCIs, oriundos dos Títulos Aquisitivos. 
+ 
+3.3. 
+Data de Emissão: Para todos os fins e os efeitos legais, a data de emissão dos CRI é o 
+dia 19/10/2026.  
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+43 
+3.4. 
+Valor Nominal Unitário: Na Data de Emissão, o valor nominal unitário dos CRI, é de R$ 
+500,00 (quinhentos reais). 
+ 
+3.5. 
+Valor Total da Emissão: O valor total da Emissão perfaz o montante de R$ 
+89.657.500,00 (oitenta e nove milhões, seiscentos e cinquenta e sete mil e quinhentos reais), 
+na Data de Emissão.  
+ 
+3.6. 
+Quantidade de CRI:  Serão emitidos 179.315 (cento e setenta e nove mil, trezentos e 
+quinze) CRI. 
+ 
+3.7. 
+Local da Emissão: Para todos os fins e efeitos legais, considera-se o local da emissão 
+dos CRI a cidade de São Paulo, Estado de São Paulo. 
+ 
+3.8. 
+Data de Vencimento: Os CRI terão prazo de vencimento de 2.563 (dois mil quinhentos 
+e sessenta e três) dias corridos, contados da Data de Emissão, vencendo, portanto, em 25 de 
+outubro de 2033.  
+ 
+3.9. 
+Coobrigação da Emissora: Não haverá coobrigação da Emissora. 
+ 
+3.10. Regime Fiduciário: Foi constituído, pela Securitizadora, regime fiduciário sobre o 
+Patrimônio Separado, em favor dos Titulares dos CRI, na forma do artigo 25 da Lei 14.430. 
+ 
+3.11. Encargos Moratórios: Na hipótese de inadimplemento no pagamento de quaisquer 
+obrigações pecuniárias oriundas dos CRI, além dos valores em atraso, a partir do vencimento 
+até a data de pagamento, deverão ser acrescidos, sem prejuízo da Remuneração e da 
+Atualização Monetária: (i) juros moratórios de 1% (um por cento) ao mês ou fração de mês, 
+calculados pro rata die, e (ii) multa moratória de 2% (dois por cento), calculados sobre o valor 
+em atraso, corrigido monetariamente pelo IPCA.  
+  
+3.12. Classificação de Risco: A Emissão dos CRI não contará inicialmente com a análise e 
+classificação de risco. 
+ 
+3.13. Forma de Emissão: Os CRI serão emitidos sob a forma escritural e nominativa, sem 
+emissão de cautelas ou certificados. 
+ 
+3.14. Comprovação da Titularidade: A titularidade dos CRI poderá ser comprovada por: (i) 
+extrato emitido pela B3, quando nesta estiverem custodiados eletronicamente; ou (ii) caso 
+aplicável, por extrato emitido pelo Escriturador, considerando as informações prestadas pela 
+B3, quando nesta estiverem custodiados eletronicamente. 
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+44 
+3.14.1. Farão jus aos pagamentos dos CRI aqueles que sejam titulares de CRI ao final 
+do Dia Útil anterior a cada Data de Pagamento.  
+ 
+3.15. Local de Pagamento: Os pagamentos dos CRI serão efetuados por meio da B3.  
+ 
+3.15.1. Caso, por qualquer razão, a qualquer tempo, os CRI não estejam custodiados 
+eletronicamente na B3, a Emissora deixará, em sua sede, o respectivo pagamento à 
+disposição do respectivo Titular dos CRI, informando previamente a cada um dos 
+Titulares dos CRI. Nesta hipótese, a partir da referida data, não haverá qualquer tipo 
+de atualização ou remuneração sobre o valor colocado à disposição do Titular dos CRI 
+na sede da Emissora. 
+ 
+3.16. Atraso no Recebimento dos Pagamentos: O não comparecimento dos Titulares dos CRI 
+para receber o valor correspondente a qualquer das obrigações pecuniárias devidas pela 
+Securitizadora, nas datas previstas neste Termo de Securitização ou em comunicado publicado 
+pela Securitizadora, não dará o direito, aos Titulares dos CRI, ao recebimento de qualquer 
+acréscimo relativo ao atraso no recebimento, sendo-lhe, todavia, assegurados os direitos 
+adquiridos até a data do respectivo vencimento, desde que os recursos tenham sido 
+disponibilizados pontualmente. 
+ 
+3.17. Destinação de Recursos pela Emissora: Os recursos decorrentes do pagamento do 
+Preço de Integralização serão utilizados pela Emissora para pagamento, aos respectivos 
+Cedentes, do Valor da Cessão Thera e do Valor da Cessão Morumbi, conforme disposto nos 
+Contratos de Cessão. 
+ 
+4. 
+REMUNERAÇÃO E AMORTIZAÇÃO ORDINÁRIA 
+ 
+4.1. 
+Atualização Monetária: O Valor Nominal Unitário ou o saldo do Valor Nominal Unitário 
+dos CRI, conforme o caso, será atualizado mensalmente, pela variação positiva acumulada do 
+IPCA/IBGE, a partir da primeira Data de Integralização dos CRI, até a data de seu efetivo 
+pagamento, sendo o produto da atualização incorporado ao Valor Nominal Unitário ou seu 
+saldo, conforme o caso, automaticamente, calculado da seguinte forma (“Valor Nominal 
+Unitário Atualizado”):  
+VNa = VNe × C 
+onde: 
+VNa = Valor Nominal Unitário Atualizado dos CRI, calculado com 8 (oito) casas decimais, 
+sem arredondamento; 
+VNe = Valor Nominal Unitário ou saldo do Valor Nominal Unitário dos CRI, conforme o 
+caso, após incorporação de juros, atualização ou amortização, se houver, referenciados 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+45 
+a primeira Data de Integralização, calculado/informado com 8 (oito) casas decimais, 
+sem arredondamento. 
+C = Fator das variações positivas acumuladas do IPCA, calculado com 8 (oito) casas 
+decimais, sem arredondamento, apurado e aplicado mensalmente, da seguinte forma: 
+𝑪= ෑ቎൬𝑁𝐼௞
+𝑁𝐼௞ିଵ
+൰
+ௗ௨௣
+ௗ௨௧
+቏
+௡
+௞ୀଵ
+ 
+onde: 
+n = Número total de índices considerados na Atualização Monetária, sendo “n” um 
+número inteiro. 
+𝑵𝑰𝒌 = Valor do número-índice do IPCA referente ao terceiro mês anterior à Data de 
+Aniversário, divulgado no segundo mês anterior à Data de Aniversário. A título de 
+exemplificação se o pagamento é no mês de julho de 2026, será considerado o IPCA 
+divulgado no mês de maio de 2026 referente ao mês de abril de 2026. 
+𝑵𝑰𝒌ି𝟏 = Valor do número-índice do IPCA do mês anterior ao mês “k”. 
+dup = Número de Dias Úteis entre a primeira Data de Integralização dos CRI (ou a 
+última Data de Aniversário dos CRI, conforme o caso) e a data de cálculo, sendo “dup” 
+um número inteiro; e  
+dut = Número de Dias Úteis contidos entre a última Data de Aniversário dos CRI, e a 
+próxima Data de Aniversário dos CRI, sendo “dut” um número inteiro. Exclusivamente 
+no primeiro período o dut será considerado “21” (vinte e um dias úteis).  
+Sendo que: 
+(i) 
+O número-índice do IPCA/IBGE deverá ser utilizado considerando-se o número 
+idêntico de casas decimais daquele divulgado pelo IBGE; 
+(ii) 
+Considera-se “Data de Aniversário” as datas previstas no Anexo II; 
+(iii) 
+A aplicação do IPCA/IBGE incidirá no menor período permitido pela legislação 
+em vigor; 
+(iv) 
+O fator resultante da expressão NI(k) /NI(k-1)(dup/dut) é considerado com 8 
+(oito) casas decimais, sem arredondamento; e 
+O produtório é executado a partir do fator mais recente, acrescentando-se, em 
+seguida, os mais remotos. Os resultados intermediários são calculados com 16 
+(dezesseis) casas decimais, sem arredondamento. 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+46 
+ 
+Se o IPCA/IBGE deixar de ser publicado, for extinto ou considerado inaplicável, as Partes 
+dos Títulos Aquisitivos deverão de comum acordo definir o novo parâmetro da 
+atualização monetária a ser aplicado, que deverá ser outro índice oficial vigente, 
+reconhecido e legalmente permitido, dentre aqueles que melhor refletir a inflação do 
+período, o qual deverá ser aprovado também pelo Titulares de CRI, em Assembleia 
+Especial, convocada pela Emissora ou o Agente Fiduciário, conforme o caso, em até 5 
+(cinco) Dias Úteis contados da data em que tomar conhecimento de quaisquer dos 
+eventos referidos acima, a qual terá como objeto a deliberação pelos titulares dos CRI 
+(“Taxa Substitutiva”).  
+ 
+4.1.1. 
+Caso na Data de Pagamento o índice do IPCA/IBGE ou a Taxa Substitutiva não 
+seja publicada ou não esteja disponível por algum motivo, deverá ser utilizado a última 
+variação conhecida, não sendo devidas quaisquer compensações financeiras, multas 
+ou penalidades quando da divulgação posterior do índice que seria aplicável, seja por 
+parte da Securitizadora ou dos titulares dos CRI. 
+ 
+4.1.2. 
+Caso o IPCA venha a ser divulgado antes da realização da Assembleia de 
+Titulares de CRI, a referida Assembleia Especial  não será mais realizada, e o IPCA 
+divulgado passará novamente a ser utilizado para o cálculo da atualização monetária. 
+ 
+4.1.3. 
+Caso não haja acordo sobre a Taxa Substitutiva (ou caso não seja instalada a 
+Assembleia Especial para deliberação da Taxa Substitutiva, ou, ainda, caso instalada a 
+Assembleia Especial, não haja quórum para deliberação em primeira ou em segunda 
+convocação), o Devedor deverá, no prazo de 20 (vinte) Dias Úteis contados (i) da data 
+de encerramento da respectiva Assembleia Especial; (ii) da data em que tal Assembleia 
+Especial deveria ter ocorrido, ou, se for o caso, em outro prazo que venha a ser definido 
+em referida Assembleia Especial, realizar o pagamento antecipado da totalidade dos 
+Créditos Imobiliários, com o consequente Resgate Antecipado Compulsório dos CRI. O 
+Resgate Antecipado Compulsório dos CRI na hipótese prevista nesta cláusula, deverá 
+ocorrer pelo seu valor nominal unitário atualizado (ou saldo do valor nominal unitário 
+atualizado, conforme o caso), acrescido da remuneração devida, calculada pro rata 
+temporis desde a data de início da rentabilidade, até a data do efetivo pagamento. 
+Neste caso, o cálculo da atualização monetária para cada dia do período em que ocorra 
+a ausência de taxas deverá utilizar a última variação do IPCA divulgado oficialmente; e 
+ 
+4.1.4. 
+Tanto o IPCA/IBGE, a Taxa Substitutiva e os eventuais outros índices deverão 
+ser utilizados considerando idêntico número de casas decimais divulgado pelo órgão 
+responsável por seu cálculo. 
+ 
+4.2. 
+Remuneração: Sobre o Valor Nominal Unitário Atualizado, incidirão juros 
+remuneratórios correspondentes 9,20% (nove inteiros e vinte centésimos por cento) ao ano, 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+47 
+calculados de forma exponencial e cumulativa pro rata temporis, com base em um ano de 252 
+(duzentos e cinquenta e dois) Dias Úteis, desde a primeira Data de Integralização dos CRI ou 
+da última Data de Pagamento imediatamente anterior, inclusive, conforme o caso até a 
+próxima Data de Pagamento, exclusive, sendo calculado de acordo com a fórmula abaixo 
+(“Remuneração”):  
+ 
+J = VNa x (Fator Juros – 1) 
+Onde: 
+ 
+"J" = valor unitário dos juros acumulado no período, calculado com 8 (oito) casas 
+decimais sem arredondamento;  
+"VNa" = Valor Nominal Unitário Atualizado dos CRI, calculado com 8 (oito) casas 
+decimais, sem arredondamento; 
+"Fator Juros" = fator de juros, calculado com 9 (nove) casas decimais, com 
+arredondamento; 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+252
+1
+100
+ 
+ 
+FatorJuros
+DP
+taxa
+ 
+Onde: 
+"taxa" = indicada na Cláusula 4.2. acima, na forma percentual; e  
+"DP" = número de Dias Úteis entre a primeira data de integralização dos CRI ou a última 
+Data de Pagamento da Remuneração, conforme o caso, inclusive, (conforme definido 
+abaixo) e a data de cálculo, exclusive, sendo "DP" um número inteiro. 
+4.2.1. 
+Para todos os fins e efeitos legais, a data de início da rentabilidade será a Data 
+de Integralização.  
+ 
+4.2.2. 
+A Remuneração será calculada de forma exponencial e cumulativa pro rata 
+temporis por Dias Úteis decorridos, incidentes sobre o Valor Nominal Unitário 
+Atualizado (ou sobre o saldo do Valor Nominal Unitário), desde a Data de 
+Integralização, até a Data de Pagamento em questão ou data de liquidação antecipada 
+dos CRI, o que ocorrer primeiro, conforme o caso.  
+ 
+4.3. 
+Datas de Pagamento: Sem prejuízo dos pagamentos em decorrência de eventual 
+liquidação antecipada dos CRI, conforme previsto neste Termo de Securitização, a 
+Remuneração será paga conforme estabelecido no Anexo II ao presente instrumento. 
+ 
+4.4. 
+Amortização Ordinária: O fluxo de pagamento da amortização do Valor Nominal 
+Unitário Atualizado ou do saldo do Valor Nominal Unitário, conforme aplicável, encontra-se 
+previsto no Cronograma de Pagamentos estabelecido no Anexo II ao presente Termo de 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+48 
+Securitização. O valor devido a título de amortização do Valor Nominal Unitário Atualizado 
+será apurado na forma abaixo descrita: 
+ 
+4. 𝐴𝑎𝑖= 𝑉𝑁𝑎 𝑥 𝑇𝑎𝑖 
+5. onde: 
+6. Aai = valor unitário da i-ésima parcela de amortização de principal, calculado com 8 
+(oito) casas decimais, sem arredondamento. 
+7. VNa = conforme definido na Cláusula 4.1. 
+Tai = i-ésima taxa de amortização programada, com 4 (quatro) casas decimais, de acordo 
+com o Anexo II. 
+ 
+5. 
+RESGATE ANTECIPADO FACULTATIVO DOS CRI 
+ 
+5.1. 
+Resgate Antecipado Facultativo dos CRI: A Emissora deverá, obrigatoriamente e de 
+forma irrevogável e irretratável, promover o resgate antecipado da totalidade (e não menos 
+que a totalidade) dos CRI caso o Devedor, ao seu exclusivo critério, realize o Pagamento 
+Antecipado Facultativo total dos Créditos Imobiliários, na forma prevista nos Contratos de 
+Cessão (o que inclui o prazo para que o Devedor possa efetivamente exercer seu direito de 
+realizar o pagamento antecipado facultativamente) dos Créditos Imobiliários, mediante o 
+pagamento de montante equivalente ao Valor Nominal Unitário Atualizado (ou seu saldo, 
+se for o caso) acrescido: (i) da Remuneração, calculado pro rata temporis, desde a primeira 
+Data de Integralização ou a Data de Pagamento imediatamente anterior (inclusive), 
+conforme o caso, até a data do efetivo resgate (exclusive); (ii) de encargos moratórios, se 
+houver; e (iii) de prêmio flat, equivalente ao percentual abaixo descrito, conforme a data de 
+pagamento do efetivo resgate, a ser aplicado sobre o saldo devedor dos CRI, de acordo com 
+a tabela abaixo, sendo contados a partir da Data de Início (“Valor de Pagamento” e 
+“Prêmio”, respectivamente):  
+ 
+Prazo 
+Prêmio (%) 
+De 0 (zero) meses até 36 (trinta e seis)
+3,0% (três por cento) 
+De 37 (trinta e sete) meses até 60 
+(sessenta) meses 
+2,0% (dois por cento) 
+De 61 (sessenta e um) meses até a Data 
+de Vencimento 
+1,0% (um por cento) 
+ 
+5.1.1. 
+Para realizar o Resgate Antecipado Facultativo dos CRI, o Devedor deverá 
+enviar uma notificação à Securitizadora, com cópia ao Agente Fiduciário dos CRI, com 
+no mínimo 5 (cinco) Dias Úteis de antecedência da data prevista para o pagamento do 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+49 
+Resgate Antecipado Facultativo dos CRI, que deverá conter, no mínimo, as seguintes 
+informações: (i) a data efetiva do Resgate Antecipado Facultativo dos CRI, que deverá, 
+obrigatoriamente, ser um Dia Útil e em uma Data de Pagamento; (ii) a estimativa do 
+valor e percentual do Resgate Antecipado Facultativo dos CRI; e (iii) quaisquer outras 
+informações necessárias à operacionalização do Resgate Antecipado Facultativo dos 
+CRI (“Notificação de Resgate Antecipado Facultativo dos CRI”). 
+ 
+5.1.2. 
+Uma vez enviada a Notificação de Resgate Antecipado Facultativo dos CRI 
+acima descrita, o Devedor deverá efetuar o pagamento do valor de Resgate Antecipado 
+Facultativo dos CRI na data de pagamento que houver informado na Notificação de 
+Resgate Antecipado Facultativo dos CRI, prazo este que será prorrogável por até 10 
+(dez) dias da data de pagamento inicialmente prevista, independente da necessidade 
+de nova notificação, sem qualquer penalidade. Caso o Resgate Antecipado Facultativo 
+não seja realizado no prazo de 15 (quinze) dias contados do recebimento da 
+notificação, uma nova notificação de Antecipado Facultativo deverá ser enviada. 
+ 
+5.2. 
+Comunicação à B3: A Securitizadora deverá informar à B3 sobre o Resgate Antecipado 
+Facultativo dos CRI, em até 3 (três) Dias Úteis de antecedência da data prevista para 
+pagamento a título de Resgate Antecipado Facultativo dos CRI. 
+ 
+6. 
+AMORTIZAÇÃO EXTRAORDINÁRIA  
+ 
+6.1. 
+Amortização Extraordinária: A qualquer momento, a partir da primeira integralização 
+dos CRI, o Devedor poderá efetuar o Pagamento Antecipado Facultativo dos Créditos 
+Imobiliários de maneira parcial, que ficará limitada a 98% (noventa e oito por cento) do Valor 
+Nominal Unitário dos CRI, observados os termos e as condições estabelecidos nos Contratos 
+de Cessão e nos Documentos da Operação, pelo Valor de Pagamento, sendo certo que (i) o 
+Prêmio incidirá exclusivamente sobre o valor efetivamente amortizado, e não sobre o saldo 
+devedor dos CRI; e (ii) os recursos decorrentes do Pagamento Antecipado Facultativo 
+deverão ser aplicados, pela Securitizadora, única e exclusivamente, para fins de pagamento 
+da amortização extraordinária do Valor Nominal Unitário Atualizado ou seu saldo devedor, 
+conforme aplicável.  
+ 
+6.1.1. 
+Os pagamentos recebidos pela Emissora nos termos da Cláusula 6.1 acima 
+deverão ser creditados na Conta Centralizadora, e aplicados em observância à Ordem 
+de Prioridade de Pagamentos. 
+ 
+6.1.2. 
+A Emissora deverá informar os Titulares dos CRI com antecedência mínima de 
+5 (cinco) dias, em relação à data estipulada para a Amortização Extraordinária dos CRI, 
+com cópia ao Agente Fiduciário, prazo este que será prorrogável por até 10 (dez) dias 
+da data de pagamento incialmente prevista, independente da necessidade de nova 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+50 
+notificação, sem qualquer penalidade. Caso a Amortização Extraordinária dos CRI não 
+seja realizada no prazo de 15 (quinze) dias contados do recebimento da notificação, 
+uma nova notificação de Amortização Extraordinária dos CRI deverá ser enviada. 
+ 
+6.1.3. 
+A comunicação prevista na Cláusula 6.1.2 acima, deverá conter, no mínimo, 
+as seguintes informações: (i) a data efetiva da Amortização Extraordinária dos CRI, que 
+deverá, obrigatoriamente, ser um Dia Útil e coincidir com uma Data de Pagamento do 
+CRI; (ii) a estimativa do valor da Amortização Extraordinária dos CRI; e (iii) quaisquer 
+outras informações necessárias à operacionalização da Amortização Extraordinária dos 
+CRI. 
+ 
+6.1.4. 
+Sem prejuízo do disposto na Cláusula 6.1 acima, a Amortização 
+Extraordinária dos CRI poderá ser feita de modo parcial, e limitar-se-á, respeitada a 
+Ordem de Prioridade de Pagamentos, a 98% (noventa e oito por cento) do Valor 
+Nominal Unitário Atualizado (ou seu saldo, conforme aplicável). 
+ 
+6.1.5. 
+A Amortização Extraordinária somente será efetuada após o recebimento 
+dos recursos, referidos na Cláusula 6.1 acima, pela Securitizadora.  
+ 
+6.2. 
+Amortização Extraordinária Cash Sweep: Na hipótese da execução de uma Venda 
+Autorizada e consecutivo Pagamento Antecipado Facultativo parcial, na forma prevista nos 
+Contratos de Cessão, o valor da venda de qualquer dos Imóveis multiplicado pelo Índice LTV 
+apurado no mês imediatamente anterior ao da alienação deverá ser utilizado para 
+amortização extraordinária dos CRI, observado o procedimento previsto na Cláusula 6.1. 
+acima. Não incidirá o Prêmio previsto acima sobre a amortização decorrente da alienação 
+dos Imóveis realizada após o 30º (trigésimo) mês contado da Data de Emissão dos CRI. 
+ 
+6.3. 
+Comunicação à B3: A Securitizadora deverá informar à B3, por meio de 
+correspondência com o de acordo do Agente Fiduciário, sobre a realização de Amortização 
+Extraordinária, em até 3 (três) Dias Úteis de antecedência da data prevista para pagamento 
+a título de Amortização Extraordinária. 
+ 
+7. 
+RESGATE ANTECIPADO COMPULSÓRIO DOS CRI 
+ 
+7.1. 
+Resgate Antecipado Compulsório Não Automático: Na ocorrência de qualquer dos 
+Eventos de Resgate Antecipado Compulsório Não Automático, abaixo listados, observar-se-á o 
+procedimento previsto na Cláusula 7.2 e seguintes para o resgate antecipado compulsório da 
+integralidade dos CRI pela Securitizadora:  
+ 
+Documento assinado no Assinador Registro de Imóveis. Para validar o documento e suas assinaturas acesse https://assinador.registrodeimoveis.org.br/validate/WSS9E-RCLCW-J474E-JV3ZF.
+
+ 
+51 
+(i) 
+inadimplemento pelo Devedor de quaisquer obrigações pecuniárias assumidas 
+nos Títulos Aquisitivos, nos Contratos de Cessão e/ou nos demais Documentos da 
+Operação, que não tenham sido sanadas no prazo de 3 (três) Dias Úteis contados da 
+respectiva data de vencimento; 
+(ii) 
+caso o Devedor ou qualquer companhia ligada à sua administradora e/ou 
+gestora pratique qualquer ato visando contestar, anular, questionar, revisar, cancelar 
+ou repudiar, por meio judicial, arbitral ou extrajudicial, os Documentos da Operação; 
+(iii) 
+decretação de invalidade, extinção, resilição, nulidade ou inexequibilidade total 
+e/ou parcial dos Contratos de Cessão, dos Títulos Aquisitivos ou de qualquer outro 
+Documento da Operação por meio de sentença judicial e/ou arbitral transitada em 
+julgado;  
+(iv) 
+caso haja o ajuizamento de ação judicial que tenha por objeto os Títulos 
+Aquisitivos ou a eficácia ou exigibilidade dos Créditos Imobiliários; 
+(v) 
+decretação de vencimento antecipado dos Certificados de Recebíveis 
+Imobiliários da 119ª (centésima décima nona) Emissão da Securitizadora, na qual estão 
+vinculados os restantes dos direitos creditórios relacionados aos Títulos Aquisitivos. 
+ 
+7.2. 
+Resgate Antecipado Compulsório Não-Automático: Por seu turno, tão logo tome 
+ciência da ocorrência de qualquer um dos Eventos de Resgate Antecipado Não-Automático, 
+listados na Cláusula 7.1 acima ou a seguir listados, a Securitizadora deverá convocar, em até 7 
+(sete) Dias Úteis da data em que tiver ciência do pertinente evento, Assembleia Especial para 
+que os Titulares dos CRI deliberem acerca da não decretação do Resgate Antecipado 
+Compulsório dos Créditos Imobiliários, desde que não haja previsão expressamente contrária 
+e, consequentemen

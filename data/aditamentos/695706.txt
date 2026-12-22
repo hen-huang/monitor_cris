@@ -1,0 +1,782 @@
+ 
+ 
+ 
+ 
+SÉTIMO ADITAMENTO AO TERMO DE SECURITIZAÇÃO DE CRÉDITOS IMOBILIÁRIOS 
+DA 132ª SÉRIE DA 1ª EMISSÃO DE CERTIFICADOS DE RECEBÍVEIS IMOBILIÁRIOS 
+DA OPEA SECURITIZADORA S.A. 
+ 
+Pelo presente Sétimo Aditamento ao Termo de Securitização de Créditos Imobiliários da 
+132ª Série da 1ª Emissão de Certificados de Recebíveis Imobiliários da Opea Securitizadora 
+S.A. (“Aditamento”), as partes a seguir nomeadas e qualificadas: 
+ 
+OPEA SECURITIZADORA S.A., com sede na Cidade de São Paulo, Estado de São Paulo, 
+na Rua Hungria, nº 1.240, 1º andar, conjunto 12, Jardim Paulistano, CEP 01455-000, inscrita 
+no CNPJ sob o nº 02.773.542/0001-22, neste ato representada na forma de seu Estatuto 
+Social (“Emissora”); e 
+ 
+VÓRTX DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA., instituição 
+financeira com sede na cidade de São Paulo, Estado de São Paulo, na Rua Gilberto Sabino, 
+nº 215, 4º andar, CEP 05425-020, inscrita no CNPJ sob o nº 22.610.500/0001-88, neste ato 
+representada na forma de seu Contrato Social (“Agente Fiduciário”); 
+ 
+Emissora e Agente Fiduciário, quando em conjunto, denominados “Partes” e, individual e 
+indistintamente, “Parte”. 
+ 
+CONSIDERANDO QUE: 
+ 
+(i) 
+Em 27 de julho de 2023, os titulares dos Certificados de Recebíveis Imobiliários da 
+132ª Série da 1ª Emissão da Emissora aprovaram, por meio de Assembleia Especial de 
+Titulares dos CRI, entre outras matérias, a conversão da série única da Emissão (132ª Série) 
+em duas séries, isto é, a Emissão passou a ser composta por 2 (duas) séries de CRI, sendo 
+que dentre as 452 (quatrocentas e cinquenta e duas) quantidades de CRI já subscritas e 
+integralizadas (i) 177 (cento e setenta e sete) quantidades de CRI serão convertidas e 
+passarão a compor a 543ª Série da 1ª Emissão da Emissora (“CRI da 543ª Série”); e (ii) 275 
+(duzentas e setenta e cinco) quantidades de CRI permanecerão integrantes da 132ª Série 
+da 1ª Emissão da Emissora (“CRI da 132ª Série” e, em conjunto, com os CRI da 543ª Série, 
+os “CRI” e a “Conversão”, respectivamente); 
+ 
+(ii) 
+Em decorrência da Conversão, as Partes celebraram, em 27 de julho de 2023, o “6º 
+(Sexto) Aditamento e Consolidação ao Termo de Securitização de Créditos Imobiliários da 
+132ª Série da 1ª Emissão de Certificados de Recebíveis Imobiliários da Opea Securitizadora 
+S.A.”, para formalizar a Conversão e os termos e condições dos CRI (“Termo de 
+Securitização”); 
+ 
+(iii) 
+Em 5 de março de 2024, foi realizada assembleia geral dos titulares dos CRI, por 
+meio da qual, entre outras matérias, foi deliberada a alteração da periodicidade da 
+atualização monetária do Valor Nominal dos CRI e a alteração do cronograma de 
+pagamentos; 
+ 
+(iv) 
+Em atendimento às deliberações da referida assembleia, as Partes desejam aditar o 
+Termo de Securitização, a fim de formalizar a alteração da periodicidade da atualização 
+
+ 
+2 
+monetária do Valor Nominal dos CRI, bem como atualizar o cronograma de pagamentos dos 
+CRI; e 
+ 
+(v) 
+As Partes dispuseram de tempo e condições adequadas para a avaliação e 
+discussão de todas as cláusulas deste instrumento, cuja celebração, execução e extinção 
+são pautadas pelos princípios da igualdade, probidade, lealdade e boa-fé. 
+ 
+Resolvem as Partes celebrar o presente Aditamento, que se regerá pelas cláusulas e 
+condições a seguir dispostas. 
+ 
+1. 
+OBJETO 
+ 
+1.1. 
+Pelo presente Aditamento, as Partes acordam em alterar a Cláusula 3.5 do Termo 
+de Securitização, que passará a vigorar com a seguinte redação: 
+ 
+“3.5. Atualização Monetária: O saldo do Valor Nominal Unitário será atualizado 
+semestralmente, a partir de 12 de novembro (exclusive), sempre nos dias 12 de maio 
+e 12 de novembro dos anos subsequentes, até a data do efetivo pagamento, pela 
+variação acumulada do IPCA/IBGE, base 360 (trezentos e sessenta) dias corridos 
+(“Atualização Monetária”), sendo que (i) na Atualização Monetária a ser realizada 
+em 12 de maio de 2024, será utilizado o número-índice do IPCA de março de 2024 
+contra o número-índice do IPCA de setembro de 2023; e (ii) o produto da Atualização 
+Monetária dos CRI será incorporado automaticamente ao saldo do Valor Nominal 
+Unitário ("Valor Nominal Unitário Atualizado”), de acordo com a seguinte fórmula: 
+ 
+(...)” 
+ 
+1.2. 
+As Partes acordam em atualizar o cronograma de pagamentos dos CRI (ambas as 
+séries), de modo que o Anexo I do Termo de Securitização será integralmente substituído 
+pelo Anexo A deste Aditamento. 
+ 
+2. 
+REGISTRO 
+ 
+2.1. 
+O presente Aditamento será registrado na B3, nos termos do artigo 26, § 1º da Lei 
+nº 14.430/22, bem como será enviado à Instituição Custodiante para fins de custódia, tudo 
+em até 1 (um) Dia Útil contado da data de assinatura. 
+ 
+3. 
+RATIFICAÇÃO 
+ 
+3.1. 
+Ficam ratificadas todas as demais disposições constantes do Termo de 
+Securitização não expressamente alteradas pelo presente Aditamento. 
+ 
+4. 
+DISPOSIÇÕES GERAIS 
+ 
+4.1. 
+O presente Aditamento constitui título executivo extrajudicial nos termos do artigo 
+784, inciso III, da Lei nº 13.105, de 16 de março de 2015 (“Código de Processo Civil”) e as 
+obrigações assumidas nos termos deste Aditamento comportam execução específica, nos 
+termos dos artigos 497 e seguintes do Código de Processo Civil. 
+
+ 
+3 
+ 
+4.2. 
+Os termos ora utilizados iniciados em letras maiúsculas que não estiverem 
+expressamente definidos neste Aditamento têm o significado a eles atribuídos no Termo de 
+Securitização. 
+ 
+4.3. 
+Este Aditamento é regido pelas Leis da República Federativa do Brasil. 
+ 
+4.4. 
+As Partes elegem o Foro da Comarca de São Paulo, Estado de São Paulo, como o 
+único competente para dirimir todo litígio ou controvérsia originária ou decorrente deste 
+Aditamento, com renúncia a qualquer outro, por mais especial que seja. 
+ 
+4.5. 
+Para todos os fins e efeitos legais, as Partes concordam e convencionam que (i) este 
+Aditamento poderá ser assinado digitalmente, nos termos e para os fins da Medida 
+Provisória nº 2.200, de 24 de agosto de 2001 e da Lei nº 13.874, de 20 de setembro de 
+2019, mediante a utilização de certificados emitidos pela Infraestrutura de Chaves Públicas 
+Brasileira (ICP-Brasil), desde que todos os seus signatários, incluindo as testemunhas, 
+utilizem a mesma plataforma; e (ii) a data de assinatura deste Aditamento é a data indicada 
+abaixo, não obstante a data em que a última das assinaturas digitais for realizada. As Partes 
+concordam e convencionam, ainda, que a assinatura física deste Aditamento, bem como 
+sua existência física (impressa), não serão exigidas para fins de cumprimento das 
+obrigações aqui previstas, tampouco para sua plena eficácia, validade e exequibilidade, 
+exceto se outra forma for exigido pelos órgãos competentes, hipótese em que as Partes se 
+comprometem a atender eventuais solicitações no prazo de 5 (cinco) Dias Úteis contados 
+da data da respectiva exigência. As Partes declaram, ainda, que as assinaturas digitais 
+contidas no presente Aditamento são unas e indivisíveis, independentemente de aposição 
+de rubrica ou observância de campos específicos de assinaturas e garantem a autenticidade 
+e integridade do conteúdo do documento assinado digitalmente por seus representantes 
+legais, garantindo que estes têm autorização e poderes para assim agir. 
+ 
+E, por estarem justas e acordadas, assinam as Partes o presente Aditamento, em formato 
+eletrônico, em uma única via, dispensada a presença de testemunhas na forma prevista pelo 
+art. 784, §4º da Lei nº 13.105, de 16 de março de 2015. 
+ 
+São Paulo, 10 de julho de 2024. 
+ 
+(O restante desta página foi intencionalmente deixado em branco. Segue página de 
+assinaturas.) 
+ 
+
+ 
+4 
+(Página de assinaturas do Sétimo Aditamento ao Termo de Securitização de Créditos 
+Imobiliários da 132ª Série da 1ª Emissão de Certificados de Recebíveis Imobiliários da Opea 
+Securitizadora S.A., celebrado em 10 de julho de 2024.) 
+ 
+ 
+ 
+OPEA SECURITIZADORA S.A. 
+Nome: Mariana Cabrillano Guimarães 
+Nome: Jéssica Diniz Custódio 
+Cargo: Procuradora 
+Cargo: Procuradora 
+ 
+ 
+ 
+VÓRTX DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA. 
+Nome: Jessica Scanavaque de Castro 
+Nome: Bruna Vasconcelos Monteiro 
+Cargo: Procuradora 
+Cargo: Procuradora 
+ 
+ 
+ 
+Testemunhas:  
+ 
+___________________________                                     ___________________________ 
+Nome: Thalita Alves Lins                                                 Nome: Fernando de Moura Passos 
+CPF:  422.538.388-10                                                     CPF:  369.813.638-44 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+5 
+ 
+ANEXO A 
+ 
+ 
+ANEXO I – TABELA DE AMORTIZAÇÃO E JUROS REMUNERATÓRIOS DOS CRI 
+(AMBAS AS SÉRIES) 
+ 
+ 
+Data 
+Evento de Juros 
+Amortização Ordinária 
+TAI 
+12/01/2024 
+SIM 
+SIM 
+0,350% 
+12/02/2024 
+SIM 
+SIM 
+0,350% 
+12/03/2024 
+SIM 
+SIM 
+0,350% 
+12/04/2024 
+SIM 
+SIM 
+0,350% 
+12/05/2024 
+SIM 
+SIM 
+3,294% 
+12/06/2024 
+SIM 
+SIM 
+0,350% 
+12/07/2024 
+SIM 
+SIM 
+0,350% 
+12/08/2024 
+SIM 
+SIM 
+0,350% 
+12/09/2024 
+SIM 
+SIM 
+0,350% 
+12/10/2024 
+SIM 
+SIM 
+0,350% 
+12/11/2024 
+SIM 
+SIM 
+3,294% 
+12/12/2024 
+SIM 
+SIM 
+0,350% 
+12/01/2025 
+SIM 
+SIM 
+0,350% 
+12/02/2025 
+SIM 
+SIM 
+0,350% 
+12/03/2025 
+SIM 
+SIM 
+0,350% 
+12/04/2025 
+SIM 
+SIM 
+0,350% 
+12/05/2025 
+SIM 
+SIM 
+3,294% 
+12/06/2025 
+SIM 
+SIM 
+0,350% 
+12/07/2025 
+SIM 
+SIM 
+0,350% 
+12/08/2025 
+SIM 
+SIM 
+0,350% 
+12/09/2025 
+SIM 
+SIM 
+0,350% 
+12/10/2025 
+SIM 
+SIM 
+0,350% 
+12/11/2025 
+SIM 
+SIM 
+3,294% 
+12/12/2025 
+SIM 
+SIM 
+0,350% 
+12/01/2026 
+SIM 
+SIM 
+0,350% 
+12/02/2026 
+SIM 
+SIM 
+0,350% 
+12/03/2026 
+SIM 
+SIM 
+0,350% 
+12/04/2026 
+SIM 
+SIM 
+0,350% 
+12/05/2026 
+SIM 
+SIM 
+3,294% 
+12/06/2026 
+SIM 
+SIM 
+0,350% 
+12/07/2026 
+SIM 
+SIM 
+0,350% 
+12/08/2026 
+SIM 
+SIM 
+0,350% 
+12/09/2026 
+SIM 
+SIM 
+0,350% 
+12/10/2026 
+SIM 
+SIM 
+0,350% 
+
+ 
+6 
+12/11/2026 
+SIM 
+SIM 
+3,294% 
+12/12/2026 
+SIM 
+SIM 
+0,350% 
+12/01/2027 
+SIM 
+SIM 
+0,350% 
+12/02/2027 
+SIM 
+SIM 
+0,350% 
+12/03/2027 
+SIM 
+SIM 
+0,350% 
+12/04/2027 
+SIM 
+SIM 
+0,350% 
+12/05/2027 
+SIM 
+SIM 
+3,294% 
+12/06/2027 
+SIM 
+SIM 
+0,350% 
+12/07/2027 
+SIM 
+SIM 
+0,350% 
+12/08/2027 
+SIM 
+SIM 
+0,350% 
+12/09/2027 
+SIM 
+SIM 
+0,350% 
+12/10/2027 
+SIM 
+SIM 
+0,350% 
+12/11/2027 
+SIM 
+SIM 
+3,294% 
+12/12/2027 
+SIM 
+SIM 
+0,350% 
+12/01/2028 
+SIM 
+SIM 
+0,350% 
+12/02/2028 
+SIM 
+SIM 
+0,350% 
+12/03/2028 
+SIM 
+SIM 
+0,350% 
+12/04/2028 
+SIM 
+SIM 
+0,350% 
+12/05/2028 
+SIM 
+SIM 
+3,294% 
+12/06/2028 
+SIM 
+SIM 
+0,350% 
+12/07/2028 
+SIM 
+SIM 
+0,350% 
+12/08/2028 
+SIM 
+SIM 
+0,350% 
+12/09/2028 
+SIM 
+SIM 
+0,350% 
+12/10/2028 
+SIM 
+SIM 
+0,350% 
+12/11/2028 
+SIM 
+SIM 
+3,294% 
+12/12/2028 
+SIM 
+SIM 
+0,350% 
+12/01/2029 
+SIM 
+SIM 
+0,350% 
+12/02/2029 
+SIM 
+SIM 
+0,350% 
+12/03/2029 
+SIM 
+SIM 
+0,350% 
+12/04/2029 
+SIM 
+SIM 
+0,350% 
+12/05/2029 
+SIM 
+SIM 
+3,294% 
+12/06/2029 
+SIM 
+SIM 
+0,350% 
+12/07/2029 
+SIM 
+SIM 
+0,350% 
+12/08/2029 
+SIM 
+SIM 
+0,350% 
+12/09/2029 
+SIM 
+SIM 
+0,350% 
+12/10/2029 
+SIM 
+SIM 
+0,350% 
+12/11/2029 
+SIM 
+SIM 
+3,294% 
+12/12/2029 
+SIM 
+SIM 
+0,350% 
+12/01/2030 
+SIM 
+SIM 
+0,350% 
+12/02/2030 
+SIM 
+SIM 
+0,350% 
+12/03/2030 
+SIM 
+SIM 
+0,350% 
+12/04/2030 
+SIM 
+SIM 
+0,350% 
+12/05/2030 
+SIM 
+SIM 
+3,294% 
+
+ 
+7 
+12/06/2030 
+SIM 
+SIM 
+0,350% 
+12/07/2030 
+SIM 
+SIM 
+0,350% 
+12/08/2030 
+SIM 
+SIM 
+0,350% 
+12/09/2030 
+SIM 
+SIM 
+0,350% 
+12/10/2030 
+SIM 
+SIM 
+0,350% 
+12/11/2030 
+SIM 
+SIM 
+3,294% 
+12/12/2030 
+SIM 
+SIM 
+0,350% 
+12/01/2031 
+SIM 
+SIM 
+0,350% 
+12/02/2031 
+SIM 
+SIM 
+0,350% 
+12/03/2031 
+SIM 
+SIM 
+0,350% 
+12/04/2031 
+SIM 
+SIM 
+0,350% 
+12/05/2031 
+SIM 
+SIM 
+3,294% 
+12/06/2031 
+SIM 
+SIM 
+0,350% 
+12/07/2031 
+SIM 
+SIM 
+0,350% 
+12/08/2031 
+SIM 
+SIM 
+0,350% 
+12/09/2031 
+SIM 
+SIM 
+0,350% 
+12/10/2031 
+SIM 
+SIM 
+0,350% 
+12/11/2031 
+SIM 
+SIM 
+100,000% 
+ 
+ 
+ 
+ 
+
+ 
+8 
+ANEXO II – IDENTIFICAÇÃO DOS CRÉDITOS IMOBILIÁRIOS 
+ 
+CÉDULA DE CRÉDITO IMOBILIÁRIO N° 001 
+LOCAL E DATA DE EMISSÃO: 18 de dezembro de 2015. 
+SÉRIE 
+RBALFALV 
+NÚMERO 
+001 
+TIPO DE CCI 
+Integral  
+1. EMISSORA / CREDORA 
+RAZÃO SOCIAL: OPEA SECURITIZADORA S.A.  
+CNPJ/MF: 02.773.542/0001-22 
+ENDEREÇO: Rua Hungria, nº 1.240, 6º andar, conjunto 62, Jardim Paulistano, São Paulo, SP 
+2. INSTITUIÇÃO CUSTODIANTE 
+RAZÃO SOCIAL: VÓRTX DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA. 
+CNPJ/MF: 22.610.500/0001-88 
+ENDEREÇO: Cidade de São Paulo, Estado de São Paulo, na Rua Gilberto Sabino, nº 215, 4º andar, CEP 05425-
+020 
+3. DEVEDOR 
+RAZÃO SOCIAL: FUNDO DE INVESTIMENTO IMOBILIÁRIO TM – FII 
+CNPJ/MF: 23.570.871/0001-46 
+ENDEREÇO: Praia de Botafogo, nº 228 – 9º andar, Botafogo, na Cidade do Rio de Janeiro, Estado do Rio de 
+Janeiro 
+4. TÍTULO 
+Instrumento Particular de Compromisso de Venda e Compra, firmado em 10 de agosto de 2015, conforme 
+aditado de tempos em tempos, por meio do qual a Emissora se comprometeu a vender e o Devedor se 
+comprometeu a comprar os Imóveis, identificados no item 8 abaixo (“CCV”). 
+5. VALOR DO CRÉDITO IMOBILIÁRIO: R$452.331.353,05 (quatrocentos e cinquenta e dois milhões, trezentos 
+e trinta e um mil, trezentos e cinquenta e três reais e cinco centavos), em 18 de dezembro de 2015. 
+6. CONDIÇÕES DE EMISSÃO 
+ 
+6.1. DATA E LOCAL DE EMISSÃO 
+18 de dezembro de 2015, na Cidade de São Paulo, Estado de 
+São Paulo. 
+6.2. VALOR DO PRINCIPAL 
+R$452.331.353,05 (quatrocentos e cinquenta e dois milhões, 
+trezentos e trinta e um mil, trezentos e cinquenta e três reais 
+e cinco centavos), em 18 de dezembro de 2015, sendo certo 
+que em 12 de novembro de 2021, o Saldo Devedor da 
+Segunda 
+Parcela 
+do 
+Preço 
+de 
+Aquisição 
+era 
+de 
+R$ 645.802.134,41 (seiscentos e quarenta e cinco milhões, 
+oitocentos e dois mil, cento e trinta e quatro reais e quarenta 
+e um centavos). 
+6.3. DATA DE VENCIMENTO INICIAL 
+12 de janeiro de 2019 
+6.4. DATA DE VENCIMENTO FINAL 
+12 de novembro de 2031 
+6.5. 
+PAGAMENTO DE JUROS DO SALDO 
+DEVEDOR DO VALOR PRINCIPAL: 
+Os juros serão pagos mensalmente, a partir de 12 de janeiro 
+de 2019, sendo certo que, nos termos da Assembleia de 
+Titulares de CRI realizada em 11 de novembro de 2021 e da 
+
+ 
+9 
+Assembleia Geral de Titulares de CRI realizada em 17 de 
+novembro de 2021, foi aprovado o não pagamento dos juros 
+remuneratórios devidos em 12 de novembro de 2021, em 
+razão da sua incorporação ao saldo devedor, bem como foi 
+aprovado que os juros remuneratórios referente ao período 
+compreendido entre 12 de novembro de 2021 (exclusive) e 19 
+de novembro de 2021 (inclusive) deverão ser pagos em 19 de 
+novembro de 2021. 
+6.6. 
+PAGAMENTO DE AMORTIZAÇÃO DO 
+SALDO DEVEDOR DO PRINCIPAL 
+Em parcelas mensais, a serem pagas no dia 12 de cada mês, a 
+partir de 12 de novembro de 2021. 
+6.7. 
+MULTA MORATÓRIA:  
+2% (dois por cento) incidente sobre o valor em atraso. 
+6.8. CARÊNCIA: 
+Não há, observado o disposto no item 6.5 acima. 
+6.9. JUROS DE MORA:  
+1% (um por cento) ao mês, calculados dia a dia, além de 
+correção monetária pelo IGP-M/FGV. 
+6.10. LOCAL DE PAGAMENTO:  
+Cidade de São Paulo, Estado de São Paulo. 
+6.11. JUROS REMUNERATÓRIOS SOBRE O 
+SALDO DEVEDOR DO VALOR DO 
+PRINCIPAL: 
+Sobre o valor da Segunda Parcela do Preço de Aquisição, ou 
+seu saldo, conforme o caso incidiram (i) desde 18 de 
+dezembro de 2015 até 12 de dezembro de 2018, inclusive, 
+atualização pela variação acumulada da Taxa Referencial – TR 
+("TR”), bem como juros remuneratórios a uma taxa fixa de 
+10,25% (dez inteiros e vinte e cinco centésimos por cento) ao 
+ano; (ii) a partir de 12 de dezembro de 2018, exclusive, até 12 
+de novembro de 2021, inclusive, correção monetária 
+calculada com base na variação acumulada do Índice de 
+Preços ao Consumidor Amplo, apurado e divulgado pelo 
+Instituto Brasileiro de Geografia e Estatística ("IPCA/IBGE”), 
+acrescidos de juros remuneratórios a uma taxa fixa de 12% 
+(doze por cento ao ano, com base em um ano de 252 
+(duzentos e cinquenta e dois) dias úteis. A partir de 12 de 
+novembro de 2021, exclusive, sobre o saldo da Segunda 
+Parcela do Preço de Aquisição incidirá Atualização Monetária, 
+nos termos da Cláusula 2.5 do CCV, acrescido de juros 
+remuneratórios a uma taxa fixa de 6% (seis por cento) ao ano, 
+com base em um ano de 360 (trezentos e sessenta dias 
+corridos) dias corridos. Nos termos das Assembleias de 
+Titulares de CRI realizadas em 11 de novembro de 2021 e em 
+17 de novembro de 2021, foi aprovado o não pagamento dos 
+juros remuneratórios devidos em 12 de novembro de 2021, 
+em razão da sua incorporação ao saldo devedor, bem como 
+foi aprovado que os juros remuneratórios referente ao 
+
+ 
+10 
+período compreendido entre 12 de novembro de 2021 
+(exclusive) e 19 de novembro de 2021 (inclusive) deverão ser 
+pagos em 19 de novembro de 2021. 
+6.12. ATUALIZAÇÃO MONETÁRIA 
+O saldo da Segunda Parcela do Preço de Aquisição será 
+atualizado semestralmente, a ser aplicada sempre nos dias 12 
+de maio e 12 de novembro de cada ano, a partir de 12 de 
+novembro de 2023, exclusive, até a data do efetivo 
+pagamento, pela variação acumulada do IPCA/IBGE, base 360 
+(trezentos 
+e 
+sessenta) 
+dias 
+corridos 
+(“Atualização 
+Monetária”), sendo que o produto da Atualização Monetária 
+será incorporado automaticamente ao saldo da Segunda 
+Parcela do Preço de Aquisição ("Segunda Parcela do Preço de 
+Aquisição Atualizada”), de acordo fórmula estabelecida no 
+CCV. 
+7. GARANTIAS 
+Não há.  
+8. IDENTIFICAÇÃO DOS IMÓVEIS 
+A fração ideal equivalente a 75% (setenta e cinco inteiros por cento) das unidades autônomas do 
+empreendimento denominado “Condomínio WT Morumbi”, situado na Cidade de São Paulo, Estado de São 
+Paulo, Avenida das Nações Unidas nº 14.261, identificadas abaixo: (i) 301A: matrícula n.º 422.693; (ii) 301B: 
+matrícula n.º 422.721; (iii) 401B: matrícula n.º 422.722; (iv) 501B: matrícula n.º 422.723; (v) 601B: matrícula 
+n.º 422.724; (vi) 701B: matrícula n.º 422.725; (vii) 801B: matrícula n.º 422.726; (viii) 901B: matrícula n.º 
+422.727; (ix) 1001B: matrícula n.º 422.728; (x) 1101B: matrícula n.º 422.729; (xi) 1201B: matrícula n.º 
+422.730; (xii) 1301B: matrícula n.º 422.731; (xiii) 1401B: matrícula n.º 422.732; (xiv) 1501B: matrícula n.º 
+422.733; (xv) 1601B: matrícula n.º 422.734; (xvi) 1701B: matrícula n.º 422.735; (xvii) 1801B: matrícula n.º 
+422.736; (xviii) 1901B: matrícula n.º 422.737; (xix) 2001B: matrícula n.º 422.738; (xx) 2101B: matrícula n.º 
+422.739; (xxi) 2201B: matrícula n.º 422.740; (xxii) 2301B: matrícula n.º 422.741; (xxiii) 2401B: matrícula n.º 
+422.742; (xxiv) 2501B: matrícula n.º 422.743; (xxv) 2601B: matrícula n.º 422.744; (xxvi) 2701B: matrícula n.º 
+422.745; (xxvii) 2801B: matrícula n.º 422.746; (xxviii) 2901B: matrícula n.º 422.747; (xxix) 3001B: matrícula 
+n.º 422.748, todas do 11º Oficial de Registro de Imóveis de São Paulo/SP. 
+ 
+ 
+ 

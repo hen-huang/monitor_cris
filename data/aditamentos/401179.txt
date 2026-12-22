@@ -1,0 +1,570 @@
+ 
+Confidential 
+ 
+ 
+PRIMEIRO ADITAMENTO AO TERMO DE SECURITIZAÇÃO DE CRÉDITOS IMOBILIÁRIOS DA 91ª 
+(NONAGÉSIMA PRIMEIRA) EMISSÃO, EM DUAS SÉRIES, DE CERTIFICADOS DE RECEBÍVEIS 
+IMOBILIÁRIOS DA TRUE SECURITIZADORA S.A., LASTREADOS EM DIREITOS CREDITÓRIOS 
+PULVERIZADOS  
+CLASSIFICAÇÃO ANBIMA CORPORATIVO, CONCENTRADO E SHOPPING  
+para emissão de 
+CERTIFICADOS DE RECEBÍVEIS IMOBILIÁRIOS 
+DA PRIMEIRA E SEGUNDA SÉRIES DA 91ª (NONAGÉSIMA PRIMEIRA) EMISSÃO DA 
+ 
+TRUE SECURITIZADORA S.A. 
+12.130.744/0001-00 
+como Emissora 
+ 
+celebrado com  
+Como Agente Fiduciário  
+OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. 
+ 
+ 
+ 
+São Paulo, 12 de janeiro de 2023.  
+ 
+ 
+ 
+ 
+ 
+DocuSign Envelope ID: 4DF89960-E64A-4132-A57F-108F472CB722
+
+ 
+Confidential 
+ 
+PRIMEIRO ADITAMENTO AO TERMO DE SECURITIZAÇÃO DE CRÉDITOS IMOBILIÁRIOS DA 91ª 
+(NONAGÉSIMA PRIMEIRA) EMISSÃO, EM DUAS SÉRIES, DE CERTIFICADOS DE RECEBÍVEIS 
+IMOBILIÁRIOS DA TRUE SECURITIZADORA S.A., LASTREADOS EM DIREITOS CREDITÓRIOS 
+PULVERIZADOS  
+ 
+Pelo presente instrumento particular e na melhor forma de direito, de um lado, na qualidade de 
+companhia securitizadora emissora dos CRI (conforme abaixo definidos):  
+ 
+(1) 
+TRUE SECURITIZADORA S.A., sociedade por ações com registro de companhia 
+securitizadora perante a CVM, com sede na cidade de São Paulo, estado de São Paulo, na 
+Avenida Santo Amaro, nº 48, 1º andar, conjunto 11, Vila Nova Conceição, CEP: 04506-000, 
+inscrita no CNPJ/ME sob o nº 12.130.744/0001-00, neste ato representada na forma de seu 
+estatuto social (“Emissora” ou “Securitizadora”); 
+e, de outro lado, 
+(2) 
+OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., 
+sociedade por ações com filial situada na cidade São Paulo, estado de São Paulo, na Rua 
+Joaquim Floriano, nº 1052, sala 132, Itaim Bibi, CEP 04.534-004, inscrita no CNPJ/ME sob o nº 
+36.113.876/0004-34, neste ato representada na forma de seu estatuto social (“Agente 
+Fiduciário”).  
+A Securitizadora e o Agente Fiduciário serão referidas em conjunto como “Partes” e, individual e 
+indistintamente, como “Parte”.  
+CONSIDERANDO QUE:  
+ 
+(i) 
+em 05 de janeiro de 2023, as Partes celebraram o “Termo de Securitização de Créditos 
+Imobiliários da 91ª (Nonagésima Primeira) Emissão, em Duas Séries, de Certificados de 
+Recebíveis Imobiliários da True Securitizadora S.A., Lastreados em Direitos Creditórios 
+Pulverizados” (“Termo de Securitização”);  
+(ii) 
+nesta data, e por meio deste “Primeiro Aditamento ao Termo de Securitização de Créditos 
+Imobiliários da 91ª (Nonagésima Primeira) Emissão, em Duas Séries, de Certificados de 
+Recebíveis Imobiliários da True Securitizadora S.A., Lastreados em Direitos Creditórios 
+Pulverizados (“Primeiro Aditamento”), as Partes desejam aditar o Termo de Securitização 
+para (a) refletir o resultado do Bookbuilding (conforme definido no Termo de Securitização); 
+(b) para o atendimento de determinadas exigências nos termos do artigo 17.1.2 (a) do 
+Termo de Securitização; e (c) para alteração de determinadas previsões do Termo de 
+Securitização;  
+(iii) 
+os CRI não foram integralizados até a presente data, razão pela qual não se faz necessária 
+a realização da Assembleia Geral de Titulares dos CRI; e 
+(iv) 
+as alterações objeto deste Primeiro Aditamento não dependem de deliberação societária 
+adicional da Emissora, da SPE Mega Moda Shopping Ltda. (conforme definido no Termo 
+de Securitização), dos Garantidores (conforme definido no Termo de Securitização) e/ou 
+do Agente Fiduciário.  
+RESOLVEM as Partes firmar este Primeiro Aditamento, de acordo com as seguintes cláusulas e 
+condições:  
+ 
+DocuSign Envelope ID: 4DF89960-E64A-4132-A57F-108F472CB722
+
+ 
+Confidential 
+1. 
+DEFINIÇÕES  
+1.1 
+Termos iniciados por letra maiúscula utilizados neste Primeiro Aditamento que não estiverem 
+aqui definidos têm o significado que lhes foi atribuído no Termo de Securitização.  
+2. 
+ALTERAÇÕES 
+2.1 
+Em decorrência da realização do procedimento de Bookbuilding, bem como para correção de 
+determinadas disposições do Termo de Securitização, as Partes resolvem aditar o Termo de 
+Securitização para:  
+(i) 
+Alterar a “Cláusula 1 Das Definições, dos Prazos e da Autorização”, do Termo de 
+Securitização, de modo a alterar a definição de “Contrato de Distribuição”, “Data de 
+Aniversário dos CRI”, “Data de Vencimento”, “Prazo de Vencimento” e “Procedimento de 
+Bookbuilding”, bem como para incluir a definição de “Primeiro Aditamento ao Termo de 
+Securitização” que passarão a vigorar nos seguintes termos;  
+ 
+“1. DAS DEFINIÇÕES, PRAZOS E DA AUTORIZAÇÃO 
+ 
+“Contrato 
+de 
+Distribuição” 
+o “Instrumento Particular de Contrato de Distribuição Pública, sob 
+Regime de Garantia Firme, dos Certificados de Recebíveis 
+Imobiliários Sênior da 91ª (Nonagésima Primeira) Emissão, da 
+Série Única de Classe Sênior, da True Securitizadora S.A.”, para 
+colocação da 1ª Série de Classe Sênior, celebrado entre a 
+Securitizadora, o Coordenador Líder e a SPE Mega Moda 
+Shopping Ltda., com interveniência anuência dos Garantidores. 
+Observado que os CRI Subordinados serão objeto de colocação 
+privada pela Securitizadora, e, portanto, não integrarão o 
+Contrato de Distribuição;  
+[...] 
+“Data 
+de 
+Aniversário 
+dos 
+CRI” 
+será todo dia 21 de cada mês;  
+[...] 
+“Data 
+de 
+Vencimento” 
+em 21 de dezembro de 2034;  
+[...] 
+“Prazo 
+de 
+Vencimento” 
+os CRI terão prazo de vencimento de 4.382 (quatro mil trezentos 
+e oitenta e dois) dias corridos contados da Data de Emissão;  
+[...] 
+“Procedimento de 
+Bookbuilding” 
+o procedimento de coleta de intenções de investimento, 
+organizado pelo Coordenador Líder, nos termos do artigo 23, 
+parágrafos 1º e 2º, e dos artigos 44 e 45 da Instrução CVM nº 
+400, o qual definiu a taxa final da Remuneração dos CRI Sênior;  
+[...] 
+DocuSign Envelope ID: 4DF89960-E64A-4132-A57F-108F472CB722
+
+ 
+Confidential 
+“Primeiro 
+Aditamento 
+ao 
+Termo 
+de 
+Securitização” 
+O “Primeiro Aditamento ao Termo de Securitização de Créditos 
+Imobiliários da 91ª (Nonagésima Primeira) Emissão, em Duas 
+Séries, de Certificados de Recebíveis Imobiliários da True 
+Securitizadora 
+S.A., 
+Lastreados 
+em 
+Direitos 
+Creditórios 
+Pulverizados”;  
+ 
+(ii) 
+Alterar as cláusulas 5.1 (x), 5.1. (xiii), 5.1. (xvi) e 5.1. (xvii) do Termo de Securitização 
+que passarão a vigorar nos seguintes termos: 
+“5.1. Identificação dos CRI. Os CRI da presente Emissão, cujo lastro se constitui 
+pelos Créditos Imobiliários, possuem as seguintes características;  
+[...] 
+CRI Sênior 
+CRI Subordinados 
+(x) Remuneração dos CRI Sênior: nos 
+termos da Cláusula 7.2.1 abaixo, 
+sobre o Valor Nominal Unitário 
+Atualizado dos CRI Sênior, incidirão 
+juros 
+remuneratórios 
+correspondentes 
+a 
+determinado 
+percentual ao ano, conforme definido 
+no Procedimento de Bookbuilding, 
+equivalente a 8,2248% (oito inteiros 
+dois mil duzentos e quarenta e oito 
+décimos de milésimos por cento);  
+(x) 
+Remuneração 
+dos 
+CRI 
+Subordinados: nos termos da Cláusula 
+7.2.2. abaixo, sobre o Valor Nominal 
+Unitário 
+dos 
+CRI 
+Subordinados, 
+conforme 
+o 
+caso, 
+incidirão 
+juros 
+remuneratórios prefixados, equivalente 
+variação acumulada de 100% (cem por 
+cento) da variação acumulada das taxas 
+médias 
+referenciais 
+para 
+depósitos 
+interfinanceiros no Brasil – Certificados 
+de Depósito Interfinanceiro – DI de um 
+dia over extra grupo apuradas e 
+divulgadas pela B3 S.A. – Brasil, Bolsa, 
+Balcão, no informativo diário disponível 
+em 
+sua 
+página 
+na 
+internet 
+(http://www.b3.com.br/pt_br/) expressas 
+na 
+forma 
+percentual 
+e 
+calculadas 
+diariamente sob forma de capitalização 
+composta, com base em um ano de 252 
+(duzentos e cinquenta e dois) Dias Úteis, 
+acrescida de spread (sobretaxa) de 
+2,00% (dois inteiros por cento) ao ano, 
+base 252 (duzentos e cinquenta e dois) 
+Dias Úteis; 
+[...] 
+(xiii) 
+Ambiente 
+de 
+Depósito, 
+Distribuição, Negociação, Custódia 
+Eletrônica e Liquidação Financeira: 
+B3;  
+(xiii) Ambiente de Registro em nome do 
+titular e Liquidação Financeira; B3 
+[...] 
+(xvi) Data de Vencimento: observado 
+o 
+disposto 
+neste 
+Termo 
+de 
+(xvi) Data de Vencimento: observado o 
+disposto neste Termo de Securitização, 
+DocuSign Envelope ID: 4DF89960-E64A-4132-A57F-108F472CB722
+
+ 
+Confidential 
+Securitização, os CRI Sênior terão 
+prazo de vencimento de 4.382 (quatro 
+mil trezentos e oitenta e dois) dias 
+corridos 
+contados 
+da 
+Data 
+de 
+Emissão, vencendo-se, portanto, em 
+21 
+de 
+dezembro 
+de 
+2034, 
+ressalvados 
+o 
+Evento 
+Inadimplemento (conforme definido 
+no Termo de Emissão de Notas 
+Comerciais Escriturais) das hipóteses 
+de 
+Recompra 
+Compulsória, 
+Recompra Compulsória Parcial para 
+Exclusão dos Créditos Imobiliários, 
+de Resgate Antecipado, e da Oferta 
+de Resgate Antecipado Total, nos 
+termos previstos neste Termo de 
+Securitização, desde que permitidas 
+pela legislação vigente à época;  
+os CRI Subordinados terão prazo de 
+vencimento de 4.382 (quatro mil 
+trezentos e oitenta e dois) dias corridos 
+contados 
+da 
+Data 
+de 
+Emissão, 
+vencendo-se, portanto, em 21 de 
+dezembro de 2034, ressalvados o 
+Evento 
+Inadimplemento 
+(conforme 
+definido no Termo de Emissão de 
+Notas Comerciais Escriturais) das 
+hipóteses de Recompra Compulsória, 
+Recompra Compulsória Parcial para 
+Exclusão dos Créditos Imobiliários, de 
+Resgate Antecipado, e da Oferta de 
+Resgate Antecipado Total, nos termos 
+previstos 
+neste 
+Termo 
+de 
+Securitização, desde que permitidas 
+pela legislação vigente à época;  
+(xvii) Prazo de Vencimento: 4.382 
+(quatro mil trezentos e oitenta e dois) 
+dias contados a partir da Data de 
+Emissão;  
+(xvii) Prazo de Vencimento: 4.382 
+(quatro mil trezentos e oitenta e dois) 
+dias contados a partir da Data de 
+Emissão;  
+(iii) 
+Alterar a cláusula 5.4. do Termo de Securitização que passará a vigorar nos seguintes 
+termos:  
+“5.4. Procedimento de Bookbuilding 
+5.4.1. Foi adotado o procedimento de coleta de intenções de investimento, 
+organizado pelo Coordenador Líder, nos termos do artigo 23, parágrafos 1º e 
+2º, e dos artigos 44 e 45 da Instrução CVM nº 400, o qual definiu a taxa final da 
+Remuneração dos CRI Sênior, sendo certo que o resultado do Procedimento de 
+Bookbuilding foi refletido por meio deste Primeiro Aditamento ao Termo de 
+Securitização, anteriormente à Data de Integralização, sem necessidade de 
+nova aprovação da Emissora, deliberação societária da SPE Mega Moda 
+Shopping Ltda., ou aprovação por Assembleia de Titulares de CRI.”  
+(iv) 
+Alterar a cláusula 7.2.1 do Termo de Securitização que passará a vigorar nos seguintes 
+termos: 
+“7.2. Remuneração dos CRI 
+7.2.1. Remuneração dos CRI Sênior: Sobre o Valor Nominal Unitário 
+Atualizado dos CRI Sênior (ou o sado do Valor Nominal Unitário dos 
+CRI Sênior, conforme aplicável), incidirão juros remuneratórios 
+correspondentes a determinado percentual ao ano, conforme definido 
+no Procedimento de Bookbuilding, equivalente a 8,2248% (oito 
+inteiros dois mil duzentos e quarenta e oito décimos de milésimos por 
+cento) (“Remuneração dos CRI Sênior”); 
+(a) 
+A Remuneração dos CRI Sênior será calculada de forma 
+exponencial e cumulativa pro rata temporis, por Dias Úteis 
+decorridos, incidente sobre o Valor Nominal Unitário Atualizado 
+DocuSign Envelope ID: 4DF89960-E64A-4132-A57F-108F472CB722
+
+ 
+Confidential 
+dos CRI Sênior (ou o saldo do Valor Nominal Unitário 
+Atualizado dos CRI Sênior, conforme aplicável), desde a 
+primeira data de início de rentabilidade dos CRI Sênior, ou 
+seja, a 1ª (primeira) data de integralização ou Data de 
+Pagamento de Remuneração dos CRI Sênior, imediatamente 
+anterior (inclusive), ou seja, a 1ª (primeira) data de 
+integralização ou Data de Pagamento de Remuneração dos 
+CRI Sênior imediatamente anterior (inclusive), conforme o 
+caso, até a próxima Data de Pagamento da Remuneração dos 
+CRI Sênior ou pagamento integral dos CRI Sênior, conforme 
+aplicável, de acordo com a seguinte fórmula:  
+J = {VNa x [FatorJuros-1]} 
+Onde: 
+J = valor unitário da Remuneração dos CRI Sênior acumulados devidos 
+no final de cada Período de Capitalização, calculado com 8 (oito) casas 
+decimais, sem arredondamento;  
+VNa = Valor Nominal Unitário Atualizado CRI Sênior, calculado com 8 (oito) 
+casas decimais, sem arredondamento;  
+FatorJuros = fator de juros fixos, calculado com 9 (nove) casas decimais, com 
+arredondamento, apurado da seguinte forma:  
+
+252
+DP
+1
+ 
+FatorJuros
+
+taxa
+ 
+Onde: 
+Taxa = 8,2248%; e 
+DP = número de Dias Úteis entre (i) a primeira Data de Integralização dos CRI 
+Sênior e a data de cálculo, para o primeiro Período de Capitalização; ou (ii) a 
+Data de Pagamento da Remuneração imediatamente anterior e data de 
+cálculo, para os demais Períodos de Capitalização, sendo “DP” um número 
+inteiro.  
+(b) Para fins de cálculo da Remuneração dos CRI Sênior, define-se “Período 
+de Capitalização dos CRI Sênior” (“Período de Capitalização dos CRI 
+Sênior”), para o primeiro Período de Capitalização dos CRI Sênior, o 
+intervalo de tempo que se inicia na respectiva primeira Data de 
+Integralização (inclusive) dos CRI Sênior, e termina na Data de Pagamento 
+da Remuneração imediatamente subsequente dos CRI Sênior (exclusive), 
+e, no caso dos demais Períodos de Capitalização, se inicia na Data de 
+Pagamento da Remuneração imediatamente anterior (inclusive) e termina 
+na próxima Data de Pagamento da Remuneração, conforme o caso, 
+correspondente ao período (exclusive). Cada Período de Capitalização 
+sucede o anterior sem solução de continuidade até a Data de Vencimento.  
+(v) 
+Alterar o caput da cláusula 9.4., bem como o item (iv) da cláusula 9.4.2 do Termo de 
+Securitização que passarão a vigorar nos seguintes termos:  
+9.4. Oferta de Resgate Antecipado Total 
+A SPE Mega Moda Shopping Ltda., poderá, a seu exclusivo critério e 
+qualquer tempo realizar oferta de resgate antecipado facultativo total das 
+DocuSign Envelope ID: 4DF89960-E64A-4132-A57F-108F472CB722
+
+ 
+Confidential 
+Notas Comerciais Escriturais da Primeira Série, e por consequência dos CRI 
+Sênior, endereçada à Securitizadora, aos Titulares dos CRI Sênior e ao 
+Agente Fiduciário (“Oferta de Resgate Antecipado Total”). A Oferta de 
+Resgate Antecipado Total deverá, em qualquer circunstância, ter por objeto 
+a totalidade das Notas Comerciais Escriturais da Primeira Série, e por 
+consequência dos CRI Sênior, [[mas resultará, em qualquer hipótese, apenas 
+no resgate dos CRI Sênior que tiverem aderido à Oferta, de acordo com a 
+manifestação dos Titulares de CRI Sênior, conforme Cláusula 9.4.2. abaixo e 
+será operacionalizada da seguinte forma: 
+[...] 
+(iv) a SPE Mega Moda Shopping Ltda., poderá condicionar a Oferta de 
+Resgate Antecipado à sua aceitação por um percentual mínimo de Titulares 
+de CRI, nos termos deste Termo de Securitização, a ser definido pela SPE 
+Mega Moda Shopping Ltda., quando da realização da Oferta de Resgate 
+Antecipado. Tal percentual deverá estar estipulado na Comunicação de 
+Oferta de Resgate Antecipado. Nesta hipótese, (1) caso não seja atingida a 
+adesão do percentual mínimo estabelecido pela SPE Mega Moda Shopping 
+Ltda., esta poderá, a seu exclusivo critério, (a) resgatar todos os CRI objeto 
+da referida Oferta de Resgate Antecipado que a tenham aceitado; ou (b) 
+cancelar a Oferta de Resgate Antecipado; e (2) caso a adesão do percentual 
+mínimo estabelecido seja atingido, a Securitizadora poderá resgatar apenas 
+os CRI Sênior aderentes, em linha com o disposto na Cláusula 9.4.2 abaixo. 
+3. 
+DISPOSIÇÕES GERAIS 
+3.1 
+Os documentos anexos a este Primeiro Aditamento constituem parte integrante e 
+complementar deste aditamento. 
+3.2 
+Qualquer alteração a este Primeiro Aditamento somente será considerada válida se formalizada 
+por escrito, em instrumento próprio assinado por todas as Partes. 
+3.3 
+As Partes concordam que este Primeiro Aditamento poderá ser assinado digitalmente, nos 
+termos da Lei 13.874, bem como na Medida Provisória 2.200-2, no Decreto 10.278, e, ainda, 
+no Enunciado nº 297 do Conselho Nacional de Justiça, com a utilização da infraestrutura de 
+Chaves Públicas Brasileira (ICP-Brasil) instituída pelo Governo Federal por meio da Medida 
+Provisória 2.200-2/01. Dessa forma, a assinatura física deste Primeiro Aditamento, bem como 
+a existência física (impressa) deste Primeiro Aditamento não serão exigidas para fins de 
+cumprimento de obrigações previstas neste Primeiro Aditamento, exceto se outra forma for 
+exigida pelo(s) cartório(s) e demais órgãos competentes, hipótese em que as Partes se 
+comprometem a atender eventuais solicitações no prazo de 5 (cinco) dias, a contar da data da 
+exigência. 
+3.4 
+Não se presume a renúncia a qualquer dos direitos decorrentes deste Primeiro Aditamento. 
+Dessa forma, nenhum atraso, omissão ou liberalidade no exercício de qualquer direito, 
+faculdade ou remédio que caiba a qualquer uma das Partes deste Primeiro Aditamento, 
+prejudicará tais direitos, faculdades ou remédios, ou será interpretado como uma renúncia aos 
+mesmos ou concordância com tal inadimplemento, nem constituirá novação ou modificação de 
+quaisquer outras obrigações assumidas neste Primeiro Aditamento ou precedente no tocante 
+a qualquer outro inadimplemento ou atraso. 
+3.5 
+Este Primeiro Aditamento é firmado em caráter irrevogável e irretratável, obrigando as Partes 
+por si e seus sucessores. 
+DocuSign Envelope ID: 4DF89960-E64A-4132-A57F-108F472CB722
+
+ 
+Confidential 
+3.6 
+Caso qualquer das disposições deste Primeiro Aditamento venha a ser julgada ilegal, inválida 
+ou ineficaz, prevalecerão todas as demais disposições não afetadas por tal julgamento, 
+comprometendo-se as Partes a envidarem melhores esforços a substituir a disposição afetada 
+por outra que, na medida do possível, produza o mesmo efeito. 
+3.7 
+Este Primeiro Aditamento constitui título executivo extrajudicial, nos termos do artigo 784, 
+incisos I e III, do Código de Processo Civil, e as obrigações nele encerradas estão sujeitas a 
+execução específica, de acordo com os artigos 536 e seguintes do Código de Processo Civil, 
+sem que isso signifique renúncia a qualquer outra ação ou providência, judicial ou não, que 
+objetive resguardar direitos decorrentes deste Primeiro Aditamento. 
+4. 
+LEI DE REGÊNCIA 
+4.1 
+Este Primeiro Aditamento é regido pelas Leis da República Federativa do Brasil. 
+5. 
+FORO 
+5.1 
+Fica eleito o foro da Cidade de São Paulo, com exclusão de qualquer outro, por mais 
+privilegiado que seja, para dirimir as questões porventura oriundas deste Primeiro Aditamento.  
+E, por estarem assim justas e contratadas, as Partes assinam este Primeiro Aditamento na presença 
+de 2 (duas) testemunhas. 
+ 
+São Paulo, 12 de janeiro de 2023. 
+(As assinaturas seguem na página seguinte.) 
+ 
+ 
+DocuSign Envelope ID: 4DF89960-E64A-4132-A57F-108F472CB722
+
+ 
+Confidential 
+ 
+(Página de Assinatura 1/3 do “Primeiro Aditamento ao Termo de Securitização de Créditos Imobiliários 
+da 91ª (nonagésima primeira) Emissão, em Duas Séries, de Certificados de Recebíveis Imobiliários da 
+True Securitizadora S.A., Lastreados em Direitos Creditórios Pulverizados”) 
+ 
+ 
+TRUE SECURITIZADORA S.A. 
+ 
+ 
+_________________________________ 
+ 
+_________________________________ 
+ 
+ 
+ 
+ 
+ 
+ 
+: 
+ 
+ 
+DocuSign Envelope ID: 4DF89960-E64A-4132-A57F-108F472CB722
+
+ 
+Confidential 
+(Página de Assinatura 2/3 “Primeiro Aditamento ao Termo de Securitização de Créditos Imobiliários da 
+91ª (nonagésima primeira) Emissão, em Duas Séries, de Certificados de Recebíveis Imobiliários da 
+True Securitizadora S.A., Lastreados em Direitos Creditórios Pulverizados”)  
+ 
+ 
+OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. 
+ 
+ 
+_________________________________ 
+ 
+_________________________________ 
+ 
+ 
+ 
+ 
+ 
+: 
+ 
+ 
+ 
+DocuSign Envelope ID: 4DF89960-E64A-4132-A57F-108F472CB722
+
+ 
+ 
+Confidential 
+(Página de Assinatura 3/3 do Página de Assinatura 3/3 do “Primeiro Aditamento ao Termo de 
+Securitização de Créditos Imobiliários da 91ª (nonagésima primeira) Emissão, em Duas Séries, de 
+Certificados de Recebíveis Imobiliários da True Securitizadora S.A., Lastreados em Direitos 
+Creditórios Pulverizados”) 
+ 
+ 
+Testemunhas: 
+ 
+ 
+_________________________________ 
+ 
+_________________________________ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DocuSign Envelope ID: 4DF89960-E64A-4132-A57F-108F472CB722

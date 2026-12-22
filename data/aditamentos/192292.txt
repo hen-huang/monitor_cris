@@ -1,0 +1,2649 @@
+Certificado de Conclusão
+Identificação de envelope: C51CE12BA3814C7E8D10AF3626EFC376
+Status: Concluído
+Assunto: DocuSign: 210707 - CRI True - Thera Corporate - 1o Aditamento Termo de Securitização (426a Séri...
+Envelope fonte: 
+Documentar páginas: 21
+Assinaturas: 6
+Remetente do envelope: 
+Certificar páginas: 6
+Rubrica: 0
+Documentos Hedge Investments
+Assinatura guiada: Ativado
+Selo com EnvelopeId (ID do envelope): Ativado
+Fuso horário: (UTC-03:00) Brasília
+AV HORACIO LAFER, 160 - ANDAR 9 PARTE - 
+ITAIM BIBI
+SP, SP  04538-080
+documentos@hedgeinvest.com.br
+Endereço IP: 187.93.93.98   
+Rastreamento de registros
+Status: Original
+             07/07/2021 17:49:42
+Portador: Documentos Hedge Investments
+             documentos@hedgeinvest.com.br
+Local: DocuSign
+Eventos do signatário
+Assinatura
+Registro de hora e data
+Andressa Braz de Souza Spinelli
+andressa.souza@truesecuritizadora.com.br
+Nível de segurança: E-mail, Autenticação da conta 
+(Nenhuma), Certificado Digital
+Detalhes do provedor de assinatura: 
+      Tipo de assinatura: ICP Smart Card
+      Emissor da assinatura: AC Certisign RFB G5
+      CPF do signatário: 35524755838
+      Cargo do Signatário: Diretora
+Adoção de assinatura: Estilo pré-selecionado
+Usando endereço IP: 179.99.176.4
+Enviado: 07/07/2021 17:52:06
+Reenviado: 07/07/2021 18:26:53
+Visualizado: 07/07/2021 19:32:07 
+Assinado: 07/07/2021 19:32:34
+Termos de Assinatura e Registro Eletrônico: 
+      Aceito: 05/07/2021 09:37:55
+      ID: c20d7bb1-0123-4a16-ac56-2e49fc31c22b
+Bianca Galdino Batistela
+bianca.galdino@oliveiratrust.com.br
+Procuradora
+Nível de segurança: E-mail, Autenticação da conta 
+(Nenhuma), Certificado Digital
+Detalhes do provedor de assinatura: 
+      Tipo de assinatura: ICP Smart Card
+      Emissor da assinatura: AC VALID RFB v5
+      CPF do signatário: 09076647763
+      Cargo do Signatário: Procuradora
+Adoção de assinatura: Estilo pré-selecionado
+Usando endereço IP: 201.47.123.242
+Enviado: 07/07/2021 17:52:07
+Visualizado: 07/07/2021 18:16:47 
+Assinado: 07/07/2021 18:17:17
+Termos de Assinatura e Registro Eletrônico: 
+      Aceito: 07/07/2021 18:16:47
+      ID: 9c97f6d0-9939-4fc3-af08-f5af27b12a1b
+Gabriel Takashi Maeda
+gabriel.maeda@truesecuritizadora.com.br
+Nível de segurança: E-mail, Autenticação da conta 
+(Nenhuma), Certificado Digital
+Detalhes do provedor de assinatura: 
+      Tipo de assinatura: ICP Smart Card
+      Emissor da assinatura: AC OAB G3
+      CPF do signatário: 35085777832
+      Cargo do Signatário: Testemunha
+Adoção de assinatura: Estilo pré-selecionado
+Usando endereço IP: 177.81.209.32
+Enviado: 07/07/2021 17:52:07
+Visualizado: 07/07/2021 18:07:13 
+Assinado: 07/07/2021 18:07:49
+Termos de Assinatura e Registro Eletrônico: 
+      Aceito: 05/07/2021 10:34:14
+      ID: 61c7b4fa-70c0-401b-b33d-1b257bc8990e
+
+Eventos do signatário
+Assinatura
+Registro de hora e data
+Nilson Raposo Leite
+ger1.agente@oliveiratrust.com.br
+Procurador
+Nível de segurança: E-mail, Autenticação da conta 
+(Nenhuma), Certificado Digital
+Detalhes do provedor de assinatura: 
+      Tipo de assinatura: ICP Smart Card
+      Emissor da assinatura: AC VALID RFB v5
+      CPF do signatário: 01115598473
+      Cargo do Signatário: Procurador
+Adoção de assinatura: Estilo pré-selecionado
+Usando endereço IP: 201.47.123.242
+Enviado: 07/07/2021 17:52:07
+Reenviado: 07/07/2021 18:26:53
+Reenviado: 07/07/2021 19:23:44
+Visualizado: 07/07/2021 19:29:26 
+Assinado: 07/07/2021 19:31:04
+Termos de Assinatura e Registro Eletrônico: 
+      Aceito: 07/07/2021 19:29:26
+      ID: c9a76376-143e-4be8-ab5f-4a679f86b2eb
+Rodrigo Henrique Botani
+rodrigo.botani@truesecuritizadora.com.br
+True Securitizadora S.A.
+Nível de segurança: E-mail, Autenticação da conta 
+(Nenhuma), Certificado Digital
+Detalhes do provedor de assinatura: 
+      Tipo de assinatura: ICP Smart Card
+      Emissor da assinatura: AC OAB G3
+      CPF do signatário: 22417188821
+      Cargo do Signatário: Diretor
+Adoção de assinatura: Estilo pré-selecionado
+Usando endereço IP: 187.101.180.140
+Enviado: 07/07/2021 17:52:06
+Reenviado: 07/07/2021 18:26:53
+Visualizado: 07/07/2021 18:42:48 
+Assinado: 07/07/2021 18:43:14
+Termos de Assinatura e Registro Eletrônico: 
+      Aceito: 05/07/2021 08:35:07
+      ID: e2d916cc-9970-400d-bb1f-33d6125d7e12
+Silvia Caroline Moi
+caroline.moi@truesecuritizadora.com.br
+Nível de segurança: E-mail, Autenticação da conta 
+(Nenhuma), Certificado Digital
+Detalhes do provedor de assinatura: 
+      Tipo de assinatura: ICP Smart Card
+      Emissor da assinatura: AC Certisign RFB G5
+      CPF do signatário: 43408688842
+      Cargo do Signatário: Testemunha
+Adoção de assinatura: Estilo pré-selecionado
+Usando endereço IP: 191.209.53.62
+Enviado: 07/07/2021 17:52:07
+Visualizado: 07/07/2021 17:54:12 
+Assinado: 07/07/2021 17:54:56
+Termos de Assinatura e Registro Eletrônico: 
+      Aceito: 07/07/2021 17:54:12
+      ID: 67f48718-ca3e-4717-b4a4-6af4bf64a5f5
+Eventos do signatário presencial
+Assinatura
+Registro de hora e data
+Eventos de entrega do editor
+Status
+Registro de hora e data
+Evento de entrega do agente
+Status
+Registro de hora e data
+Eventos de entrega intermediários
+Status
+Registro de hora e data
+Eventos de entrega certificados
+Status
+Registro de hora e data
+Eventos de cópia
+Status
+Registro de hora e data
+Eventos com testemunhas
+Assinatura
+Registro de hora e data
+Eventos do tabelião
+Assinatura
+Registro de hora e data
+Eventos de resumo do envelope
+Status
+Carimbo de data/hora
+
+Eventos de resumo do envelope
+Status
+Carimbo de data/hora
+Envelope enviado
+Com hash/criptografado
+07/07/2021 17:52:07
+Entrega certificada
+Segurança verificada
+07/07/2021 17:54:12
+Assinatura concluída
+Segurança verificada
+07/07/2021 17:54:56
+Concluído
+Segurança verificada
+07/07/2021 19:32:34
+Eventos de pagamento
+Status
+Carimbo de data/hora
+Termos de Assinatura e Registro Eletrônico
+
+ELECTRONIC RECORD AND SIGNATURE DISCLOSURE  
+From time to time, HEDGE INVESTMENTS DISTRIBUIDORA DE TITULOS E VALORES 
+MOBILIARIOS LTDA (we, us or Company) may be required by law to provide to you certain 
+written notices or disclosures. Described below are the terms and conditions for providing to you 
+such notices and disclosures electronically through the DocuSign system. Please read the 
+information below carefully and thoroughly, and if you can access this information electronically 
+to your satisfaction and agree to this Electronic Record and Signature Disclosure (ERSD), please 
+confirm your agreement by selecting the check-box next to ‘I agree to use electronic records and 
+signatures’ before clicking ‘CONTINUE’ within the DocuSign system. 
+ 
+Getting paper copies  
+At any time, you may request from us a paper copy of any record provided or made available 
+electronically to you by us. You will have the ability to download and print documents we send 
+to you through the DocuSign system during and immediately after the signing session and, if you 
+elect to create a DocuSign account, you may access the documents for a limited period of time 
+(usually 30 days) after such documents are first sent to you. After such time, if you wish for us to 
+send you paper copies of any such documents from our office to you, you will be charged a 
+$0.00 per-page fee. You may request delivery of such paper copies from us by following the 
+procedure described below. 
+ 
+Withdrawing your consent  
+If you decide to receive notices and disclosures from us electronically, you may at any time 
+change your mind and tell us that thereafter you want to receive required notices and disclosures 
+only in paper format. How you must inform us of your decision to receive future notices and 
+disclosure in paper format and withdraw your consent to receive notices and disclosures 
+electronically is described below. 
+ 
+Consequences of changing your mind  
+If you elect to receive required notices and disclosures only in paper format, it will slow the 
+speed at which we can complete certain steps in transactions with you and delivering services to 
+you because we will need first to send the required notices or disclosures to you in paper format, 
+and then wait until we receive back from you your acknowledgment of your receipt of such 
+paper notices or disclosures. Further, you will no longer be able to use the DocuSign system to 
+receive required notices and consents electronically from us or to sign electronically documents 
+from us. 
+ 
+All notices and disclosures will be sent to you electronically  
+Termos de Assinatura e Registro Eletrônico criado em: 29/05/2020 16:54:09
+Partes concordam em: Andressa Braz de Souza Spinelli, Bianca Galdino Batistela, Gabriel Takashi Maeda, Nilson Raposo Leite, Rodrigo Henrique Botani, Silvia Caro
+
+Unless you tell us otherwise in accordance with the procedures described herein, we will provide 
+electronically to you through the DocuSign system all required notices, disclosures, 
+authorizations, acknowledgements, and other documents that are required to be provided or made 
+available to you during the course of our relationship with you. To reduce the chance of you 
+inadvertently not receiving any notice or disclosure, we prefer to provide all of the required 
+notices and disclosures to you by the same method and to the same address that you have given 
+us. Thus, you can receive all the disclosures and notices electronically or in paper format through 
+the paper mail delivery system. If you do not agree with this process, please let us know as 
+described below. Please also see the paragraph immediately above that describes the 
+consequences of your electing not to receive delivery of the notices and disclosures 
+electronically from us. 
+ 
+How to contact HEDGE INVESTMENTS DISTRIBUIDORA DE TITULOS E VALORES 
+MOBILIARIOS LTDA:  
+You may contact us to let us know of your changes as to how we may contact you electronically, 
+to request paper copies of certain information from us, and to withdraw your prior consent to 
+receive notices and disclosures electronically as follows: 
+To contact us by email send messages to: documentos@hedgeinvest.com.br 
+ 
+To advise HEDGE INVESTMENTS DISTRIBUIDORA DE TITULOS E VALORES 
+MOBILIARIOS LTDA of your new email address  
+To let us know of a change in your email address where we should send notices and disclosures 
+electronically to you, you must send an email message to us at documentos@hedgeinvest.com.br 
+and in the body of such request you must state: your previous email address, your new email 
+address.  We do not require any other information from you to change your email address.  
+If you created a DocuSign account, you may update it with your new email address through your 
+account preferences.  
+ 
+To request paper copies from HEDGE INVESTMENTS DISTRIBUIDORA DE TITULOS 
+E VALORES MOBILIARIOS LTDA  
+To request delivery from us of paper copies of the notices and disclosures previously provided 
+by us to you electronically, you must send us an email to documentos@hedgeinvest.com.br and 
+in the body of such request you must state your email address, full name, mailing address, and 
+telephone number. We will bill you for any fees at that time, if any. 
+ 
+To withdraw your consent with HEDGE INVESTMENTS DISTRIBUIDORA DE 
+TITULOS E VALORES MOBILIARIOS LTDA  
+
+To inform us that you no longer wish to receive future notices and disclosures in electronic 
+format you may: 
+i. decline to sign a document from within your signing session, and on the subsequent page, 
+select the check-box indicating you wish to withdraw your consent, or you may; 
+ii. send us an email to documentos@hedgeinvest.com.br and in the body of such request you 
+must state your email, full name, mailing address, and telephone number. We do not need any 
+other information from you to withdraw consent..  The consequences of your withdrawing 
+consent for online documents will be that transactions may take a longer time to process.. 
+ 
+Required hardware and software  
+The minimum system requirements for using the DocuSign system may change over time. The 
+current system requirements are found here: https://support.docusign.com/guides/signer-guide-
+signing-system-requirements.  
+ 
+Acknowledging your access and consent to receive and sign documents electronically  
+To confirm to us that you can access this information electronically, which will be similar to 
+other electronic notices and disclosures that we will provide to you, please confirm that you have 
+read this ERSD, and (i) that you are able to print on paper or electronically save this ERSD for 
+your future reference and access; or (ii) that you are able to email this ERSD to an email address 
+where you will be able to print on paper or save it for your future reference and access. Further, 
+if you consent to receiving notices and disclosures exclusively in electronic format as described 
+herein, then select the check-box next to ‘I agree to use electronic records and signatures’ before 
+clicking ‘CONTINUE’ within the DocuSign system. 
+By selecting the check-box next to ‘I agree to use electronic records and signatures’, you confirm 
+that: 
+ 
+You can access and read this Electronic Record and Signature Disclosure; and 
+ 
+You can print on paper this Electronic Record and Signature Disclosure, or save or send 
+this Electronic Record and Disclosure to a location where you can print it, for future 
+reference and access; and 
+ 
+Until or unless you notify HEDGE INVESTMENTS DISTRIBUIDORA DE TITULOS E 
+VALORES MOBILIARIOS LTDA as described above, you consent to receive 
+exclusively through electronic means all notices, disclosures, authorizations, 
+acknowledgements, and other documents that are required to be provided or made 
+available to you by HEDGE INVESTMENTS DISTRIBUIDORA DE TITULOS E 
+VALORES MOBILIARIOS LTDA during the course of your relationship with HEDGE 
+INVESTMENTS DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS 
+LTDA. 
+
+1 
+ 
+PRIMEIRO ADITAMENTO AO TERMO DE SECURITIZAÇÃO DE CRÉDITOS 
+IMOBILIÁRIOS DA 426ª SÉRIE DA 1ª EMISSÃO DE CERTIFICADOS DE 
+RECEBÍVEIS IMOBILIÁRIOS DA TRUE SECURITIZADORA S.A. 
+ 
+I – PARTES: 
+ 
+Pelo presente instrumento particular e na melhor forma de direito, 
+ 
+TRUE SECURITIZADORA S.A., sociedade anônima de capital aberto, com sede na 
+cidade de São Paulo, Estado de São Paulo, na Avenida Santo Amaro, nº 48, 1º andar, 
+conjunto 12, Vila Nova Conceição, CEP 04.506-000, inscrita no CNPJ/ME sob o n° 
+12.130.744/0001-00, e com seus atos constitutivos devidamente arquivados na 
+JUCESP sob o NIRE 35.300.444.95, neste ato representada na forma de seu Estatuto 
+Social (“Emissora” ou “Securitizadora”);  
+ 
+E, na qualidade de agente fiduciário, nomeado nos termos do artigo 10º da Lei 
+nº 9.514/97 e da Resolução CVM nº 17, 
+ 
+OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., 
+sociedade anônima com filial situada na cidade São Paulo, Estado de São Paulo, na 
+Rua Joaquim Floriano, nº 1052, sala 132, inscrita no CNPJ/ME sob o nº 
+36.113.876/0004-34, na qualidade de representante dos Titulares de CRI (conforme 
+abaixo definido), neste ato representada na forma de seu Contrato Social (“Agente 
+Fiduciário”).  
+ 
+(Emissora e Agente Fiduciário, adiante denominadas, em conjunto, como “Partes” e, 
+individual e indistintamente, como “Parte”). 
+ 
+II – 
+CONSIDERAÇÕES PRELIMINARES 
+ 
+A) 
+Em 05 de julho de 2021, o FUNDO DE INVESTIMENTO IMOBILIÁRIO – FII 
+CYRELA THERA CORPORATE, inscrito no CNPJ/ME sob o nº 13.966.653/0001-71, 
+constituído sob a forma de condomínio fechado (“Promitente Vendedor”), neste ato 
+representado por sua administradora HEDGE INVESTMENTS DISTRIBUIDORA DE 
+DocuSign Envelope ID: C51CE12B-A381-4C7E-8D10-AF3626EFC376
+
+2 
+ 
+TÍTULOS E VALORES MOBILIÁRIOS LTDA., instituição com sede na cidade de São 
+Paulo, Estado de São Paulo, na Avenida Horácio Lafer, nº 160, 9º andar (parte), Itaim 
+Bibi, CEP 04538-080, inscrita no CNPJ/ME sob o nº 07.253.654/0001-76, com seus 
+atos constitutivos arquivados perante JUCESP sob o NIRE 35.230.947.149 
+(“Administradora”) e o HEDGE AAA FUNDO DE INVESTIMENTO IMOBILIÁRIO, 
+inscrito no inscrito no CNPJ/ME sob o nº 27.445.482/0001-40, constituído sobre a 
+forma de condomínio fechado, neste ato também representado pela Administradora 
+(“Devedor”) celebraram o “Instrumento Particular de Compromisso Irretratável e 
+Irrevogável de Venda e Compra de Bem Imóvel e Outras Avenças”, por meio do qual 
+o Promitente Devedor se comprometeu a vender os Imóveis e o Devedor se 
+comprometeu a comprá-los, conforme termos e condições definidos em referido 
+instrumento (“Compromisso”); 
+ 
+B) 
+Na mesma data, as Partes celebraram o “Instrumento Particular de Cessão de 
+Créditos Imobiliários e Outras Avenças”, por meio do qual a Promitente Vendedora 
+cedeu à Emissora os Créditos Imobiliários oriundos do Compromisso (“Contrato de 
+Cessão”), posteriormente a Emissora emitiu 1 (uma) Cédula de Crédito Imobiliário 
+("CCI”) para representar uma parte dos Créditos Imobiliários, nos termos da Escritura 
+de Emissão de CCI, que foi vinculada a 426ª Série dos CRI, nos termos do “Termo de 
+Securitização de Créditos Imobiliários da 426ª Série da 1ª Emissão de Certificados de 
+Recebíveis Imobiliários da True Securitizadora S.A.”, celebrado entre a Emissora e o 
+Agente Fiduciário;  
+ 
+C) 
+Na presente data, as Partes desejam aditar o Termo de Securitização, a fim de 
+ajustar algumas disposições e condições, quais sejam: (i) alterar a Cláusula 1.1 do 
+Termo de Securitização, a fim de alterar as definições de “Compromisso”, “Contrato 
+de Cessão”, “Contrato de Distribuição”, “Data de Aniversário”, “Data de Emissão”, 
+“Escritura de Emissão de CCI”, “Parcela Equity” e “Preço de Aquisição”; (ii) alterar a 
+Cláusula 4.1 do Termo de Securitização, a fim de ajustar a Data de Emissão dos CRI 
+e o Prazo dos CRI; (iv) alterar a Cláusula 5.2, a fim de ajustar a Data de Aniversário 
+dos CRI; (v) alterar as Cláusulas 7.1. e 7.2., a fim de ajustar as datas do Pagamento 
+Antecipado Facultativo dos Créditos Imobiliários; (vi) alterar o Anexo I do Termo de 
+Securitização, a fim de ajustar o Cronograma de Pagamento e Amortização dos CRI; 
+e (vii) alterar o Anexo II do Termo de Securitização, a fim de ajustar as Características 
+DocuSign Envelope ID: C51CE12B-A381-4C7E-8D10-AF3626EFC376
+
+3 
+ 
+Gerais da CCI; 
+ 
+D) 
+Em razão da não integralização dos CRI, fica dispensada a necessidade de 
+anuência dos investidores para a formalização das alterações desejadas; e 
+ 
+E) 
+as Partes dispuseram de tempo e condições adequadas para a avaliação e 
+discussão de todas as Cláusulas deste instrumento, cuja celebração, execução e 
+extinção são pautadas pelos princípios da igualdade, probidade, lealdade e boa-fé. 
+ 
+RESOLVEM as Partes, na melhor forma de direito, celebrar o presente Primeiro 
+Aditamento ao “Termo de Securitização de Créditos Imobiliários da 426ª Série da 1ª 
+Emissão de Certificados de Recebíveis Imobiliários da True Securitizadora S.A.”, 
+mediante as seguintes cláusulas e condições. (“Primeiro Aditamento”), que será 
+regido pelas cláusulas e demais disposições, contratuais e legais aplicáveis. 
+ 
+1. CLÁUSULA PRIMEIRA – DEFINIÇÕES  
+ 
+1.1. 
+Os termos utilizados no presente Primeiro Aditamento, iniciados em letras 
+maiúsculas (estejam no singular ou no plural), que não sejam definidos de outra forma, 
+terão o significado que lhes é atribuído no Termo de Securitização.  
+ 
+2. CLÁUSULA SEGUNDA – ALTERAÇÕES 
+ 
+2.1. 
+As Partes resolvem alterar a Cláusula 1.1 do Termo de Securitização, que 
+passa a vigorar com a seguinte nova redação: 
+ 
+“Compromisso” 
+ou 
+“Compromisso de Compra e 
+Venda” ou “CVC” 
+Significa o “Instrumento Particular de Compromisso 
+Irretratável e Irrevogável de Venda e Compra de 
+Bens Imóveis e Outras Avenças”, celebrado em 05 
+de julho de 2021, conforme aditado pela primeira 
+vez na presente data, pelo qual o Cedente prometeu 
+vender e o Devedor prometeu adquirir o Imóveis, 
+nos termos pactuados no respectivo instrumento, 
+DocuSign Envelope ID: C51CE12B-A381-4C7E-8D10-AF3626EFC376
+
+4 
+ 
+pelo Preço de Aquisição; 
+"Contrato de Cessão " 
+É o “Instrumento Particular de Cessão de Créditos 
+Imobiliários e Outras Avenças”, celebrado em 05 de 
+julho de 2021, conforme aditado pela primeira vez 
+na presente data, entre a Emissora, o Cedente e o 
+Devedor, pelo qual foi pactuada a cessão dos 
+Créditos Imobiliários; 
+“Contrato de Distribuição” 
+É 
+o 
+“Contrato 
+de 
+Distribuição 
+Pública 
+de 
+Certificados De Recebíveis Imobiliários, para 
+Distribuição com Esforços Restritos, das 424ª, 425ª 
+e 426ª Séries da 1ª Emissão da True Securitizadora 
+S.A.”, celebrado em 05 de julho de 2021, conforme 
+aditado pela primeira vez na presente data, entre o 
+Devedor e o Coordenador Líder;  
+“Data de Aniversário” 
+Todo dia 08 (oito) de cada mês; 
+“Data de Emissão” 
+08 de julho de 2021;  
+“Escritura de Emissão de CCI” 
+É o “Instrumento Particular de Emissão de Cédula 
+de Crédito Imobiliário Fracionária sem Garantia 
+Real Imobiliária sob a Forma Escritural”, celebrado 
+em 05 de julho de 2021, conforme aditado pela 
+primeira vez na presente data, pela Emissora tendo 
+sido nomeada a Instituição Custodiante, vinculada a 
+426ª Série dos CRI;  
+“Parcela Equity” 
+É o pagamento do valor de R$ 39.978.750,52 (trinta 
+e nove milhões, novecentos e setenta e oito mil, 
+setecentos e cinquenta reais e cinquenta e dois 
+centavos) do Preço de Aquisição, que será pago à 
+vista, nos termos do Compromisso; 
+“Preço de Aquisição” 
+É o preço de aquisição dos Imóveis, equivalente a 
+R$ 215.417.750,52 (duzentos e quinze milhões, 
+quatrocentos e dezessete mil, setecentos e 
+cinquenta reais e cinquenta e dois centavos), 
+pactuado nos termos do Compromisso, o qual será 
+DocuSign Envelope ID: C51CE12B-A381-4C7E-8D10-AF3626EFC376
+
+5 
+ 
+pago na forma prevista no Compromisso; 
+ 
+2.2. 
+As Partes resolvem alterar a Cláusula 4.1, a Cláusula 5.2 e a Cláusula 7.1, que 
+passam a vigorar com as seguintes novas redações:  
+ 
+“4.1. [...] 
+ 
+Data de Emissão: 08 de julho de 2021; 
+ 
+[...]  
+ 
+Prazo: O prazo total de dias corridos dos CRI será o período 
+compreendido entre a Data de Emissão e a Data de Vencimento dos 
+CRI, totalizando 7.305 (sete mil, trezentos e cinco) dias; 
+ 
+[...]” 
+ 
+“5.2. [...] 
+ 
+Considera-se a “Data de Aniversário” como todo dia 08 (oito) de cada 
+mês, caso a referida data não seja dia útil, o primeiro dia útil 
+subsequente.” 
+ 
+“7.1. [...] 
+ 
+Prazo decorrido a partir da Data 
+de Integralização dos CRI 
+Z = Prêmio de Pagamento 
+Antecipado 
+Pagamento 
+Antecipado 
+que 
+ocorra a partir do 13º mês 
+(inclusive) contado da Data da 
+Integralização até o 24º mês 
+(inclusive), ou seja, 08 de agosto 
+de 2022. 
+1,00% sobre o saldo devedor 
+dos CRI; 
+DocuSign Envelope ID: C51CE12B-A381-4C7E-8D10-AF3626EFC376
+
+6 
+ 
+Pagamento 
+Antecipado 
+que 
+ocorra a partir do 24º mês 
+(exclusive) 
+até 
+o 
+36º 
+mês 
+(inclusive) contado da Data da 
+Integralização, ou seja, 08 de 
+agosto de 2023. 
+0,50% sobre o saldo devedor 
+dos CRI; 
+Pagamento 
+Antecipado 
+que 
+ocorra a partir do 36º mês 
+(exclusive) 
+até 
+o 
+48º 
+mês 
+(inclusive) contado da Data da 
+Integralização, ou seja, 08 de 
+agosto de 2024. 
+0,25% sobre o saldo devedor 
+dos CRI; 
+ 
+“7.2. Não será devido qualquer valor a título de Prêmio após o 48º 
+(quadragésimo oitavo) mês (exclusive) da Data da Integralização, ou 
+seja, de 08 de agosto de 2024, inclusive até o vencimento.”  
+ 
+2.3. 
+Por fim, as Partes resolvem alterar o Anexo I – Cronograma de Pagamento e 
+Amortização dos CRI e Anexo II – Descrição dos Créditos Imobiliários, que passam a 
+vigorar com as seguintes novas redações:  
+ 
+“ANEXO I – CRONOGRAMA DE PAGAMENTO E AMORTIZAÇÃO DOS CRI 
+ 
+Amortização Programada e Pagamento de Remuneração 
+ 
+Número 
+Data de 
+Pagamento 
+dos CRI 
+Pagamento de 
+Juros 
+Remuneratórios 
+Pagamento 
+de 
+Amortização 
+Incorpora 
+Juros 
+Tai 
+ 
+1 
+09/08/21 
+ SIM  
+ SIM  
+ NÃO  
+0,2768% 
+ 
+2 
+08/09/21 
+ SIM  
+ SIM  
+ NÃO  
+0,2782% 
+ 
+3 
+08/10/21 
+ SIM  
+ SIM  
+ NÃO  
+0,2798% 
+ 
+4 
+08/11/21 
+ SIM  
+ SIM  
+ NÃO  
+0,2813% 
+ 
+5 
+08/12/21 
+ SIM  
+ SIM  
+ NÃO  
+0,2829% 
+ 
+DocuSign Envelope ID: C51CE12B-A381-4C7E-8D10-AF3626EFC376
+
+7 
+ 
+6 
+10/01/22 
+ SIM  
+ SIM  
+ NÃO  
+0,3474% 
+ 
+7 
+08/02/22 
+ SIM  
+ SIM  
+ NÃO  
+0,3489% 
+ 
+8 
+08/03/22 
+ SIM  
+ SIM  
+ NÃO  
+0,3505% 
+ 
+9 
+08/04/22 
+ SIM  
+ SIM  
+ NÃO  
+0,3521% 
+ 
+10 
+09/05/22 
+ SIM  
+ SIM  
+ NÃO  
+0,3539% 
+ 
+11 
+08/06/22 
+ SIM  
+ SIM  
+ NÃO  
+0,3556% 
+ 
+12 
+08/07/22 
+ SIM  
+ SIM  
+ NÃO  
+0,3286% 
+ 
+13 
+08/08/22 
+ SIM  
+ SIM  
+ NÃO  
+0,3304% 
+ 
+14 
+08/09/22 
+ SIM  
+ SIM  
+ NÃO  
+0,3323% 
+ 
+15 
+10/10/22 
+ SIM  
+ SIM  
+ NÃO  
+0,3342% 
+ 
+16 
+08/11/22 
+ SIM  
+ SIM  
+ NÃO  
+0,3360% 
+ 
+17 
+08/12/22 
+ SIM  
+ SIM  
+ NÃO  
+0,3379% 
+ 
+18 
+09/01/23 
+ SIM  
+ SIM  
+ NÃO  
+0,2428% 
+ 
+19 
+08/02/23 
+ SIM  
+ SIM  
+ NÃO  
+0,2447% 
+ 
+20 
+08/03/23 
+ SIM  
+ SIM  
+ NÃO  
+0,2465% 
+ 
+21 
+10/04/23 
+ SIM  
+ SIM  
+ NÃO  
+0,2484% 
+ 
+22 
+08/05/23 
+ SIM  
+ SIM  
+ NÃO  
+0,2503% 
+ 
+23 
+09/06/23 
+ SIM  
+ SIM  
+ NÃO  
+0,2522% 
+ 
+24 
+10/07/23 
+ SIM  
+ SIM  
+ NÃO  
+0,2541% 
+ 
+25 
+08/08/23 
+ SIM  
+ SIM  
+ NÃO  
+0,2560% 
+ 
+26 
+08/09/23 
+ SIM  
+ SIM  
+ NÃO  
+0,2580% 
+ 
+27 
+09/10/23 
+ SIM  
+ SIM  
+ NÃO  
+0,2599% 
+ 
+28 
+08/11/23 
+ SIM  
+ SIM  
+ NÃO  
+0,2619% 
+ 
+29 
+08/12/23 
+ SIM  
+ SIM  
+ NÃO  
+0,2640% 
+ 
+30 
+08/01/24 
+ SIM  
+ SIM  
+ NÃO  
+0,2660% 
+ 
+31 
+08/02/24 
+ SIM  
+ SIM  
+ NÃO  
+0,2681% 
+ 
+32 
+08/03/24 
+ SIM  
+ SIM  
+ NÃO  
+0,2701% 
+ 
+33 
+08/04/24 
+ SIM  
+ SIM  
+ NÃO  
+0,2723% 
+ 
+34 
+08/05/24 
+ SIM  
+ SIM  
+ NÃO  
+0,2744% 
+ 
+35 
+10/06/24 
+ SIM  
+ SIM  
+ NÃO  
+0,2765% 
+ 
+36 
+08/07/24 
+ SIM  
+ SIM  
+ NÃO  
+0,2787% 
+ 
+37 
+08/08/24 
+ SIM  
+ SIM  
+ NÃO  
+0,2809% 
+ 
+DocuSign Envelope ID: C51CE12B-A381-4C7E-8D10-AF3626EFC376
+
+8 
+ 
+38 
+09/09/24 
+ SIM  
+ SIM  
+ NÃO  
+0,2831% 
+ 
+39 
+08/10/24 
+ SIM  
+ SIM  
+ NÃO  
+0,2854% 
+ 
+40 
+08/11/24 
+ SIM  
+ SIM  
+ NÃO  
+0,2876% 
+ 
+41 
+09/12/24 
+ SIM  
+ SIM  
+ NÃO  
+0,2899% 
+ 
+42 
+08/01/25 
+ SIM  
+ SIM  
+ NÃO  
+0,2922% 
+ 
+43 
+10/02/25 
+ SIM  
+ SIM  
+ NÃO  
+0,2946% 
+ 
+44 
+10/03/25 
+ SIM  
+ SIM  
+ NÃO  
+0,2969% 
+ 
+45 
+08/04/25 
+ SIM  
+ SIM  
+ NÃO  
+0,2993% 
+ 
+46 
+08/05/25 
+ SIM  
+ SIM  
+ NÃO  
+0,3017% 
+ 
+47 
+09/06/25 
+ SIM  
+ SIM  
+ NÃO  
+0,3042% 
+ 
+48 
+08/07/25 
+ SIM  
+ SIM  
+ NÃO  
+0,3067% 
+ 
+49 
+08/08/25 
+ SIM  
+ SIM  
+ NÃO  
+0,3092% 
+ 
+50 
+08/09/25 
+ SIM  
+ SIM  
+ NÃO  
+0,3117% 
+ 
+51 
+08/10/25 
+ SIM  
+ SIM  
+ NÃO  
+0,3143% 
+ 
+52 
+10/11/25 
+ SIM  
+ SIM  
+ NÃO  
+0,3168% 
+ 
+53 
+08/12/25 
+ SIM  
+ SIM  
+ NÃO  
+0,3195% 
+ 
+54 
+08/01/26 
+ SIM  
+ SIM  
+ NÃO  
+0,3221% 
+ 
+55 
+09/02/26 
+ SIM  
+ SIM  
+ NÃO  
+0,3248% 
+ 
+56 
+09/03/26 
+ SIM  
+ SIM  
+ NÃO  
+0,3275% 
+ 
+57 
+08/04/26 
+ SIM  
+ SIM  
+ NÃO  
+0,3302% 
+ 
+58 
+08/05/26 
+ SIM  
+ SIM  
+ NÃO  
+0,3330% 
+ 
+59 
+08/06/26 
+ SIM  
+ SIM  
+ NÃO  
+0,3358% 
+ 
+60 
+08/07/26 
+ SIM  
+ SIM  
+ NÃO  
+0,3387% 
+ 
+61 
+10/08/26 
+ SIM  
+ SIM  
+ NÃO  
+0,3415% 
+ 
+62 
+08/09/26 
+ SIM  
+ SIM  
+ NÃO  
+0,3444% 
+ 
+63 
+08/10/26 
+ SIM  
+ SIM  
+ NÃO  
+0,3474% 
+ 
+64 
+09/11/26 
+ SIM  
+ SIM  
+ NÃO  
+0,3504% 
+ 
+65 
+08/12/26 
+ SIM  
+ SIM  
+ NÃO  
+0,3534% 
+ 
+66 
+08/01/27 
+ SIM  
+ SIM  
+ NÃO  
+0,3564% 
+ 
+67 
+10/02/27 
+ SIM  
+ SIM  
+ NÃO  
+0,3595% 
+ 
+68 
+08/03/27 
+ SIM  
+ SIM  
+ NÃO  
+0,3626% 
+ 
+69 
+08/04/27 
+ SIM  
+ SIM  
+ NÃO  
+0,3658% 
+ 
+DocuSign Envelope ID: C51CE12B-A381-4C7E-8D10-AF3626EFC376
+
+9 
+ 
+70 
+10/05/27 
+ SIM  
+ SIM  
+ NÃO  
+0,3690% 
+ 
+71 
+08/06/27 
+ SIM  
+ SIM  
+ NÃO  
+0,3722% 
+ 
+72 
+08/07/27 
+ SIM  
+ SIM  
+ NÃO  
+0,3755% 
+ 
+73 
+09/08/27 
+ SIM  
+ SIM  
+ NÃO  
+0,3789% 
+ 
+74 
+08/09/27 
+ SIM  
+ SIM  
+ NÃO  
+0,3822% 
+ 
+75 
+08/10/27 
+ SIM  
+ SIM  
+ NÃO  
+0,3856% 
+ 
+76 
+08/11/27 
+ SIM  
+ SIM  
+ NÃO  
+0,3891% 
+ 
+77 
+08/12/27 
+ SIM  
+ SIM  
+ NÃO  
+0,3926% 
+ 
+78 
+10/01/28 
+ SIM  
+ SIM  
+ NÃO  
+0,3961% 
+ 
+79 
+08/02/28 
+ SIM  
+ SIM  
+ NÃO  
+0,3997% 
+ 
+80 
+08/03/28 
+ SIM  
+ SIM  
+ NÃO  
+0,4034% 
+ 
+81 
+10/04/28 
+ SIM  
+ SIM  
+ NÃO  
+0,4070% 
+ 
+82 
+08/05/28 
+ SIM  
+ SIM  
+ NÃO  
+0,4108% 
+ 
+83 
+08/06/28 
+ SIM  
+ SIM  
+ NÃO  
+0,4146% 
+ 
+84 
+10/07/28 
+ SIM  
+ SIM  
+ NÃO  
+0,4184% 
+ 
+85 
+08/08/28 
+ SIM  
+ SIM  
+ NÃO  
+0,4223% 
+ 
+86 
+08/09/28 
+ SIM  
+ SIM  
+ NÃO  
+0,4262% 
+ 
+87 
+09/10/28 
+ SIM  
+ SIM  
+ NÃO  
+0,4302% 
+ 
+88 
+08/11/28 
+ SIM  
+ SIM  
+ NÃO  
+0,4343% 
+ 
+89 
+08/12/28 
+ SIM  
+ SIM  
+ NÃO  
+0,4384% 
+ 
+90 
+08/01/29 
+ SIM  
+ SIM  
+ NÃO  
+0,4425% 
+ 
+91 
+08/02/29 
+ SIM  
+ SIM  
+ NÃO  
+0,4467% 
+ 
+92 
+08/03/29 
+ SIM  
+ SIM  
+ NÃO  
+0,4510% 
+ 
+93 
+09/04/29 
+ SIM  
+ SIM  
+ NÃO  
+0,4554% 
+ 
+94 
+08/05/29 
+ SIM  
+ SIM  
+ NÃO  
+0,4598% 
+ 
+95 
+08/06/29 
+ SIM  
+ SIM  
+ NÃO  
+0,4642% 
+ 
+96 
+09/07/29 
+ SIM  
+ SIM  
+ NÃO  
+0,4688% 
+ 
+97 
+08/08/29 
+ SIM  
+ SIM  
+ NÃO  
+0,4733% 
+ 
+98 
+10/09/29 
+ SIM  
+ SIM  
+ NÃO  
+0,4780% 
+ 
+99 
+08/10/29 
+ SIM  
+ SIM  
+ NÃO  
+0,4827% 
+ 
+100 
+08/11/29 
+ SIM  
+ SIM  
+ NÃO  
+0,4875% 
+ 
+101 
+10/12/29 
+ SIM  
+ SIM  
+ NÃO  
+0,4924% 
+ 
+DocuSign Envelope ID: C51CE12B-A381-4C7E-8D10-AF3626EFC376
+
+10 
+ 
+102 
+08/01/30 
+ SIM  
+ SIM  
+ NÃO  
+0,4974% 
+ 
+103 
+08/02/30 
+ SIM  
+ SIM  
+ NÃO  
+0,5024% 
+ 
+104 
+08/03/30 
+ SIM  
+ SIM  
+ NÃO  
+0,5075% 
+ 
+105 
+08/04/30 
+ SIM  
+ SIM  
+ NÃO  
+0,5126% 
+ 
+106 
+08/05/30 
+ SIM  
+ SIM  
+ NÃO  
+0,5179% 
+ 
+107 
+10/06/30 
+ SIM  
+ SIM  
+ NÃO  
+0,5232% 
+ 
+108 
+08/07/30 
+ SIM  
+ SIM  
+ NÃO  
+0,5286% 
+ 
+109 
+08/08/30 
+ SIM  
+ SIM  
+ NÃO  
+0,5341% 
+ 
+110 
+09/09/30 
+ SIM  
+ SIM  
+ NÃO  
+0,5397% 
+ 
+111 
+08/10/30 
+ SIM  
+ SIM  
+ NÃO  
+0,5454% 
+ 
+112 
+08/11/30 
+ SIM  
+ SIM  
+ NÃO  
+0,5512% 
+ 
+113 
+09/12/30 
+ SIM  
+ SIM  
+ NÃO  
+0,5570% 
+ 
+114 
+08/01/31 
+ SIM  
+ SIM  
+ NÃO  
+0,5630% 
+ 
+115 
+10/02/31 
+ SIM  
+ SIM  
+ NÃO  
+0,5691% 
+ 
+116 
+10/03/31 
+ SIM  
+ SIM  
+ NÃO  
+0,5752% 
+ 
+117 
+08/04/31 
+ SIM  
+ SIM  
+ NÃO  
+0,5815% 
+ 
+118 
+08/05/31 
+ SIM  
+ SIM  
+ NÃO  
+0,5878% 
+ 
+119 
+09/06/31 
+ SIM  
+ SIM  
+ NÃO  
+0,5943% 
+ 
+120 
+08/07/31 
+ SIM  
+ SIM  
+ NÃO  
+0,6009% 
+ 
+121 
+08/08/31 
+ SIM  
+ SIM  
+ NÃO  
+0,6076% 
+ 
+122 
+08/09/31 
+ SIM  
+ SIM  
+ NÃO  
+0,6144% 
+ 
+123 
+08/10/31 
+ SIM  
+ SIM  
+ NÃO  
+0,6213% 
+ 
+124 
+10/11/31 
+ SIM  
+ SIM  
+ NÃO  
+0,6284% 
+ 
+125 
+08/12/31 
+ SIM  
+ SIM  
+ NÃO  
+0,6356% 
+ 
+126 
+08/01/32 
+ SIM  
+ SIM  
+ NÃO  
+0,6429% 
+ 
+127 
+11/02/32 
+ SIM  
+ SIM  
+ NÃO  
+0,6503% 
+ 
+128 
+08/03/32 
+ SIM  
+ SIM  
+ NÃO  
+0,6579% 
+ 
+129 
+08/04/32 
+ SIM  
+ SIM  
+ NÃO  
+0,6656% 
+ 
+130 
+10/05/32 
+ SIM  
+ SIM  
+ NÃO  
+0,6734% 
+ 
+131 
+08/06/32 
+ SIM  
+ SIM  
+ NÃO  
+0,6814% 
+ 
+132 
+08/07/32 
+ SIM  
+ SIM  
+ NÃO  
+0,6896% 
+ 
+133 
+09/08/32 
+ SIM  
+ SIM  
+ NÃO  
+0,6979% 
+ 
+DocuSign Envelope ID: C51CE12B-A381-4C7E-8D10-AF3626EFC376
+
+11 
+ 
+134 
+08/09/32 
+ SIM  
+ SIM  
+ NÃO  
+0,7064% 
+ 
+135 
+08/10/32 
+ SIM  
+ SIM  
+ NÃO  
+0,7150% 
+ 
+136 
+08/11/32 
+ SIM  
+ SIM  
+ NÃO  
+0,7238% 
+ 
+137 
+08/12/32 
+ SIM  
+ SIM  
+ NÃO  
+0,7328% 
+ 
+138 
+10/01/33 
+ SIM  
+ SIM  
+ NÃO  
+0,7419% 
+ 
+139 
+08/02/33 
+ SIM  
+ SIM  
+ NÃO  
+0,7512% 
+ 
+140 
+08/03/33 
+ SIM  
+ SIM  
+ NÃO  
+0,7608% 
+ 
+141 
+08/04/33 
+ SIM  
+ SIM  
+ NÃO  
+0,7705% 
+ 
+142 
+09/05/33 
+ SIM  
+ SIM  
+ NÃO  
+0,7804% 
+ 
+143 
+08/06/33 
+ SIM  
+ SIM  
+ NÃO  
+0,7905% 
+ 
+144 
+08/07/33 
+ SIM  
+ SIM  
+ NÃO  
+0,8008% 
+ 
+145 
+08/08/33 
+ SIM  
+ SIM  
+ NÃO  
+0,8114% 
+ 
+146 
+08/09/33 
+ SIM  
+ SIM  
+ NÃO  
+0,8222% 
+ 
+147 
+10/10/33 
+ SIM  
+ SIM  
+ NÃO  
+0,8332% 
+ 
+148 
+08/11/33 
+ SIM  
+ SIM  
+ NÃO  
+0,8445% 
+ 
+149 
+08/12/33 
+ SIM  
+ SIM  
+ NÃO  
+0,8560% 
+ 
+150 
+09/01/34 
+ SIM  
+ SIM  
+ NÃO  
+0,8677% 
+ 
+151 
+08/02/34 
+ SIM  
+ SIM  
+ NÃO  
+0,8798% 
+ 
+152 
+08/03/34 
+ SIM  
+ SIM  
+ NÃO  
+0,8921% 
+ 
+153 
+10/04/34 
+ SIM  
+ SIM  
+ NÃO  
+0,9047% 
+ 
+154 
+08/05/34 
+ SIM  
+ SIM  
+ NÃO  
+0,9175% 
+ 
+155 
+09/06/34 
+ SIM  
+ SIM  
+ NÃO  
+0,9307% 
+ 
+156 
+10/07/34 
+ SIM  
+ SIM  
+ NÃO  
+0,9442% 
+ 
+157 
+08/08/34 
+ SIM  
+ SIM  
+ NÃO  
+0,9581% 
+ 
+158 
+08/09/34 
+ SIM  
+ SIM  
+ NÃO  
+0,9722% 
+ 
+159 
+09/10/34 
+ SIM  
+ SIM  
+ NÃO  
+0,9867% 
+ 
+160 
+08/11/34 
+ SIM  
+ SIM  
+ NÃO  
+1,0016% 
+ 
+161 
+08/12/34 
+ SIM  
+ SIM  
+ NÃO  
+1,0169% 
+ 
+162 
+08/01/35 
+ SIM  
+ SIM  
+ NÃO  
+1,0325% 
+ 
+163 
+08/02/35 
+ SIM  
+ SIM  
+ NÃO  
+1,0486% 
+ 
+164 
+08/03/35 
+ SIM  
+ SIM  
+ NÃO  
+1,0651% 
+ 
+165 
+09/04/35 
+ SIM  
+ SIM  
+ NÃO  
+1,0820% 
+ 
+DocuSign Envelope ID: C51CE12B-A381-4C7E-8D10-AF3626EFC376
+
+12 
+ 
+166 
+08/05/35 
+ SIM  
+ SIM  
+ NÃO  
+1,0994% 
+ 
+167 
+08/06/35 
+ SIM  
+ SIM  
+ NÃO  
+1,1172% 
+ 
+168 
+09/07/35 
+ SIM  
+ SIM  
+ NÃO  
+1,1356% 
+ 
+169 
+08/08/35 
+ SIM  
+ SIM  
+ NÃO  
+1,1544% 
+ 
+170 
+10/09/35 
+ SIM  
+ SIM  
+ NÃO  
+1,1738% 
+ 
+171 
+08/10/35 
+ SIM  
+ SIM  
+ NÃO  
+1,1938% 
+ 
+172 
+08/11/35 
+ SIM  
+ SIM  
+ NÃO  
+1,2143% 
+ 
+173 
+10/12/35 
+ SIM  
+ SIM  
+ NÃO  
+1,2355% 
+ 
+174 
+08/01/36 
+ SIM  
+ SIM  
+ NÃO  
+1,2573% 
+ 
+175 
+08/02/36 
+ SIM  
+ SIM  
+ NÃO  
+1,2797% 
+ 
+176 
+10/03/36 
+ SIM  
+ SIM  
+ NÃO  
+1,3029% 
+ 
+177 
+08/04/36 
+ SIM  
+ SIM  
+ NÃO  
+1,3268% 
+ 
+178 
+08/05/36 
+ SIM  
+ SIM  
+ NÃO  
+1,3514% 
+ 
+179 
+09/06/36 
+ SIM  
+ SIM  
+ NÃO  
+1,3769% 
+ 
+180 
+08/07/36 
+ SIM  
+ SIM  
+ NÃO  
+1,4032% 
+ 
+181 
+08/08/36 
+ SIM  
+ SIM  
+ NÃO  
+1,4304% 
+ 
+182 
+08/09/36 
+ SIM  
+ SIM  
+ NÃO  
+1,4585% 
+ 
+183 
+08/10/36 
+ SIM  
+ SIM  
+ NÃO  
+1,4876% 
+ 
+184 
+10/11/36 
+ SIM  
+ SIM  
+ NÃO  
+1,5177% 
+ 
+185 
+08/12/36 
+ SIM  
+ SIM  
+ NÃO  
+1,5489% 
+ 
+186 
+08/01/37 
+ SIM  
+ SIM  
+ NÃO  
+1,5812% 
+ 
+187 
+09/02/37 
+ SIM  
+ SIM  
+ NÃO  
+1,6147% 
+ 
+188 
+09/03/37 
+ SIM  
+ SIM  
+ NÃO  
+1,6496% 
+ 
+189 
+08/04/37 
+ SIM  
+ SIM  
+ NÃO  
+1,6857% 
+ 
+190 
+08/05/37 
+ SIM  
+ SIM  
+ NÃO  
+1,7233% 
+ 
+191 
+08/06/37 
+ SIM  
+ SIM  
+ NÃO  
+1,7624% 
+ 
+192 
+08/07/37 
+ SIM  
+ SIM  
+ NÃO  
+1,8031% 
+ 
+193 
+10/08/37 
+ SIM  
+ SIM  
+ NÃO  
+1,8455% 
+ 
+194 
+08/09/37 
+ SIM  
+ SIM  
+ NÃO  
+1,8898% 
+ 
+195 
+08/10/37 
+ SIM  
+ SIM  
+ NÃO  
+1,9359% 
+ 
+196 
+09/11/37 
+ SIM  
+ SIM  
+ NÃO  
+1,9841% 
+ 
+197 
+08/12/37 
+ SIM  
+ SIM  
+ NÃO  
+2,0346% 
+ 
+DocuSign Envelope ID: C51CE12B-A381-4C7E-8D10-AF3626EFC376
+
+13 
+ 
+198 
+08/01/38 
+ SIM  
+ SIM  
+ NÃO  
+2,0873% 
+ 
+199 
+08/02/38 
+ SIM  
+ SIM  
+ NÃO  
+2,1426% 
+ 
+200 
+10/03/38 
+ SIM  
+ SIM  
+ NÃO  
+2,2006% 
+ 
+201 
+08/04/38 
+ SIM  
+ SIM  
+ NÃO  
+2,2616% 
+ 
+202 
+10/05/38 
+ SIM  
+ SIM  
+ NÃO  
+2,3256% 
+ 
+203 
+08/06/38 
+ SIM  
+ SIM  
+ NÃO  
+2,3930% 
+ 
+204 
+08/07/38 
+ SIM  
+ SIM  
+ NÃO  
+2,4641% 
+ 
+205 
+09/08/38 
+ SIM  
+ SIM  
+ NÃO  
+2,5392% 
+ 
+206 
+08/09/38 
+ SIM  
+ SIM  
+ NÃO  
+2,6185% 
+ 
+207 
+08/10/38 
+ SIM  
+ SIM  
+ NÃO  
+2,7026% 
+ 
+208 
+08/11/38 
+ SIM  
+ SIM  
+ NÃO  
+2,7917% 
+ 
+209 
+08/12/38 
+ SIM  
+ SIM  
+ NÃO  
+2,8864% 
+ 
+210 
+10/01/39 
+ SIM  
+ SIM  
+ NÃO  
+2,9873% 
+ 
+211 
+08/02/39 
+ SIM  
+ SIM  
+ NÃO  
+3,0949% 
+ 
+212 
+08/03/39 
+ SIM  
+ SIM  
+ NÃO  
+3,2099% 
+ 
+213 
+11/04/39 
+ SIM  
+ SIM  
+ NÃO  
+3,3331% 
+ 
+214 
+09/05/39 
+ SIM  
+ SIM  
+ NÃO  
+3,4655% 
+ 
+215 
+08/06/39 
+ SIM  
+ SIM  
+ NÃO  
+3,6081% 
+ 
+216 
+08/07/39 
+ SIM  
+ SIM  
+ NÃO  
+3,7622% 
+ 
+217 
+08/08/39 
+ SIM  
+ SIM  
+ NÃO  
+3,9290% 
+ 
+218 
+08/09/39 
+ SIM  
+ SIM  
+ NÃO  
+4,1104% 
+ 
+219 
+10/10/39 
+ SIM  
+ SIM  
+ NÃO  
+4,3084% 
+ 
+220 
+08/11/39 
+ SIM  
+ SIM  
+ NÃO  
+4,5251% 
+ 
+221 
+08/12/39 
+ SIM  
+ SIM  
+ NÃO  
+4,7636% 
+ 
+222 
+09/01/40 
+ SIM  
+ SIM  
+ NÃO  
+5,0272% 
+ 
+223 
+08/02/40 
+ SIM  
+ SIM  
+ NÃO  
+5,3202% 
+ 
+224 
+08/03/40 
+ SIM  
+ SIM  
+ NÃO  
+5,6476% 
+ 
+225 
+09/04/40 
+ SIM  
+ SIM  
+ NÃO  
+6,0159% 
+ 
+226 
+08/05/40 
+ SIM  
+ SIM  
+ NÃO  
+6,4334% 
+ 
+227 
+08/06/40 
+ SIM  
+ SIM  
+ NÃO  
+6,9106% 
+ 
+228 
+09/07/40 
+ SIM  
+ SIM  
+ NÃO  
+7,4613% 
+ 
+229 
+08/08/40 
+ SIM  
+ SIM  
+ NÃO  
+8,1037% 
+ 
+DocuSign Envelope ID: C51CE12B-A381-4C7E-8D10-AF3626EFC376
+
+14 
+ 
+230 
+10/09/40 
+ SIM  
+ SIM  
+ NÃO  
+8,8630% 
+ 
+231 
+08/10/40 
+ SIM  
+ SIM  
+ NÃO  
+9,7741% 
+ 
+232 
+08/11/40 
+ SIM  
+ SIM  
+ NÃO  
+10,8879%  
+233 
+10/12/40 
+ SIM  
+ SIM  
+ NÃO  
+12,2800%  
+234 
+08/01/41 
+ SIM  
+ SIM  
+ NÃO  
+14,0701%  
+235 
+08/02/41 
+ SIM  
+ SIM  
+ NÃO  
+16,4568%  
+236 
+08/03/41 
+ SIM  
+ SIM  
+ NÃO  
+19,7984%  
+237 
+08/04/41 
+ SIM  
+ SIM  
+ NÃO  
+24,8108%  
+238 
+08/05/41 
+ SIM  
+ SIM  
+ NÃO  
+33,1650%  
+239 
+10/06/41 
+ SIM  
+ SIM  
+ NÃO  
+49,8736%  
+240 
+08/07/41 
+ SIM  
+ SIM  
+ NÃO  
+100,0000%  
+ 
+ 
+“ANEXO II – DESCRIÇÃO DOS CRÉDITOS IMOBILIÁRIOS 
+ 
+CARACTERÍSTICAS GERAIS DA CCI  
+ 
+CÉDULA DE CRÉDITO IMOBILIÁRIO 
+LOCAL E DATA DE EMISSÃO:  
+SÃO PAULO, 08 de julho de 2021 
+SÉRIE 
+1 
+NÚMERO 
+3 
+TIPO DE 
+CCI 
+Fracionária 
+1. 
+EMITENTE 
+Razão Social:  TRUE SECURITIZADORA S.A.  
+CNPJ/ME: 12.130.744/0001-00 
+Endereço: na Avenida Santo Amaro n° 48, 1° andar, Vila Nova Conceição  
+Complemento 
+Conjunto 
+12 
+Cidade São Paulo 
+UF SP 
+CEP 
+04506-
+000,  
+ 
+2. 
+INSTITUIÇÃO CUSTODIANTE 
+Razão Social: 
+OLIVEIRA 
+TRUST 
+DISTRIBUIDORA 
+DE 
+TÍTULOS 
+E 
+VALORES MOBILIÁRIOS S.A. 
+CNPJ/ME: 36.113.876/0004-34 
+Endereço:  Rua Joaquim Floriano, nº 1052 
+DocuSign Envelope ID: C51CE12B-A381-4C7E-8D10-AF3626EFC376
+
+15 
+ 
+Complemento Sala 
+132 
+Cidade São 
+Paulo 
+UF 
+SP 
+CEP 
+04534-004 
+ 
+3. 
+DEVEDOR 
+Razão Social: HEDGE AAA FUNDO DE INVESTIMENTO IMOBILIÁRIO  
+CNPJ/ME: 27.445.482/0001-40 
+Endereço: Avenida Horácio Lafer, nº 160, Itaim Bibi 
+Complemento 9º 
+andar 
+(parte) 
+cidade 
+São 
+Paulo 
+UF 
+SP 
+CEP 
+04538-080 
+ 
+4. TÍTULO: o “Instrumento Particular de Compromisso Irretratável e Irrevogável de 
+Venda e Compra de Bens Imóveis e Outras Avenças”, celebrado em 05 de julho de 
+2021, conforme aditado pela primeira vez em 08 de julho de 2021, pelo qual o 
+Cedente prometeu vender e o Devedor prometeu a adquirir os Imóveis. 
+ 
+5. VALOR DO CRÉDITO IMOBILIÁRIO: R$ 54.133.000,00 (cinquenta e quatro 
+milhões, cento e trinta e três mil reais), equivalente ao valor das Parcelas Mensais, 
+acrescido das Despesas CRI descritas no Anexo I do Contrato de Cessão. 
+5.1. FRAÇÃO REPRESENTADA DOS CRÉDITOS IMOBILIÁRIOS EM RELAÇÃO 
+AO CVC: 33,3333% (trinta e três inteiros e três mil, trezentos e trinta e três décimos 
+de milésimo por cento)dos valores a prazo ainda a serem pagos no âmbito do CVC. 
+ 
+6. IDENTIFICAÇÃO DOS IMÓVEIS 
+Imóveis identificados como os conjuntos nºs 31, 32, 41, 42, 161, 162, 171, 172, 181 
+e 182, com as respectivas vagas de garagem e as respectivas frações ideais do 
+terreno, os quais integram o Subcondomínio Thera Corporate – Setor B, integrante 
+do empreendimento imobiliário denominado Condomínio Thera One, localizados na 
+cidade de São Paulo, Estado de São Paulo, na Avenida Engenheiro Luiz Carlos 
+Berini, nº 105, Itaim Bibi, CEP 04571-010, objeto das matrículas nºs 234.681, 
+234.682, 234.683, 234.684, 234.705, 234,706, 234.707, 234.708, 234.709 e 
+234.710, todas do 15º Oficial de Registro de Imóveis de São Paulo – SP. 
+ 
+DocuSign Envelope ID: C51CE12B-A381-4C7E-8D10-AF3626EFC376
+
+16 
+ 
+7. CONDIÇÕES DE EMISSÃO 
+ 
+7.1. Prazo da CCI:  
+240 (duzentos e quarenta) meses; 
+7.2. Valor total da CCI: 
+R$ 54.133.000,00 (cinquenta e quatro 
+milhões, cento e trinta e três mil 
+reais), conforme item 5 desta CCI. 
+7.3.  Forma de atualização monetária da 
+CCI:  
+As parcelas serão atualizadas pelo 
+IPCA/IBGE, conforme estabelecido 
+no Compromisso; 
+7.4. Forma de Pagamento:  
+Mensal em 240 (duzentas e quarenta) 
+parcelas; 
+7.5. Remuneração:  
+As parcelas mensais devidamente 
+atualizadas 
+incidirão 
+juros 
+fixos 
+remuneratórios equivalente a 6,25 % 
+(seis 
+inteiros 
+e 
+vinte 
+e 
+cinco 
+centésimos por cento) ao ano, base 
+360 (trezentos e sessenta) dias 
+corridos, de forma exponencial e 
+cumulativa pro rata temporis por dias 
+úteis decorridos; 
+7.6. Periodicidade 
+de 
+pagamento 
+da 
+Remuneração. 
+Mensalmente, em 240 (duzentas e 
+quarenta) parcelas, após o período de 
+carência previsto no Termo de 
+Securitização; 
+7.7. Data da primeira parcela devida da CCI 
+e da última parcela devida da CCI: 
+Primeira parcela em 05 de agosto de 
+2021, e última parcela em 04 de julho 
+de 2041. 
+7.8. Encargos moratórios: 
+O atraso no pagamento das parcelas 
+mensais sujeitará o Devedor ao 
+pagamento de multa moratória, não 
+compensatória, de 2% (dois por 
+cento) e juros de mora de 1% (um por 
+cento) ao mês, incidentes sobre o 
+DocuSign Envelope ID: C51CE12B-A381-4C7E-8D10-AF3626EFC376
+
+17 
+ 
+valor devido, além da Atualização 
+Monetária e da Remuneração, a partir 
+da data de vencimento até a data do 
+efetivo pagamento. 
+8. GARANTIA 
+Sem garantia real imobiliária. 
+ 
+3. CLÁUSULA TERCEIRA – RATIFICAÇÃO 
+ 
+3.1. 
+Todas as cláusulas não expressamente alteradas por este Primeiro Aditamento 
+ficam ratificadas e permanecem em pleno vigor e efeito. 
+ 
+4. CLÁUSULA QUARTA – DISPOSIÇÕES GERAIS 
+ 
+4.1. 
+Este Primeiro Aditamento constitui parte integrante, complementar e 
+inseparável dos Documentos da Operação, cujos termos e condições as Partes 
+declaram conhecer e aceitar. 
+ 
+4.2. 
+As obrigações assumidas neste Primeiro Aditamento têm caráter irrevogável e 
+irretratável, obrigando as Partes e seus sucessores, a qualquer título, ao seu integral 
+cumprimento. 
+ 
+4.3. 
+Qualquer alteração a este Primeiro Aditamento somente será considerada 
+válida se formalizada por escrito, em instrumento próprio assinado pelas Partes. 
+ 
+4.4. 
+A invalidade ou nulidade, no todo ou em parte, de quaisquer das cláusulas 
+deste Primeiro Aditamento não afetará as demais, que permanecerão válidas e 
+eficazes até o cumprimento, pelas Partes, de todas as suas obrigações aqui previstas. 
+ 
+4.5. 
+Qualquer tolerância, exercício parcial ou concessão entre as Partes será 
+sempre considerado mera liberalidade, e não configurará renúncia ou perda de 
+qualquer direito, faculdade, privilégio, prerrogativa ou poderes conferidos (inclusive de 
+mandato), nem implicará novação, alteração, transigência, remissão, modificação ou 
+redução dos direitos e obrigações daqui decorrentes. 
+DocuSign Envelope ID: C51CE12B-A381-4C7E-8D10-AF3626EFC376
+
+18 
+ 
+4.6. 
+As Partes reconhecem este Primeiro Aditamento como título executivo 
+extrajudicial, nos termos do artigo 784, incisos III, V e XII, da Lei n.º 13.105, de 
+16 de março de 2015, conforme alterada ("Código de Processo Civil"). 
+ 
+4.7. 
+Considerando (i) a declaração pela Organização Mundial da Saúde (OMS) de 
+situação de pandemia mundial relacionada ao novo Coronavírus (COVID-19) e as 
+projeções de contaminação realizadas por especialistas de que a pandemia pode se 
+estender por um período indeterminado a partir da data de assinatura do presente 
+Contrato; (ii) as previsões contempladas na Portaria nº 188, de 03 de fevereiro de 
+2020, do Ministério da Saúde e do Decreto nº 7.616, de 17 de novembro de 2011, que 
+dispõe sobre a Declaração de Emergência em Saúde Pública de importância Nacional 
+(ESPIN); (iii) a Lei Federal nº 13.979, de 06 de fevereiro de 2020, que regulamenta as 
+medidas para o enfrentamento da citada emergência, inclusive a quarentena (inciso 
+II, do artigo 2º), a qual abrange a “restrição de atividades [...] de maneira a evitar 
+possível contaminação ou propaga são do coronavírus”; (iv) a recomendação do 
+Centro de Contingência do Coronavírus, instituído pela Resolução nº 27, de 13 de 
+março de 2020, do Secretário de Estado da Saúde, a respeito da crescente 
+propagação do coronavírus no estado de São Paulo e da necessidade de promoção 
+e de preservação da saúde pública; (v) o Decreto nº 64.881, de 22 de março de 2020, 
+que determina a quarentena no Estado de São Paulo, no contexto da pandemia de 
+COVID-19. 
+ 
+4.8. 
+A Emissora e o Agente Fiduciário concordam que será permitida a assinatura 
+eletrônica do presente instrumento e de quaisquer aditivos ao presente, mediante na 
+folha de assinaturas eletrônicas, com 2 (duas) testemunhas instrumentárias, para que 
+esses documentos produzam os seus jurídicos e legais efeitos. Nesse caso, a data de 
+assinatura deste instrumento (ou de seus aditivos, conforme aplicável), será 
+considerada a mais recente das dispostas na folha de assinaturas eletrônicas, 
+devendo, em qualquer hipótese, ser emitido com certificado digital nos padrões ICP-
+BRASIL, conforme disposto pelo art. 10 da Medida Provisória n. 2.200/2001 em vigor 
+no Brasil. A Emissora e o Agente Fiduciário reconhecem que, independentemente da 
+forma de assinatura, esse instrumento (e seus respectivos aditivos) tem natureza de 
+título executivo judicial, nos termos do art. 784 do Código de Processo Civil. 
+ 
+DocuSign Envelope ID: C51CE12B-A381-4C7E-8D10-AF3626EFC376
+
+19 
+ 
+4.9. 
+Este Primeiro Aditamento é regido pelas leis da República Federativa do Brasil. 
+ 
+5. CLÁUSULA QUINTA – FORO 
+ 
+5.1. 
+Fica eleito o foro da Comarca da cidade de São Paulo, Estado de São Paulo, 
+com exclusão de qualquer outro, por mais privilegiado que seja, para dirimir as 
+questões porventura oriundas deste Primeiro Aditamento. 
+ 
+E por estarem justas e contratadas, firmam o presente Primeiro Aditamento de forma 
+eletrônica, obrigando-se por si, por seus sucessores ou cessionários a qualquer título, 
+na presença das 2 (duas) testemunhas abaixo assinadas. 
+ 
+São Paulo, 07 de julho de 2021. 
+(assinaturas nas próximas páginas) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DocuSign Envelope ID: C51CE12B-A381-4C7E-8D10-AF3626EFC376
+
+20 
+ 
+(Página de Assinatura 1/2 do Primeiro Aditamento ao “Termo de Securitização de 
+Créditos Imobiliários da 426ª Série da 1ª Emissão de Certificados de Recebíveis 
+Imobiliários da True Securitizadora S.A.”, celebrado entre a True Securitizadora S.A. 
+e a Oliveira Distribuidora de Títulos e Valores Mobiliários S.A.) 
+ 
+ 
+ 
+TRUE SECURITIZADORA S.A. 
+Emissora 
+ 
+ 
+ 
+Nome: Rodrigo Henrique Botani 
+Nome: Andressa Braz de Souza Spinelli 
+Cargo: Diretor 
+Cargo: Diretora 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DocuSign Envelope ID: C51CE12B-A381-4C7E-8D10-AF3626EFC376
+
+21 
+ 
+(Página de Assinatura 2/2 do Primeiro Aditamento ao “Termo de Securitização de 
+Créditos Imobiliários da 426ª, Série da 1ª Emissão de Certificados de Recebíveis 
+Imobiliários da True Securitizadora S.A.”, celebrado entre a True Securitizadora S.A., 
+a Oliveira Distribuidora de Títulos e Valores Mobiliários S.A.) 
+  
+ 
+ 
+OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS 
+LTDA. 
+Agente Fiduciário 
+ 
+ 
+ 
+Nome: Bianca Galdino Batistela 
+Nome: Nilson Raposo Leite 
+Cargo: Procuradora 
+Cargo: Procurador 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Testemunhas: 
+ 
+_______________________________ 
+_________________________________ 
+Nome: Silvia Caroline Moi 
+Nome: Gabriel Takashi Maeda 
+CPF: 434.086.888-42 
+CPF: 350.857.778-32 
+ 
+ 
+DocuSign Envelope ID: C51CE12B-A381-4C7E-8D10-AF3626EFC376
