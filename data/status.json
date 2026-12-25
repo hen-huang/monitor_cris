@@ -1,5 +1,5 @@
 {
- "inicio": "2026-12-24 20:40",
+ "inicio": "2026-12-25 04:59",
  "modo": "incremental",
  "cris_resolvidos": 0,
  "documentos_novos": 0,
@@ -7,10 +7,10 @@
  "avisos_lidos": 0,
  "editais_lidos": 0,
  "aditamentos_lidos": 0,
- "historico_podado": 0,
+ "historico_podado": 3,
  "conferencias_com_atencao": 0,
- "fim": "2026-12-24 20:41",
- "segundos": 69,
+ "fim": "2026-12-25 05:00",
+ "segundos": 76,
  "cris": 79,
  "cris_encontrados": 62,
  "cris_sem_fundosnet": [
@@ -25,12 +25,12 @@
  "n_falhas": 0,
  "totais": {
   "cris": 79,
-  "documentos": 708,
+  "documentos": 705,
   "informes": 399,
   "avisos": 17,
   "editais": 53,
-  "processados": 544,
+  "processados": 416,
   "aditamentos": 74
  },
- "ultima_coleta_ok": "2026-12-24 20:41"
+ "ultima_coleta_ok": "2026-12-25 05:00"
 }
